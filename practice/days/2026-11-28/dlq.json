@@ -25,37 +25,13 @@
     "finalVerdict": "Accepted"
   },
   {
-    "platform": "Codeforces",
-    "id": "52B",
-    "name": "Right Triangles",
-    "file": "rightTriangles",
-    "tier": "hard",
-    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
-    "enqueuedAt": "2026-11-28T04:42:30.157Z",
-    "attempts": 1,
-    "status": "HALTED_UNRESOLVED",
-    "problem": {
-      "platform": "Codeforces",
-      "id": "52B",
-      "name": "Right Triangles",
-      "rating": 1600,
-      "tags": [
-        "combinatorics"
-      ],
-      "url": "https://codeforces.com/problemset/problem/52/B",
-      "file": "rightTriangles",
-      "template": "templates/codeforces.js"
-    },
-    "finalVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first."
-  },
-  {
     "platform": "CodeChef",
     "id": "CC-GPL",
     "name": "Palindromic Substrings",
     "file": "palindromicSubstrings",
     "tier": "hard",
     "initialVerdict": "Wrong Answer",
-    "enqueuedAt": "2026-11-28T04:44:16.735Z",
+    "enqueuedAt": "2026-11-28T07:32:40.564Z",
     "attempts": 1,
     "status": "HALTED_UNRESOLVED",
     "problem": {
@@ -71,5 +47,29 @@
       "template": "templates/codechef.js"
     },
     "finalVerdict": "Wrong Answer"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "52B",
+    "name": "Right Triangles",
+    "file": "rightTriangles",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-11-28T07:32:48.686Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "52B",
+      "name": "Right Triangles",
+      "rating": 1600,
+      "tags": [
+        "combinatorics"
+      ],
+      "url": "https://codeforces.com/problemset/problem/52/B",
+      "file": "rightTriangles",
+      "template": "templates/codeforces.js"
+    },
+    "finalVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first."
   }
 ]
