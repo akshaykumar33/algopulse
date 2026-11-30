@@ -390,6 +390,11 @@ function backtrack(index, currentSum, target, arr) {
 | [To Become Max](https://codeforces.com/problemset/problem/1856/C) | `Codeforces` | `1600` | `toBecomeMax.js` | Key algorithmic application from Day 2026-11-28. |
 | [Customer Service](https://codeforces.com/problemset/problem/2059/C) | `Codeforces` | `1600` | `customerService.js` | Key algorithmic application from Day 2026-11-28. |
 | [Circle Perimeter](https://codeforces.com/problemset/problem/1971/F) | `Codeforces` | `1600` | `circlePerimeter.js` | Key algorithmic application from Day 2026-11-28. |
+| [Hidden Word](https://codeforces.com/problemset/problem/725/C) | `Codeforces` | `1600` | `hiddenWord.js` | Key algorithmic application from Day 2026-11-30. |
+| [Tourist's Notes](https://codeforces.com/problemset/problem/538/C) | `Codeforces` | `1600` | `touristSNotes.js` | Key algorithmic application from Day 2026-11-30. |
+| [Beauty Pageant](https://codeforces.com/problemset/problem/246/C) | `Codeforces` | `1600` | `beautyPageant.js` | Key algorithmic application from Day 2026-11-30. |
+| [Guard Duty (easy)](https://codeforces.com/problemset/problem/958/E1) | `Codeforces` | `1600` | `guardDutyEasy.js` | Key algorithmic application from Day 2026-11-30. |
+| [Set To Max (Easy Version)](https://codeforces.com/problemset/problem/1904/D1) | `Codeforces` | `1600` | `setToMaxEasyVersion.js` | Key algorithmic application from Day 2026-11-30. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

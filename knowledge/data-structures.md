@@ -264,6 +264,9 @@ class MinHeap {
 | [Distinct Characters Queries](https://codeforces.com/problemset/problem/1234/D) | `Codeforces` | `1600` | `distinctCharactersQueries.js` | Key algorithmic application from Day 2026-11-27. |
 | [Optimal Subsequences (Easy Version)](https://codeforces.com/problemset/problem/1227/D1) | `Codeforces` | `1600` | `optimalSubsequencesEasyVersion.js` | Key algorithmic application from Day 2026-11-28. |
 | [To Become Max](https://codeforces.com/problemset/problem/1856/C) | `Codeforces` | `1600` | `toBecomeMax.js` | Key algorithmic application from Day 2026-11-28. |
+| [Longest k-Good Segment](https://codeforces.com/problemset/problem/616/D) | `Codeforces` | `1600` | `longestKGoodSegment.js` | Key algorithmic application from Day 2026-11-30. |
+| [Reading Books (easy version)](https://codeforces.com/problemset/problem/1374/E1) | `Codeforces` | `1600` | `readingBooksEasyVersion.js` | Key algorithmic application from Day 2026-11-30. |
+| [Matrix](https://codeforces.com/problemset/problem/364/A) | `Codeforces` | `1600` | `matrix.js` | Key algorithmic application from Day 2026-11-30. |
 
 ---
 

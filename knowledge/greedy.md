@@ -691,6 +691,17 @@ for (const x of arr) {
 | [Keshi Is Throwing a Party](https://codeforces.com/problemset/problem/1610/C) | `Codeforces` | `1600` | `keshiIsThrowingAParty.js` | Key algorithmic application from Day 2026-11-28. |
 | [Customer Service](https://codeforces.com/problemset/problem/2059/C) | `Codeforces` | `1600` | `customerService.js` | Key algorithmic application from Day 2026-11-28. |
 | [Zmei Gorynich](https://codeforces.com/problemset/problem/1217/B) | `Codeforces` | `1600` | `zmeiGorynich.js` | Key algorithmic application from Day 2026-11-28. |
+| [Skibidus and Rizz](https://codeforces.com/problemset/problem/2065/E) | `Codeforces` | `1600` | `skibidusAndRizz.js` | Key algorithmic application from Day 2026-11-30. |
+| [Alex's whims](https://codeforces.com/problemset/problem/1899/F) | `Codeforces` | `1600` | `alexSWhims.js` | Key algorithmic application from Day 2026-11-30. |
+| [Booking System](https://codeforces.com/problemset/problem/416/C) | `Codeforces` | `1600` | `bookingSystem.js` | Key algorithmic application from Day 2026-11-30. |
+| [Reading Books (easy version)](https://codeforces.com/problemset/problem/1374/E1) | `Codeforces` | `1600` | `readingBooksEasyVersion.js` | Key algorithmic application from Day 2026-11-30. |
+| [Cycles](https://codeforces.com/problemset/problem/232/A) | `Codeforces` | `1600` | `cycles.js` | Key algorithmic application from Day 2026-11-30. |
+| [Balancer](https://codeforces.com/problemset/problem/440/B) | `Codeforces` | `1600` | `balancer.js` | Key algorithmic application from Day 2026-11-30. |
+| [Tourist's Notes](https://codeforces.com/problemset/problem/538/C) | `Codeforces` | `1600` | `touristSNotes.js` | Key algorithmic application from Day 2026-11-30. |
+| [Beauty Pageant](https://codeforces.com/problemset/problem/246/C) | `Codeforces` | `1600` | `beautyPageant.js` | Key algorithmic application from Day 2026-11-30. |
+| [Vova and Trophies](https://codeforces.com/problemset/problem/1082/B) | `Codeforces` | `1600` | `vovaAndTrophies.js` | Key algorithmic application from Day 2026-11-30. |
+| [Guard Duty (easy)](https://codeforces.com/problemset/problem/958/E1) | `Codeforces` | `1600` | `guardDutyEasy.js` | Key algorithmic application from Day 2026-11-30. |
+| [Set To Max (Easy Version)](https://codeforces.com/problemset/problem/1904/D1) | `Codeforces` | `1600` | `setToMaxEasyVersion.js` | Key algorithmic application from Day 2026-11-30. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

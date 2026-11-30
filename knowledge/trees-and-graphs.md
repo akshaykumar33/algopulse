@@ -244,6 +244,12 @@ function dfsIterative(start, adj, n) {
 | [Fight Against Traffic](https://codeforces.com/problemset/problem/954/D) | `Codeforces` | `1600` | `fightAgainstTraffic.js` | Key algorithmic application from Day 2026-11-28. |
 | [Arpa's loud Owf and Mehrdad's evil plan](https://codeforces.com/problemset/problem/741/A) | `Codeforces` | `1600` | `arpaSLoudOwfAndMehrdadSEvilPlan.js` | Key algorithmic application from Day 2026-11-28. |
 | [Circle Perimeter](https://codeforces.com/problemset/problem/1971/F) | `Codeforces` | `1600` | `circlePerimeter.js` | Key algorithmic application from Day 2026-11-28. |
+| [pSort](https://codeforces.com/problemset/problem/28/B) | `Codeforces` | `1600` | `pSort.js` | Key algorithmic application from Day 2026-11-30. |
+| [Alex's whims](https://codeforces.com/problemset/problem/1899/F) | `Codeforces` | `1600` | `alexSWhims.js` | Key algorithmic application from Day 2026-11-30. |
+| [Cycles](https://codeforces.com/problemset/problem/232/A) | `Codeforces` | `1600` | `cycles.js` | Key algorithmic application from Day 2026-11-30. |
+| [Split Into Two Sets](https://codeforces.com/problemset/problem/1702/E) | `Codeforces` | `1600` | `splitIntoTwoSets.js` | Key algorithmic application from Day 2026-11-30. |
+| [Road Map](https://codeforces.com/problemset/problem/34/D) | `Codeforces` | `1600` | `roadMap.js` | Key algorithmic application from Day 2026-11-30. |
+| [k-Tree](https://codeforces.com/problemset/problem/431/C) | `Codeforces` | `1600` | `kTree.js` | Key algorithmic application from Day 2026-11-30. |
 
 ---
 

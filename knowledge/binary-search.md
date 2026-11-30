@@ -269,6 +269,11 @@ function lowerBound(arr, target) {
 | [To Become Max](https://codeforces.com/problemset/problem/1856/C) | `Codeforces` | `1600` | `toBecomeMax.js` | Key algorithmic application from Day 2026-11-28. |
 | [Keshi Is Throwing a Party](https://codeforces.com/problemset/problem/1610/C) | `Codeforces` | `1600` | `keshiIsThrowingAParty.js` | Key algorithmic application from Day 2026-11-28. |
 | [Circle Perimeter](https://codeforces.com/problemset/problem/1971/F) | `Codeforces` | `1600` | `circlePerimeter.js` | Key algorithmic application from Day 2026-11-28. |
+| [Longest k-Good Segment](https://codeforces.com/problemset/problem/616/D) | `Codeforces` | `1600` | `longestKGoodSegment.js` | Key algorithmic application from Day 2026-11-30. |
+| [Booking System](https://codeforces.com/problemset/problem/416/C) | `Codeforces` | `1600` | `bookingSystem.js` | Key algorithmic application from Day 2026-11-30. |
+| [Cycles](https://codeforces.com/problemset/problem/232/A) | `Codeforces` | `1600` | `cycles.js` | Key algorithmic application from Day 2026-11-30. |
+| [Pasha and Phone](https://codeforces.com/problemset/problem/595/B) | `Codeforces` | `1600` | `pashaAndPhone.js` | Key algorithmic application from Day 2026-11-30. |
+| [Tourist's Notes](https://codeforces.com/problemset/problem/538/C) | `Codeforces` | `1600` | `touristSNotes.js` | Key algorithmic application from Day 2026-11-30. |
 
 ---
 
