@@ -631,6 +631,11 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Ciel and Flowers](https://codeforces.com/problemset/problem/322/B) | `Codeforces` | `1600` | `cielAndFlowers.js` | Key algorithmic application from Day 2026-11-28. |
 | [Zmei Gorynich](https://codeforces.com/problemset/problem/1217/B) | `Codeforces` | `1600` | `zmeiGorynich.js` | Key algorithmic application from Day 2026-11-28. |
 | [Circle Perimeter](https://codeforces.com/problemset/problem/1971/F) | `Codeforces` | `1600` | `circlePerimeter.js` | Key algorithmic application from Day 2026-11-28. |
+| [Pasha and Phone](https://codeforces.com/problemset/problem/595/B) | `Codeforces` | `1600` | `pashaAndPhone.js` | Key algorithmic application from Day 2026-11-30. |
+| [Two Squares](https://codeforces.com/problemset/problem/993/A) | `Codeforces` | `1600` | `twoSquares.js` | Key algorithmic application from Day 2026-11-30. |
+| [Tourist's Notes](https://codeforces.com/problemset/problem/538/C) | `Codeforces` | `1600` | `touristSNotes.js` | Key algorithmic application from Day 2026-11-30. |
+| [Guard Duty (easy)](https://codeforces.com/problemset/problem/958/E1) | `Codeforces` | `1600` | `guardDutyEasy.js` | Key algorithmic application from Day 2026-11-30. |
+| [Reflection](https://codeforces.com/problemset/problem/86/A) | `Codeforces` | `1600` | `reflection.js` | Key algorithmic application from Day 2026-11-30. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

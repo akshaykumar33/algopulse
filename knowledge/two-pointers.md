@@ -193,6 +193,9 @@ for (let right = 0; right < arr.length; right++) {
 | [Hungry Games](https://codeforces.com/problemset/problem/1994/C) | `Codeforces` | `1600` | `hungryGames.js` | Key algorithmic application from Day 2026-11-26. |
 | [Primes on Interval](https://codeforces.com/problemset/problem/237/C) | `Codeforces` | `1600` | `primesOnInterval.js` | Key algorithmic application from Day 2026-11-27. |
 | [Functions again](https://codeforces.com/problemset/problem/788/A) | `Codeforces` | `1600` | `functionsAgain.js` | Key algorithmic application from Day 2026-11-28. |
+| [Longest k-Good Segment](https://codeforces.com/problemset/problem/616/D) | `Codeforces` | `1600` | `longestKGoodSegment.js` | Key algorithmic application from Day 2026-11-30. |
+| [Binary String](https://codeforces.com/problemset/problem/1680/C) | `Codeforces` | `1600` | `binaryString.js` | Key algorithmic application from Day 2026-11-30. |
+| [Hamsters and Tigers](https://codeforces.com/problemset/problem/46/C) | `Codeforces` | `1600` | `hamstersAndTigers.js` | Key algorithmic application from Day 2026-11-30. |
 
 ---
 
