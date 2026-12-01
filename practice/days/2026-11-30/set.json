@@ -404,16 +404,6 @@
     },
     {
       "platform": "Codeforces",
-      "id": "207D7",
-      "name": "The Beaver's Problem - 3",
-      "rating": 1600,
-      "tags": [],
-      "url": "https://codeforces.com/problemset/problem/207/D7",
-      "file": "theBeaverSProblem3",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
       "id": "131D",
       "name": "Subway",
       "rating": 1600,
@@ -1241,6 +1231,21 @@
       "url": "https://www.codechef.com/problems/SUMMODE",
       "file": "sumOfModes",
       "template": "templates/codechef.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1917C",
+      "name": "Watering an Array",
+      "rating": 1600,
+      "tags": [
+        "brute force",
+        "greedy",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1917/C",
+      "file": "wateringAnArray",
+      "template": "templates/codeforces.js"
     }
   ]
 }

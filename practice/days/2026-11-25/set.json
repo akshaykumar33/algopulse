@@ -934,18 +934,6 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-T24",
-      "name": "MCQ Game",
-      "rating": 1720,
-      "tags": [
-        "codechef"
-      ],
-      "url": "https://www.codechef.com/problems/T24",
-      "file": "mCQGame",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
       "id": "CC-BTAR",
       "name": "Beautiful Array",
       "rating": 1800,
@@ -1062,18 +1050,6 @@
       ],
       "url": "https://www.codechef.com/problems/FGFS",
       "file": "bonAppetit",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
-      "id": "CC-MAXEP",
-      "name": "Max and Electrical Panel",
-      "rating": 1783,
-      "tags": [
-        "codechef"
-      ],
-      "url": "https://www.codechef.com/problems/MAXEP",
-      "file": "maxAndElectricalPanel",
       "template": "templates/codechef.js"
     },
     {
@@ -1242,6 +1218,30 @@
       ],
       "url": "https://www.codechef.com/problems/SHUFFLE",
       "file": "anotherBirthdayPresent",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-H1",
+      "name": "A puzzle game",
+      "rating": 1848,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/H1",
+      "file": "aPuzzleGame",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-ORSUBSORT",
+      "name": "Subsequence Sort",
+      "rating": 1821,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/ORSUBSORT",
+      "file": "subsequenceSort",
       "template": "templates/codechef.js"
     }
   ]

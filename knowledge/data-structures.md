@@ -273,6 +273,8 @@ class MinHeap {
 | [MEX maximizing](https://codeforces.com/problemset/problem/1294/D) | `Codeforces` | `1600` | `mEXMaximizing.js` | Key algorithmic application from Day 2026-12-01. |
 | [Welfare State](https://codeforces.com/problemset/problem/1198/B) | `Codeforces` | `1600` | `welfareState.js` | Key algorithmic application from Day 2026-12-01. |
 | [Merge Equals](https://codeforces.com/problemset/problem/962/D) | `Codeforces` | `1600` | `mergeEquals.js` | Key algorithmic application from Day 2026-12-01. |
+| [Counting Rectangles](https://codeforces.com/problemset/problem/1722/E) | `Codeforces` | `1600` | `countingRectangles.js` | Key algorithmic application from Day 2026-11-28. |
+| [Kevin and Numbers](https://codeforces.com/problemset/problem/2061/D) | `Codeforces` | `1600` | `kevinAndNumbers.js` | Key algorithmic application from Day 2026-11-29. |
 
 ---
 

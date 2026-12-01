@@ -338,16 +338,6 @@
     },
     {
       "platform": "Codeforces",
-      "id": "926D",
-      "name": "Choose Place",
-      "rating": 1600,
-      "tags": [],
-      "url": "https://codeforces.com/problemset/problem/926/D",
-      "file": "choosePlace",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
       "id": "954D",
       "name": "Fight Against Traffic",
       "rating": 1600,
@@ -1237,6 +1227,21 @@
       "url": "https://www.codechef.com/problems/CHEFELEC",
       "file": "cheflandAndElectricity",
       "template": "templates/codechef.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1722E",
+      "name": "Counting Rectangles",
+      "rating": 1600,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dp",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1722/E",
+      "file": "countingRectangles",
+      "template": "templates/codeforces.js"
     }
   ]
 }

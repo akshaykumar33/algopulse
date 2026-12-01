@@ -1109,18 +1109,6 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-EMA04",
-      "name": "Military coding System",
-      "rating": 1850,
-      "tags": [
-        "codechef"
-      ],
-      "url": "https://www.codechef.com/problems/EMA04",
-      "file": "militaryCodingSystem",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
       "id": "CC-SHUFFLEHD",
       "name": "Shuffle (Hard)",
       "rating": 1832,
@@ -1237,6 +1225,18 @@
       ],
       "url": "https://www.codechef.com/problems/CURSED",
       "file": "cursedIndices",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-NOKIA",
+      "name": "Connecting Soldiers",
+      "rating": 1831,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/NOKIA",
+      "file": "connectingSoldiers",
       "template": "templates/codechef.js"
     }
   ]

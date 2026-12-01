@@ -3606,6 +3606,15 @@ function solve() {
 | [Super Hero](https://www.codechef.com/problems/SUPER_HERO) | `CodeChef` | `1824` | `superHero.js` | Key algorithmic application from Day 2026-12-01. |
 | [Double or Append ](https://www.codechef.com/problems/DOUBLEARR) | `CodeChef` | `1812` | `doubleOrAppend.js` | Key algorithmic application from Day 2026-12-01. |
 | [Cursed Indices](https://www.codechef.com/problems/CURSED) | `CodeChef` | `1803` | `cursedIndices.js` | Key algorithmic application from Day 2026-12-01. |
+| [Dessert Wizard](https://www.codechef.com/problems/DELISH) | `CodeChef` | `1804` | `dessertWizard.js` | Key algorithmic application from Day 2026-11-19. |
+| [Rapid Re-Orderings](https://www.codechef.com/problems/RPDRDNG) | `CodeChef` | `1846` | `rapidReOrderings.js` | Key algorithmic application from Day 2026-11-19. |
+| [A puzzle game](https://www.codechef.com/problems/H1) | `CodeChef` | `1848` | `aPuzzleGame.js` | Key algorithmic application from Day 2026-11-25. |
+| [Subsequence Sort](https://www.codechef.com/problems/ORSUBSORT) | `CodeChef` | `1821` | `subsequenceSort.js` | Key algorithmic application from Day 2026-11-25. |
+| [Counting Rectangles](https://codeforces.com/problemset/problem/1722/E) | `Codeforces` | `1600` | `countingRectangles.js` | Key algorithmic application from Day 2026-11-28. |
+| [Expected Weight](https://www.codechef.com/problems/EXPWEI) | `CodeChef` | `1833` | `expectedWeight.js` | Key algorithmic application from Day 2026-11-29. |
+| [GCD Arrays (Easy)](https://www.codechef.com/problems/GCDARR) | `CodeChef` | `1863` | `gCDArraysEasy.js` | Key algorithmic application from Day 2026-11-29. |
+| [Watering an Array](https://codeforces.com/problemset/problem/1917/C) | `Codeforces` | `1600` | `wateringAnArray.js` | Key algorithmic application from Day 2026-11-30. |
+| [Connecting Soldiers](https://www.codechef.com/problems/NOKIA) | `CodeChef` | `1831` | `connectingSoldiers.js` | Key algorithmic application from Day 2026-12-01. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
