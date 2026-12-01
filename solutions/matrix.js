@@ -1,35 +1,43 @@
 const fs = require('fs');
 
 function solve() {
-  const tokens = fs.readFileSync(0, 'utf-8').trim().split(/\s+/);
-  let ptr = 0;
-
-  const a = parseInt(tokens[ptr++], 10);
-  const s = tokens[ptr++];
+  const input = fs.readFileSync(0, 'utf-8').trim().split(/\s+/);
+  if (!input || input.length < 2) return;
+  const a = parseInt(input[0], 10);
+  const s = input[1];
   const n = s.length;
-  const digits = s.split('').map(Number);
 
-  const freq = new Map();
+  const digits = new Int32Array(n);
   for (let i = 0; i < n; i++) {
-    let currentSum = 0;
+    digits[i] = s.charCodeAt(i) - 48;
+  }
+
+  const MAX_SUM = n * 9;
+  const cnt = new Int32Array(MAX_SUM + 1);
+
+  for (let i = 0; i < n; i++) {
+    let sum = 0;
     for (let j = i; j < n; j++) {
-      currentSum += digits[j];
-      freq.set(currentSum, (freq.get(currentSum) || 0) + 1);
+      sum += digits[j];
+      cnt[sum]++;
     }
   }
 
+  const total = (n * (n + 1)) / 2;
   let ans = 0;
+
   if (a === 0) {
-    const countZero = freq.get(0) || 0;
-    const totalSubarrays = n * (n + 1) / 2;
-    ans = 2 * countZero * (totalSubarrays - countZero) + countZero * countZero;
-  } else {
-    for (const [sum1, count1] of freq.entries()) {
-      if (sum1 !== 0 && a % sum1 === 0) {
-        const sum2 = a / sum1;
-        if (freq.has(sum2)) {
-          ans += count1 * freq.get(sum2);
-        }
+    const zero = cnt[0];
+    ans = zero * (2 * total - zero);
+    console.log(ans);
+    return;
+  }
+
+  for (let d = 1; d <= MAX_SUM; d++) {
+    if (a % d === 0) {
+      const other = a / d;
+      if (other <= MAX_SUM) {
+        ans += cnt[d] * cnt[other];
       }
     }
   }
