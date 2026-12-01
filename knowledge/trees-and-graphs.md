@@ -250,6 +250,9 @@ function dfsIterative(start, adj, n) {
 | [Split Into Two Sets](https://codeforces.com/problemset/problem/1702/E) | `Codeforces` | `1600` | `splitIntoTwoSets.js` | Key algorithmic application from Day 2026-11-30. |
 | [Road Map](https://codeforces.com/problemset/problem/34/D) | `Codeforces` | `1600` | `roadMap.js` | Key algorithmic application from Day 2026-11-30. |
 | [k-Tree](https://codeforces.com/problemset/problem/431/C) | `Codeforces` | `1600` | `kTree.js` | Key algorithmic application from Day 2026-11-30. |
+| [Maze](https://codeforces.com/problemset/problem/377/A) | `Codeforces` | `1600` | `maze.js` | Key algorithmic application from Day 2026-12-01. |
+| [Longest Simple Cycle](https://codeforces.com/problemset/problem/1476/C) | `Codeforces` | `1600` | `longestSimpleCycle.js` | Key algorithmic application from Day 2026-12-01. |
+| [Spanning Tree with Maximum Degree](https://codeforces.com/problemset/problem/1133/F1) | `Codeforces` | `1600` | `spanningTreeWithMaximumDegree.js` | Key algorithmic application from Day 2026-12-01. |
 
 ---
 
