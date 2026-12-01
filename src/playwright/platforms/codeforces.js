@@ -105,8 +105,8 @@ async function submitCodeforces(page, problem, code, { filePath, timeout = 45000
 
   console.log(`    [Codeforces] Preparing submit page for ${problemCode} ...`);
   page.on('dialog', (dialog) => dialog.accept().catch(() => {}));
-  const isProblemset = (problem.url && problem.url.includes('/problemset/')) || !contestId;
-  const targetSubmitUrl = isProblemset ? 'https://codeforces.com/problemset/submit' : `https://codeforces.com/contest/${contestId}/submit`;
+  const useProblemset = Number(contestId) < 100000;
+  const targetSubmitUrl = useProblemset ? 'https://codeforces.com/problemset/submit' : `https://codeforces.com/contest/${contestId}/submit`;
   try {
     await page.goto(targetSubmitUrl, { waitUntil: 'domcontentloaded', timeout: 20000 });
   } catch {

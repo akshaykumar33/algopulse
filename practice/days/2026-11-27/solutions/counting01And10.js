@@ -2,18 +2,18 @@ const fs = require('fs');
 const input = fs.readFileSync(0, 'utf-8').split(/\s+/).filter(Boolean);
 let idx = 0;
 const next = () => input[idx++];
-const readInt = () => parseInt(next(), 10);
 const output = [];
 const print = (val) => output.push(val);
 const printAll = () => console.log(output.join('\n'));
 
 function solve() {
-  const T = readInt();
+  if (!input.length) return;
+  const T = parseInt(next(), 10);
   for (let t = 0; t < T; t++) {
-    const n = readInt();
-    let ans = 0;
-    for (let k = 0; 2 * k <= n; k++) ans += k * (n - k) + 1;
-    print(ans);
+    const n = BigInt(next());
+    const m = n >> 1n;
+    const ans = (m + 1n) + n * m * (m + 1n) / 2n - m * (m + 1n) * (2n * m + 1n) / 6n;
+    print(ans.toString());
   }
 }
 

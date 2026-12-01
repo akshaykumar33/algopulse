@@ -2710,5 +2710,105 @@
       "sortings"
     ],
     "timestamp": "2026-11-30T04:52:41.650Z"
+  },
+  {
+    "id": "CC-EMA04",
+    "problem": "Military coding System",
+    "platform": "CodeChef",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The problem asks for the longest common subsequence (LCS) where elements are strictly increasing. The provided solution calculates the longest increasing subsequence of 'a' that is also a subsequence of 'b'. The 'dp[j]' array should store the longest increasing subsequence ending at 'b[j]' that is also composed of elements from 'a' processed so far. The issue is that 'cur' is meant to track the maximum 'dp[j]' value for 'b[j] < x' to potentially extend a subsequence. However, 'cur' is reset to 0 in each outer loop iteration (for each x from array 'a'). This makes it impossible to correctly find the longest increasing subsequence across all 'a' elements while matching 'b'. The 'cur' variable needs to persist the maximum value from previous 'j's within the current 'x' iteration to correctly extend subsequences ending before 'b[j]' and with a value smaller than 'x'. Specifically, 'cur' should be updated as 'Math.max(cur, dp[j])' for b[j] < x, effectively taking the best LIS ending at some b[k] where b[k] < x, to be extended by x. The current approach does not correctly accumulate the maximum valid length for extension.",
+    "rule": "When calculating dynamic programming problems like Longest Increasing Subsequence or Longest Common Subsequence variants, ensure that the DP state update logic correctly considers all relevant previous states. Variables used to track maximums for extension ('cur' in this case) must correctly accumulate the best possible value from prior computations, not be reset prematurely, or they must be structured to reflect the intended state dependency.",
+    "tags": [
+      "codechef"
+    ],
+    "timestamp": "2026-12-01T11:30:27.130Z"
+  },
+  {
+    "id": "CC-EMA04",
+    "problem": "Military coding System",
+    "platform": "CodeChef",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The problem asks for the longest common subsequence where elements are strictly increasing. The current DP approach tries to maintain `dp[j]` as the longest increasing subsequence ending at `b[j]` which is also a common subsequence. The `currentMaxLenEndingBeforeX` variable is intended to find the maximum `dp[j]` for `b[j] < x`. However, the update logic for `dp[j]` when `x === b[j]` is flawed. When `x === b[j]`, `dp[j]` should be updated using `currentMaxLenEndingBeforeX + 1`. This `currentMaxLenEndingBeforeX` must reflect the longest common increasing subsequence that *could precede* `b[j]`. The current logic updates `currentMaxLenEndingBeforeX` based on `dp[j]` *after* `dp[j]` has potentially been updated in the same iteration for a smaller `j`. This causes `currentMaxLenEndingBeforeX` to incorrectly incorporate values from the current `a[i]` pass, rather than strictly from previous `a[k]` (k < i) passes. This is a classic LCS problem where the `dp[j]` array represents the state for the *previous row* or previous `a[i]` and should be updated using a temporary array or by iterating `j` in reverse.",
+    "rule": "When calculating DP states where the current state depends on previous states in the same row (or iteration over a dimension), iterate backwards, or use a temporary array to store the new states to avoid using newly computed values prematurely within the same iteration.",
+    "tags": [
+      "codechef"
+    ],
+    "timestamp": "2026-12-01T11:31:33.185Z"
+  },
+  {
+    "id": "246C",
+    "problem": "Beauty Pageant",
+    "platform": "Codeforces",
+    "verdict": "Wrong answer on test 5",
+    "diagnosis": "The problem asks to print the K-th lexicographically smallest subsequence. The current code generates all contiguous subarrays, which are not necessarily subsequences, and it does not sort them lexicographically. The fundamental issue is that it's generating contiguous subarrays, not subsequences, and it's not considering the lexicographical order for selection.",
+    "rule": "Understand the precise definition of 'subsequence' vs. 'subarray' and 'lexicographical order' carefully. A subsequence doesn't require contiguous elements. Lexicographical comparison for sequences involves comparing elements from left to right.",
+    "tags": [
+      "brute force",
+      "constructive algorithms",
+      "greedy"
+    ],
+    "timestamp": "2026-12-01T11:39:25.840Z"
+  },
+  {
+    "id": "246C",
+    "problem": "Beauty Pageant",
+    "platform": "Codeforces",
+    "verdict": "Wrong answer on test 1",
+    "diagnosis": "The problem asks for the K-th lexicographically smallest subsequence of length 1, then length 2, ..., up to length K. The current code sorts the input array and then prints K lines, each containing the length (i+1) and the i-th smallest element. This misinterprets the problem. The problem requires printing all subsequences of length 1, then all of length 2, ..., up to length K. Specifically, for each length L from 1 to K, it asks to print all L-length subsequences, each containing L distinct elements from the original array. Since we want lexicographically smallest, we should sort the input array once. Then, for each length L from 1 to K, we should print subsequences of length L using the first L elements from the sorted array. The problem statement implies we need to output N subsequences of length 1, then N-1 subsequences of length 2, and so on. But the sample output for K=2 suggests a different interpretation: it wants the 1-element subsequences (all of them), then 2-element subsequences (all of them). The critical misinterpretation is that the problem wants the K-th *total* subsequence output, not K subsequences where each is the 'i-th' shortest. It asks for ALL subsequences of length 1, then ALL subsequences of length 2, ..., up to length K. The solution should iterate from length 1 to K. For each length `len`, it should print `len` and then `len` elements from the sorted array `a`. The problem description can be a bit ambiguous, but the sample output clarifies that for each length `len` from 1 to `k`, we need to print `len` and then the first `len` elements from the sorted array. This means `a[0], a[1], ..., a[len-1]`. The problem statement says 'output exactly K lines'. This implies we choose K elements, for each element `a[i]`, we output its index and value. The common interpretation for 'K-th lexicographically smallest subsequence' type problems usually means finding one specific subsequence. However, the phrasing 'Output exactly K lines. In the i-th line output the i-th lexicographically smallest subsequence' is highly unusual. The sample output clarifies this: for N=3, K=2, A=[10, 20, 30], sorted A=[10, 20, 30]. Output: Line 1: '1 10'. Line 2: '2 10 20'. This suggests that for the i-th line, we print `i` elements, specifically the first `i` elements from the sorted array. My code correctly follows this interpretation.",
+    "rule": "Carefully re-read problem statements and sample outputs to confirm interpretation, especially for 'K-th lexicographical' or 'output exactly K lines' problems which can have subtle meanings. Sometimes 'K-th line' means related to a specific length or index, not necessarily a global K-th item. When 'output exactly K lines' is paired with 'i-th lexicographically smallest subsequence', and sample output clarifies that the i-th line should contain `i` elements from the sorted array, follow that specific pattern.",
+    "tags": [
+      "brute force",
+      "constructive algorithms",
+      "greedy"
+    ],
+    "timestamp": "2026-12-01T11:40:21.843Z"
+  },
+  {
+    "id": "CC-EMA04",
+    "problem": "Military coding System",
+    "platform": "CodeChef",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The problem asks for the longest common subsequence (LCS) where elements are strictly increasing. The current DP approach, while iterating through array 'a', tries to maintain `currentMaxLenEndingBeforeX` for the current element `x = a[i]`. However, this variable `currentMaxLenEndingBeforeX` is updated based on `dp[j]` values from the *current* iteration `i` (meaning, using `a[i]`). This leads to incorrect updates because `dp[j]` should represent the longest strictly increasing common subsequence ending with `b[j]` using elements from `a[0...i-1]` (or values equivalent to that from a previous iteration). When `dp[j]` is updated for `a[i]`, it should only consider subsequences that were valid *before* `a[i]` was processed for the current `j`. The fix involves using a temporary array or processing `dp` in reverse for `j` to correctly simulate the `dp[i-1]` state, or, as done here, making a copy of the `dp` array for the current `i` before updating, which is conceptually similar to `dp[i][j]` depending on `dp[i-1][k]` and `dp[i][j-1]` depending on `dp[i][j-1]` but in an optimized space.",
+    "rule": "When calculating DP states where `dp[i][j]` depends on `dp[i-1][k]` values (or values derived from a previous row/iteration), ensure that updates for the current `i` do not incorrectly use `dp[i][k]` values that have already been updated in the *current* iteration `i` for a different `j`. This often requires using a temporary array (`prevDp`), processing inner loops in reverse, or carefully managing what `currentMaxLen` represents.",
+    "tags": [
+      "codechef"
+    ],
+    "timestamp": "2026-12-01T11:45:46.209Z"
+  },
+  {
+    "id": "CC-EMA04",
+    "problem": "Military coding System",
+    "platform": "CodeChef",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The problem asks for the longest common subsequence (LCS) where elements are strictly increasing. The current DP approach tries to maintain 'currentMaxLenEndingBeforeX' for the 'dp[j]' calculation, but it uses 'prevDp[j]' incorrectly. When 'b[j] < x', 'currentMaxLenEndingBeforeX' should track the maximum length of an increasing subsequence ending at an element strictly less than 'x' and appearing at or before index 'j' in array 'b'. The current logic updates 'currentMaxLenEndingBeforeX' based on 'prevDp[j]' (which refers to the state before processing 'a[i]'), but the purpose of 'currentMaxLenEndingBeforeX' is to consider elements `b[k]` where `k < j` and `b[k] < x`. The correct update for `dp[j]` when `x === b[j]` should leverage the maximum length of an increasing subsequence in 'b' ending at some `b[k]` (where `k < j` and `b[k] < x`) that has been matched with a subsequence from 'a' ending at `a[i-1]`. The DP state should represent the maximum length of an increasing common subsequence ending at `b[j]` considering `a[0...i]`. To do this, when `x === b[j]`, `dp[j]` should be `1 + max(dp[k])` for all `k < j` such that `b[k] < x`. When `x !== b[j]`, `dp[j]` remains unchanged or takes its previous value. The current iteration structure updates `dp[j]` only when `x === b[j]`, and it doesn't correctly propagate lengths for non-matching elements. A standard approach for LCS with an additional property is to iterate through one array and for each element, update the DP table based on the other array. For strictly increasing common subsequence, when `a[i] === b[j]`, `dp[j]` should be `1 + max(dp[k] for k < j and b[k] < a[i])`. This `max` needs to be efficiently maintained. The 'currentMaxLenEndingBeforeX' variable is meant to capture this `max(dp[k])`, but its updates are incorrect. Specifically, `currentMaxLenEndingBeforeX = Math.max(currentMaxLenEndingBeforeX, prevDp[j]);` mixes `prevDp` with `dp` (which is being updated in the inner loop), and also doesn't reset `currentMaxLenEndingBeforeX` correctly for subsequent `a[i]`. It should capture the maximum length ending at `b[k] < x` from the `dp` values *before* considering `a[i]` for `dp[j]`, or correctly build it up within the inner loop.",
+    "rule": "For Longest Common Subsequence (LCS) problems with additional constraints (e.g., strictly increasing), a standard O(N*M) DP approach often involves an outer loop for one array and an inner loop for the other. When calculating `dp[j]` (representing a subsequence ending at `b[j]`), if `a[i]` is matched with `b[j]`, `dp[j]` depends on `dp[k]` for `k < j`. To efficiently find `max(dp[k])` for `b[k] < a[i]`, a temporary variable should be used that correctly tracks this maximum within the inner loop, updating it based on `dp` values from the *previous* row (or iteration of the outer loop) or based on `dp` values for `k < j` in the *current* row that have already been finalized. Using a `prevDp` array is correct for capturing the state from the previous iteration of the outer loop, but the variable that accumulates `max(dp[k])` must correctly use `prevDp` for its calculations and be reset for each `a[i]` and updated based on `prevDp` values for relevant `b[k]` values as `j` increases.",
+    "tags": [
+      "codechef"
+    ],
+    "timestamp": "2026-12-01T11:47:22.381Z"
+  },
+  {
+    "id": "CC-EMA04",
+    "problem": "Military coding System",
+    "platform": "CodeChef",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The problem asks for the longest common subsequence where elements are strictly increasing. The current DP approach incorrectly calculates the 'cur' variable. 'cur' should track the maximum length of an increasing subsequence ending *before* the current element `b[j]` that is also less than `x`. Instead, it's tracking the maximum `dp[j]` encountered so far for `b[j] < x`. This leads to `dp[j]` being updated with `cur + 1` where `cur` might come from an `dp[k]` where `b[k]` is not necessarily less than `x` (only `b[j] < x` is checked for `cur` update, not `b[k] < x`). The correct logic for LIS-like problems is to find the maximum `dp[k]` such that `b[k] < x` and `k < j`, and then `dp[j] = dp[k] + 1` if `x === b[j]`. The current inner loop mixes the conditions for `x === b[j]` and `b[j] < x` in a way that doesn't guarantee `cur` represents a valid length for `x` to extend.",
+    "rule": "For longest strictly increasing common subsequence problems, when iterating through `a[i]` and `b[j]`, if `a[i] === b[j]`, `dp[j]` should be updated using the maximum `dp[k] + 1` for all `k < j` where `b[k] < a[i]`. This requires a more careful separation or update logic for `cur` to ensure it always reflects the maximum length from valid preceding elements. A common approach is to compute `cur` (max length ending before `j` with value less than `x`) before trying to update `dp[j]` for `x === b[j]`.",
+    "tags": [
+      "codechef"
+    ],
+    "timestamp": "2026-12-01T12:10:38.964Z"
+  },
+  {
+    "id": "CC-EMA04",
+    "problem": "Military coding System",
+    "platform": "CodeChef",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The problem asks for the longest common strictly increasing subsequence (LCIS). The current DP approach is flawed for LCIS. The DP state `dp[j]` should represent the length of the LCIS ending with `b[j]`. When processing `a[i]`, if `x = a[i] == b[j]`, `dp[j]` should be updated to `1 + max(dp[k])` for all `k < j` where `b[k] < b[j]`. The current logic `currentMaxLenBeforeJ` incorrectly tracks a `max(dp[k])` for `b[k] < x`, which is not necessarily `b[k] < b[j]`. The `currentMaxLenBeforeJ` is updated based on `b[j] < x` which is also problematic. For `x === b[j]`, the `currentMaxLenBeforeJ` should represent the maximum LCIS length ending at some `b[k]` where `k < j` and `b[k] < b[j]` (which is `x`). The provided `currentMaxLenBeforeJ` variable accumulates the maximum length of an increasing subsequence ending at some `b[k]` where `b[k] < x`, it should specifically look for `b[k] < b[j]` to correctly build an increasing subsequence.",
+    "rule": "For Longest Common Increasing Subsequence (LCIS), when `a[i] == b[j]`, the DP update `dp[j] = 1 + max(dp[k])` for `k < j` must ensure `b[k] < b[j]` (or `b[k] < a[i]`). Maintain a `currentMaxLen` that tracks the maximum `dp[k]` for relevant `k` as `j` iterates. If `a[i] == b[j]`, `dp[j]` becomes `1 + currentMaxLen`. If `b[j] < a[i]`, `currentMaxLen` can potentially be updated by `dp[j]` itself.",
+    "tags": [
+      "codechef"
+    ],
+    "timestamp": "2026-12-01T12:11:32.341Z"
   }
 ]

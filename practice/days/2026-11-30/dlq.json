@@ -1,39 +1,12 @@
 [
   {
     "platform": "Codeforces",
-    "id": "1028C",
-    "name": "Rectangles",
-    "file": "rectangles",
-    "tier": "hard",
-    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
-    "enqueuedAt": "2026-11-30T04:43:31.324Z",
-    "attempts": 1,
-    "status": "RESOLVED",
-    "problem": {
-      "platform": "Codeforces",
-      "id": "1028C",
-      "name": "Rectangles",
-      "rating": 1600,
-      "tags": [
-        "geometry",
-        "implementation",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/1028/C",
-      "file": "rectangles",
-      "template": "templates/codeforces.js"
-    },
-    "resolvedAt": "2026-11-30T04:54:32.445Z",
-    "finalVerdict": "Accepted"
-  },
-  {
-    "platform": "Codeforces",
     "id": "207D7",
     "name": "The Beaver's Problem - 3",
     "file": "theBeaverSProblem3",
     "tier": "hard",
     "initialVerdict": "Wrong answer on test 1",
-    "enqueuedAt": "2026-11-30T04:49:57.509Z",
+    "enqueuedAt": "2026-12-01T14:44:40.982Z",
     "attempts": 1,
     "status": "HALTED_UNRESOLVED",
     "problem": {
@@ -44,81 +17,6 @@
       "tags": [],
       "url": "https://codeforces.com/problemset/problem/207/D7",
       "file": "theBeaverSProblem3",
-      "template": "templates/codeforces.js"
-    },
-    "finalVerdict": "Pending"
-  },
-  {
-    "platform": "Codeforces",
-    "id": "28B",
-    "name": "pSort",
-    "file": "pSort",
-    "tier": "hard",
-    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
-    "enqueuedAt": "2026-11-30T05:51:06.664Z",
-    "attempts": 1,
-    "status": "PENDING_RETRY",
-    "problem": {
-      "platform": "Codeforces",
-      "id": "28B",
-      "name": "pSort",
-      "rating": 1600,
-      "tags": [
-        "dfs and similar",
-        "dsu",
-        "graphs"
-      ],
-      "url": "https://codeforces.com/problemset/problem/28/B",
-      "file": "pSort",
-      "template": "templates/codeforces.js"
-    }
-  },
-  {
-    "platform": "Codeforces",
-    "id": "2065E",
-    "name": "Skibidus and Rizz",
-    "file": "skibidusAndRizz",
-    "tier": "hard",
-    "initialVerdict": "Wrong answer on test 1",
-    "enqueuedAt": "2026-11-30T06:39:47.532Z",
-    "attempts": 1,
-    "status": "PENDING_RETRY",
-    "problem": {
-      "platform": "Codeforces",
-      "id": "2065E",
-      "name": "Skibidus and Rizz",
-      "rating": 1600,
-      "tags": [
-        "constructive algorithms",
-        "greedy",
-        "strings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2065/E",
-      "file": "skibidusAndRizz",
-      "template": "templates/codeforces.js"
-    }
-  },
-  {
-    "platform": "Codeforces",
-    "id": "440B",
-    "name": "Balancer",
-    "file": "balancer",
-    "tier": "hard",
-    "initialVerdict": "RUNTIME_ERROR",
-    "enqueuedAt": "2026-11-30T07:20:27.201Z",
-    "attempts": 0,
-    "status": "PENDING_RETRY",
-    "problem": {
-      "platform": "Codeforces",
-      "id": "440B",
-      "name": "Balancer",
-      "rating": 1600,
-      "tags": [
-        "greedy",
-        "implementation"
-      ],
-      "url": "https://codeforces.com/problemset/problem/440/B",
-      "file": "balancer",
       "template": "templates/codeforces.js"
     },
     "finalVerdict": "Pending"
