@@ -1,0 +1,42 @@
+[
+  {
+    "input": "3 2\n",
+    "output": "6\n"
+  },
+  {
+    "input": "5 0\n",
+    "output": "1\n"
+  },
+  {
+    "input": "4 5\n",
+    "output": "0\n"
+  },
+  {
+    "input": "1 1\n",
+    "output": "1\n"
+  },
+  {
+    "input": "10 3\n",
+    "output": "720\n"
+  },
+  {
+    "input": "7 4\n",
+    "output": "840\n"
+  },
+  {
+    "input": "6 6\n",
+    "output": "720\n"
+  },
+  {
+    "input": "0 0\n",
+    "output": "1\n"
+  },
+  {
+    "input": "100 1\n",
+    "output": "100\n"
+  },
+  {
+    "input": "100 2\n",
+    "output": "9900\n"
+  }
+]

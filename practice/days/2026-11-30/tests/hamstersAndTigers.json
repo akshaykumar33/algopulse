@@ -1,0 +1,54 @@
+[
+  {
+    "input": "4\nHTHT\n",
+    "output": "0\n"
+  },
+  {
+    "input": "3\nTHT\n",
+    "output": "1\n"
+  },
+  {
+    "input": "2\nHH\n",
+    "output": "1\n"
+  },
+  {
+    "input": "5\nHHHHH\n",
+    "output": "2\n"
+  },
+  {
+    "input": "6\nTHHTHT\n",
+    "output": "2\n"
+  },
+  {
+    "input": "1\nH\n",
+    "output": "0\n"
+  },
+  {
+    "input": "1\nT\n",
+    "output": "1\n"
+  },
+  {
+    "input": "10\nHTHTHTHTHT\n",
+    "output": "0\n"
+  },
+  {
+    "input": "10\nTTTTTTTTTT\n",
+    "output": "5\n"
+  },
+  {
+    "input": "10\nHHHHHHHHHH\n",
+    "output": "5\n"
+  },
+  {
+    "input": "7\nHTHTHTH\n",
+    "output": "0\n"
+  },
+  {
+    "input": "7\nTTTTTTT\n",
+    "output": "4"
+  },
+  {
+    "input": "7\nHHHHHHH\n",
+    "output": "3"
+  }
+]
