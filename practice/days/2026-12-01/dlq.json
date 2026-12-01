@@ -1,0 +1,334 @@
+[
+  {
+    "platform": "LeetCode",
+    "id": "LC-1157",
+    "name": "Online Majority Element In Subarray",
+    "file": "onlineMajorityElementInSubarray",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on LeetCode. Please run \"npm run submit:auth -- --platform leetcode\" to log in first.",
+    "enqueuedAt": "2026-12-01T11:00:47.883Z",
+    "attempts": 1,
+    "status": "PENDING_RETRY",
+    "problem": {
+      "platform": "LeetCode",
+      "id": "LC-1157",
+      "name": "Online Majority Element In Subarray",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/online-majority-element-in-subarray/",
+      "file": "onlineMajorityElementInSubarray",
+      "template": "templates/leetcode.js"
+    }
+  },
+  {
+    "platform": "Codeforces",
+    "id": "34D",
+    "name": "Road Map",
+    "file": "roadMap",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-01T11:04:35.756Z",
+    "attempts": 1,
+    "status": "RESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "34D",
+      "name": "Road Map",
+      "rating": 1600,
+      "tags": [
+        "dfs and similar",
+        "graphs"
+      ],
+      "url": "https://codeforces.com/problemset/problem/34/D",
+      "file": "roadMap",
+      "template": "templates/codeforces.js"
+    },
+    "resolvedAt": "2026-12-01T11:51:49.768Z",
+    "finalVerdict": "Accepted"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "440B",
+    "name": "Balancer",
+    "file": "balancer",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-01T11:05:46.527Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "440B",
+      "name": "Balancer",
+      "rating": 1600,
+      "tags": [
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/440/B",
+      "file": "balancer",
+      "template": "templates/codeforces.js"
+    },
+    "finalVerdict": "Wrong answer on test 44"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "234D",
+    "name": "Cinema",
+    "file": "cinema",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-01T11:07:07.745Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "234D",
+      "name": "Cinema",
+      "rating": 1600,
+      "tags": [
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/234/D",
+      "file": "cinema",
+      "template": "templates/codeforces.js"
+    },
+    "finalVerdict": "Pending"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "1371D",
+    "name": "Grid-00100",
+    "file": "grid00100",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-01T11:08:31.793Z",
+    "attempts": 1,
+    "status": "RESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "1371D",
+      "name": "Grid-00100",
+      "rating": 1600,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1371/D",
+      "file": "grid00100",
+      "template": "templates/codeforces.js"
+    },
+    "resolvedAt": "2026-12-01T11:55:28.383Z",
+    "finalVerdict": "Accepted"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "377A",
+    "name": "Maze",
+    "file": "maze",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-01T11:10:01.383Z",
+    "attempts": 1,
+    "status": "RESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "377A",
+      "name": "Maze",
+      "rating": 1600,
+      "tags": [
+        "dfs and similar"
+      ],
+      "url": "https://codeforces.com/problemset/problem/377/A",
+      "file": "maze",
+      "template": "templates/codeforces.js"
+    },
+    "resolvedAt": "2026-12-01T11:56:18.565Z",
+    "finalVerdict": "Accepted"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "835C",
+    "name": "Star sky",
+    "file": "starSky",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-01T11:11:12.541Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "835C",
+      "name": "Star sky",
+      "rating": 1600,
+      "tags": [
+        "dp",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/835/C",
+      "file": "starSky",
+      "template": "templates/codeforces.js"
+    },
+    "finalVerdict": "Pending"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "1290A",
+    "name": "Mind Control",
+    "file": "mindControl",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-01T11:12:31.805Z",
+    "attempts": 1,
+    "status": "RESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "1290A",
+      "name": "Mind Control",
+      "rating": 1600,
+      "tags": [
+        "brute force",
+        "data structures",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1290/A",
+      "file": "mindControl",
+      "template": "templates/codeforces.js"
+    },
+    "resolvedAt": "2026-12-01T11:59:07.619Z",
+    "finalVerdict": "Accepted"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "1294D",
+    "name": "MEX maximizing",
+    "file": "mEXMaximizing",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-01T11:13:45.753Z",
+    "attempts": 1,
+    "status": "RESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "1294D",
+      "name": "MEX maximizing",
+      "rating": 1600,
+      "tags": [
+        "data structures",
+        "greedy",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1294/D",
+      "file": "mEXMaximizing",
+      "template": "templates/codeforces.js"
+    },
+    "resolvedAt": "2026-12-01T11:59:57.170Z",
+    "finalVerdict": "Accepted"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "57B",
+    "name": "Martian Architecture",
+    "file": "martianArchitecture",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-01T11:15:04.768Z",
+    "attempts": 1,
+    "status": "RESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "57B",
+      "name": "Martian Architecture",
+      "rating": 1600,
+      "tags": [
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/57/B",
+      "file": "martianArchitecture",
+      "template": "templates/codeforces.js"
+    },
+    "resolvedAt": "2026-12-01T12:01:03.768Z",
+    "finalVerdict": "Accepted"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "930B",
+    "name": "Game with String",
+    "file": "gameWithString",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-01T11:16:33.044Z",
+    "attempts": 1,
+    "status": "RESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "930B",
+      "name": "Game with String",
+      "rating": 1600,
+      "tags": [
+        "implementation",
+        "probabilities",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/930/B",
+      "file": "gameWithString",
+      "template": "templates/codeforces.js"
+    },
+    "resolvedAt": "2026-12-01T12:02:12.786Z",
+    "finalVerdict": "Accepted"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "246C",
+    "name": "Beauty Pageant",
+    "file": "beautyPageant",
+    "tier": "hard",
+    "initialVerdict": "Wrong answer on test 4",
+    "enqueuedAt": "2026-12-01T11:41:11.264Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "246C",
+      "name": "Beauty Pageant",
+      "rating": 1600,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/246/C",
+      "file": "beautyPageant",
+      "template": "templates/codeforces.js"
+    },
+    "finalVerdict": "Pending"
+  },
+  {
+    "platform": "CodeChef",
+    "id": "CC-EMA04",
+    "name": "Military coding System",
+    "file": "militaryCodingSystem",
+    "tier": "hard",
+    "initialVerdict": "Wrong Answer",
+    "enqueuedAt": "2026-12-01T12:18:51.088Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "CodeChef",
+      "id": "CC-EMA04",
+      "name": "Military coding System",
+      "rating": 1850,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/EMA04",
+      "file": "militaryCodingSystem",
+      "template": "templates/codechef.js"
+    },
+    "finalVerdict": "Wrong Answer"
+  }
+]
