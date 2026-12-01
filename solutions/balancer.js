@@ -1,30 +1,28 @@
 const fs = require('fs');
 
 function solve() {
-    const tokens = fs.readFileSync(0, 'utf-8').trim().split(/\s+/);
-    if (!tokens || tokens.length === 0 || tokens[0] === '') return;
-    let ptr = 0;
+  const input = fs.readFileSync(0, 'utf-8').trim().split(/\s+/);
+  if (!input || input.length < 2) return;
+  let ptr = 0;
+  const n = parseInt(input[ptr++], 10);
 
-    const n = parseInt(tokens[ptr++], 10);
-    const a = new Array(n);
-    let sum = 0;
-    for (let i = 0; i < n; i++) {
-        a[i] = parseInt(tokens[ptr++], 10);
-        sum += a[i];
-    }
+  const a = new BigInt64Array(n);
+  let sum = 0n;
+  for (let i = 0; i < n; i++) {
+    a[i] = BigInt(input[ptr++]);
+    sum += a[i];
+  }
 
-    const target = sum / n;
-    let moves = 0;
+  const target = sum / BigInt(n);
+  let excess = 0n;
+  let moves = 0n;
 
-    for (let i = 0; i < n - 1; i++) {
-        if (a[i] !== target) {
-            let diff = a[i] - target;
-            moves += Math.abs(diff);
-            a[i + 1] += diff;
-        }
-    }
+  for (let i = 0; i < n - 1; i++) {
+    excess += a[i] - target;
+    moves += excess < 0n ? -excess : excess;
+  }
 
-    console.log(moves);
+  console.log(moves.toString());
 }
 
 solve();
