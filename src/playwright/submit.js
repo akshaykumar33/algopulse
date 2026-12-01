@@ -506,9 +506,7 @@ async function submitSingleProblem(prob, options = {}) {
       try {
         const authData = JSON.parse(fs.readFileSync(platConfig.authFile, 'utf-8'));
         if (Array.isArray(authData.cookies) && authData.cookies.length > 0) {
-          const validCookies = platKey === 'codeforces'
-            ? authData.cookies.filter(c => c.domain && c.domain.includes('codeforces'))
-            : authData.cookies;
+          const validCookies = authData.cookies.filter((c) => c.domain && c.domain.includes(platKey));
           await persistentContext.addCookies(validCookies);
         }
       } catch (err) {
@@ -1427,7 +1425,7 @@ async function main() {
         try {
           const authData = JSON.parse(fs.readFileSync(pCfg.authFile, 'utf-8'));
           if (Array.isArray(authData.cookies) && authData.cookies.length > 0) {
-            const valid = authData.cookies.filter((c) => !c.domain || c.domain.includes(pk));
+            const valid = authData.cookies.filter((c) => c.domain && c.domain.includes(pk));
             await persistentContext.addCookies(valid);
           }
         } catch {}
