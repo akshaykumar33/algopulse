@@ -1,16 +1,8 @@
-/**
- * Problem: Shuffle (Hard)
- * Platform: CodeChef
- * Language: JavaScript (Node.js)
- * Complexity: O(N) per testcase, O(sum N) total
- */
-
 const fs = require('fs');
 
 const MOD = 998244353n;
 const MAX_N = 200005;
 
-// Precompute factorials modulo 998244353
 const fact = new BigInt64Array(MAX_N + 1);
 fact[0] = 1n;
 for (let i = 1; i <= MAX_N; i++) {
@@ -64,7 +56,6 @@ function solve() {
 
     const L = n - k + 1;
 
-    // 1. Suffix check: Q[L ... N - 1] must equal [L + 1, L + 2, ..., N]
     let possible = true;
     for (let j = L; j < n; j++) {
       if (q[j] !== j + 1) {
@@ -78,7 +69,6 @@ function solve() {
       continue;
     }
 
-    // 2. Find position of value L in Q (must be in 0 ... L - 1)
     let posL = -1;
     for (let i = 0; i < L; i++) {
       if (q[i] === L) {
@@ -92,7 +82,6 @@ function solve() {
       continue;
     }
 
-    // 3. Count prefix maximums up to posL
     let prefixMaxCount = 0;
     let curMax = 0;
     for (let i = 0; i <= posL; i++) {
