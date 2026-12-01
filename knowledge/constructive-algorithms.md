@@ -399,6 +399,14 @@ function constructMatrix(n, m) {
 | [Beauty Pageant](https://codeforces.com/problemset/problem/246/C) | `Codeforces` | `1600` | `beautyPageant.js` | Key algorithmic application from Day 2026-11-30. |
 | [Set To Max (Easy Version)](https://codeforces.com/problemset/problem/1904/D1) | `Codeforces` | `1600` | `setToMaxEasyVersion.js` | Key algorithmic application from Day 2026-11-30. |
 | [Plasticine zebra](https://codeforces.com/problemset/problem/1025/C) | `Codeforces` | `1600` | `plasticineZebra.js` | Key algorithmic application from Day 2026-11-30. |
+| [Equal Frequencies](https://codeforces.com/problemset/problem/1781/C) | `Codeforces` | `1600` | `equalFrequencies.js` | Key algorithmic application from Day 2026-11-29. |
+| [Grid-00100](https://codeforces.com/problemset/problem/1371/D) | `Codeforces` | `1600` | `grid00100.js` | Key algorithmic application from Day 2026-12-01. |
+| [Adrenaline Rush](https://codeforces.com/problemset/problem/2052/A) | `Codeforces` | `1600` | `adrenalineRush.js` | Key algorithmic application from Day 2026-12-01. |
+| [Same Count One](https://codeforces.com/problemset/problem/1774/D) | `Codeforces` | `1600` | `sameCountOne.js` | Key algorithmic application from Day 2026-12-01. |
+| [Balance the Bits](https://codeforces.com/problemset/problem/1503/A) | `Codeforces` | `1600` | `balanceTheBits.js` | Key algorithmic application from Day 2026-12-01. |
+| [Cells Arrangement](https://codeforces.com/problemset/problem/1968/E) | `Codeforces` | `1600` | `cellsArrangement.js` | Key algorithmic application from Day 2026-12-01. |
+| [Sequence Master](https://codeforces.com/problemset/problem/1806/C) | `Codeforces` | `1600` | `sequenceMaster.js` | Key algorithmic application from Day 2026-12-01. |
+| [Trulimero Trulicina](https://codeforces.com/problemset/problem/2094/F) | `Codeforces` | `1600` | `trulimeroTrulicina.js` | Key algorithmic application from Day 2026-12-01. |
 
 ---
 

@@ -290,6 +290,13 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [Equalizing by Division (hard version)](https://codeforces.com/problemset/problem/1213/D2) | `Codeforces` | `1600` | `equalizingByDivisionHardVersion.js` | Key algorithmic application from Day 2026-11-28. |
 | [Customer Service](https://codeforces.com/problemset/problem/2059/C) | `Codeforces` | `1600` | `customerService.js` | Key algorithmic application from Day 2026-11-28. |
 | [Reading Books (easy version)](https://codeforces.com/problemset/problem/1374/E1) | `Codeforces` | `1600` | `readingBooksEasyVersion.js` | Key algorithmic application from Day 2026-11-30. |
+| [Cards Sorting](https://codeforces.com/problemset/problem/830/B) | `Codeforces` | `1600` | `cardsSorting.js` | Key algorithmic application from Day 2026-11-29. |
+| [Two Arrays and Sum of Functions](https://codeforces.com/problemset/problem/1165/E) | `Codeforces` | `1600` | `twoArraysAndSumOfFunctions.js` | Key algorithmic application from Day 2026-11-29. |
+| [Kevin and Competition Memories](https://codeforces.com/problemset/problem/2048/D) | `Codeforces` | `1600` | `kevinAndCompetitionMemories.js` | Key algorithmic application from Day 2026-11-29. |
+| [Dima and Two Sequences](https://codeforces.com/problemset/problem/272/D) | `Codeforces` | `1600` | `dimaAndTwoSequences.js` | Key algorithmic application from Day 2026-11-29. |
+| [Equal Frequencies](https://codeforces.com/problemset/problem/1781/C) | `Codeforces` | `1600` | `equalFrequencies.js` | Key algorithmic application from Day 2026-11-29. |
+| [Welfare State](https://codeforces.com/problemset/problem/1198/B) | `Codeforces` | `1600` | `welfareState.js` | Key algorithmic application from Day 2026-12-01. |
+| [Bombs](https://codeforces.com/problemset/problem/350/C) | `Codeforces` | `1600` | `bombs.js` | Key algorithmic application from Day 2026-12-01. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

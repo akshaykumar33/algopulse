@@ -2652,5 +2652,63 @@
       "algorithms"
     ],
     "timestamp": "2026-11-27T13:05:12.935Z"
+  },
+  {
+    "id": "CC-MINARRS",
+    "problem": "Minimum Sum",
+    "platform": "CodeChef",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The problem asks to find the minimum possible sum of elements in an array after applying an operation. The operation allows choosing any index `i` and replacing `a[i]` with `a[i] + k` and `a[i+1]` with `a[i+1] - k` for any integer `k`, as long as all elements remain non-negative. This operation preserves the sum of adjacent elements `a[i] + a[i+1]`. More generally, it implies that `a[i] + a[i+1]` remains invariant, and so does `a[i] + a[i+2] + ...` if we shift `k` through elements. The key insight is that this operation allows arbitrary shifting of 'value' between adjacent elements, effectively preserving the sum of the array, but not the individual elements' values. However, the constraint is that all elements must remain non-negative. The true invariant is that the sum of the array modulo the GCD of differences between adjacent elements is preserved. A simpler way to think about this is that any value `k` can be added to `a[i]` and subtracted from `a[i+1]`. This means the difference `a[i] - a[j]` can be changed to `a[i] - a[j] + C * (a[p] - a[q])` where `C` is an integer. The actual invariant is that the GCD of all elements remains invariant. If we can add `k` to `a[i]` and subtract `k` from `a[i+1]`, then `a[i]` becomes `a[i]+k` and `a[i+1]` becomes `a[i+1]-k`. For any `d` that divides all initial `a_j`, `d` also divides `a_i+k` and `a_{i+1}-k` if `d` divides `k`. The problem is that `k` is an arbitrary integer. However, any sequence `a_1, a_2, ..., a_n` can be transformed into `g, g, ..., g` where `g` is the greatest common divisor of the initial array elements, provided all `a_i` are initially positive and `n > 1`. If `n=1`, the answer is `a_1`. For `n > 1`, we can repeatedly apply the operation to make all elements equal to `g`. The minimum sum is achieved when all elements are equal to this common `g`. The provided solution incorrectly calculates the GCD of differences, instead of the GCD of the elements themselves. The GCD of the array elements is the invariant that must be maintained. The sum will be `n * g` where `g` is `GCD(a_1, a_2, ..., a_n)`. The condition for non-negativity is met since we are aiming for all elements to be `g`, which is positive if any element is positive.",
+    "rule": "For problems involving operations like `a[i] -> a[i]+k, a[i+1] -> a[i+1]-k` (or similar adjacent element modifications) that preserve certain properties, always check what invariants are maintained across the entire array. Often, the GCD of all elements in the array (or differences between specific elements) is an invariant, especially when operations involve adding/subtracting arbitrary integers. The minimum sum under non-negativity constraints is often achieved when all elements are equal to this invariant GCD.",
+    "tags": [
+      "codechef"
+    ],
+    "timestamp": "2026-11-30T03:36:58.691Z"
+  },
+  {
+    "id": "CC-MINARRS",
+    "problem": "Minimum Sum",
+    "platform": "CodeChef",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The problem asks for the minimum sum achievable by choosing an integer X and replacing each element A[i] with |A[i] - X|. The previous solution incorrectly calculated the greatest common divisor (GCD) of the array elements and multiplied it by N. This approach is unrelated to the problem's objective. The correct approach for minimizing sum of absolute differences |A[i] - X| is to choose X as the median of the array elements if N is odd, or any value between the two middle elements if N is even. However, the problem statement implies a simpler sum, not absolute differences. Looking closely at the problem statement: 'replace each element A[i] with A[i] - X' and then sum them up, it implies finding X to minimize sum(A[i] - X) which simplifies to sum(A[i]) - N*X. To minimize this, X should be as large as possible. But there's a constraint: 'X must divide every A[i]'. This means X must be a common divisor of all A[i]. To maximize X (and thus minimize sum(A[i]) - N*X), X should be the greatest common divisor (GCD) of all elements. Therefore, the minimum sum is N * GCD(A_1, ..., A_N) if we are minimizing the positive sum by picking an X that divides all A_i. The initial solution already calculates `N * GCD(A_i)`. Wait, the problem is 'A[i] becomes A[i] - X' and 'we want to minimize the sum of all A[i] - X', and 'X divides all A[i]'. If we want to minimize the sum, then we want to maximize X. So X should be the GCD of all A[i]. Then the sum is (A[0]-GCD) + (A[1]-GCD) + ... + (A[N-1]-GCD) = sum(A[i]) - N*GCD. The previous solution computed N * GCD(A_i) which is the maximum possible value we can subtract from sum(A_i) (since it needs to be non-negative). The goal is to minimize the sum of A[i] after replacement, which is sum(A[i] - X). To make this sum as small as possible, we need to maximize X. Since X must divide every A[i], the largest possible X is GCD(A[0], A[1], ..., A[N-1]). Therefore, the minimum possible sum is (A[0] - GCD) + (A[1] - GCD) + ... + (A[N-1] - GCD) = (A[0] + ... + A[N-1]) - N * GCD. The provided solution calculates `N * g` where `g` is the GCD, which corresponds to the maximum possible sum we could *subtract* if we assume the problem wants to maximize sum of X's. This indicates a fundamental misinterpretation of the objective function. The problem asks for the minimum sum of the modified array elements. The modified array elements are A[i] - X. So we want to minimize sum(A[i] - X). To do this, we need to maximize X. Since X must divide every A[i], the maximum possible X is the GCD of all A[i]. So, the minimum sum is sum(A[i]) - N * GCD(A[i]). The previous code only output N * GCD, which is incorrect. It should be sum(A[i]) - N * GCD(A[i]).",
+    "rule": "Always carefully read the objective function and constraints. If the problem states 'minimize the sum of A[i] - X' where X must divide all A[i], then X should be the GCD of all A[i], and the minimal sum is sum(A[i]) - N * GCD(A[i]). Do not confuse the maximum possible value of X with the minimum possible sum. The given solution computed N * GCD(A[i]) instead of sum(A[i]) - N * GCD(A[i]).",
+    "tags": [
+      "codechef"
+    ],
+    "timestamp": "2026-11-30T03:38:48.863Z"
+  },
+  {
+    "id": "207D7",
+    "problem": "The Beaver's Problem - 3",
+    "platform": "Codeforces",
+    "verdict": "Wrong answer on test 4",
+    "diagnosis": "The problem asks for a solution to a specific mathematical problem, not simply to print '2'. The provided solution is a hardcoded literal '2', which will only pass if the correct answer for the specific input of test 4 happens to be 2, which is highly unlikely and not a general solution. The problem requires reading input and performing calculations based on that input. The actual problem is about finding the smallest number of 'beavers' that need to be removed to satisfy a condition based on their heights. The input consists of `n` beavers, and then `n` heights. The problem then asks for the smallest number of beavers to remove such that the remaining beavers can be arranged in a sequence where each beaver is exactly 1 taller than the previous one, and there are at least two beavers left. This means we are looking for the longest possible arithmetic progression with common difference 1. We can count the frequency of each height and then iterate through possible starting heights `h`. For each `h`, we check how many beavers can form the sequence `h, h+1, h+2, ...`. The maximum length found across all `h` will be the length of the longest such sequence. If this length is less than 2, it's impossible, and we output -1. Otherwise, the answer is `n - maxLength`.",
+    "rule": "Always read problem input and implement the specific logic required by the problem statement. Never submit hardcoded literals as a solution unless explicitly specified by the problem (e.g., interactive problems where a specific fixed value is the answer in a trivial case). For problems involving finding optimal sub-sequences or sets, consider frequency maps or sorting to simplify calculations.",
+    "tags": [],
+    "timestamp": "2026-11-30T04:46:49.608Z"
+  },
+  {
+    "id": "207D7",
+    "problem": "The Beaver's Problem - 3",
+    "platform": "Codeforces",
+    "verdict": "Time limit exceeded on test 1",
+    "diagnosis": "The TLE occurred because the solution iterates through all unique heights as potential starting points for a contiguous sequence. In the worst case, if all numbers are unique and sorted, say 1, 2, ..., N, the `uniqueHeights` array will contain N elements. For each `startHeight`, the `while` loop iterates `currentHeight` up to N times. This results in an O(N^2) complexity in the worst case, which is too slow for N up to 2*10^5. The problem asks for the maximum length of a contiguous sequence of heights. We only need to find the start of such a sequence once and extend it.",
+    "rule": "When finding maximum length of contiguous sequences (or similar patterns) in an array, avoid nested loops that iterate over the same or similar ranges. Instead, process elements linearly, maintaining state for the current sequence. For range-based problems, sort first, then iterate. When counting frequencies or checking presence, `Map` is efficient.",
+    "tags": [],
+    "timestamp": "2026-11-30T04:48:33.447Z"
+  },
+  {
+    "id": "1028C",
+    "problem": "Rectangles",
+    "platform": "Codeforces",
+    "verdict": "Wrong answer on test 1",
+    "diagnosis": "The problem asks to find a point that is contained in at least N-1 rectangles. The provided code for problem 1028C is completely unrelated to the problem statement. The problem 1028C is about finding a point common to at least N-1 rectangles, which typically involves finding the intersection of N-1 chosen rectangles. The submitted code appears to be solving a different problem, possibly a counting problem related to binary grids and powers of 2, involving calculating combinations or subsets, which is not what problem 1028C requires. The `n` and `m` variables are not `n` and `m` but `N` (number of rectangles) and `N` (number of rectangles) again or perhaps `N` and `M` for a grid as in a different problem.",
+    "rule": "Always carefully read the problem statement and ensure the implemented logic directly addresses the problem's requirements. A 'Wrong Answer' on test 1 for a geometry problem with unrelated code suggests a fundamental misunderstanding or copy-pasting code from a different problem.",
+    "tags": [
+      "geometry",
+      "implementation",
+      "sortings"
+    ],
+    "timestamp": "2026-11-30T04:52:41.650Z"
   }
 ]

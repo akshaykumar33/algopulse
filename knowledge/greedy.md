@@ -702,6 +702,23 @@ for (const x of arr) {
 | [Vova and Trophies](https://codeforces.com/problemset/problem/1082/B) | `Codeforces` | `1600` | `vovaAndTrophies.js` | Key algorithmic application from Day 2026-11-30. |
 | [Guard Duty (easy)](https://codeforces.com/problemset/problem/958/E1) | `Codeforces` | `1600` | `guardDutyEasy.js` | Key algorithmic application from Day 2026-11-30. |
 | [Set To Max (Easy Version)](https://codeforces.com/problemset/problem/1904/D1) | `Codeforces` | `1600` | `setToMaxEasyVersion.js` | Key algorithmic application from Day 2026-11-30. |
+| [Text Messaging](https://codeforces.com/problemset/problem/70/B) | `Codeforces` | `1600` | `textMessaging.js` | Key algorithmic application from Day 2026-11-29. |
+| [Zebras](https://codeforces.com/problemset/problem/949/A) | `Codeforces` | `1600` | `zebras.js` | Key algorithmic application from Day 2026-11-29. |
+| [Two Arrays and Sum of Functions](https://codeforces.com/problemset/problem/1165/E) | `Codeforces` | `1600` | `twoArraysAndSumOfFunctions.js` | Key algorithmic application from Day 2026-11-29. |
+| [Kevin and Competition Memories](https://codeforces.com/problemset/problem/2048/D) | `Codeforces` | `1600` | `kevinAndCompetitionMemories.js` | Key algorithmic application from Day 2026-11-29. |
+| [Ivan and Powers of Two](https://codeforces.com/problemset/problem/305/C) | `Codeforces` | `1600` | `ivanAndPowersOfTwo.js` | Key algorithmic application from Day 2026-11-29. |
+| [Equal Frequencies](https://codeforces.com/problemset/problem/1781/C) | `Codeforces` | `1600` | `equalFrequencies.js` | Key algorithmic application from Day 2026-11-29. |
+| [Multi-judge Solving](https://codeforces.com/problemset/problem/825/C) | `Codeforces` | `1600` | `multiJudgeSolving.js` | Key algorithmic application from Day 2026-11-29. |
+| [Grid-00100](https://codeforces.com/problemset/problem/1371/D) | `Codeforces` | `1600` | `grid00100.js` | Key algorithmic application from Day 2026-12-01. |
+| [MEX maximizing](https://codeforces.com/problemset/problem/1294/D) | `Codeforces` | `1600` | `mEXMaximizing.js` | Key algorithmic application from Day 2026-12-01. |
+| [Alice's Adventures in Cutting Cake](https://codeforces.com/problemset/problem/2028/C) | `Codeforces` | `1600` | `aliceSAdventuresInCuttingCake.js` | Key algorithmic application from Day 2026-12-01. |
+| [Product 1 Modulo N](https://codeforces.com/problemset/problem/1514/C) | `Codeforces` | `1600` | `product1ModuloN.js` | Key algorithmic application from Day 2026-12-01. |
+| [Longest Simple Cycle](https://codeforces.com/problemset/problem/1476/C) | `Codeforces` | `1600` | `longestSimpleCycle.js` | Key algorithmic application from Day 2026-12-01. |
+| [Same Count One](https://codeforces.com/problemset/problem/1774/D) | `Codeforces` | `1600` | `sameCountOne.js` | Key algorithmic application from Day 2026-12-01. |
+| [Balance the Bits](https://codeforces.com/problemset/problem/1503/A) | `Codeforces` | `1600` | `balanceTheBits.js` | Key algorithmic application from Day 2026-12-01. |
+| [Well-known Numbers](https://codeforces.com/problemset/problem/225/B) | `Codeforces` | `1600` | `wellKnownNumbers.js` | Key algorithmic application from Day 2026-12-01. |
+| [Bombs](https://codeforces.com/problemset/problem/350/C) | `Codeforces` | `1600` | `bombs.js` | Key algorithmic application from Day 2026-12-01. |
+| [Weakened Common Divisor](https://codeforces.com/problemset/problem/1025/B) | `Codeforces` | `1600` | `weakenedCommonDivisor.js` | Key algorithmic application from Day 2026-12-01. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

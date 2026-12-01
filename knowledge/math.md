@@ -636,6 +636,13 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Tourist's Notes](https://codeforces.com/problemset/problem/538/C) | `Codeforces` | `1600` | `touristSNotes.js` | Key algorithmic application from Day 2026-11-30. |
 | [Guard Duty (easy)](https://codeforces.com/problemset/problem/958/E1) | `Codeforces` | `1600` | `guardDutyEasy.js` | Key algorithmic application from Day 2026-11-30. |
 | [Reflection](https://codeforces.com/problemset/problem/86/A) | `Codeforces` | `1600` | `reflection.js` | Key algorithmic application from Day 2026-11-30. |
+| [Magic Box](https://codeforces.com/problemset/problem/231/D) | `Codeforces` | `1600` | `magicBox.js` | Key algorithmic application from Day 2026-11-29. |
+| [Two Arrays and Sum of Functions](https://codeforces.com/problemset/problem/1165/E) | `Codeforces` | `1600` | `twoArraysAndSumOfFunctions.js` | Key algorithmic application from Day 2026-11-29. |
+| [Dima and Two Sequences](https://codeforces.com/problemset/problem/272/D) | `Codeforces` | `1600` | `dimaAndTwoSequences.js` | Key algorithmic application from Day 2026-11-29. |
+| [Spreadsheet](https://codeforces.com/problemset/problem/1/B) | `Codeforces` | `1600` | `spreadsheet.js` | Key algorithmic application from Day 2026-11-29. |
+| [Colliders](https://codeforces.com/problemset/problem/154/B) | `Codeforces` | `1600` | `colliders.js` | Key algorithmic application from Day 2026-11-29. |
+| [MEX maximizing](https://codeforces.com/problemset/problem/1294/D) | `Codeforces` | `1600` | `mEXMaximizing.js` | Key algorithmic application from Day 2026-12-01. |
+| [Sequence Master](https://codeforces.com/problemset/problem/1806/C) | `Codeforces` | `1600` | `sequenceMaster.js` | Key algorithmic application from Day 2026-12-01. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

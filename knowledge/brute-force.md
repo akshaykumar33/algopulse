@@ -395,6 +395,16 @@ function backtrack(index, currentSum, target, arr) {
 | [Beauty Pageant](https://codeforces.com/problemset/problem/246/C) | `Codeforces` | `1600` | `beautyPageant.js` | Key algorithmic application from Day 2026-11-30. |
 | [Guard Duty (easy)](https://codeforces.com/problemset/problem/958/E1) | `Codeforces` | `1600` | `guardDutyEasy.js` | Key algorithmic application from Day 2026-11-30. |
 | [Set To Max (Easy Version)](https://codeforces.com/problemset/problem/1904/D1) | `Codeforces` | `1600` | `setToMaxEasyVersion.js` | Key algorithmic application from Day 2026-11-30. |
+| [Magic Box](https://codeforces.com/problemset/problem/231/D) | `Codeforces` | `1600` | `magicBox.js` | Key algorithmic application from Day 2026-11-29. |
+| [Sereja and Prefixes](https://codeforces.com/problemset/problem/380/A) | `Codeforces` | `1600` | `serejaAndPrefixes.js` | Key algorithmic application from Day 2026-11-29. |
+| [Kevin and Competition Memories](https://codeforces.com/problemset/problem/2048/D) | `Codeforces` | `1600` | `kevinAndCompetitionMemories.js` | Key algorithmic application from Day 2026-11-29. |
+| [Equal Frequencies](https://codeforces.com/problemset/problem/1781/C) | `Codeforces` | `1600` | `equalFrequencies.js` | Key algorithmic application from Day 2026-11-29. |
+| [Colorful Graph](https://codeforces.com/problemset/problem/246/D) | `Codeforces` | `1600` | `colorfulGraph.js` | Key algorithmic application from Day 2026-11-29. |
+| [Mind Control](https://codeforces.com/problemset/problem/1290/A) | `Codeforces` | `1600` | `mindControl.js` | Key algorithmic application from Day 2026-12-01. |
+| [Welfare State](https://codeforces.com/problemset/problem/1198/B) | `Codeforces` | `1600` | `welfareState.js` | Key algorithmic application from Day 2026-12-01. |
+| [Same Count One](https://codeforces.com/problemset/problem/1774/D) | `Codeforces` | `1600` | `sameCountOne.js` | Key algorithmic application from Day 2026-12-01. |
+| [Weakened Common Divisor](https://codeforces.com/problemset/problem/1025/B) | `Codeforces` | `1600` | `weakenedCommonDivisor.js` | Key algorithmic application from Day 2026-12-01. |
+| [Sequence Master](https://codeforces.com/problemset/problem/1806/C) | `Codeforces` | `1600` | `sequenceMaster.js` | Key algorithmic application from Day 2026-12-01. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

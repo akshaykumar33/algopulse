@@ -267,6 +267,12 @@ class MinHeap {
 | [Longest k-Good Segment](https://codeforces.com/problemset/problem/616/D) | `Codeforces` | `1600` | `longestKGoodSegment.js` | Key algorithmic application from Day 2026-11-30. |
 | [Reading Books (easy version)](https://codeforces.com/problemset/problem/1374/E1) | `Codeforces` | `1600` | `readingBooksEasyVersion.js` | Key algorithmic application from Day 2026-11-30. |
 | [Matrix](https://codeforces.com/problemset/problem/364/A) | `Codeforces` | `1600` | `matrix.js` | Key algorithmic application from Day 2026-11-30. |
+| [Cards Sorting](https://codeforces.com/problemset/problem/830/B) | `Codeforces` | `1600` | `cardsSorting.js` | Key algorithmic application from Day 2026-11-29. |
+| [Kevin and Competition Memories](https://codeforces.com/problemset/problem/2048/D) | `Codeforces` | `1600` | `kevinAndCompetitionMemories.js` | Key algorithmic application from Day 2026-11-29. |
+| [Mind Control](https://codeforces.com/problemset/problem/1290/A) | `Codeforces` | `1600` | `mindControl.js` | Key algorithmic application from Day 2026-12-01. |
+| [MEX maximizing](https://codeforces.com/problemset/problem/1294/D) | `Codeforces` | `1600` | `mEXMaximizing.js` | Key algorithmic application from Day 2026-12-01. |
+| [Welfare State](https://codeforces.com/problemset/problem/1198/B) | `Codeforces` | `1600` | `welfareState.js` | Key algorithmic application from Day 2026-12-01. |
+| [Merge Equals](https://codeforces.com/problemset/problem/962/D) | `Codeforces` | `1600` | `mergeEquals.js` | Key algorithmic application from Day 2026-12-01. |
 
 ---
 

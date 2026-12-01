@@ -274,6 +274,12 @@ function lowerBound(arr, target) {
 | [Cycles](https://codeforces.com/problemset/problem/232/A) | `Codeforces` | `1600` | `cycles.js` | Key algorithmic application from Day 2026-11-30. |
 | [Pasha and Phone](https://codeforces.com/problemset/problem/595/B) | `Codeforces` | `1600` | `pashaAndPhone.js` | Key algorithmic application from Day 2026-11-30. |
 | [Tourist's Notes](https://codeforces.com/problemset/problem/538/C) | `Codeforces` | `1600` | `touristSNotes.js` | Key algorithmic application from Day 2026-11-30. |
+| [Sereja and Prefixes](https://codeforces.com/problemset/problem/380/A) | `Codeforces` | `1600` | `serejaAndPrefixes.js` | Key algorithmic application from Day 2026-11-29. |
+| [Enduring Exodus](https://codeforces.com/problemset/problem/645/C) | `Codeforces` | `1600` | `enduringExodus.js` | Key algorithmic application from Day 2026-11-29. |
+| [Kevin and Competition Memories](https://codeforces.com/problemset/problem/2048/D) | `Codeforces` | `1600` | `kevinAndCompetitionMemories.js` | Key algorithmic application from Day 2026-11-29. |
+| [Alice's Adventures in Cutting Cake](https://codeforces.com/problemset/problem/2028/C) | `Codeforces` | `1600` | `aliceSAdventuresInCuttingCake.js` | Key algorithmic application from Day 2026-12-01. |
+| [Welfare State](https://codeforces.com/problemset/problem/1198/B) | `Codeforces` | `1600` | `welfareState.js` | Key algorithmic application from Day 2026-12-01. |
+| [Well-known Numbers](https://codeforces.com/problemset/problem/225/B) | `Codeforces` | `1600` | `wellKnownNumbers.js` | Key algorithmic application from Day 2026-12-01. |
 
 ---
 

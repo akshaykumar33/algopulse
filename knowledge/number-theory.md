@@ -233,6 +233,10 @@ function sieve(maxN) {
 | [Yet Another Counting Problem](https://codeforces.com/problemset/problem/1342/C) | `Codeforces` | `1600` | `yetAnotherCountingProblem.js` | Key algorithmic application from Day 2026-11-27. |
 | [Partitioning the Array](https://codeforces.com/problemset/problem/1920/C) | `Codeforces` | `1600` | `partitioningTheArray.js` | Key algorithmic application from Day 2026-11-27. |
 | [Hilbert's Hotel](https://codeforces.com/problemset/problem/1344/A) | `Codeforces` | `1600` | `hilbertSHotel.js` | Key algorithmic application from Day 2026-11-27. |
+| [Colliders](https://codeforces.com/problemset/problem/154/B) | `Codeforces` | `1600` | `colliders.js` | Key algorithmic application from Day 2026-11-29. |
+| [Product 1 Modulo N](https://codeforces.com/problemset/problem/1514/C) | `Codeforces` | `1600` | `product1ModuloN.js` | Key algorithmic application from Day 2026-12-01. |
+| [Well-known Numbers](https://codeforces.com/problemset/problem/225/B) | `Codeforces` | `1600` | `wellKnownNumbers.js` | Key algorithmic application from Day 2026-12-01. |
+| [Weakened Common Divisor](https://codeforces.com/problemset/problem/1025/B) | `Codeforces` | `1600` | `weakenedCommonDivisor.js` | Key algorithmic application from Day 2026-12-01. |
 
 ---
 
