@@ -1,0 +1,74 @@
+[
+  {
+    "input": "10\nGGGLGGGLGG\n",
+    "output": "7"
+  },
+  {
+    "input": "4\nGGGG\n",
+    "output": "4\n"
+  },
+  {
+    "input": "10\nGLGLGLGLGL\n",
+    "output": "3"
+  },
+  {
+    "input": "10\nLLLLLLLLLL\n",
+    "output": "0\n"
+  },
+  {
+    "input": "7\nGGGLGGG\n",
+    "output": "6"
+  },
+  {
+    "input": "5\nLGGGL\n",
+    "output": "3"
+  },
+  {
+    "input": "1\nG\n",
+    "output": "1\n"
+  },
+  {
+    "input": "1\nL\n",
+    "output": "0\n"
+  },
+  {
+    "input": "2\nGL\n",
+    "output": "1\n"
+  },
+  {
+    "input": "2\nLG\n",
+    "output": "1\n"
+  },
+  {
+    "input": "3\nLGL\n",
+    "output": "1\n"
+  },
+  {
+    "input": "6\nGGLLGG\n",
+    "output": "4"
+  },
+  {
+    "input": "9\nGGGLGLGGG\n",
+    "output": "5"
+  },
+  {
+    "input": "10\nGGGLGGGLGL\n",
+    "output": "7\n"
+  },
+  {
+    "input": "10\nLGGGGGGGLG\n",
+    "output": "8\n"
+  },
+  {
+    "input": "10\nGGGGGGGLLG\n",
+    "output": "8\n"
+  },
+  {
+    "input": "5\nGGGLG\n",
+    "output": "4"
+  },
+  {
+    "input": "5\nGLGGG\n",
+    "output": "4\n"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "input": "4\n5 1\nabcde\n5 1\nababa\n5 2\nabcde\n5 3\nabcde\n",
+    "output": "YES\nYES\nYES\nNO\n"
+  },
+  {
+    "input": "1\n7 2\nabacaba\n",
+    "output": "YES\n"
+  },
+  {
+    "input": "1\n1 0\na\n",
+    "output": "YES\n"
+  },
+  {
+    "input": "1\n2 1\nab\n",
+    "output": "YES"
+  },
+  {
+    "input": "1\n2 0\naa\n",
+    "output": "YES\n"
+  },
+  {
+    "input": "1\n6 2\nabcdef\n",
+    "output": "YES\n"
+  },
+  {
+    "input": "1\n6 3\nabcdef\n",
+    "output": "YES"
+  },
+  {
+    "input": "1\n10 3\nabcdefghij\n",
+    "output": "YES\n"
+  },
+  {
+    "input": "1\n10 4\nabcdefghij\n",
+    "output": "YES\n"
+  },
+  {
+    "input": "1\n10 5\nabcdefghij\n",
+    "output": "YES"
+  }
+]
