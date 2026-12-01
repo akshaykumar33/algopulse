@@ -345,16 +345,6 @@
     },
     {
       "platform": "Codeforces",
-      "id": "207D7",
-      "name": "The Beaver's Problem - 3",
-      "rating": 1600,
-      "tags": [],
-      "url": "https://codeforces.com/problemset/problem/207/D7",
-      "file": "theBeaverSProblem3",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
       "id": "1781C",
       "name": "Equal Frequencies",
       "rating": 1600,
@@ -1215,6 +1205,43 @@
       ],
       "url": "https://www.codechef.com/problems/CHEFPAT",
       "file": "chefAndPatients",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2061D",
+      "name": "Kevin and Numbers",
+      "rating": 1600,
+      "tags": [
+        "bitmasks",
+        "data structures"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2061/D",
+      "file": "kevinAndNumbers",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-EXPWEI",
+      "name": "Expected Weight",
+      "rating": 1833,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/EXPWEI",
+      "file": "expectedWeight",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-GCDARR",
+      "name": "GCD Arrays (Easy)",
+      "rating": 1863,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/GCDARR",
+      "file": "gCDArraysEasy",
       "template": "templates/codechef.js"
     }
   ]

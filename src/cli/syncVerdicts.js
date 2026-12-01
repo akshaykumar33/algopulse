@@ -31,7 +31,7 @@ async function sync(dateStr = '2026-10-18') {
     return;
   }
 
-  const submissions = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  const submissions = JSON.parse(fs.readFileSync(filePath, 'utf8')).filter(Boolean);
   const cfSubs = submissions.filter(s => s.platform === 'Codeforces');
 
   try {

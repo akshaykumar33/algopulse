@@ -292,6 +292,7 @@ dp.fill(-1); // Memoization sentinel
 | [Alice's Adventures in Cutting Cake](https://codeforces.com/problemset/problem/2028/C) | `Codeforces` | `1600` | `aliceSAdventuresInCuttingCake.js` | Key algorithmic application from Day 2026-12-01. |
 | [Longest Simple Cycle](https://codeforces.com/problemset/problem/1476/C) | `Codeforces` | `1600` | `longestSimpleCycle.js` | Key algorithmic application from Day 2026-12-01. |
 | [Jellyfish and Mex](https://codeforces.com/problemset/problem/1875/D) | `Codeforces` | `1600` | `jellyfishAndMex.js` | Key algorithmic application from Day 2026-12-01. |
+| [Counting Rectangles](https://codeforces.com/problemset/problem/1722/E) | `Codeforces` | `1600` | `countingRectangles.js` | Key algorithmic application from Day 2026-11-28. |
 
 ---
 

@@ -866,18 +866,6 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-CIELDIST",
-      "name": "Minimum Distance",
-      "rating": 1646,
-      "tags": [
-        "codechef"
-      ],
-      "url": "https://www.codechef.com/problems/CIELDIST",
-      "file": "minimumDistance",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
       "id": "CC-SDSTRING",
       "name": "Self-Destructing Strings",
       "rating": 1648,
@@ -994,18 +982,6 @@
       ],
       "url": "https://www.codechef.com/problems/PERFPERM",
       "file": "perfectPermutation",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
-      "id": "CC-CHBLLS",
-      "name": "Chef and Balls",
-      "rating": 1641,
-      "tags": [
-        "codechef"
-      ],
-      "url": "https://www.codechef.com/problems/CHBLLS",
-      "file": "chefAndBalls",
       "template": "templates/codechef.js"
     },
     {
@@ -1258,6 +1234,30 @@
       ],
       "url": "https://www.codechef.com/problems/POWPM",
       "file": "poweredParameters",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-DELISH",
+      "name": "Dessert Wizard",
+      "rating": 1804,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/DELISH",
+      "file": "dessertWizard",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-RPDRDNG",
+      "name": "Rapid Re-Orderings",
+      "rating": 1846,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/RPDRDNG",
+      "file": "rapidReOrderings",
       "template": "templates/codechef.js"
     }
   ]

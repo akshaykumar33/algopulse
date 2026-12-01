@@ -211,6 +211,7 @@ function mergeSubmissions(existing = [], updates = []) {
 
   // Seed map with existing records
   for (const r of existing) {
+    if (!r || typeof r !== 'object') continue;
     const key = makeKey(r);
     if (!map.has(key)) {
       map.set(key, { ...r, history: Array.isArray(r.history) ? [...r.history] : [] });
@@ -232,6 +233,7 @@ function mergeSubmissions(existing = [], updates = []) {
 
   // Apply new updates
   for (const r of updates) {
+    if (!r || typeof r !== 'object') continue;
     const key = makeKey(r);
     const prev = map.get(key);
     if (prev) {
