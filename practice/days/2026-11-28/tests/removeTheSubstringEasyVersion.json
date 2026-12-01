@@ -1,0 +1,18 @@
+[
+  {
+    "input": "bbaba\nbb\n",
+    "output": "3\n"
+  },
+  {
+    "input": "baaba\nab\n",
+    "output": "2\n"
+  },
+  {
+    "input": "abcde\nabcde\n",
+    "output": "0\n"
+  },
+  {
+    "input": "asdfasdf\nfasd\n",
+    "output": "3\n"
+  }
+]

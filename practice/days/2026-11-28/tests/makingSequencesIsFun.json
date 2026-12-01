@@ -1,0 +1,18 @@
+[
+  {
+    "input": "9 1 1\n",
+    "output": "9\n"
+  },
+  {
+    "input": "77 7 7\n",
+    "output": "7\n"
+  },
+  {
+    "input": "114 5 14\n",
+    "output": "6\n"
+  },
+  {
+    "input": "1 1 2\n",
+    "output": "0\n"
+  }
+]
