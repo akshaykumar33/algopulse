@@ -1,27 +1,43 @@
 const fs = require('fs');
-const input = fs.readFileSync(0, 'utf-8').trim().split(/\r?\n/);
-let inputIndex = 0;
-const readLine = () => input[inputIndex++];
-const readInt = () => parseInt(readLine(), 10);
-const readIntArray = () => readLine().trim().split(/\s+/).map(Number);
+const data = fs.readFileSync(0);
+let pos = 0;
+const readInt = () => {
+  while (pos < data.length && data[pos] <= 32) pos++;
+  let x = 0;
+  while (pos < data.length && data[pos] > 32) x = x * 10 + (data[pos++] - 48);
+  return x;
+};
 const output = [];
 const print = (val) => output.push(val);
 const printAll = () => console.log(output.join('\n'));
 
 function solve() {
+  if (!data.length) return;
   const T = readInt();
   for (let t = 0; t < T; t++) {
-    const [n, a, b, c] = readIntArray();
-    let best = Infinity;
-    for (let z = 1; z <= 50; z++) {
-      for (let x = 1; x <= 50; x++) {
-        for (let y = 1; y <= 50; y++) {
-          const ok = (x <= y && y + (z - 1) * x >= n) || y >= n;
-          if (!ok) continue;
-          const cost = a * x + b * y + c * z;
-          if (cost < best) best = cost;
-        }
-      }
+    const n = readInt(), a = readInt(), b = readInt(), c = readInt();
+    let best = a + b * n + c;
+    const lim = Math.min(n, Math.ceil(Math.sqrt(n)) + 2);
+    const upd = (z, x) => {
+      if (z < 1 || x < 1) return;
+      const rem = n - (z - 1) * x;
+      const y = rem > x ? rem : x;
+      const cost = a * x + b * y + c * z;
+      if (cost < best) best = cost;
+    };
+    for (let z = 1; z <= lim; z++) {
+      upd(z, 1);
+      const x1 = Math.floor(n / z);
+      upd(z, x1);
+      upd(z, x1 + 1);
+      upd(z, Math.ceil(n / z));
+    }
+    for (let x = 1; x <= lim; x++) {
+      const z1 = Math.floor(n / x);
+      upd(z1, x);
+      upd(z1 + 1, x);
+      upd(1 + Math.ceil((n - x) / x), x);
+      upd(1, x);
     }
     print(best);
   }

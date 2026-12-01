@@ -19,18 +19,19 @@ if (tokens.length && tokens[0] !== '') {
     const b = parseInt(tokens[ptr++], 10);
     const q = parseInt(tokens[ptr++], 10);
     const L = (a * b) / gcd(a, b);
+    const LB = BigInt(L);
     const M = Math.max(a, b);
     const pref = new Int32Array(L);
     for (let i = 1; i < L; i++) {
       pref[i] = pref[i - 1] + (i >= M ? 1 : 0);
     }
-    const countL = pref[L - 1];
+    const countL = BigInt(pref[L - 1]);
 
     function count(n) {
-      if (n <= 0) return 0n;
-      const full = BigInt(Math.floor(Number(n) / L));
-      const rem = Number(n % BigInt(L));
-      return full * BigInt(countL) + BigInt(pref[rem]);
+      if (n <= 0n) return 0n;
+      const full = n / LB;
+      const rem = Number(n % LB);
+      return full * countL + BigInt(pref[rem]);
     }
 
     const qAns = [];

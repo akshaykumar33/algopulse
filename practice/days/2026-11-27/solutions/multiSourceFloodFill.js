@@ -1,30 +1,56 @@
-var floodFill = function(grid, sources) {
-  const n = grid.length;
-  const m = grid[0].length;
-  const dist = [];
-  for (let i = 0; i < n; i++) dist.push(new Array(m).fill(-1));
-  const qR = new Int32Array(n * m);
-  const qC = new Int32Array(n * m);
-  let h = 0, t = 0;
-  for (const [r, c] of sources) {
-    dist[r][c] = 0;
-    qR[t] = r; qC[t++] = c;
-  }
-  const dirs = [0, 1, 0, -1, 1, 0, -1, 0];
-  while (h < t) {
-    const r = qR[h], c = qC[h++];
-    const d = dist[r][c];
-    for (let di = 0; di < 8; di += 2) {
-      const nr = r + dirs[di], nc = c + dirs[di + 1];
-      if (nr >= 0 && nr < n && nc >= 0 && nc < m && dist[nr][nc] === -1 && grid[nr][nc] === 0) {
-        dist[nr][nc] = d + 1;
-        qR[t] = nr; qC[t++] = nc;
-      }
+var colorGrid = function(n, m, sources) {
+  const dist = new Int32Array(n * m).fill(-1);
+  const col = new Int32Array(n * m);
+  const q = new Int32Array(n * m);
+  let head = 0, tail = 0;
+  for (let i = 0; i < sources.length; i++) {
+    const u = sources[i][0] * m + sources[i][1];
+    const c = sources[i][2];
+    if (dist[u] === -1) {
+      dist[u] = 0;
+      col[u] = c;
+      q[tail++] = u;
+    } else if (c > col[u]) {
+      col[u] = c;
     }
   }
-  return dist;
+  while (head < tail) {
+    const u = q[head++];
+    const r = (u / m) | 0;
+    const c = u - r * m;
+    const nd = dist[u] + 1;
+    const cu = col[u];
+    if (r > 0) {
+      const v = u - m;
+      if (dist[v] === -1) { dist[v] = nd; col[v] = cu; q[tail++] = v; }
+      else if (dist[v] === nd && cu > col[v]) col[v] = cu;
+    }
+    if (r + 1 < n) {
+      const v = u + m;
+      if (dist[v] === -1) { dist[v] = nd; col[v] = cu; q[tail++] = v; }
+      else if (dist[v] === nd && cu > col[v]) col[v] = cu;
+    }
+    if (c > 0) {
+      const v = u - 1;
+      if (dist[v] === -1) { dist[v] = nd; col[v] = cu; q[tail++] = v; }
+      else if (dist[v] === nd && cu > col[v]) col[v] = cu;
+    }
+    if (c + 1 < m) {
+      const v = u + 1;
+      if (dist[v] === -1) { dist[v] = nd; col[v] = cu; q[tail++] = v; }
+      else if (dist[v] === nd && cu > col[v]) col[v] = cu;
+    }
+  }
+  const res = new Array(n);
+  for (let i = 0; i < n; i++) {
+    const row = new Array(m);
+    const base = i * m;
+    for (let j = 0; j < m; j++) row[j] = col[base + j];
+    res[i] = row;
+  }
+  return res;
 };
-var solve = floodFill;
+var solve = colorGrid;
 if (require.main === module) {
   const fs = require('fs');
   const raw = fs.readFileSync(0, 'utf-8').trim();
@@ -35,4 +61,4 @@ if (require.main === module) {
     console.log(JSON.stringify(res));
   }
 }
-module.exports = floodFill;
+module.exports = colorGrid;

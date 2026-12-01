@@ -1,26 +1,28 @@
 const fs = require('fs');
-const input = fs.readFileSync(0, 'utf-8').trim().split(/\r?\n/);
-let inputIndex = 0;
-const readLine = () => input[inputIndex++];
-const readInt = () => parseInt(readLine(), 10);
-const readIntArray = () => readLine().trim().split(/\s+/).map(Number);
+const input = fs.readFileSync(0, 'utf-8').trim().split(/\s+/);
+let idx = 0;
+const next = () => input[idx++];
 const output = [];
 const print = (val) => output.push(val);
 const printAll = () => console.log(output.join('\n'));
 
 function wins(a, b) {
-  if (a === 0) return false;
-  if (a === b) return true;
-  if (a < b) return wins(b, a);
-  if (a % b === 0) return true;
-  if (Math.floor(a / b) >= 2) return true;
-  return !wins(b, a % b);
+  let turn = true;
+  while (true) {
+    if (a < b) { const t = a; a = b; b = t; }
+    if (b === 0n) return !turn;
+    if (a % b === 0n || a >= 2n * b) return turn;
+    a %= b;
+    turn = !turn;
+  }
 }
 
 function solve() {
-  const T = readInt();
+  if (!input.length || !input[0]) return;
+  const T = parseInt(next(), 10);
   for (let t = 0; t < T; t++) {
-    const [a, b] = readIntArray();
+    const a = BigInt(next());
+    const b = BigInt(next());
     print(wins(a, b) ? 'Ari' : 'Rich');
   }
 }

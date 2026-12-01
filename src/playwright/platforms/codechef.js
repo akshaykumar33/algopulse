@@ -180,6 +180,8 @@ async function submitCodeChef(page, problem, code, { timeout = 85000 } = {}) {
     }
   }
 
+  const hadDialogBefore = await page.evaluate(() => Boolean(document.querySelector('.MuiDialog-root, [role="dialog"]')));
+
   // 6. Monitor Verdict
   console.log(`    [CodeChef] Waiting for verdict ...`);
   const startTime = Date.now();
@@ -188,8 +190,8 @@ async function submitCodeChef(page, problem, code, { timeout = 85000 } = {}) {
   let timeConsumed = null;
 
   while (Date.now() - startTime < timeout) {
-    const verdictInfo = await page.evaluate((existingIds) => {
-      // 1. Look for viewsolution link in the modal or page that wasn't there before
+    const elapsed = Date.now() - startTime;
+    const verdictInfo = await page.evaluate(({ existingIds, hadDialogBefore, elapsed }) => {
       const viewLinks = Array.from(document.querySelectorAll('a[href*="viewsolution"]'));
       let freshSubId = null;
       for (const a of viewLinks) {
@@ -200,7 +202,6 @@ async function submitCodeChef(page, problem, code, { timeout = 85000 } = {}) {
         }
       }
 
-      // 2. Also check for "Submission ID: \d+" in text that wasn't there before
       if (!freshSubId) {
         const textMatches = Array.from((document.body ? document.body.innerText : '').matchAll(/Submission ID:\s*(\d+)/gi));
         for (const m of textMatches) {
@@ -211,25 +212,21 @@ async function submitCodeChef(page, problem, code, { timeout = 85000 } = {}) {
         }
       }
 
-      // Check dialog first if present, otherwise look across candidate elements
-      const dialog = document.querySelector(
-        '.MuiDialog-root, [role="dialog"], [class*="submission-status"], [class*="modal"], [class*="verdict"]'
-      );
-      const container = dialog || document.body;
-      const fullText = container ? container.innerText : '';
+      const dialog = document.querySelector('.MuiDialog-root, [role="dialog"]');
+      const container = freshSubId ? (dialog || document.body) : (!hadDialogBefore ? dialog : null);
+      if (!container) return null;
+      const fullText = container.innerText || '';
 
-      // If still evaluating, wait
       if (/(Running|Evaluating|Compiling|Testing|Waiting|Queued|In Queue)/i.test(fullText) &&
-          !/(Correct Answer|Wrong Answer|Time Limit Exceeded|Run ?Time Error|Compilation Error|Partially Accepted)/i.test(fullText)) {
+          !/(Correct Answer|Wrong Answer|Time Limit Exceeded|Runtime Error|Run ?Time Error|Compilation Error|Partially Accepted)/i.test(fullText)) {
         return null;
       }
 
       const match = fullText.match(
-        /(Correct Answer|Wrong Answer|Time Limit Exceeded|Run ?Time Error|Compilation Error|Partially Accepted)/i
+        /(Correct Answer|Wrong Answer|Time Limit Exceeded|Runtime Error|Run ?Time Error|Compilation Error|Partially Accepted)/i
       );
 
       if (match) {
-        // If we found a fresh submission ID
         if (freshSubId) {
           const timeMatch = fullText.match(/\((\d+(?:\.\d+)?)\)/);
           return {
@@ -239,10 +236,9 @@ async function submitCodeChef(page, problem, code, { timeout = 85000 } = {}) {
           };
         }
 
-        // If inside an explicit result dialog that finished evaluating
-        if (dialog && !/(Running|Evaluating|Compiling|Testing)/i.test(dialog.innerText)) {
-          const idMatch = dialog.innerText.match(/Submission ID:\s*(\d+)/i);
-          const timeMatch = dialog.innerText.match(/\((\d+(?:\.\d+)?)\)/);
+        if (dialog && !hadDialogBefore && elapsed > 4000 && !/(Running|Evaluating|Compiling|Testing)/i.test(fullText)) {
+          const idMatch = fullText.match(/Submission ID:\s*(\d+)/i);
+          const timeMatch = fullText.match(/\((\d+(?:\.\d+)?)\)/);
           return {
             verdict: match[1],
             submissionId: idMatch ? idMatch[1] : null,
@@ -252,7 +248,7 @@ async function submitCodeChef(page, problem, code, { timeout = 85000 } = {}) {
       }
 
       return null;
-    }, existingSubIds);
+    }, { existingIds: existingSubIds, hadDialogBefore, elapsed });
 
     if (verdictInfo) {
       verdict = verdictInfo.verdict;

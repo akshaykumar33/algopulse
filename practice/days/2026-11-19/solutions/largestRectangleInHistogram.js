@@ -1,39 +1,32 @@
-const fs = require('fs');
-
 function largestRectangleArea(n, a) {
-  let maxArea = 0n;
-  const stack = [];
+  let maxArea = 0;
+  const st = [];
   for (let i = 0; i <= n; i++) {
-    const curH = i === n ? 0n : BigInt(a[i]);
-    while (stack.length > 0 && (i === n || BigInt(a[stack[stack.length - 1]]) > curH)) {
-      const topIdx = stack.pop();
-      const h = BigInt(a[topIdx]);
-      const w = stack.length === 0 ? BigInt(i) : BigInt(i - stack[stack.length - 1] - 1);
+    const curH = i === n ? 0 : a[i];
+    while (st.length > 0 && a[st[st.length - 1]] > curH) {
+      const h = a[st.pop()];
+      const w = st.length === 0 ? i : i - st[st.length - 1] - 1;
       const area = h * w;
       if (area > maxArea) maxArea = area;
     }
-    stack.push(i);
+    st.push(i);
   }
   return maxArea;
 }
 
-function solve() {
-  const input = fs.readFileSync(0, 'utf-8').trim().split(/\s+/);
-  if (!input || input.length === 0 || input[0] === '') return;
-  let ptr = 0;
-  const t = parseInt(input[ptr++], 10);
-  const out = [];
-
-  for (let tc = 0; tc < t; tc++) {
-    const n = parseInt(input[ptr++], 10);
-    const a = new Array(n);
-    for (let i = 0; i < n; i++) {
-      a[i] = parseInt(input[ptr++], 10);
+if (require.main === module) {
+  const fs = require('fs');
+  const tok = fs.readFileSync(0, 'utf-8').trim().split(/\s+/);
+  if (tok.length && tok[0]) {
+    let ptr = 0;
+    const T = parseInt(tok[ptr++], 10);
+    const out = [];
+    for (let tc = 0; tc < T; tc++) {
+      const n = parseInt(tok[ptr++], 10);
+      const a = new Array(n);
+      for (let i = 0; i < n; i++) a[i] = parseInt(tok[ptr++], 10);
+      out.push(largestRectangleArea(n, a));
     }
-    out.push(largestRectangleArea(n, a).toString());
+    console.log(out.join('\n'));
   }
-
-  console.log(out.join('\n'));
 }
-
-solve();

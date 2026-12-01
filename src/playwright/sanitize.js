@@ -179,7 +179,7 @@ function sanitizeCodeForSubmission(code, platform = '') {
   cleaned = cleaned.replace(/module\.exports\s*=\s*[^;\n]+;?/g, '');
   cleaned = cleaned.replace(/if\s*\(\s*typeof\s+module\s*!==\s*['"]undefined['"]\s*\)[\s\S]*$/g, '');
 
-  if (!isLeetCode && /function\s+solve\s*\(/.test(cleaned) && !/(?:^|\n)\s*solve\s*\(\s*\)\s*;?\s*$/.test(cleaned.trim())) {
+  if (!isLeetCode && /function\s+solve\s*\(/.test(cleaned) && !/^\s*solve\s*\(\s*\)\s*;?\s*$/m.test(cleaned)) {
     cleaned += '\n\nsolve();\n';
   }
 

@@ -1,11 +1,10 @@
 var minimumCost = function(nums, k) {
-  let pre = 0, q = 0;
-  for (const x of nums) {
-    pre += x;
-    if (pre > k) q = Math.max(q, Math.ceil((pre - k) / k));
-  }
-  const Q = BigInt(q);
-  return Number(Q * (Q + 1n) / 2n % 1000000007n);
+  let pre = 0n;
+  for (let i = 0; i < nums.length; i++) pre += BigInt(nums[i]);
+  const kb = BigInt(k);
+  if (pre <= kb) return 0;
+  const q = (pre - 1n) / kb;
+  return Number((q * (q + 1n) / 2n) % 1000000007n);
 };
 var solve = minimumCost;
 if (require.main === module) {
