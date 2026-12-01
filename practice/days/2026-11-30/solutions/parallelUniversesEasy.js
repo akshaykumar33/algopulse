@@ -3,13 +3,13 @@ const fs = require('fs');
 function solve() {
   const tokens = fs.readFileSync(0, 'utf-8').trim().split(/\s+/);
   let ptr = 0;
-  
+
   let n = parseInt(tokens[ptr++], 10);
   let k = parseInt(tokens[ptr++], 10);
   let m = parseInt(tokens[ptr++], 10);
-  
+
   const out = [];
-  
+
   const isGood = (x) => {
     const a = Math.min(x, k - 1);
     const b = Math.min(x, n - k);
@@ -29,7 +29,7 @@ function solve() {
       low = mid + 1;
     }
   }
-  
+
   out.push(ans);
   console.log(out.join('\n'));
 }

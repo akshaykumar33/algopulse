@@ -18,7 +18,7 @@ function solve() {
     }
 
     const currentTrainings = new Array(n + 1).fill(0);
-    currentTrainings[0] = 0; // Not used, just to align indices
+    currentTrainings[0] = 0;
     let activeTrainings = 0;
     for (let i = 1; i <= n; i++) {
         activeTrainings += days[i];

@@ -67,7 +67,7 @@ function solve() {
             currentMinX2 = Math.min(currentMinX2, suffixMinX2[i + 1]);
             currentMinY2 = Math.min(currentMinY2, suffixMinY2[i + 1]);
         }
-        
+
         if (currentMaxX1 <= currentMinX2 && currentMaxY1 <= currentMinY2) {
             console.log(`${currentMaxX1} ${currentMaxY1}`);
             return;

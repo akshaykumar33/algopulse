@@ -60,9 +60,9 @@ function solve() {
           }
         }
       }
-      edgesInComponent /= 2; // Each edge was counted twice
+      edgesInComponent /= 2;
       if (nodesInComponent !== edgesInComponent) {
-        return "NO"; // Not a cycle
+        return "NO";
       }
     }
   }

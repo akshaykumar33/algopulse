@@ -15,12 +15,10 @@ function solve() {
 
   let maxPossibleHeight = 0;
 
-  // Before the first note
   if (m > 0) {
     maxPossibleHeight = Math.max(maxPossibleHeight, heights[0] + days[0] - 1);
   }
 
-  // Between notes
   for (let i = 0; i < m - 1; i++) {
     const d1 = days[i];
     const h1 = heights[i];
@@ -40,7 +38,6 @@ function solve() {
     maxPossibleHeight = Math.max(maxPossibleHeight, maxBetween);
   }
 
-  // After the last note
   if (m > 0) {
     maxPossibleHeight = Math.max(maxPossibleHeight, heights[m - 1] + (n - days[m - 1]));
   }

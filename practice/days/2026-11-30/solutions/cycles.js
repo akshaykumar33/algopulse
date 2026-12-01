@@ -15,7 +15,7 @@ function solve() {
         n++;
     }
     n--;
-    
+
     const adj = Array(n).fill(0).map(() => Array(n).fill(0));
 
     for (let i = 0; i < n; i++) {
@@ -50,7 +50,7 @@ function solve() {
             }
         }
 
-        if (best_i === -1) break; // Should not happen if currentCycles > k
+        if (best_i === -1) break;
 
         adj[best_i][best_j] = 0;
         adj[best_j][best_i] = 0;
