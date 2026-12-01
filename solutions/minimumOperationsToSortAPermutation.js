@@ -1,15 +1,18 @@
 var minOperations = function(nums) {
-  let ans = 0;
-  for (let i = 0; i < nums.length; i++) {
-    while (nums[i] !== i + 1) {
-      const target = nums[i] - 1;
-      const tmp = nums[i];
-      nums[i] = nums[target];
-      nums[target] = tmp;
-      ans++;
-    }
+  const n = nums.length;
+  if (n === 1) return 0;
+  const d = (nums[1] - nums[0] + n) % n;
+  if (d !== 1 && d !== n - 1) return -1;
+  for (let i = 1; i < n; i++) {
+    if (nums[i] !== (nums[i - 1] + d) % n) return -1;
   }
-  return ans;
+  const p = (n - nums[0]) % n;
+  if (d === 1) {
+    if (n === 2) return p;
+    return p === 0 ? 0 : Math.min(p, 2 + n - p);
+  }
+  const z = nums[0];
+  return 1 + Math.min((z + 1) % n, n - 1 - z);
 };
 var solve = minOperations;
 if (require.main === module) {
