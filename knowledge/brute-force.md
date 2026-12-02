@@ -410,6 +410,7 @@ function backtrack(index, currentSum, target, arr) {
 | [Arpa’s obvious problem and Mehrdad’s terrible solution](https://codeforces.com/problemset/problem/742/B) | `Codeforces` | `1500` | `arpaSObviousProblemAndMehrdadSTerribleSolution.js` | Key algorithmic application from Day 2026-12-02. |
 | [Balance (Easy version)](https://codeforces.com/problemset/problem/1732/D1) | `Codeforces` | `1500` | `balanceEasyVersion.js` | Key algorithmic application from Day 2026-12-02. |
 | [AGAGA XOOORRR](https://codeforces.com/problemset/problem/1516/B) | `Codeforces` | `1500` | `aGAGAXOOORRR.js` | Key algorithmic application from Day 2026-12-02. |
+| [Carrot Chopdown (Hard Version)](https://codeforces.com/problemset/problem/2258/B2) | `Codeforces` | `1600` | `carrotChopdownHardVersion.js` | Key algorithmic application from Day 2026-12-02. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
