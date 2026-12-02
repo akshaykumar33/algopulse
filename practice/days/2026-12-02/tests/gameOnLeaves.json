@@ -1,0 +1,10 @@
+[
+  {
+    "input": "1\n3 1\n2 1\n3 1",
+    "expected": "Ashish"
+  },
+  {
+    "input": "1\n3 2\n1 2\n1 3",
+    "expected": "Ayush"
+  }
+]

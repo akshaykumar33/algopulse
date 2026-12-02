@@ -1,0 +1,5 @@
+[
+  { "input": "3\nabc\nca\ncba", "expected": "6" },
+  { "input": "4\nvvp\nvvp\ndam\nvvp", "expected": "0" },
+  { "input": "3\nab\nc\ndef", "expected": "1" }
+]

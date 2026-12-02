@@ -1,0 +1,10 @@
+[
+  {
+    "input": "[\"abacb\", 2]",
+    "output": "4"
+  },
+  {
+    "input": "[\"abcde\", 1]",
+    "output": "15"
+  }
+]
