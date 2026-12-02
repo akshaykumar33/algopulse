@@ -297,6 +297,12 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [Equal Frequencies](https://codeforces.com/problemset/problem/1781/C) | `Codeforces` | `1600` | `equalFrequencies.js` | Key algorithmic application from Day 2026-11-29. |
 | [Welfare State](https://codeforces.com/problemset/problem/1198/B) | `Codeforces` | `1600` | `welfareState.js` | Key algorithmic application from Day 2026-12-01. |
 | [Bombs](https://codeforces.com/problemset/problem/350/C) | `Codeforces` | `1600` | `bombs.js` | Key algorithmic application from Day 2026-12-01. |
+| [Two TVs](https://codeforces.com/problemset/problem/845/C) | `Codeforces` | `1500` | `twoTVs.js` | Key algorithmic application from Day 2026-12-02. |
+| [Find the Car](https://codeforces.com/problemset/problem/1971/E) | `Codeforces` | `1500` | `findTheCar.js` | Key algorithmic application from Day 2026-12-02. |
+| [Fight with Monsters](https://codeforces.com/problemset/problem/1296/D) | `Codeforces` | `1500` | `fightWithMonsters.js` | Key algorithmic application from Day 2026-12-02. |
+| [Greetings](https://codeforces.com/problemset/problem/1915/F) | `Codeforces` | `1500` | `greetings.js` | Key algorithmic application from Day 2026-12-02. |
+| [Non-zero Segments](https://codeforces.com/problemset/problem/1426/D) | `Codeforces` | `1500` | `nonZeroSegments.js` | Key algorithmic application from Day 2026-12-02. |
+| [Move Back at a Cost](https://codeforces.com/problemset/problem/2046/B) | `Codeforces` | `1600` | `moveBackAtACost.js` | Key algorithmic application from Day 2026-12-02. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

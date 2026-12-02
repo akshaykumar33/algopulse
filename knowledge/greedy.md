@@ -720,6 +720,16 @@ for (const x of arr) {
 | [Bombs](https://codeforces.com/problemset/problem/350/C) | `Codeforces` | `1600` | `bombs.js` | Key algorithmic application from Day 2026-12-01. |
 | [Weakened Common Divisor](https://codeforces.com/problemset/problem/1025/B) | `Codeforces` | `1600` | `weakenedCommonDivisor.js` | Key algorithmic application from Day 2026-12-01. |
 | [Watering an Array](https://codeforces.com/problemset/problem/1917/C) | `Codeforces` | `1600` | `wateringAnArray.js` | Key algorithmic application from Day 2026-11-30. |
+| [Magic, Wizardry and Wonders](https://codeforces.com/problemset/problem/231/B) | `Codeforces` | `1500` | `magicWizardryAndWonders.js` | Key algorithmic application from Day 2026-12-02. |
+| [Sysadmin Bob](https://codeforces.com/problemset/problem/31/B) | `Codeforces` | `1500` | `sysadminBob.js` | Key algorithmic application from Day 2026-12-02. |
+| [Count Subrectangles](https://codeforces.com/problemset/problem/1323/B) | `Codeforces` | `1500` | `countSubrectangles.js` | Key algorithmic application from Day 2026-12-02. |
+| [Two TVs](https://codeforces.com/problemset/problem/845/C) | `Codeforces` | `1500` | `twoTVs.js` | Key algorithmic application from Day 2026-12-02. |
+| [Purification](https://codeforces.com/problemset/problem/329/A) | `Codeforces` | `1500` | `purification.js` | Key algorithmic application from Day 2026-12-02. |
+| [Fight with Monsters](https://codeforces.com/problemset/problem/1296/D) | `Codeforces` | `1500` | `fightWithMonsters.js` | Key algorithmic application from Day 2026-12-02. |
+| [Non-zero Segments](https://codeforces.com/problemset/problem/1426/D) | `Codeforces` | `1500` | `nonZeroSegments.js` | Key algorithmic application from Day 2026-12-02. |
+| [Did you mean...](https://codeforces.com/problemset/problem/858/C) | `Codeforces` | `1500` | `didYouMean.js` | Key algorithmic application from Day 2026-12-02. |
+| [AGAGA XOOORRR](https://codeforces.com/problemset/problem/1516/B) | `Codeforces` | `1500` | `aGAGAXOOORRR.js` | Key algorithmic application from Day 2026-12-02. |
+| [Move Back at a Cost](https://codeforces.com/problemset/problem/2046/B) | `Codeforces` | `1600` | `moveBackAtACost.js` | Key algorithmic application from Day 2026-12-02. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

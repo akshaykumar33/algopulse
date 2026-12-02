@@ -176,6 +176,8 @@ function missingNumber(nums) {
 | [Dima and a Bad XOR](https://codeforces.com/problemset/problem/1151/B) | `Codeforces` | `1600` | `dimaAndABadXOR.js` | Key algorithmic application from Day 2026-11-28. |
 | [The Very Beautiful Blanket](https://codeforces.com/problemset/problem/1801/A) | `Codeforces` | `1600` | `theVeryBeautifulBlanket.js` | Key algorithmic application from Day 2026-11-28. |
 | [Kevin and Numbers](https://codeforces.com/problemset/problem/2061/D) | `Codeforces` | `1600` | `kevinAndNumbers.js` | Key algorithmic application from Day 2026-11-29. |
+| [Data Structures Fan](https://codeforces.com/problemset/problem/1872/E) | `Codeforces` | `1500` | `dataStructuresFan.js` | Key algorithmic application from Day 2026-12-02. |
+| [AGAGA XOOORRR](https://codeforces.com/problemset/problem/1516/B) | `Codeforces` | `1500` | `aGAGAXOOORRR.js` | Key algorithmic application from Day 2026-12-02. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

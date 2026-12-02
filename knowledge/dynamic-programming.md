@@ -293,6 +293,11 @@ dp.fill(-1); // Memoization sentinel
 | [Longest Simple Cycle](https://codeforces.com/problemset/problem/1476/C) | `Codeforces` | `1600` | `longestSimpleCycle.js` | Key algorithmic application from Day 2026-12-01. |
 | [Jellyfish and Mex](https://codeforces.com/problemset/problem/1875/D) | `Codeforces` | `1600` | `jellyfishAndMex.js` | Key algorithmic application from Day 2026-12-01. |
 | [Counting Rectangles](https://codeforces.com/problemset/problem/1722/E) | `Codeforces` | `1600` | `countingRectangles.js` | Key algorithmic application from Day 2026-11-28. |
+| [Dynasty Puzzles](https://codeforces.com/problemset/problem/191/A) | `Codeforces` | `1500` | `dynastyPuzzles.js` | Key algorithmic application from Day 2026-12-02. |
+| [Data Structures Fan](https://codeforces.com/problemset/problem/1872/E) | `Codeforces` | `1500` | `dataStructuresFan.js` | Key algorithmic application from Day 2026-12-02. |
+| [IT Restaurants](https://codeforces.com/problemset/problem/212/E) | `Codeforces` | `1500` | `iTRestaurants.js` | Key algorithmic application from Day 2026-12-02. |
+| [Did you mean...](https://codeforces.com/problemset/problem/858/C) | `Codeforces` | `1500` | `didYouMean.js` | Key algorithmic application from Day 2026-12-02. |
+| [AGAGA XOOORRR](https://codeforces.com/problemset/problem/1516/B) | `Codeforces` | `1500` | `aGAGAXOOORRR.js` | Key algorithmic application from Day 2026-12-02. |
 
 ---
 

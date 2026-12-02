@@ -218,6 +218,8 @@ function isPalindrome(s) {
 | [Text Messaging](https://codeforces.com/problemset/problem/70/B) | `Codeforces` | `1600` | `textMessaging.js` | Key algorithmic application from Day 2026-11-29. |
 | [Equal Frequencies](https://codeforces.com/problemset/problem/1781/C) | `Codeforces` | `1600` | `equalFrequencies.js` | Key algorithmic application from Day 2026-11-29. |
 | [Game with String](https://codeforces.com/problemset/problem/930/B) | `Codeforces` | `1600` | `gameWithString.js` | Key algorithmic application from Day 2026-12-01. |
+| [Sysadmin Bob](https://codeforces.com/problemset/problem/31/B) | `Codeforces` | `1500` | `sysadminBob.js` | Key algorithmic application from Day 2026-12-02. |
+| [Title](https://codeforces.com/problemset/problem/59/C) | `Codeforces` | `1600` | `title.js` | Key algorithmic application from Day 2026-12-02. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
