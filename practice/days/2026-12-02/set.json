@@ -434,16 +434,6 @@
     },
     {
       "platform": "Codeforces",
-      "id": "207D7",
-      "name": "The Beaver's Problem - 3",
-      "rating": 1600,
-      "tags": [],
-      "url": "https://codeforces.com/problemset/problem/207/D7",
-      "file": "theBeaverSProblem3",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
       "id": "1349A",
       "name": "Orac and LCM",
       "rating": 1600,
@@ -454,6 +444,21 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1349/A",
       "file": "oracAndLCM",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2258B2",
+      "name": "Carrot Chopdown (Hard Version)",
+      "rating": 1600,
+      "tags": [
+        "brute force",
+        "greedy",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2258/B2",
+      "file": "carrotChopdownHardVersion",
       "template": "templates/codeforces.js"
     },
     {
@@ -854,42 +859,6 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-CIELDIST",
-      "name": "Minimum Distance",
-      "rating": 1646,
-      "tags": [
-        "codechef"
-      ],
-      "url": "https://www.codechef.com/problems/CIELDIST",
-      "file": "minimumDistance",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
-      "id": "CC-T24",
-      "name": "MCQ Game",
-      "rating": 1720,
-      "tags": [
-        "codechef"
-      ],
-      "url": "https://www.codechef.com/problems/T24",
-      "file": "mCQGame",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
-      "id": "CC-CHBLLS",
-      "name": "Chef and Balls",
-      "rating": 1641,
-      "tags": [
-        "codechef"
-      ],
-      "url": "https://www.codechef.com/problems/CHBLLS",
-      "file": "chefAndBalls",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
       "id": "CC-UNPALIN",
       "name": "Unpalindrome",
       "rating": 1583,
@@ -898,6 +867,390 @@
       ],
       "url": "https://www.codechef.com/problems/UNPALIN",
       "file": "unpalindrome",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHEFWED",
+      "name": "Chef and Wedding Arrangements",
+      "rating": 1841,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CHEFWED",
+      "file": "chefAndWeddingArrangements",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-KAVGMAT",
+      "name": "Worthy Matrix",
+      "rating": 1817,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/KAVGMAT",
+      "file": "worthyMatrix",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-MAGNETSORT",
+      "name": "Magnet Sort",
+      "rating": 1804,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/MAGNETSORT",
+      "file": "magnetSort",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-EQLIS",
+      "name": "Equal LIS",
+      "rating": 1848,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/EQLIS",
+      "file": "equalLIS",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-MGAME",
+      "name": "Chef and Modulo Game",
+      "rating": 1813,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/MGAME",
+      "file": "chefAndModuloGame",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-S07E09",
+      "name": "The One with All the Candy",
+      "rating": 1804,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/S07E09",
+      "file": "theOneWithAllTheCandy",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-ALBOFACE",
+      "name": "Alice vs Bob Faceoff",
+      "rating": 1837,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/ALBOFACE",
+      "file": "aliceVsBobFaceoff",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-JOKRBTMN",
+      "name": "Joker and Batman",
+      "rating": 1816,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/JOKRBTMN",
+      "file": "jokerAndBatman",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CLFIBD",
+      "name": "Fibonacci String",
+      "rating": 1819,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CLFIBD",
+      "file": "fibonacciString",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHEFCOUN",
+      "name": "Counter Test For CHEFSUM",
+      "rating": 1802,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CHEFCOUN",
+      "file": "counterTestForCHEFSUM",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-PRTAGN",
+      "name": "Parity Again",
+      "rating": 1831,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/PRTAGN",
+      "file": "parityAgain",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHEFHPAL",
+      "name": "Chef Hates Palindromes",
+      "rating": 1804,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CHEFHPAL",
+      "file": "chefHatesPalindromes",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-PEPPERON",
+      "name": "Chef and Pepperoni Pizza",
+      "rating": 1810,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/PEPPERON",
+      "file": "chefAndPepperoniPizza",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-GOODPERM",
+      "name": "Good Permutations",
+      "rating": 1823,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/GOODPERM",
+      "file": "goodPermutations",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-MAXEXPR",
+      "name": "Maximize an Expression",
+      "rating": 1809,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/MAXEXPR",
+      "file": "maximizeAnExpression",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-ICL1901",
+      "name": "A Weird Device",
+      "rating": 1810,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/ICL1901",
+      "file": "aWeirdDevice",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-XDS",
+      "name": "XD Subsequences",
+      "rating": 1813,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/XDS",
+      "file": "xDSubsequences",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-DISBAT",
+      "name": "Dish Battle",
+      "rating": 1848,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/DISBAT",
+      "file": "dishBattle",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-GRUBAN",
+      "name": "Gru is Handing Out Bananas",
+      "rating": 1837,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/GRUBAN",
+      "file": "gruIsHandingOutBananas",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CLBATH",
+      "name": "Bathwater",
+      "rating": 1831,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CLBATH",
+      "file": "bathwater",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-K2",
+      "name": "Palindromic Numbers",
+      "rating": 1833,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/K2",
+      "file": "palindromicNumbers",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-C4",
+      "name": "Healthy dinner party",
+      "rating": 1841,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/C4",
+      "file": "healthyDinnerParty",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-MULTHREE",
+      "name": "Multiple of 3",
+      "rating": 1925,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/MULTHREE",
+      "file": "multipleOf3",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-COLGLF4",
+      "name": "College Life 4",
+      "rating": 1856,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/COLGLF4",
+      "file": "collegeLife4",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-ARRFILL",
+      "name": "Array Filling",
+      "rating": 1887,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/ARRFILL",
+      "file": "arrayFilling",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-NOTALLFL",
+      "name": "Not All Flavours",
+      "rating": 1856,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/NOTALLFL",
+      "file": "notAllFlavours",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-HMAPPY",
+      "name": "Appy and Balloons ",
+      "rating": 1947,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/HMAPPY",
+      "file": "appyAndBalloons",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-REMOVEADD",
+      "name": "Remove and Add",
+      "rating": 1877,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/REMOVEADD",
+      "file": "removeAndAdd",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-NUMCOMP1",
+      "name": "Total Components",
+      "rating": 1893,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/NUMCOMP1",
+      "file": "totalComponents",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHEFORA",
+      "name": "Chef vs Bharat",
+      "rating": 1866,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CHEFORA",
+      "file": "chefVsBharat",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHECHOC",
+      "name": "Maximum Candies",
+      "rating": 1896,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CHECHOC",
+      "file": "maximumCandies",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-KS1",
+      "name": "Guddu and his Mother",
+      "rating": 1913,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/KS1",
+      "file": "gudduAndHisMother",
       "template": "templates/codechef.js"
     }
   ]
