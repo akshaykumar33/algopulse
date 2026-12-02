@@ -1,0 +1,904 @@
+{
+  "date": "2026-12-02",
+  "day": 69,
+  "platforms": [
+    "Codeforces",
+    "LeetCode",
+    "CodeChef"
+  ],
+  "problems": [
+    {
+      "platform": "Codeforces",
+      "id": "231B",
+      "name": "Magic, Wizardry and Wonders",
+      "rating": 1500,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/231/B",
+      "file": "magicWizardryAndWonders",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1552B",
+      "name": "Running for Gold",
+      "rating": 1500,
+      "tags": [
+        "combinatorics",
+        "graphs",
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1552/B",
+      "file": "runningForGold",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1760F",
+      "name": "Quests",
+      "rating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1760/F",
+      "file": "quests",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "31B",
+      "name": "Sysadmin Bob",
+      "rating": 1500,
+      "tags": [
+        "greedy",
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/31/B",
+      "file": "sysadminBob",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1323B",
+      "name": "Count Subrectangles",
+      "rating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1323/B",
+      "file": "countSubrectangles",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "845C",
+      "name": "Two TVs",
+      "rating": 1500,
+      "tags": [
+        "data structures",
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/845/C",
+      "file": "twoTVs",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "742B",
+      "name": "Arpa’s obvious problem and Mehrdad’s terrible solution",
+      "rating": 1500,
+      "tags": [
+        "brute force",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/742/B",
+      "file": "arpaSObviousProblemAndMehrdadSTerribleSolution",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "901A",
+      "name": "Hashing Trees",
+      "rating": 1500,
+      "tags": [
+        "constructive algorithms",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/901/A",
+      "file": "hashingTrees",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1971E",
+      "name": "Find the Car",
+      "rating": 1500,
+      "tags": [
+        "binary search",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1971/E",
+      "file": "findTheCar",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "329A",
+      "name": "Purification",
+      "rating": 1500,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/329/A",
+      "file": "purification",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1296D",
+      "name": "Fight with Monsters",
+      "rating": 1500,
+      "tags": [
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1296/D",
+      "file": "fightWithMonsters",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1915F",
+      "name": "Greetings",
+      "rating": 1500,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1915/F",
+      "file": "greetings",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "191A",
+      "name": "Dynasty Puzzles",
+      "rating": 1500,
+      "tags": [
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/191/A",
+      "file": "dynastyPuzzles",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "148B",
+      "name": "Escape",
+      "rating": 1500,
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/148/B",
+      "file": "escape",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1872E",
+      "name": "Data Structures Fan",
+      "rating": 1500,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "data structures",
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1872/E",
+      "file": "dataStructuresFan",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1482B",
+      "name": "Restore Modulo",
+      "rating": 1500,
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1482/B",
+      "file": "restoreModulo",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1426D",
+      "name": "Non-zero Segments",
+      "rating": 1500,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1426/D",
+      "file": "nonZeroSegments",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "212E",
+      "name": "IT Restaurants",
+      "rating": 1500,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/212/E",
+      "file": "iTRestaurants",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "329B",
+      "name": "Biridian Forest",
+      "rating": 1500,
+      "tags": [
+        "dfs and similar",
+        "shortest paths"
+      ],
+      "url": "https://codeforces.com/problemset/problem/329/B",
+      "file": "biridianForest",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "204A",
+      "name": "Little Elephant and Interval",
+      "rating": 1500,
+      "tags": [
+        "binary search",
+        "combinatorics",
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/204/A",
+      "file": "littleElephantAndInterval",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "858C",
+      "name": "Did you mean...",
+      "rating": 1500,
+      "tags": [
+        "dp",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/858/C",
+      "file": "didYouMean",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1732D1",
+      "name": "Balance (Easy version)",
+      "rating": 1500,
+      "tags": [
+        "brute force",
+        "data structures",
+        "implementation",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1732/D1",
+      "file": "balanceEasyVersion",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1516B",
+      "name": "AGAGA XOOORRR",
+      "rating": 1500,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1516/B",
+      "file": "aGAGAXOOORRR",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "744A",
+      "name": "Hongcow Builds A Nation",
+      "rating": 1500,
+      "tags": [
+        "dfs and similar",
+        "graphs"
+      ],
+      "url": "https://codeforces.com/problemset/problem/744/A",
+      "file": "hongcowBuildsANation",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "707C",
+      "name": "Pythagorean Triples",
+      "rating": 1500,
+      "tags": [
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/707/C",
+      "file": "pythagoreanTriples",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1327C",
+      "name": "Game with Chips",
+      "rating": 1600,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1327/C",
+      "file": "gameWithChips",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1833E",
+      "name": "Round Dance",
+      "rating": 1600,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "shortest paths"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1833/E",
+      "file": "roundDance",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2046B",
+      "name": "Move Back at a Cost",
+      "rating": 1600,
+      "tags": [
+        "binary search",
+        "data structures",
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2046/B",
+      "file": "moveBackAtACost",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1363C",
+      "name": "Game On Leaves",
+      "rating": 1600,
+      "tags": [
+        "games",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1363/C",
+      "file": "gameOnLeaves",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "59C",
+      "name": "Title",
+      "rating": 1600,
+      "tags": [
+        "expression parsing"
+      ],
+      "url": "https://codeforces.com/problemset/problem/59/C",
+      "file": "title",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "733D",
+      "name": "Kostya the Sculptor",
+      "rating": 1600,
+      "tags": [
+        "data structures",
+        "hashing"
+      ],
+      "url": "https://codeforces.com/problemset/problem/733/D",
+      "file": "kostyaTheSculptor",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "207D7",
+      "name": "The Beaver's Problem - 3",
+      "rating": 1600,
+      "tags": [],
+      "url": "https://codeforces.com/problemset/problem/207/D7",
+      "file": "theBeaverSProblem3",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1349A",
+      "name": "Orac and LCM",
+      "rating": 1600,
+      "tags": [
+        "data structures",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1349/A",
+      "file": "oracAndLCM",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2013",
+      "name": "Detect Squares",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/detect-squares/",
+      "file": "detectSquares",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3122",
+      "name": "Minimum Number of Operations to Satisfy Conditions",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-number-of-operations-to-satisfy-conditions/",
+      "file": "minimumNumberOfOperationsToSatisfyConditions",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3325",
+      "name": "Count Substrings With K-Frequency Characters I",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/count-substrings-with-k-frequency-characters-i/",
+      "file": "countSubstringsWithKFrequencyCharactersI",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3644",
+      "name": "Maximum K to Sort a Permutation",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximum-k-to-sort-a-permutation/",
+      "file": "maximumKToSortAPermutation",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2170",
+      "name": "Minimum Operations to Make the Array Alternating",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-operations-to-make-the-array-alternating/",
+      "file": "minimumOperationsToMakeTheArrayAlternating",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1462",
+      "name": "Course Schedule IV",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/course-schedule-iv/",
+      "file": "courseScheduleIV",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1590",
+      "name": "Make Sum Divisible by P",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/make-sum-divisible-by-p/",
+      "file": "makeSumDivisibleByP",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2280",
+      "name": "Minimum Lines to Represent a Line Chart",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-lines-to-represent-a-line-chart/",
+      "file": "minimumLinesToRepresentALineChart",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3814",
+      "name": "Maximum Capacity Within Budget",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximum-capacity-within-budget/",
+      "file": "maximumCapacityWithinBudget",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-4035",
+      "name": "Maximum Valid Split Positions I",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximum-valid-split-positions-i/",
+      "file": "maximumValidSplitPositionsI",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2034",
+      "name": "Stock Price Fluctuation ",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/stock-price-fluctuation/",
+      "file": "stockPriceFluctuation",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3727",
+      "name": "Maximum Alternating Sum of Squares",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximum-alternating-sum-of-squares/",
+      "file": "maximumAlternatingSumOfSquares",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2024",
+      "name": "Maximize the Confusion of an Exam",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximize-the-confusion-of-an-exam/",
+      "file": "maximizeTheConfusionOfAnExam",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1975",
+      "name": "Maximum Matrix Sum",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximum-matrix-sum/",
+      "file": "maximumMatrixSum",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3738",
+      "name": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "file": "longestNonDecreasingSubarrayAfterReplacingAtMostOneElement",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2957",
+      "name": "Remove Adjacent Almost-Equal Characters",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/remove-adjacent-almost-equal-characters/",
+      "file": "removeAdjacentAlmostEqualCharacters",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-4012",
+      "name": "Count of Unfinished Tasks After Each Shift",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/count-of-unfinished-tasks-after-each-shift/",
+      "file": "countOfUnfinishedTasksAfterEachShift",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2457",
+      "name": "Minimum Addition to Make Integer Beautiful",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-addition-to-make-integer-beautiful/",
+      "file": "minimumAdditionToMakeIntegerBeautiful",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3771",
+      "name": "Total Score of Dungeon Runs",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/total-score-of-dungeon-runs/",
+      "file": "totalScoreOfDungeonRuns",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3106",
+      "name": "Lexicographically Smallest String After Operations With Constraint",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/lexicographically-smallest-string-after-operations-with-constraint/",
+      "file": "lexicographicallySmallestStringAfterOperationsWithConstraint",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-4008",
+      "name": "Minimum Initial Strength to Defeat All Monsters",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/",
+      "file": "minimumInitialStrengthToDefeatAllMonsters",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2523",
+      "name": "Closest Prime Numbers in Range",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/closest-prime-numbers-in-range/",
+      "file": "closestPrimeNumbersInRange",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2536",
+      "name": "Increment Submatrices by One",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/increment-submatrices-by-one/",
+      "file": "incrementSubmatricesByOne",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3324",
+      "name": "Find the Sequence of Strings Appeared on the Screen",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/find-the-sequence-of-strings-appeared-on-the-screen/",
+      "file": "findTheSequenceOfStringsAppearedOnTheScreen",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3342",
+      "name": "Find Minimum Time to Reach Last Room II",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/find-minimum-time-to-reach-last-room-ii/",
+      "file": "findMinimumTimeToReachLastRoomII",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3840",
+      "name": "House Robber V",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/house-robber-v/",
+      "file": "houseRobberV",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3922",
+      "name": "Minimum Flips to Make Binary String Coherent",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-flips-to-make-binary-string-coherent/",
+      "file": "minimumFlipsToMakeBinaryStringCoherent",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3720",
+      "name": "Lexicographically Smallest Permutation Greater Than Target",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/",
+      "file": "lexicographicallySmallestPermutationGreaterThanTarget",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3993",
+      "name": "Maximum Value of an Alternating Sequence",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximum-value-of-an-alternating-sequence/",
+      "file": "maximumValueOfAnAlternatingSequence",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3766",
+      "name": "Minimum Operations to Make Binary Palindrome",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-operations-to-make-binary-palindrome/",
+      "file": "minimumOperationsToMakeBinaryPalindrome",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1162",
+      "name": "As Far from Land as Possible",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/as-far-from-land-as-possible/",
+      "file": "asFarFromLandAsPossible",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3770",
+      "name": "Largest Prime from Consecutive Prime Sum",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/",
+      "file": "largestPrimeFromConsecutivePrimeSum",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3702",
+      "name": "Longest Subsequence With Non-Zero Bitwise XOR",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/",
+      "file": "longestSubsequenceWithNonZeroBitwiseXOR",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CIELDIST",
+      "name": "Minimum Distance",
+      "rating": 1646,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CIELDIST",
+      "file": "minimumDistance",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-T24",
+      "name": "MCQ Game",
+      "rating": 1720,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/T24",
+      "file": "mCQGame",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHBLLS",
+      "name": "Chef and Balls",
+      "rating": 1641,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CHBLLS",
+      "file": "chefAndBalls",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-UNPALIN",
+      "name": "Unpalindrome",
+      "rating": 1583,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/UNPALIN",
+      "file": "unpalindrome",
+      "template": "templates/codechef.js"
+    }
+  ]
+}
