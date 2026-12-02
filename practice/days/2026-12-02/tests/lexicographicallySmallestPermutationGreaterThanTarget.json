@@ -1,0 +1,14 @@
+[
+  {
+    "input": "\"abc\"\n\"bba\"",
+    "output": "\"bca\""
+  },
+  {
+    "input": "\"leet\"\n\"code\"",
+    "output": "\"eelt\""
+  },
+  {
+    "input": "\"baba\"\n\"bbaa\"",
+    "output": "\"\""
+  }
+]

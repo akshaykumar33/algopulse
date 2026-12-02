@@ -1,0 +1,5 @@
+[
+  { "input": "3\n.E.\nE.E\n.E.", "expected": "1 1\n2 2\n3 3" },
+  { "input": "3\nEEE\nE..\nE.E", "expected": "-1" },
+  { "input": "5\nEE.EE\nE.EE.\nE...E\n.EE.E\nEE.EE", "expected": "3 3\n1 3\n2 2\n4 4\n5 3" }
+]

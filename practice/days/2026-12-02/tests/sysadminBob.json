@@ -1,0 +1,5 @@
+[
+  { "input": "a@aa@a", "expected": "a@a,a@a" },
+  { "input": "a@a@a", "expected": "No solution" },
+  { "input": "@aa@a", "expected": "No solution" }
+]
