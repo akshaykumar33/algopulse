@@ -1,55 +1,52 @@
 const fs = require('fs');
+const raw = fs.readFileSync(0, 'utf8').trim();
+const tokens = raw.length ? raw.split(/\s+/) : [];
+let ptr = 0;
 
 function solve() {
-  const input = fs.readFileSync(0, 'utf-8');
-  let pos = 0;
-  function nextInt() {
-    while (pos < input.length && input.charCodeAt(pos) <= 32) pos++;
-    if (pos >= input.length) return null;
-    let sign = 1;
-    if (input.charCodeAt(pos) === 45) {
-      sign = -1;
-      pos++;
-    }
-    let res = 0;
-    while (pos < input.length && input.charCodeAt(pos) >= 48 && input.charCodeAt(pos) <= 57) {
-      res = res * 10 + (input.charCodeAt(pos) - 48);
-      pos++;
-    }
-    return res * sign;
-  }
-
-  const t = nextInt();
-  if (t === null) return;
-
+  if (ptr >= tokens.length) return;
+  const t = +tokens[ptr++];
   const out = [];
   for (let tc = 0; tc < t; tc++) {
-    const n = nextInt();
-    const k = nextInt();
-    if (n === null || k === null) break;
+    const n = +tokens[ptr++];
+    const c = BigInt(tokens[ptr++]);
+    const d = +tokens[ptr++];
+    const dBig = BigInt(d);
+    const arr = new Array(n);
+    for (let i = 0; i < n; i++) arr[i] = BigInt(tokens[ptr++]);
+    arr.sort((x, y) => (y > x ? 1 : y < x ? -1 : 0));
 
-    const a = new Int32Array(n);
-    for (let i = 0; i < n; i++) a[i] = nextInt();
+    const pref = new Array(n + 1);
+    pref[0] = 0n;
+    for (let i = 0; i < n; i++) pref[i + 1] = pref[i] + arr[i];
 
-    const b = new Int32Array(n);
-    for (let i = 0; i < n; i++) b[i] = nextInt();
-
-    let maxTotal = 0;
-    let sumA = 0;
-    let maxB = 0;
-    const limit = Math.min(n, k);
-
-    for (let i = 0; i < limit; i++) {
-      sumA += a[i];
-      if (b[i] > maxB) maxB = b[i];
-      const remaining = k - (i + 1);
-      const total = sumA + remaining * maxB;
-      if (total > maxTotal) maxTotal = total;
+    if (pref[Math.min(n, d)] >= c) {
+      out.push('Infinity');
+      continue;
+    }
+    if (arr[0] * dBig < c) {
+      out.push('Impossible');
+      continue;
     }
 
-    out.push(maxTotal);
+    let lo = 0;
+    let hi = d;
+    let ans = 0;
+    while (lo <= hi) {
+      const mid = (lo + hi) >> 1;
+      const len = mid + 1;
+      const q = BigInt(Math.floor(d / len));
+      const r = d % len;
+      const sum = q * pref[Math.min(n, len)] + pref[Math.min(n, r)];
+      if (sum >= c) {
+        ans = mid;
+        lo = mid + 1;
+      } else {
+        hi = mid - 1;
+      }
+    }
+    out.push(ans);
   }
-
   console.log(out.join('\n'));
 }
 
