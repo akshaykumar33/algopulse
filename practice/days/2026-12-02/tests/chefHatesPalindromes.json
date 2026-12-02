@@ -1,0 +1,6 @@
+[
+  {
+    "input": "4\n5 2\n12 26\n8 26\n7 2\n",
+    "expected": "3 aaabb\n1 hapybirthday\n1 codechef\n3 aaababb"
+  }
+]

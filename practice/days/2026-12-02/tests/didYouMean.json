@@ -1,0 +1,14 @@
+[
+  {
+    "input": "hellno",
+    "expected": "hell no"
+  },
+  {
+    "input": "abacaba",
+    "expected": "abacaba"
+  },
+  {
+    "input": "asdfasdf",
+    "expected": "asd fasd f"
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {
+    "input": "3\naaaabccc\naabbcc\nppppmmnnoooopp\n",
+    "expected": "Dynamic\nNot\nDynamic"
+  }
+]

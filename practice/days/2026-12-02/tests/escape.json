@@ -1,0 +1,4 @@
+[
+  { "input": "1\n2\n1\n1\n10", "expected": "2" },
+  { "input": "1\n2\n1\n1\n8", "expected": "1" }
+]

@@ -1,0 +1,4 @@
+[
+  { "input": "2\n1 1 1", "expected": "perfect" },
+  { "input": "2\n1 2 2", "expected": "ambiguous\n0 1 1 3 3\n0 1 1 3 2" }
+]
