@@ -1,0 +1,14 @@
+[
+  {
+    "input": "3\na?c",
+    "expected": "IMPOSSIBLE"
+  },
+  {
+    "input": "2\na??a",
+    "expected": "abba"
+  },
+  {
+    "input": "2\n?b?a",
+    "expected": "abba"
+  }
+]

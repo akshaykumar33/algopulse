@@ -1,0 +1,14 @@
+[
+  {
+    "input": "\"zbbz\"\n3",
+    "output": "\"aaaz\""
+  },
+  {
+    "input": "\"xaxcd\"\n4",
+    "output": "\"aawcd\""
+  },
+  {
+    "input": "\"lol\"\n0",
+    "output": "\"lol\""
+  }
+]
