@@ -644,6 +644,11 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [MEX maximizing](https://codeforces.com/problemset/problem/1294/D) | `Codeforces` | `1600` | `mEXMaximizing.js` | Key algorithmic application from Day 2026-12-01. |
 | [Sequence Master](https://codeforces.com/problemset/problem/1806/C) | `Codeforces` | `1600` | `sequenceMaster.js` | Key algorithmic application from Day 2026-12-01. |
 | [Watering an Array](https://codeforces.com/problemset/problem/1917/C) | `Codeforces` | `1600` | `wateringAnArray.js` | Key algorithmic application from Day 2026-11-30. |
+| [Arpa’s obvious problem and Mehrdad’s terrible solution](https://codeforces.com/problemset/problem/742/B) | `Codeforces` | `1500` | `arpaSObviousProblemAndMehrdadSTerribleSolution.js` | Key algorithmic application from Day 2026-12-02. |
+| [Find the Car](https://codeforces.com/problemset/problem/1971/E) | `Codeforces` | `1500` | `findTheCar.js` | Key algorithmic application from Day 2026-12-02. |
+| [Escape](https://codeforces.com/problemset/problem/148/B) | `Codeforces` | `1500` | `escape.js` | Key algorithmic application from Day 2026-12-02. |
+| [Restore Modulo](https://codeforces.com/problemset/problem/1482/B) | `Codeforces` | `1500` | `restoreModulo.js` | Key algorithmic application from Day 2026-12-02. |
+| [Pythagorean Triples](https://codeforces.com/problemset/problem/707/C) | `Codeforces` | `1500` | `pythagoreanTriples.js` | Key algorithmic application from Day 2026-12-02. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

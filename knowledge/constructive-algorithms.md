@@ -407,6 +407,11 @@ function constructMatrix(n, m) {
 | [Cells Arrangement](https://codeforces.com/problemset/problem/1968/E) | `Codeforces` | `1600` | `cellsArrangement.js` | Key algorithmic application from Day 2026-12-01. |
 | [Sequence Master](https://codeforces.com/problemset/problem/1806/C) | `Codeforces` | `1600` | `sequenceMaster.js` | Key algorithmic application from Day 2026-12-01. |
 | [Trulimero Trulicina](https://codeforces.com/problemset/problem/2094/F) | `Codeforces` | `1600` | `trulimeroTrulicina.js` | Key algorithmic application from Day 2026-12-01. |
+| [Magic, Wizardry and Wonders](https://codeforces.com/problemset/problem/231/B) | `Codeforces` | `1500` | `magicWizardryAndWonders.js` | Key algorithmic application from Day 2026-12-02. |
+| [Hashing Trees](https://codeforces.com/problemset/problem/901/A) | `Codeforces` | `1500` | `hashingTrees.js` | Key algorithmic application from Day 2026-12-02. |
+| [Purification](https://codeforces.com/problemset/problem/329/A) | `Codeforces` | `1500` | `purification.js` | Key algorithmic application from Day 2026-12-02. |
+| [Non-zero Segments](https://codeforces.com/problemset/problem/1426/D) | `Codeforces` | `1500` | `nonZeroSegments.js` | Key algorithmic application from Day 2026-12-02. |
+| [Game with Chips](https://codeforces.com/problemset/problem/1327/C) | `Codeforces` | `1600` | `gameWithChips.js` | Key algorithmic application from Day 2026-12-02. |
 
 ---
 

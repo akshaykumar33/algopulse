@@ -275,6 +275,13 @@ class MinHeap {
 | [Merge Equals](https://codeforces.com/problemset/problem/962/D) | `Codeforces` | `1600` | `mergeEquals.js` | Key algorithmic application from Day 2026-12-01. |
 | [Counting Rectangles](https://codeforces.com/problemset/problem/1722/E) | `Codeforces` | `1600` | `countingRectangles.js` | Key algorithmic application from Day 2026-11-28. |
 | [Kevin and Numbers](https://codeforces.com/problemset/problem/2061/D) | `Codeforces` | `1600` | `kevinAndNumbers.js` | Key algorithmic application from Day 2026-11-29. |
+| [Two TVs](https://codeforces.com/problemset/problem/845/C) | `Codeforces` | `1500` | `twoTVs.js` | Key algorithmic application from Day 2026-12-02. |
+| [Greetings](https://codeforces.com/problemset/problem/1915/F) | `Codeforces` | `1500` | `greetings.js` | Key algorithmic application from Day 2026-12-02. |
+| [Data Structures Fan](https://codeforces.com/problemset/problem/1872/E) | `Codeforces` | `1500` | `dataStructuresFan.js` | Key algorithmic application from Day 2026-12-02. |
+| [Non-zero Segments](https://codeforces.com/problemset/problem/1426/D) | `Codeforces` | `1500` | `nonZeroSegments.js` | Key algorithmic application from Day 2026-12-02. |
+| [Balance (Easy version)](https://codeforces.com/problemset/problem/1732/D1) | `Codeforces` | `1500` | `balanceEasyVersion.js` | Key algorithmic application from Day 2026-12-02. |
+| [Move Back at a Cost](https://codeforces.com/problemset/problem/2046/B) | `Codeforces` | `1600` | `moveBackAtACost.js` | Key algorithmic application from Day 2026-12-02. |
+| [Kostya the Sculptor](https://codeforces.com/problemset/problem/733/D) | `Codeforces` | `1600` | `kostyaTheSculptor.js` | Key algorithmic application from Day 2026-12-02. |
 
 ---
 

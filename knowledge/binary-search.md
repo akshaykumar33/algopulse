@@ -280,6 +280,10 @@ function lowerBound(arr, target) {
 | [Alice's Adventures in Cutting Cake](https://codeforces.com/problemset/problem/2028/C) | `Codeforces` | `1600` | `aliceSAdventuresInCuttingCake.js` | Key algorithmic application from Day 2026-12-01. |
 | [Welfare State](https://codeforces.com/problemset/problem/1198/B) | `Codeforces` | `1600` | `welfareState.js` | Key algorithmic application from Day 2026-12-01. |
 | [Well-known Numbers](https://codeforces.com/problemset/problem/225/B) | `Codeforces` | `1600` | `wellKnownNumbers.js` | Key algorithmic application from Day 2026-12-01. |
+| [Count Subrectangles](https://codeforces.com/problemset/problem/1323/B) | `Codeforces` | `1500` | `countSubrectangles.js` | Key algorithmic application from Day 2026-12-02. |
+| [Find the Car](https://codeforces.com/problemset/problem/1971/E) | `Codeforces` | `1500` | `findTheCar.js` | Key algorithmic application from Day 2026-12-02. |
+| [Data Structures Fan](https://codeforces.com/problemset/problem/1872/E) | `Codeforces` | `1500` | `dataStructuresFan.js` | Key algorithmic application from Day 2026-12-02. |
+| [Move Back at a Cost](https://codeforces.com/problemset/problem/2046/B) | `Codeforces` | `1600` | `moveBackAtACost.js` | Key algorithmic application from Day 2026-12-02. |
 
 ---
 

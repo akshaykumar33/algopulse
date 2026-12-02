@@ -253,6 +253,12 @@ function dfsIterative(start, adj, n) {
 | [Maze](https://codeforces.com/problemset/problem/377/A) | `Codeforces` | `1600` | `maze.js` | Key algorithmic application from Day 2026-12-01. |
 | [Longest Simple Cycle](https://codeforces.com/problemset/problem/1476/C) | `Codeforces` | `1600` | `longestSimpleCycle.js` | Key algorithmic application from Day 2026-12-01. |
 | [Spanning Tree with Maximum Degree](https://codeforces.com/problemset/problem/1133/F1) | `Codeforces` | `1600` | `spanningTreeWithMaximumDegree.js` | Key algorithmic application from Day 2026-12-01. |
+| [Hashing Trees](https://codeforces.com/problemset/problem/901/A) | `Codeforces` | `1500` | `hashingTrees.js` | Key algorithmic application from Day 2026-12-02. |
+| [IT Restaurants](https://codeforces.com/problemset/problem/212/E) | `Codeforces` | `1500` | `iTRestaurants.js` | Key algorithmic application from Day 2026-12-02. |
+| [Biridian Forest](https://codeforces.com/problemset/problem/329/B) | `Codeforces` | `1500` | `biridianForest.js` | Key algorithmic application from Day 2026-12-02. |
+| [Hongcow Builds A Nation](https://codeforces.com/problemset/problem/744/A) | `Codeforces` | `1500` | `hongcowBuildsANation.js` | Key algorithmic application from Day 2026-12-02. |
+| [Round Dance](https://codeforces.com/problemset/problem/1833/E) | `Codeforces` | `1600` | `roundDance.js` | Key algorithmic application from Day 2026-12-02. |
+| [Game On Leaves](https://codeforces.com/problemset/problem/1363/C) | `Codeforces` | `1600` | `gameOnLeaves.js` | Key algorithmic application from Day 2026-12-02. |
 
 ---
 

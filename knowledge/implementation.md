@@ -3615,6 +3615,43 @@ function solve() {
 | [GCD Arrays (Easy)](https://www.codechef.com/problems/GCDARR) | `CodeChef` | `1863` | `gCDArraysEasy.js` | Key algorithmic application from Day 2026-11-29. |
 | [Watering an Array](https://codeforces.com/problemset/problem/1917/C) | `Codeforces` | `1600` | `wateringAnArray.js` | Key algorithmic application from Day 2026-11-30. |
 | [Connecting Soldiers](https://www.codechef.com/problems/NOKIA) | `CodeChef` | `1831` | `connectingSoldiers.js` | Key algorithmic application from Day 2026-12-01. |
+| [Sysadmin Bob](https://codeforces.com/problemset/problem/31/B) | `Codeforces` | `1500` | `sysadminBob.js` | Key algorithmic application from Day 2026-12-02. |
+| [Count Subrectangles](https://codeforces.com/problemset/problem/1323/B) | `Codeforces` | `1500` | `countSubrectangles.js` | Key algorithmic application from Day 2026-12-02. |
+| [Restore Modulo](https://codeforces.com/problemset/problem/1482/B) | `Codeforces` | `1500` | `restoreModulo.js` | Key algorithmic application from Day 2026-12-02. |
+| [Did you mean...](https://codeforces.com/problemset/problem/858/C) | `Codeforces` | `1500` | `didYouMean.js` | Key algorithmic application from Day 2026-12-02. |
+| [Balance (Easy version)](https://codeforces.com/problemset/problem/1732/D1) | `Codeforces` | `1500` | `balanceEasyVersion.js` | Key algorithmic application from Day 2026-12-02. |
+| [Game with Chips](https://codeforces.com/problemset/problem/1327/C) | `Codeforces` | `1600` | `gameWithChips.js` | Key algorithmic application from Day 2026-12-02. |
+| [Detect Squares](https://leetcode.com/problems/detect-squares/) | `LeetCode` | `Medium` | `detectSquares.js` | Key algorithmic application from Day 2026-12-02. |
+| [Minimum Number of Operations to Satisfy Conditions](https://leetcode.com/problems/minimum-number-of-operations-to-satisfy-conditions/) | `LeetCode` | `Medium` | `minimumNumberOfOperationsToSatisfyConditions.js` | Key algorithmic application from Day 2026-12-02. |
+| [Count Substrings With K-Frequency Characters I](https://leetcode.com/problems/count-substrings-with-k-frequency-characters-i/) | `LeetCode` | `Medium` | `countSubstringsWithKFrequencyCharactersI.js` | Key algorithmic application from Day 2026-12-02. |
+| [Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | `LeetCode` | `Medium` | `maximumKToSortAPermutation.js` | Key algorithmic application from Day 2026-12-02. |
+| [Make Sum Divisible by P](https://leetcode.com/problems/make-sum-divisible-by-p/) | `LeetCode` | `Medium` | `makeSumDivisibleByP.js` | Key algorithmic application from Day 2026-12-02. |
+| [Minimum Lines to Represent a Line Chart](https://leetcode.com/problems/minimum-lines-to-represent-a-line-chart/) | `LeetCode` | `Medium` | `minimumLinesToRepresentALineChart.js` | Key algorithmic application from Day 2026-12-02. |
+| [Maximum Capacity Within Budget](https://leetcode.com/problems/maximum-capacity-within-budget/) | `LeetCode` | `Medium` | `maximumCapacityWithinBudget.js` | Key algorithmic application from Day 2026-12-02. |
+| [Maximum Valid Split Positions I](https://leetcode.com/problems/maximum-valid-split-positions-i/) | `LeetCode` | `Medium` | `maximumValidSplitPositionsI.js` | Key algorithmic application from Day 2026-12-02. |
+| [Stock Price Fluctuation ](https://leetcode.com/problems/stock-price-fluctuation/) | `LeetCode` | `Medium` | `stockPriceFluctuation.js` | Key algorithmic application from Day 2026-12-02. |
+| [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | `LeetCode` | `Medium` | `maximumAlternatingSumOfSquares.js` | Key algorithmic application from Day 2026-12-02. |
+| [Maximize the Confusion of an Exam](https://leetcode.com/problems/maximize-the-confusion-of-an-exam/) | `LeetCode` | `Medium` | `maximizeTheConfusionOfAnExam.js` | Key algorithmic application from Day 2026-12-02. |
+| [Maximum Matrix Sum](https://leetcode.com/problems/maximum-matrix-sum/) | `LeetCode` | `Medium` | `maximumMatrixSum.js` | Key algorithmic application from Day 2026-12-02. |
+| [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | `LeetCode` | `Medium` | `longestNonDecreasingSubarrayAfterReplacingAtMostOneElement.js` | Key algorithmic application from Day 2026-12-02. |
+| [Remove Adjacent Almost-Equal Characters](https://leetcode.com/problems/remove-adjacent-almost-equal-characters/) | `LeetCode` | `Medium` | `removeAdjacentAlmostEqualCharacters.js` | Key algorithmic application from Day 2026-12-02. |
+| [Count of Unfinished Tasks After Each Shift](https://leetcode.com/problems/count-of-unfinished-tasks-after-each-shift/) | `LeetCode` | `Medium` | `countOfUnfinishedTasksAfterEachShift.js` | Key algorithmic application from Day 2026-12-02. |
+| [Total Score of Dungeon Runs](https://leetcode.com/problems/total-score-of-dungeon-runs/) | `LeetCode` | `Medium` | `totalScoreOfDungeonRuns.js` | Key algorithmic application from Day 2026-12-02. |
+| [Lexicographically Smallest String After Operations With Constraint](https://leetcode.com/problems/lexicographically-smallest-string-after-operations-with-constraint/) | `LeetCode` | `Medium` | `lexicographicallySmallestStringAfterOperationsWithConstraint.js` | Key algorithmic application from Day 2026-12-02. |
+| [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | `LeetCode` | `Medium` | `minimumInitialStrengthToDefeatAllMonsters.js` | Key algorithmic application from Day 2026-12-02. |
+| [Closest Prime Numbers in Range](https://leetcode.com/problems/closest-prime-numbers-in-range/) | `LeetCode` | `Medium` | `closestPrimeNumbersInRange.js` | Key algorithmic application from Day 2026-12-02. |
+| [Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/) | `LeetCode` | `Medium` | `incrementSubmatricesByOne.js` | Key algorithmic application from Day 2026-12-02. |
+| [Find the Sequence of Strings Appeared on the Screen](https://leetcode.com/problems/find-the-sequence-of-strings-appeared-on-the-screen/) | `LeetCode` | `Medium` | `findTheSequenceOfStringsAppearedOnTheScreen.js` | Key algorithmic application from Day 2026-12-02. |
+| [Find Minimum Time to Reach Last Room II](https://leetcode.com/problems/find-minimum-time-to-reach-last-room-ii/) | `LeetCode` | `Medium` | `findMinimumTimeToReachLastRoomII.js` | Key algorithmic application from Day 2026-12-02. |
+| [House Robber V](https://leetcode.com/problems/house-robber-v/) | `LeetCode` | `Medium` | `houseRobberV.js` | Key algorithmic application from Day 2026-12-02. |
+| [Minimum Flips to Make Binary String Coherent](https://leetcode.com/problems/minimum-flips-to-make-binary-string-coherent/) | `LeetCode` | `Medium` | `minimumFlipsToMakeBinaryStringCoherent.js` | Key algorithmic application from Day 2026-12-02. |
+| [Lexicographically Smallest Permutation Greater Than Target](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/) | `LeetCode` | `Medium` | `lexicographicallySmallestPermutationGreaterThanTarget.js` | Key algorithmic application from Day 2026-12-02. |
+| [Maximum Value of an Alternating Sequence](https://leetcode.com/problems/maximum-value-of-an-alternating-sequence/) | `LeetCode` | `Medium` | `maximumValueOfAnAlternatingSequence.js` | Key algorithmic application from Day 2026-12-02. |
+| [Minimum Operations to Make Binary Palindrome](https://leetcode.com/problems/minimum-operations-to-make-binary-palindrome/) | `LeetCode` | `Medium` | `minimumOperationsToMakeBinaryPalindrome.js` | Key algorithmic application from Day 2026-12-02. |
+| [As Far from Land as Possible](https://leetcode.com/problems/as-far-from-land-as-possible/) | `LeetCode` | `Medium` | `asFarFromLandAsPossible.js` | Key algorithmic application from Day 2026-12-02. |
+| [Largest Prime from Consecutive Prime Sum](https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/) | `LeetCode` | `Medium` | `largestPrimeFromConsecutivePrimeSum.js` | Key algorithmic application from Day 2026-12-02. |
+| [Longest Subsequence With Non-Zero Bitwise XOR](https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/) | `LeetCode` | `Medium` | `longestSubsequenceWithNonZeroBitwiseXOR.js` | Key algorithmic application from Day 2026-12-02. |
+| [Unpalindrome](https://www.codechef.com/problems/UNPALIN) | `CodeChef` | `1583` | `unpalindrome.js` | Key algorithmic application from Day 2026-12-02. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
