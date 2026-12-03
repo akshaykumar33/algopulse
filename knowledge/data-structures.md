@@ -282,6 +282,8 @@ class MinHeap {
 | [Balance (Easy version)](https://codeforces.com/problemset/problem/1732/D1) | `Codeforces` | `1500` | `balanceEasyVersion.js` | Key algorithmic application from Day 2026-12-02. |
 | [Move Back at a Cost](https://codeforces.com/problemset/problem/2046/B) | `Codeforces` | `1600` | `moveBackAtACost.js` | Key algorithmic application from Day 2026-12-02. |
 | [Kostya the Sculptor](https://codeforces.com/problemset/problem/733/D) | `Codeforces` | `1600` | `kostyaTheSculptor.js` | Key algorithmic application from Day 2026-12-02. |
+| [Mentors](https://codeforces.com/problemset/problem/978/F) | `Codeforces` | `1500` | `mentors.js` | Key algorithmic application from Day 2026-12-03. |
+| [Add Zeros](https://codeforces.com/problemset/problem/2027/C) | `Codeforces` | `1500` | `addZeros.js` | Key algorithmic application from Day 2026-12-03. |
 
 ---
 

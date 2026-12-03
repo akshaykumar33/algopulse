@@ -303,6 +303,9 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [Greetings](https://codeforces.com/problemset/problem/1915/F) | `Codeforces` | `1500` | `greetings.js` | Key algorithmic application from Day 2026-12-02. |
 | [Non-zero Segments](https://codeforces.com/problemset/problem/1426/D) | `Codeforces` | `1500` | `nonZeroSegments.js` | Key algorithmic application from Day 2026-12-02. |
 | [Move Back at a Cost](https://codeforces.com/problemset/problem/2046/B) | `Codeforces` | `1600` | `moveBackAtACost.js` | Key algorithmic application from Day 2026-12-02. |
+| [k-Multiple Free Set](https://codeforces.com/problemset/problem/274/A) | `Codeforces` | `1500` | `kMultipleFreeSet.js` | Key algorithmic application from Day 2026-12-03. |
+| [Makes And The Product](https://codeforces.com/problemset/problem/817/B) | `Codeforces` | `1500` | `makesAndTheProduct.js` | Key algorithmic application from Day 2026-12-03. |
+| [Photo of The Sky](https://codeforces.com/problemset/problem/1012/A) | `Codeforces` | `1500` | `photoOfTheSky.js` | Key algorithmic application from Day 2026-12-03. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

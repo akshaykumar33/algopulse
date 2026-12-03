@@ -298,6 +298,11 @@ dp.fill(-1); // Memoization sentinel
 | [IT Restaurants](https://codeforces.com/problemset/problem/212/E) | `Codeforces` | `1500` | `iTRestaurants.js` | Key algorithmic application from Day 2026-12-02. |
 | [Did you mean...](https://codeforces.com/problemset/problem/858/C) | `Codeforces` | `1500` | `didYouMean.js` | Key algorithmic application from Day 2026-12-02. |
 | [AGAGA XOOORRR](https://codeforces.com/problemset/problem/1516/B) | `Codeforces` | `1500` | `aGAGAXOOORRR.js` | Key algorithmic application from Day 2026-12-02. |
+| [Cyclic Permutations ](https://codeforces.com/problemset/problem/1391/C) | `Codeforces` | `1500` | `cyclicPermutations.js` | Key algorithmic application from Day 2026-12-03. |
+| [Journey](https://codeforces.com/problemset/problem/839/C) | `Codeforces` | `1500` | `journey.js` | Key algorithmic application from Day 2026-12-03. |
+| [Add Zeros](https://codeforces.com/problemset/problem/2027/C) | `Codeforces` | `1500` | `addZeros.js` | Key algorithmic application from Day 2026-12-03. |
+| [Pie Rules](https://codeforces.com/problemset/problem/859/C) | `Codeforces` | `1500` | `pieRules.js` | Key algorithmic application from Day 2026-12-03. |
+| [Say No to Palindromes](https://codeforces.com/problemset/problem/1555/D) | `Codeforces` | `1600` | `sayNoToPalindromes.js` | Key algorithmic application from Day 2026-12-03. |
 
 ---
 

@@ -106,6 +106,8 @@ function determineWinner(a, b, c) {
 | [Eat the Chip](https://codeforces.com/problemset/problem/1921/E) | `Codeforces` | `1600` | `eatTheChip.js` | Key algorithmic application from Day 2026-11-15. |
 | [Plate Game](https://codeforces.com/problemset/problem/197/A) | `Codeforces` | `1600` | `plateGame.js` | Key algorithmic application from Day 2026-11-23. |
 | [Game On Leaves](https://codeforces.com/problemset/problem/1363/C) | `Codeforces` | `1600` | `gameOnLeaves.js` | Key algorithmic application from Day 2026-12-02. |
+| [Weird Game](https://codeforces.com/problemset/problem/293/A) | `Codeforces` | `1500` | `weirdGame.js` | Key algorithmic application from Day 2026-12-03. |
+| [Pie Rules](https://codeforces.com/problemset/problem/859/C) | `Codeforces` | `1500` | `pieRules.js` | Key algorithmic application from Day 2026-12-03. |
 
 ---
 

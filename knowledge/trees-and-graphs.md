@@ -259,6 +259,14 @@ function dfsIterative(start, adj, n) {
 | [Hongcow Builds A Nation](https://codeforces.com/problemset/problem/744/A) | `Codeforces` | `1500` | `hongcowBuildsANation.js` | Key algorithmic application from Day 2026-12-02. |
 | [Round Dance](https://codeforces.com/problemset/problem/1833/E) | `Codeforces` | `1600` | `roundDance.js` | Key algorithmic application from Day 2026-12-02. |
 | [Game On Leaves](https://codeforces.com/problemset/problem/1363/C) | `Codeforces` | `1600` | `gameOnLeaves.js` | Key algorithmic application from Day 2026-12-02. |
+| [PFAST Inc.](https://codeforces.com/problemset/problem/114/B) | `Codeforces` | `1500` | `pFASTInc.js` | Key algorithmic application from Day 2026-12-03. |
+| [Cyclic Permutations ](https://codeforces.com/problemset/problem/1391/C) | `Codeforces` | `1500` | `cyclicPermutations.js` | Key algorithmic application from Day 2026-12-03. |
+| [Journey](https://codeforces.com/problemset/problem/839/C) | `Codeforces` | `1500` | `journey.js` | Key algorithmic application from Day 2026-12-03. |
+| [Add Zeros](https://codeforces.com/problemset/problem/2027/C) | `Codeforces` | `1500` | `addZeros.js` | Key algorithmic application from Day 2026-12-03. |
+| [Ping-Pong (Easy Version)](https://codeforces.com/problemset/problem/320/B) | `Codeforces` | `1500` | `pingPongEasyVersion.js` | Key algorithmic application from Day 2026-12-03. |
+| [Ehab and Path-etic MEXs](https://codeforces.com/problemset/problem/1325/C) | `Codeforces` | `1500` | `ehabAndPathEticMEXs.js` | Key algorithmic application from Day 2026-12-03. |
+| [Undoubtedly Lucky Numbers](https://codeforces.com/problemset/problem/244/B) | `Codeforces` | `1600` | `undoubtedlyLuckyNumbers.js` | Key algorithmic application from Day 2026-12-03. |
+| [Bear and Forgotten Tree 3](https://codeforces.com/problemset/problem/639/B) | `Codeforces` | `1600` | `bearAndForgottenTree3.js` | Key algorithmic application from Day 2026-12-03. |
 
 ---
 
