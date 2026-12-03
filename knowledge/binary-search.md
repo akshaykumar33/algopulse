@@ -287,6 +287,12 @@ function lowerBound(arr, target) {
 | [Mentors](https://codeforces.com/problemset/problem/978/F) | `Codeforces` | `1500` | `mentors.js` | Key algorithmic application from Day 2026-12-03. |
 | [Min Max Sort](https://codeforces.com/problemset/problem/1792/C) | `Codeforces` | `1500` | `minMaxSort.js` | Key algorithmic application from Day 2026-12-03. |
 | [k-Multiple Free Set](https://codeforces.com/problemset/problem/274/A) | `Codeforces` | `1500` | `kMultipleFreeSet.js` | Key algorithmic application from Day 2026-12-03. |
+| [Physics Practical](https://codeforces.com/problemset/problem/253/B) | `Codeforces` | `1400` | `physicsPractical.js` | Key algorithmic application from Day 2026-12-04. |
+| [Fly, freebies, fly!](https://codeforces.com/problemset/problem/386/B) | `Codeforces` | `1400` | `flyFreebiesFly.js` | Key algorithmic application from Day 2026-12-04. |
+| [Toy Blocks](https://codeforces.com/problemset/problem/1452/B) | `Codeforces` | `1400` | `toyBlocks.js` | Key algorithmic application from Day 2026-12-04. |
+| [awoo's Favorite Problem](https://codeforces.com/problemset/problem/1697/C) | `Codeforces` | `1400` | `awooSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-04. |
+| [Final Boss](https://codeforces.com/problemset/problem/1985/F) | `Codeforces` | `1500` | `finalBoss.js` | Key algorithmic application from Day 2026-12-04. |
+| [Charming Meals](https://codeforces.com/problemset/problem/1949/B) | `Codeforces` | `1500` | `charmingMeals.js` | Key algorithmic application from Day 2026-12-04. |
 
 ---
 

@@ -303,6 +303,10 @@ dp.fill(-1); // Memoization sentinel
 | [Add Zeros](https://codeforces.com/problemset/problem/2027/C) | `Codeforces` | `1500` | `addZeros.js` | Key algorithmic application from Day 2026-12-03. |
 | [Pie Rules](https://codeforces.com/problemset/problem/859/C) | `Codeforces` | `1500` | `pieRules.js` | Key algorithmic application from Day 2026-12-03. |
 | [Say No to Palindromes](https://codeforces.com/problemset/problem/1555/D) | `Codeforces` | `1600` | `sayNoToPalindromes.js` | Key algorithmic application from Day 2026-12-03. |
+| [Physics Practical](https://codeforces.com/problemset/problem/253/B) | `Codeforces` | `1400` | `physicsPractical.js` | Key algorithmic application from Day 2026-12-04. |
+| [Anfisa the Monkey](https://codeforces.com/problemset/problem/44/E) | `Codeforces` | `1400` | `anfisaTheMonkey.js` | Key algorithmic application from Day 2026-12-04. |
+| [Diverse Garland](https://codeforces.com/problemset/problem/1108/D) | `Codeforces` | `1400` | `diverseGarland.js` | Key algorithmic application from Day 2026-12-04. |
+| [Balanced Substring](https://codeforces.com/problemset/problem/873/B) | `Codeforces` | `1500` | `balancedSubstring.js` | Key algorithmic application from Day 2026-12-04. |
 
 ---
 

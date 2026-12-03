@@ -284,6 +284,11 @@ class MinHeap {
 | [Kostya the Sculptor](https://codeforces.com/problemset/problem/733/D) | `Codeforces` | `1600` | `kostyaTheSculptor.js` | Key algorithmic application from Day 2026-12-02. |
 | [Mentors](https://codeforces.com/problemset/problem/978/F) | `Codeforces` | `1500` | `mentors.js` | Key algorithmic application from Day 2026-12-03. |
 | [Add Zeros](https://codeforces.com/problemset/problem/2027/C) | `Codeforces` | `1500` | `addZeros.js` | Key algorithmic application from Day 2026-12-03. |
+| [Sakurako, Kosuke, and the Permutation](https://codeforces.com/problemset/problem/2033/E) | `Codeforces` | `1400` | `sakurakoKosukeAndThePermutation.js` | Key algorithmic application from Day 2026-12-04. |
+| [Multithreading](https://codeforces.com/problemset/problem/270/B) | `Codeforces` | `1400` | `multithreading.js` | Key algorithmic application from Day 2026-12-04. |
+| [awoo's Favorite Problem](https://codeforces.com/problemset/problem/1697/C) | `Codeforces` | `1400` | `awooSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-04. |
+| [Rooks Defenders](https://codeforces.com/problemset/problem/1679/C) | `Codeforces` | `1400` | `rooksDefenders.js` | Key algorithmic application from Day 2026-12-04. |
+| [Final Boss](https://codeforces.com/problemset/problem/1985/F) | `Codeforces` | `1500` | `finalBoss.js` | Key algorithmic application from Day 2026-12-04. |
 
 ---
 
