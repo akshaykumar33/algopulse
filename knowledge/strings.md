@@ -220,6 +220,7 @@ function isPalindrome(s) {
 | [Game with String](https://codeforces.com/problemset/problem/930/B) | `Codeforces` | `1600` | `gameWithString.js` | Key algorithmic application from Day 2026-12-01. |
 | [Sysadmin Bob](https://codeforces.com/problemset/problem/31/B) | `Codeforces` | `1500` | `sysadminBob.js` | Key algorithmic application from Day 2026-12-02. |
 | [Title](https://codeforces.com/problemset/problem/59/C) | `Codeforces` | `1600` | `title.js` | Key algorithmic application from Day 2026-12-02. |
+| [Say No to Palindromes](https://codeforces.com/problemset/problem/1555/D) | `Codeforces` | `1600` | `sayNoToPalindromes.js` | Key algorithmic application from Day 2026-12-03. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

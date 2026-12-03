@@ -650,6 +650,13 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Restore Modulo](https://codeforces.com/problemset/problem/1482/B) | `Codeforces` | `1500` | `restoreModulo.js` | Key algorithmic application from Day 2026-12-02. |
 | [Pythagorean Triples](https://codeforces.com/problemset/problem/707/C) | `Codeforces` | `1500` | `pythagoreanTriples.js` | Key algorithmic application from Day 2026-12-02. |
 | [Carrot Chopdown (Hard Version)](https://codeforces.com/problemset/problem/2258/B2) | `Codeforces` | `1600` | `carrotChopdownHardVersion.js` | Key algorithmic application from Day 2026-12-02. |
+| [Batch Sort](https://codeforces.com/problemset/problem/724/B) | `Codeforces` | `1500` | `batchSort.js` | Key algorithmic application from Day 2026-12-03. |
+| [Polo the Penguin and Houses ](https://codeforces.com/problemset/problem/288/B) | `Codeforces` | `1500` | `poloThePenguinAndHouses.js` | Key algorithmic application from Day 2026-12-03. |
+| [Min Max Sort](https://codeforces.com/problemset/problem/1792/C) | `Codeforces` | `1500` | `minMaxSort.js` | Key algorithmic application from Day 2026-12-03. |
+| [Cyclic Permutations ](https://codeforces.com/problemset/problem/1391/C) | `Codeforces` | `1500` | `cyclicPermutations.js` | Key algorithmic application from Day 2026-12-03. |
+| [Makes And The Product](https://codeforces.com/problemset/problem/817/B) | `Codeforces` | `1500` | `makesAndTheProduct.js` | Key algorithmic application from Day 2026-12-03. |
+| [Photo of The Sky](https://codeforces.com/problemset/problem/1012/A) | `Codeforces` | `1500` | `photoOfTheSky.js` | Key algorithmic application from Day 2026-12-03. |
+| [Factorial Divisibility](https://codeforces.com/problemset/problem/1753/B) | `Codeforces` | `1600` | `factorialDivisibility.js` | Key algorithmic application from Day 2026-12-03. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

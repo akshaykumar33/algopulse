@@ -178,6 +178,8 @@ function missingNumber(nums) {
 | [Kevin and Numbers](https://codeforces.com/problemset/problem/2061/D) | `Codeforces` | `1600` | `kevinAndNumbers.js` | Key algorithmic application from Day 2026-11-29. |
 | [Data Structures Fan](https://codeforces.com/problemset/problem/1872/E) | `Codeforces` | `1500` | `dataStructuresFan.js` | Key algorithmic application from Day 2026-12-02. |
 | [AGAGA XOOORRR](https://codeforces.com/problemset/problem/1516/B) | `Codeforces` | `1500` | `aGAGAXOOORRR.js` | Key algorithmic application from Day 2026-12-02. |
+| [PFAST Inc.](https://codeforces.com/problemset/problem/114/B) | `Codeforces` | `1500` | `pFASTInc.js` | Key algorithmic application from Day 2026-12-03. |
+| [Undoubtedly Lucky Numbers](https://codeforces.com/problemset/problem/244/B) | `Codeforces` | `1600` | `undoubtedlyLuckyNumbers.js` | Key algorithmic application from Day 2026-12-03. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

@@ -412,6 +412,10 @@ function constructMatrix(n, m) {
 | [Purification](https://codeforces.com/problemset/problem/329/A) | `Codeforces` | `1500` | `purification.js` | Key algorithmic application from Day 2026-12-02. |
 | [Non-zero Segments](https://codeforces.com/problemset/problem/1426/D) | `Codeforces` | `1500` | `nonZeroSegments.js` | Key algorithmic application from Day 2026-12-02. |
 | [Game with Chips](https://codeforces.com/problemset/problem/1327/C) | `Codeforces` | `1600` | `gameWithChips.js` | Key algorithmic application from Day 2026-12-02. |
+| [Ehab and Path-etic MEXs](https://codeforces.com/problemset/problem/1325/C) | `Codeforces` | `1500` | `ehabAndPathEticMEXs.js` | Key algorithmic application from Day 2026-12-03. |
+| [Anya and Ghosts](https://codeforces.com/problemset/problem/508/C) | `Codeforces` | `1600` | `anyaAndGhosts.js` | Key algorithmic application from Day 2026-12-03. |
+| [Say No to Palindromes](https://codeforces.com/problemset/problem/1555/D) | `Codeforces` | `1600` | `sayNoToPalindromes.js` | Key algorithmic application from Day 2026-12-03. |
+| [Bear and Forgotten Tree 3](https://codeforces.com/problemset/problem/639/B) | `Codeforces` | `1600` | `bearAndForgottenTree3.js` | Key algorithmic application from Day 2026-12-03. |
 
 ---
 

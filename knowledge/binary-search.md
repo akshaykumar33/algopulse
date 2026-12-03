@@ -284,6 +284,9 @@ function lowerBound(arr, target) {
 | [Find the Car](https://codeforces.com/problemset/problem/1971/E) | `Codeforces` | `1500` | `findTheCar.js` | Key algorithmic application from Day 2026-12-02. |
 | [Data Structures Fan](https://codeforces.com/problemset/problem/1872/E) | `Codeforces` | `1500` | `dataStructuresFan.js` | Key algorithmic application from Day 2026-12-02. |
 | [Move Back at a Cost](https://codeforces.com/problemset/problem/2046/B) | `Codeforces` | `1600` | `moveBackAtACost.js` | Key algorithmic application from Day 2026-12-02. |
+| [Mentors](https://codeforces.com/problemset/problem/978/F) | `Codeforces` | `1500` | `mentors.js` | Key algorithmic application from Day 2026-12-03. |
+| [Min Max Sort](https://codeforces.com/problemset/problem/1792/C) | `Codeforces` | `1500` | `minMaxSort.js` | Key algorithmic application from Day 2026-12-03. |
+| [k-Multiple Free Set](https://codeforces.com/problemset/problem/274/A) | `Codeforces` | `1500` | `kMultipleFreeSet.js` | Key algorithmic application from Day 2026-12-03. |
 
 ---
 
