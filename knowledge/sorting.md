@@ -306,6 +306,12 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [k-Multiple Free Set](https://codeforces.com/problemset/problem/274/A) | `Codeforces` | `1500` | `kMultipleFreeSet.js` | Key algorithmic application from Day 2026-12-03. |
 | [Makes And The Product](https://codeforces.com/problemset/problem/817/B) | `Codeforces` | `1500` | `makesAndTheProduct.js` | Key algorithmic application from Day 2026-12-03. |
 | [Photo of The Sky](https://codeforces.com/problemset/problem/1012/A) | `Codeforces` | `1500` | `photoOfTheSky.js` | Key algorithmic application from Day 2026-12-03. |
+| [Towers](https://codeforces.com/problemset/problem/479/B) | `Codeforces` | `1400` | `towers.js` | Key algorithmic application from Day 2026-12-04. |
+| [Physics Practical](https://codeforces.com/problemset/problem/253/B) | `Codeforces` | `1400` | `physicsPractical.js` | Key algorithmic application from Day 2026-12-04. |
+| [Toy Blocks](https://codeforces.com/problemset/problem/1452/B) | `Codeforces` | `1400` | `toyBlocks.js` | Key algorithmic application from Day 2026-12-04. |
+| [The Child and Toy](https://codeforces.com/problemset/problem/437/C) | `Codeforces` | `1400` | `theChildAndToy.js` | Key algorithmic application from Day 2026-12-04. |
+| [Charming Meals](https://codeforces.com/problemset/problem/1949/B) | `Codeforces` | `1500` | `charmingMeals.js` | Key algorithmic application from Day 2026-12-04. |
+| [Young Table](https://codeforces.com/problemset/problem/237/B) | `Codeforces` | `1500` | `youngTable.js` | Key algorithmic application from Day 2026-12-04. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

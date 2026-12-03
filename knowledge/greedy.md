@@ -739,6 +739,18 @@ for (const x of arr) {
 | [Weird Game](https://codeforces.com/problemset/problem/293/A) | `Codeforces` | `1500` | `weirdGame.js` | Key algorithmic application from Day 2026-12-03. |
 | [Ehab and Path-etic MEXs](https://codeforces.com/problemset/problem/1325/C) | `Codeforces` | `1500` | `ehabAndPathEticMEXs.js` | Key algorithmic application from Day 2026-12-03. |
 | [Anya and Ghosts](https://codeforces.com/problemset/problem/508/C) | `Codeforces` | `1600` | `anyaAndGhosts.js` | Key algorithmic application from Day 2026-12-03. |
+| [Diverse Matrix](https://codeforces.com/problemset/problem/1266/C) | `Codeforces` | `1400` | `diverseMatrix.js` | Key algorithmic application from Day 2026-12-04. |
+| [Pasha and String](https://codeforces.com/problemset/problem/525/B) | `Codeforces` | `1400` | `pashaAndString.js` | Key algorithmic application from Day 2026-12-04. |
+| [Toy Blocks](https://codeforces.com/problemset/problem/1452/B) | `Codeforces` | `1400` | `toyBlocks.js` | Key algorithmic application from Day 2026-12-04. |
+| [Bonus Project](https://codeforces.com/problemset/problem/2038/A) | `Codeforces` | `1400` | `bonusProject.js` | Key algorithmic application from Day 2026-12-04. |
+| [Diverse Garland](https://codeforces.com/problemset/problem/1108/D) | `Codeforces` | `1400` | `diverseGarland.js` | Key algorithmic application from Day 2026-12-04. |
+| [Sakurako, Kosuke, and the Permutation](https://codeforces.com/problemset/problem/2033/E) | `Codeforces` | `1400` | `sakurakoKosukeAndThePermutation.js` | Key algorithmic application from Day 2026-12-04. |
+| [The Child and Toy](https://codeforces.com/problemset/problem/437/C) | `Codeforces` | `1400` | `theChildAndToy.js` | Key algorithmic application from Day 2026-12-04. |
+| [Doremy's City Construction](https://codeforces.com/problemset/problem/1764/C) | `Codeforces` | `1400` | `doremySCityConstruction.js` | Key algorithmic application from Day 2026-12-04. |
+| [Multithreading](https://codeforces.com/problemset/problem/270/B) | `Codeforces` | `1400` | `multithreading.js` | Key algorithmic application from Day 2026-12-04. |
+| [awoo's Favorite Problem](https://codeforces.com/problemset/problem/1697/C) | `Codeforces` | `1400` | `awooSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-04. |
+| [Charming Meals](https://codeforces.com/problemset/problem/1949/B) | `Codeforces` | `1500` | `charmingMeals.js` | Key algorithmic application from Day 2026-12-04. |
+| [Liebig's Barrels](https://codeforces.com/problemset/problem/985/C) | `Codeforces` | `1500` | `liebigSBarrels.js` | Key algorithmic application from Day 2026-12-04. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

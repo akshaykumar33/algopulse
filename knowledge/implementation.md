@@ -3734,6 +3734,51 @@ function solve() {
 | [GCD Duel](https://www.codechef.com/problems/GCDDUEL) | `CodeChef` | `1647` | `gCDDuel.js` | Key algorithmic application from Day 2026-12-03. |
 | [Balance the Towers](https://www.codechef.com/problems/BTTOW) | `CodeChef` | `1450` | `balanceTheTowers.js` | Key algorithmic application from Day 2026-12-03. |
 | [Sphere in a tetrahedron](https://www.codechef.com/problems/TETRA) | `CodeChef` | `1690` | `sphereInATetrahedron.js` | Key algorithmic application from Day 2026-12-03. |
+| [Plane of Tanks: Pro](https://codeforces.com/problemset/problem/175/B) | `Codeforces` | `1400` | `planeOfTanksPro.js` | Key algorithmic application from Day 2026-12-04. |
+| [Fly, freebies, fly!](https://codeforces.com/problemset/problem/386/B) | `Codeforces` | `1400` | `flyFreebiesFly.js` | Key algorithmic application from Day 2026-12-04. |
+| [Suffix Operations](https://codeforces.com/problemset/problem/1453/B) | `Codeforces` | `1400` | `suffixOperations.js` | Key algorithmic application from Day 2026-12-04. |
+| [Plug-in](https://codeforces.com/problemset/problem/81/A) | `Codeforces` | `1400` | `plugIn.js` | Key algorithmic application from Day 2026-12-04. |
+| [Multithreading](https://codeforces.com/problemset/problem/270/B) | `Codeforces` | `1400` | `multithreading.js` | Key algorithmic application from Day 2026-12-04. |
+| [awoo's Favorite Problem](https://codeforces.com/problemset/problem/1697/C) | `Codeforces` | `1400` | `awooSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-04. |
+| [Adding Digits](https://codeforces.com/problemset/problem/260/A) | `Codeforces` | `1400` | `addingDigits.js` | Key algorithmic application from Day 2026-12-04. |
+| [Rooks Defenders](https://codeforces.com/problemset/problem/1679/C) | `Codeforces` | `1400` | `rooksDefenders.js` | Key algorithmic application from Day 2026-12-04. |
+| [Candies Distribution](https://codeforces.com/problemset/problem/1054/C) | `Codeforces` | `1500` | `candiesDistribution.js` | Key algorithmic application from Day 2026-12-04. |
+| [Young Table](https://codeforces.com/problemset/problem/237/B) | `Codeforces` | `1500` | `youngTable.js` | Key algorithmic application from Day 2026-12-04. |
+| [Minimum Absolute Difference in Sliding Submatrix](https://leetcode.com/problems/minimum-absolute-difference-in-sliding-submatrix/) | `LeetCode` | `Medium` | `minimumAbsoluteDifferenceInSlidingSubmatrix.js` | Key algorithmic application from Day 2026-12-04. |
+| [Find Maximum Removals From Source String](https://leetcode.com/problems/find-maximum-removals-from-source-string/) | `LeetCode` | `Medium` | `findMaximumRemovalsFromSourceString.js` | Key algorithmic application from Day 2026-12-04. |
+| [Count Subarrays With Even Odd Ratio I](https://leetcode.com/problems/count-subarrays-with-even-odd-ratio-i/) | `LeetCode` | `Medium` | `countSubarraysWithEvenOddRatioI.js` | Key algorithmic application from Day 2026-12-04. |
+| [Shortest Subarray to be Removed to Make Array Sorted](https://leetcode.com/problems/shortest-subarray-to-be-removed-to-make-array-sorted/) | `LeetCode` | `Medium` | `shortestSubarrayToBeRemovedToMakeArraySorted.js` | Key algorithmic application from Day 2026-12-04. |
+| [Maximum Pulse Value After One Subarray Rotation](https://leetcode.com/problems/maximum-pulse-value-after-one-subarray-rotation/) | `LeetCode` | `Medium` | `maximumPulseValueAfterOneSubarrayRotation.js` | Key algorithmic application from Day 2026-12-04. |
+| [Maximum Manhattan Distance After All Moves](https://leetcode.com/problems/maximum-manhattan-distance-after-all-moves/) | `LeetCode` | `Medium` | `maximumManhattanDistanceAfterAllMoves.js` | Key algorithmic application from Day 2026-12-04. |
+| [Minimum Operations to Transform Array into Alternating Prime](https://leetcode.com/problems/minimum-operations-to-transform-array-into-alternating-prime/) | `LeetCode` | `Medium` | `minimumOperationsToTransformArrayIntoAlternatingPrime.js` | Key algorithmic application from Day 2026-12-04. |
+| [Minimum Cost to Split into Ones](https://leetcode.com/problems/minimum-cost-to-split-into-ones/) | `LeetCode` | `Medium` | `minimumCostToSplitIntoOnes.js` | Key algorithmic application from Day 2026-12-04. |
+| [Design Event Manager](https://leetcode.com/problems/design-event-manager/) | `LeetCode` | `Medium` | `designEventManager.js` | Key algorithmic application from Day 2026-12-04. |
+| [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | `LeetCode` | `Medium` | `countZeroRequestServers.js` | Key algorithmic application from Day 2026-12-04. |
+| [Minimum Jumps to Reach End via Prime Teleportation](https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/) | `LeetCode` | `Medium` | `minimumJumpsToReachEndViaPrimeTeleportation.js` | Key algorithmic application from Day 2026-12-04. |
+| [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | `LeetCode` | `Medium` | `aggregateTwoTimeSeries.js` | Key algorithmic application from Day 2026-12-04. |
+| [Best Reachable Tower](https://leetcode.com/problems/best-reachable-tower/) | `LeetCode` | `Medium` | `bestReachableTower.js` | Key algorithmic application from Day 2026-12-04. |
+| [Compare Sums of Bitonic Parts](https://leetcode.com/problems/compare-sums-of-bitonic-parts/) | `LeetCode` | `Medium` | `compareSumsOfBitonicParts.js` | Key algorithmic application from Day 2026-12-04. |
+| [Maximum Total Damage With Spell Casting](https://leetcode.com/problems/maximum-total-damage-with-spell-casting/) | `LeetCode` | `Medium` | `maximumTotalDamageWithSpellCasting.js` | Key algorithmic application from Day 2026-12-04. |
+| [Count Valid Suffix Sorts I](https://leetcode.com/problems/count-valid-suffix-sorts-i/) | `LeetCode` | `Medium` | `countValidSuffixSortsI.js` | Key algorithmic application from Day 2026-12-04. |
+| [Ways to Make a Fair Array](https://leetcode.com/problems/ways-to-make-a-fair-array/) | `LeetCode` | `Medium` | `waysToMakeAFairArray.js` | Key algorithmic application from Day 2026-12-04. |
+| [Minimum Removals to Balance Array](https://leetcode.com/problems/minimum-removals-to-balance-array/) | `LeetCode` | `Medium` | `minimumRemovalsToBalanceArray.js` | Key algorithmic application from Day 2026-12-04. |
+| [Split Array With Minimum Difference](https://leetcode.com/problems/split-array-with-minimum-difference/) | `LeetCode` | `Medium` | `splitArrayWithMinimumDifference.js` | Key algorithmic application from Day 2026-12-04. |
+| [Maximum Total Sum of K Selected Elements](https://leetcode.com/problems/maximum-total-sum-of-k-selected-elements/) | `LeetCode` | `Medium` | `maximumTotalSumOfKSelectedElements.js` | Key algorithmic application from Day 2026-12-04. |
+| [Print Words Vertically](https://leetcode.com/problems/print-words-vertically/) | `LeetCode` | `Medium` | `printWordsVertically.js` | Key algorithmic application from Day 2026-12-04. |
+| [Count Partitions With Max-Min Difference at Most K](https://leetcode.com/problems/count-partitions-with-max-min-difference-at-most-k/) | `LeetCode` | `Medium` | `countPartitionsWithMaxMinDifferenceAtMostK.js` | Key algorithmic application from Day 2026-12-04. |
+| [Minimum Prefix Removal to Make Array Strictly Increasing](https://leetcode.com/problems/minimum-prefix-removal-to-make-array-strictly-increasing/) | `LeetCode` | `Medium` | `minimumPrefixRemovalToMakeArrayStrictlyIncreasing.js` | Key algorithmic application from Day 2026-12-04. |
+| [Rearrange K Substrings to Form Target String](https://leetcode.com/problems/rearrange-k-substrings-to-form-target-string/) | `LeetCode` | `Medium` | `rearrangeKSubstringsToFormTargetString.js` | Key algorithmic application from Day 2026-12-04. |
+| [Remove K-Balanced Substrings](https://leetcode.com/problems/remove-k-balanced-substrings/) | `LeetCode` | `Medium` | `removeKBalancedSubstrings.js` | Key algorithmic application from Day 2026-12-04. |
+| [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | `LeetCode` | `Medium` | `maximizeSumOfSquaresOfDigits.js` | Key algorithmic application from Day 2026-12-04. |
+| [Minimum Time to Complete All Deliveries](https://leetcode.com/problems/minimum-time-to-complete-all-deliveries/) | `LeetCode` | `Medium` | `minimumTimeToCompleteAllDeliveries.js` | Key algorithmic application from Day 2026-12-04. |
+| [Stone Moving](https://www.codechef.com/problems/STONEMOV) | `CodeChef` | `1360` | `stoneMoving.js` | Key algorithmic application from Day 2026-12-04. |
+| [Grid MEX](https://www.codechef.com/problems/GRIDMEX) | `CodeChef` | `1328` | `gridMEX.js` | Key algorithmic application from Day 2026-12-04. |
+| [Equal Pairs (Easy)](https://www.codechef.com/problems/MAXEQEASY) | `CodeChef` | `1338` | `equalPairsEasy.js` | Key algorithmic application from Day 2026-12-04. |
+| [Anagram Occurrences](https://www.codechef.com/problems/FAOCU) | `CodeChef` | `1350` | `anagramOccurrences.js` | Key algorithmic application from Day 2026-12-04. |
+| [Distinct Arrays ](https://www.codechef.com/problems/DISTARR) | `CodeChef` | `1316` | `distinctArrays.js` | Key algorithmic application from Day 2026-12-04. |
+| [Royal Tour](https://www.codechef.com/problems/ROYALTOUR) | `CodeChef` | `1333` | `royalTour.js` | Key algorithmic application from Day 2026-12-04. |
+| [Largest Subsequence](https://www.codechef.com/problems/LARGESUB) | `CodeChef` | `1350` | `largestSubsequence.js` | Key algorithmic application from Day 2026-12-04. |
+| [Sum of Product 1](https://www.codechef.com/problems/SUMOFPROD1) | `CodeChef` | `1340` | `sumOfProduct1.js` | Key algorithmic application from Day 2026-12-04. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

@@ -419,6 +419,10 @@ function backtrack(index, currentSum, target, arr) {
 | [Photo of The Sky](https://codeforces.com/problemset/problem/1012/A) | `Codeforces` | `1500` | `photoOfTheSky.js` | Key algorithmic application from Day 2026-12-03. |
 | [Undoubtedly Lucky Numbers](https://codeforces.com/problemset/problem/244/B) | `Codeforces` | `1600` | `undoubtedlyLuckyNumbers.js` | Key algorithmic application from Day 2026-12-03. |
 | [Say No to Palindromes](https://codeforces.com/problemset/problem/1555/D) | `Codeforces` | `1600` | `sayNoToPalindromes.js` | Key algorithmic application from Day 2026-12-03. |
+| [Fly, freebies, fly!](https://codeforces.com/problemset/problem/386/B) | `Codeforces` | `1400` | `flyFreebiesFly.js` | Key algorithmic application from Day 2026-12-04. |
+| [Sakurako, Kosuke, and the Permutation](https://codeforces.com/problemset/problem/2033/E) | `Codeforces` | `1400` | `sakurakoKosukeAndThePermutation.js` | Key algorithmic application from Day 2026-12-04. |
+| [Message Transmission Error (easy version)](https://codeforces.com/problemset/problem/2010/C1) | `Codeforces` | `1400` | `messageTransmissionErrorEasyVersion.js` | Key algorithmic application from Day 2026-12-04. |
+| [Charming Meals](https://codeforces.com/problemset/problem/1949/B) | `Codeforces` | `1500` | `charmingMeals.js` | Key algorithmic application from Day 2026-12-04. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

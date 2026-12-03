@@ -416,6 +416,12 @@ function constructMatrix(n, m) {
 | [Anya and Ghosts](https://codeforces.com/problemset/problem/508/C) | `Codeforces` | `1600` | `anyaAndGhosts.js` | Key algorithmic application from Day 2026-12-03. |
 | [Say No to Palindromes](https://codeforces.com/problemset/problem/1555/D) | `Codeforces` | `1600` | `sayNoToPalindromes.js` | Key algorithmic application from Day 2026-12-03. |
 | [Bear and Forgotten Tree 3](https://codeforces.com/problemset/problem/639/B) | `Codeforces` | `1600` | `bearAndForgottenTree3.js` | Key algorithmic application from Day 2026-12-03. |
+| [Diverse Matrix](https://codeforces.com/problemset/problem/1266/C) | `Codeforces` | `1400` | `diverseMatrix.js` | Key algorithmic application from Day 2026-12-04. |
+| [Pasha and String](https://codeforces.com/problemset/problem/525/B) | `Codeforces` | `1400` | `pashaAndString.js` | Key algorithmic application from Day 2026-12-04. |
+| [Diverse Garland](https://codeforces.com/problemset/problem/1108/D) | `Codeforces` | `1400` | `diverseGarland.js` | Key algorithmic application from Day 2026-12-04. |
+| [Suffix Operations](https://codeforces.com/problemset/problem/1453/B) | `Codeforces` | `1400` | `suffixOperations.js` | Key algorithmic application from Day 2026-12-04. |
+| [awoo's Favorite Problem](https://codeforces.com/problemset/problem/1697/C) | `Codeforces` | `1400` | `awooSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-04. |
+| [Candies Distribution](https://codeforces.com/problemset/problem/1054/C) | `Codeforces` | `1500` | `candiesDistribution.js` | Key algorithmic application from Day 2026-12-04. |
 
 ---
 

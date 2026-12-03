@@ -267,6 +267,9 @@ function dfsIterative(start, adj, n) {
 | [Ehab and Path-etic MEXs](https://codeforces.com/problemset/problem/1325/C) | `Codeforces` | `1500` | `ehabAndPathEticMEXs.js` | Key algorithmic application from Day 2026-12-03. |
 | [Undoubtedly Lucky Numbers](https://codeforces.com/problemset/problem/244/B) | `Codeforces` | `1600` | `undoubtedlyLuckyNumbers.js` | Key algorithmic application from Day 2026-12-03. |
 | [Bear and Forgotten Tree 3](https://codeforces.com/problemset/problem/639/B) | `Codeforces` | `1600` | `bearAndForgottenTree3.js` | Key algorithmic application from Day 2026-12-03. |
+| [Sakurako, Kosuke, and the Permutation](https://codeforces.com/problemset/problem/2033/E) | `Codeforces` | `1400` | `sakurakoKosukeAndThePermutation.js` | Key algorithmic application from Day 2026-12-04. |
+| [The Child and Toy](https://codeforces.com/problemset/problem/437/C) | `Codeforces` | `1400` | `theChildAndToy.js` | Key algorithmic application from Day 2026-12-04. |
+| [Doremy's City Construction](https://codeforces.com/problemset/problem/1764/C) | `Codeforces` | `1400` | `doremySCityConstruction.js` | Key algorithmic application from Day 2026-12-04. |
 
 ---
 

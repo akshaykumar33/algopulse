@@ -241,6 +241,9 @@ function sieve(maxN) {
 | [Balance (Easy version)](https://codeforces.com/problemset/problem/1732/D1) | `Codeforces` | `1500` | `balanceEasyVersion.js` | Key algorithmic application from Day 2026-12-02. |
 | [Pythagorean Triples](https://codeforces.com/problemset/problem/707/C) | `Codeforces` | `1500` | `pythagoreanTriples.js` | Key algorithmic application from Day 2026-12-02. |
 | [Factorial Divisibility](https://codeforces.com/problemset/problem/1753/B) | `Codeforces` | `1600` | `factorialDivisibility.js` | Key algorithmic application from Day 2026-12-03. |
+| [Chilly Willy](https://codeforces.com/problemset/problem/248/B) | `Codeforces` | `1400` | `chillyWilly.js` | Key algorithmic application from Day 2026-12-04. |
+| [Diverse Matrix](https://codeforces.com/problemset/problem/1266/C) | `Codeforces` | `1400` | `diverseMatrix.js` | Key algorithmic application from Day 2026-12-04. |
+| [Number Game](https://codeforces.com/problemset/problem/1370/C) | `Codeforces` | `1400` | `numberGame.js` | Key algorithmic application from Day 2026-12-04. |
 
 ---
 

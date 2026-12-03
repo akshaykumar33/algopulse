@@ -657,6 +657,13 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Makes And The Product](https://codeforces.com/problemset/problem/817/B) | `Codeforces` | `1500` | `makesAndTheProduct.js` | Key algorithmic application from Day 2026-12-03. |
 | [Photo of The Sky](https://codeforces.com/problemset/problem/1012/A) | `Codeforces` | `1500` | `photoOfTheSky.js` | Key algorithmic application from Day 2026-12-03. |
 | [Factorial Divisibility](https://codeforces.com/problemset/problem/1753/B) | `Codeforces` | `1600` | `factorialDivisibility.js` | Key algorithmic application from Day 2026-12-03. |
+| [Chilly Willy](https://codeforces.com/problemset/problem/248/B) | `Codeforces` | `1400` | `chillyWilly.js` | Key algorithmic application from Day 2026-12-04. |
+| [Diverse Matrix](https://codeforces.com/problemset/problem/1266/C) | `Codeforces` | `1400` | `diverseMatrix.js` | Key algorithmic application from Day 2026-12-04. |
+| [Pasha and String](https://codeforces.com/problemset/problem/525/B) | `Codeforces` | `1400` | `pashaAndString.js` | Key algorithmic application from Day 2026-12-04. |
+| [Toy Blocks](https://codeforces.com/problemset/problem/1452/B) | `Codeforces` | `1400` | `toyBlocks.js` | Key algorithmic application from Day 2026-12-04. |
+| [Sakurako, Kosuke, and the Permutation](https://codeforces.com/problemset/problem/2033/E) | `Codeforces` | `1400` | `sakurakoKosukeAndThePermutation.js` | Key algorithmic application from Day 2026-12-04. |
+| [Number Game](https://codeforces.com/problemset/problem/1370/C) | `Codeforces` | `1400` | `numberGame.js` | Key algorithmic application from Day 2026-12-04. |
+| [Adding Digits](https://codeforces.com/problemset/problem/260/A) | `Codeforces` | `1400` | `addingDigits.js` | Key algorithmic application from Day 2026-12-04. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
