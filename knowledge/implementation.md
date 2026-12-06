@@ -3779,6 +3779,47 @@ function solve() {
 | [Royal Tour](https://www.codechef.com/problems/ROYALTOUR) | `CodeChef` | `1333` | `royalTour.js` | Key algorithmic application from Day 2026-12-04. |
 | [Largest Subsequence](https://www.codechef.com/problems/LARGESUB) | `CodeChef` | `1350` | `largestSubsequence.js` | Key algorithmic application from Day 2026-12-04. |
 | [Sum of Product 1](https://www.codechef.com/problems/SUMOFPROD1) | `CodeChef` | `1340` | `sumOfProduct1.js` | Key algorithmic application from Day 2026-12-04. |
+| [Trapped in the Witch's Labyrinth](https://codeforces.com/problemset/problem/2034/C) | `Codeforces` | `1400` | `trappedInTheWitchSLabyrinth.js` | Key algorithmic application from Day 2026-12-05. |
+| [GCD-sequence](https://codeforces.com/problemset/problem/1980/D) | `Codeforces` | `1400` | `gCDSequence.js` | Key algorithmic application from Day 2026-12-05. |
+| [Mike and Cellphone](https://codeforces.com/problemset/problem/689/A) | `Codeforces` | `1400` | `mikeAndCellphone.js` | Key algorithmic application from Day 2026-12-05. |
+| [The Number of Products](https://codeforces.com/problemset/problem/1215/B) | `Codeforces` | `1400` | `theNumberOfProducts.js` | Key algorithmic application from Day 2026-12-05. |
+| [Heroes](https://codeforces.com/problemset/problem/77/A) | `Codeforces` | `1400` | `heroes.js` | Key algorithmic application from Day 2026-12-05. |
+| [New Year and Ascent Sequence](https://codeforces.com/problemset/problem/1284/B) | `Codeforces` | `1400` | `newYearAndAscentSequence.js` | Key algorithmic application from Day 2026-12-05. |
+| [World Football Cup](https://codeforces.com/problemset/problem/19/A) | `Codeforces` | `1400` | `worldFootballCup.js` | Key algorithmic application from Day 2026-12-05. |
+| [Dima and Sequence](https://codeforces.com/problemset/problem/272/B) | `Codeforces` | `1400` | `dimaAndSequence.js` | Key algorithmic application from Day 2026-12-05. |
+| [Useful Decomposition](https://codeforces.com/problemset/problem/981/C) | `Codeforces` | `1400` | `usefulDecomposition.js` | Key algorithmic application from Day 2026-12-05. |
+| [Have Your Cake and Eat It Too](https://codeforces.com/problemset/problem/1983/C) | `Codeforces` | `1400` | `haveYourCakeAndEatItToo.js` | Key algorithmic application from Day 2026-12-05. |
+| [Sereja and Algorithm ](https://codeforces.com/problemset/problem/367/A) | `Codeforces` | `1500` | `serejaAndAlgorithm.js` | Key algorithmic application from Day 2026-12-05. |
+| [Design Task Manager](https://leetcode.com/problems/design-task-manager/) | `LeetCode` | `Medium` | `designTaskManager.js` | Key algorithmic application from Day 2026-12-05. |
+| [Maximum Size of a Set After Removals](https://leetcode.com/problems/maximum-size-of-a-set-after-removals/) | `LeetCode` | `Medium` | `maximumSizeOfASetAfterRemovals.js` | Key algorithmic application from Day 2026-12-05. |
+| [Sorting Three Groups](https://leetcode.com/problems/sorting-three-groups/) | `LeetCode` | `Medium` | `sortingThreeGroups.js` | Key algorithmic application from Day 2026-12-05. |
+| [Spiral Matrix IV](https://leetcode.com/problems/spiral-matrix-iv/) | `LeetCode` | `Medium` | `spiralMatrixIV.js` | Key algorithmic application from Day 2026-12-05. |
+| [Reschedule Meetings for Maximum Free Time II](https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-ii/) | `LeetCode` | `Medium` | `rescheduleMeetingsForMaximumFreeTimeII.js` | Key algorithmic application from Day 2026-12-05. |
+| [Maximum Weighted K-Edge Path](https://leetcode.com/problems/maximum-weighted-k-edge-path/) | `LeetCode` | `Medium` | `maximumWeightedKEdgePath.js` | Key algorithmic application from Day 2026-12-05. |
+| [Satisfiability of Equality Equations](https://leetcode.com/problems/satisfiability-of-equality-equations/) | `LeetCode` | `Medium` | `satisfiabilityOfEqualityEquations.js` | Key algorithmic application from Day 2026-12-05. |
+| [Escape The Ghosts](https://leetcode.com/problems/escape-the-ghosts/) | `LeetCode` | `Medium` | `escapeTheGhosts.js` | Key algorithmic application from Day 2026-12-05. |
+| [Design Bus Seat Booking System](https://leetcode.com/problems/design-bus-seat-booking-system/) | `LeetCode` | `Medium` | `designBusSeatBookingSystem.js` | Key algorithmic application from Day 2026-12-05. |
+| [Matrix Block Sum](https://leetcode.com/problems/matrix-block-sum/) | `LeetCode` | `Medium` | `matrixBlockSum.js` | Key algorithmic application from Day 2026-12-05. |
+| [Design Ride Sharing System](https://leetcode.com/problems/design-ride-sharing-system/) | `LeetCode` | `Medium` | `designRideSharingSystem.js` | Key algorithmic application from Day 2026-12-05. |
+| [Shift Distance Between Two Strings](https://leetcode.com/problems/shift-distance-between-two-strings/) | `LeetCode` | `Medium` | `shiftDistanceBetweenTwoStrings.js` | Key algorithmic application from Day 2026-12-05. |
+| [Vowels Game in a String](https://leetcode.com/problems/vowels-game-in-a-string/) | `LeetCode` | `Medium` | `vowelsGameInAString.js` | Key algorithmic application from Day 2026-12-05. |
+| [Minimum Generations to Target Point](https://leetcode.com/problems/minimum-generations-to-target-point/) | `LeetCode` | `Medium` | `minimumGenerationsToTargetPoint.js` | Key algorithmic application from Day 2026-12-05. |
+| [Rotate Non Negative Elements](https://leetcode.com/problems/rotate-non-negative-elements/) | `LeetCode` | `Medium` | `rotateNonNegativeElements.js` | Key algorithmic application from Day 2026-12-05. |
+| [Determine if a Cell Is Reachable at a Given Time](https://leetcode.com/problems/determine-if-a-cell-is-reachable-at-a-given-time/) | `LeetCode` | `Medium` | `determineIfACellIsReachableAtAGivenTime.js` | Key algorithmic application from Day 2026-12-05. |
+| [Maximum Product of First and Last Elements of a Subsequence](https://leetcode.com/problems/maximum-product-of-first-and-last-elements-of-a-subsequence/) | `LeetCode` | `Medium` | `maximumProductOfFirstAndLastElementsOfASubsequence.js` | Key algorithmic application from Day 2026-12-05. |
+| [ Minimum Discards to Balance Inventory](https://leetcode.com/problems/minimum-discards-to-balance-inventory/) | `LeetCode` | `Medium` | `minimumDiscardsToBalanceInventory.js` | Key algorithmic application from Day 2026-12-05. |
+| [Create Grid With Exactly K Paths I](https://leetcode.com/problems/create-grid-with-exactly-k-paths-i/) | `LeetCode` | `Medium` | `createGridWithExactlyKPathsI.js` | Key algorithmic application from Day 2026-12-05. |
+| [Smallest All-Ones Multiple](https://leetcode.com/problems/smallest-all-ones-multiple/) | `LeetCode` | `Medium` | `smallestAllOnesMultiple.js` | Key algorithmic application from Day 2026-12-05. |
+| [Jump Game IX](https://leetcode.com/problems/jump-game-ix/) | `LeetCode` | `Medium` | `jumpGameIX.js` | Key algorithmic application from Day 2026-12-05. |
+| [Minimum Operations to Make Array Parity Alternating](https://leetcode.com/problems/minimum-operations-to-make-array-parity-alternating/) | `LeetCode` | `Medium` | `minimumOperationsToMakeArrayParityAlternating.js` | Key algorithmic application from Day 2026-12-05. |
+| [Minimum Time to Activate String](https://leetcode.com/problems/minimum-time-to-activate-string/) | `LeetCode` | `Medium` | `minimumTimeToActivateString.js` | Key algorithmic application from Day 2026-12-05. |
+| [Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | `LeetCode` | `Medium` | `minimumXORPathInAGrid.js` | Key algorithmic application from Day 2026-12-05. |
+| [Taking Maximum Energy From the Mystic Dungeon](https://leetcode.com/problems/taking-maximum-energy-from-the-mystic-dungeon/) | `LeetCode` | `Medium` | `takingMaximumEnergyFromTheMysticDungeon.js` | Key algorithmic application from Day 2026-12-05. |
+| [Smallest Palindromic Rearrangement I](https://leetcode.com/problems/smallest-palindromic-rearrangement-i/) | `LeetCode` | `Medium` | `smallestPalindromicRearrangementI.js` | Key algorithmic application from Day 2026-12-05. |
+| [Lexicographically Smallest String After Substring Operation](https://leetcode.com/problems/lexicographically-smallest-string-after-substring-operation/) | `LeetCode` | `Medium` | `lexicographicallySmallestStringAfterSubstringOperation.js` | Key algorithmic application from Day 2026-12-05. |
+| [Balanced K-Factor Decomposition](https://leetcode.com/problems/balanced-k-factor-decomposition/) | `LeetCode` | `Medium` | `balancedKFactorDecomposition.js` | Key algorithmic application from Day 2026-12-05. |
+| [First Element with Unique Frequency](https://leetcode.com/problems/first-element-with-unique-frequency/) | `LeetCode` | `Medium` | `firstElementWithUniqueFrequency.js` | Key algorithmic application from Day 2026-12-05. |
+| [Best Time to Buy and Sell Stock using Strategy](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-using-strategy/) | `LeetCode` | `Medium` | `bestTimeToBuyAndSellStockUsingStrategy.js` | Key algorithmic application from Day 2026-12-05. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

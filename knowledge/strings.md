@@ -224,6 +224,8 @@ function isPalindrome(s) {
 | [Pasha and String](https://codeforces.com/problemset/problem/525/B) | `Codeforces` | `1400` | `pashaAndString.js` | Key algorithmic application from Day 2026-12-04. |
 | [Message Transmission Error (easy version)](https://codeforces.com/problemset/problem/2010/C1) | `Codeforces` | `1400` | `messageTransmissionErrorEasyVersion.js` | Key algorithmic application from Day 2026-12-04. |
 | [awoo's Favorite Problem](https://codeforces.com/problemset/problem/1697/C) | `Codeforces` | `1400` | `awooSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-04. |
+| [Palindromifier](https://codeforces.com/problemset/problem/1421/C) | `Codeforces` | `1400` | `palindromifier.js` | Key algorithmic application from Day 2026-12-05. |
+| [Saraga](https://codeforces.com/problemset/problem/2045/C) | `Codeforces` | `1400` | `saraga.js` | Key algorithmic application from Day 2026-12-05. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
