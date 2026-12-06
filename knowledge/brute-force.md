@@ -429,6 +429,13 @@ function backtrack(index, currentSum, target, arr) {
 | [Heroes](https://codeforces.com/problemset/problem/77/A) | `Codeforces` | `1400` | `heroes.js` | Key algorithmic application from Day 2026-12-05. |
 | [Books](https://codeforces.com/problemset/problem/279/B) | `Codeforces` | `1400` | `books.js` | Key algorithmic application from Day 2026-12-05. |
 | [Have Your Cake and Eat It Too](https://codeforces.com/problemset/problem/1983/C) | `Codeforces` | `1400` | `haveYourCakeAndEatItToo.js` | Key algorithmic application from Day 2026-12-05. |
+| [Masha and Bears](https://codeforces.com/problemset/problem/907/A) | `Codeforces` | `1300` | `mashaAndBears.js` | Key algorithmic application from Day 2026-12-06. |
+| [Prime Matrix](https://codeforces.com/problemset/problem/271/B) | `Codeforces` | `1300` | `primeMatrix.js` | Key algorithmic application from Day 2026-12-06. |
+| [Coin Rows](https://codeforces.com/problemset/problem/1555/C) | `Codeforces` | `1300` | `coinRows.js` | Key algorithmic application from Day 2026-12-06. |
+| [Shawarma Tent](https://codeforces.com/problemset/problem/1271/C) | `Codeforces` | `1300` | `shawarmaTent.js` | Key algorithmic application from Day 2026-12-06. |
+| [Charmed by the Game](https://codeforces.com/problemset/problem/1558/A) | `Codeforces` | `1300` | `charmedByTheGame.js` | Key algorithmic application from Day 2026-12-06. |
+| [Three Garlands](https://codeforces.com/problemset/problem/911/C) | `Codeforces` | `1400` | `threeGarlands.js` | Key algorithmic application from Day 2026-12-06. |
+| [Three displays](https://codeforces.com/problemset/problem/987/C) | `Codeforces` | `1400` | `threeDisplays.js` | Key algorithmic application from Day 2026-12-06. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

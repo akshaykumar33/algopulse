@@ -205,6 +205,9 @@ for (let right = 0; right < arr.length; right++) {
 | [awoo's Favorite Problem](https://codeforces.com/problemset/problem/1697/C) | `Codeforces` | `1400` | `awooSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-04. |
 | [Books](https://codeforces.com/problemset/problem/279/B) | `Codeforces` | `1400` | `books.js` | Key algorithmic application from Day 2026-12-05. |
 | [Min-Max Array Transformation](https://codeforces.com/problemset/problem/1721/C) | `Codeforces` | `1400` | `minMaxArrayTransformation.js` | Key algorithmic application from Day 2026-12-05. |
+| [Reorder the Array](https://codeforces.com/problemset/problem/1007/A) | `Codeforces` | `1300` | `reorderTheArray.js` | Key algorithmic application from Day 2026-12-06. |
+| [Where Are My Flakes?](https://codeforces.com/problemset/problem/60/A) | `Codeforces` | `1300` | `whereAreMyFlakes.js` | Key algorithmic application from Day 2026-12-06. |
+| [Unstable String](https://codeforces.com/problemset/problem/1535/C) | `Codeforces` | `1400` | `unstableString.js` | Key algorithmic application from Day 2026-12-06. |
 
 ---
 

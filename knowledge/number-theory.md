@@ -246,6 +246,7 @@ function sieve(maxN) {
 | [Number Game](https://codeforces.com/problemset/problem/1370/C) | `Codeforces` | `1400` | `numberGame.js` | Key algorithmic application from Day 2026-12-04. |
 | [GCD-sequence](https://codeforces.com/problemset/problem/1980/D) | `Codeforces` | `1400` | `gCDSequence.js` | Key algorithmic application from Day 2026-12-05. |
 | [Not Assigning](https://codeforces.com/problemset/problem/1627/C) | `Codeforces` | `1400` | `notAssigning.js` | Key algorithmic application from Day 2026-12-05. |
+| [Prime Matrix](https://codeforces.com/problemset/problem/271/B) | `Codeforces` | `1300` | `primeMatrix.js` | Key algorithmic application from Day 2026-12-06. |
 
 ---
 

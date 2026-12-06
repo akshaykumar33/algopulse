@@ -299,6 +299,10 @@ function lowerBound(arr, target) {
 | [Have Your Cake and Eat It Too](https://codeforces.com/problemset/problem/1983/C) | `Codeforces` | `1400` | `haveYourCakeAndEatItToo.js` | Key algorithmic application from Day 2026-12-05. |
 | [Min-Max Array Transformation](https://codeforces.com/problemset/problem/1721/C) | `Codeforces` | `1400` | `minMaxArrayTransformation.js` | Key algorithmic application from Day 2026-12-05. |
 | [Garage](https://codeforces.com/problemset/problem/1725/G) | `Codeforces` | `1500` | `garage.js` | Key algorithmic application from Day 2026-12-05. |
+| [Slay the Dragon](https://codeforces.com/problemset/problem/1574/C) | `Codeforces` | `1300` | `slayTheDragon.js` | Key algorithmic application from Day 2026-12-06. |
+| [Prime Matrix](https://codeforces.com/problemset/problem/271/B) | `Codeforces` | `1300` | `primeMatrix.js` | Key algorithmic application from Day 2026-12-06. |
+| [Paprika and Permutation](https://codeforces.com/problemset/problem/1617/C) | `Codeforces` | `1300` | `paprikaAndPermutation.js` | Key algorithmic application from Day 2026-12-06. |
+| [Unstable String](https://codeforces.com/problemset/problem/1535/C) | `Codeforces` | `1400` | `unstableString.js` | Key algorithmic application from Day 2026-12-06. |
 
 ---
 

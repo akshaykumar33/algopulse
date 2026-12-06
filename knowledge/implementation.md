@@ -3820,6 +3820,49 @@ function solve() {
 | [Balanced K-Factor Decomposition](https://leetcode.com/problems/balanced-k-factor-decomposition/) | `LeetCode` | `Medium` | `balancedKFactorDecomposition.js` | Key algorithmic application from Day 2026-12-05. |
 | [First Element with Unique Frequency](https://leetcode.com/problems/first-element-with-unique-frequency/) | `LeetCode` | `Medium` | `firstElementWithUniqueFrequency.js` | Key algorithmic application from Day 2026-12-05. |
 | [Best Time to Buy and Sell Stock using Strategy](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-using-strategy/) | `LeetCode` | `Medium` | `bestTimeToBuyAndSellStockUsingStrategy.js` | Key algorithmic application from Day 2026-12-05. |
+| [Masha and Bears](https://codeforces.com/problemset/problem/907/A) | `Codeforces` | `1300` | `mashaAndBears.js` | Key algorithmic application from Day 2026-12-06. |
+| [Island Puzzle](https://codeforces.com/problemset/problem/634/A) | `Codeforces` | `1300` | `islandPuzzle.js` | Key algorithmic application from Day 2026-12-06. |
+| [Little Elephant and Numbers](https://codeforces.com/problemset/problem/221/B) | `Codeforces` | `1300` | `littleElephantAndNumbers.js` | Key algorithmic application from Day 2026-12-06. |
+| [Berland Bingo](https://codeforces.com/problemset/problem/370/B) | `Codeforces` | `1300` | `berlandBingo.js` | Key algorithmic application from Day 2026-12-06. |
+| [Jzzhu and Sequences](https://codeforces.com/problemset/problem/450/B) | `Codeforces` | `1300` | `jzzhuAndSequences.js` | Key algorithmic application from Day 2026-12-06. |
+| [Coin Rows](https://codeforces.com/problemset/problem/1555/C) | `Codeforces` | `1300` | `coinRows.js` | Key algorithmic application from Day 2026-12-06. |
+| [Yet Another Crosses Problem](https://codeforces.com/problemset/problem/1194/B) | `Codeforces` | `1300` | `yetAnotherCrossesProblem.js` | Key algorithmic application from Day 2026-12-06. |
+| [Shawarma Tent](https://codeforces.com/problemset/problem/1271/C) | `Codeforces` | `1300` | `shawarmaTent.js` | Key algorithmic application from Day 2026-12-06. |
+| [Pacifist frogs](https://codeforces.com/problemset/problem/39/F) | `Codeforces` | `1300` | `pacifistFrogs.js` | Key algorithmic application from Day 2026-12-06. |
+| [Where Are My Flakes?](https://codeforces.com/problemset/problem/60/A) | `Codeforces` | `1300` | `whereAreMyFlakes.js` | Key algorithmic application from Day 2026-12-06. |
+| [Special Offer! Super Price 999 Bourles!](https://codeforces.com/problemset/problem/219/B) | `Codeforces` | `1400` | `specialOfferSuperPrice999Bourles.js` | Key algorithmic application from Day 2026-12-06. |
+| [Skibidi Table](https://codeforces.com/problemset/problem/2093/D) | `Codeforces` | `1400` | `skibidiTable.js` | Key algorithmic application from Day 2026-12-06. |
+| [Unstable String](https://codeforces.com/problemset/problem/1535/C) | `Codeforces` | `1400` | `unstableString.js` | Key algorithmic application from Day 2026-12-06. |
+| [Three displays](https://codeforces.com/problemset/problem/987/C) | `Codeforces` | `1400` | `threeDisplays.js` | Key algorithmic application from Day 2026-12-06. |
+| [Intervals Between Identical Elements](https://leetcode.com/problems/intervals-between-identical-elements/) | `LeetCode` | `Medium` | `intervalsBetweenIdenticalElements.js` | Key algorithmic application from Day 2026-12-06. |
+| [Maximize Sum After At Most K Digit Rearrangements](https://leetcode.com/problems/maximize-sum-after-at-most-k-digit-rearrangements/) | `LeetCode` | `Medium` | `maximizeSumAfterAtMostKDigitRearrangements.js` | Key algorithmic application from Day 2026-12-06. |
+| [Minimum Array End](https://leetcode.com/problems/minimum-array-end/) | `LeetCode` | `Medium` | `minimumArrayEnd.js` | Key algorithmic application from Day 2026-12-06. |
+| [Count Shadow Pairs I](https://leetcode.com/problems/count-shadow-pairs-i/) | `LeetCode` | `Medium` | `countShadowPairsI.js` | Key algorithmic application from Day 2026-12-06. |
+| [Minimum Score Triangulation of Polygon](https://leetcode.com/problems/minimum-score-triangulation-of-polygon/) | `LeetCode` | `Medium` | `minimumScoreTriangulationOfPolygon.js` | Key algorithmic application from Day 2026-12-06. |
+| [Maximum Equal Adjacent Pairs After at Most One Replacement](https://leetcode.com/problems/maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | `LeetCode` | `Medium` | `maximumEqualAdjacentPairsAfterAtMostOneReplacement.js` | Key algorithmic application from Day 2026-12-06. |
+| [Find the Maximum Length of Valid Subsequence II](https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-ii/) | `LeetCode` | `Medium` | `findTheMaximumLengthOfValidSubsequenceII.js` | Key algorithmic application from Day 2026-12-06. |
+| [Maximum Path Intersection Sum in a Grid](https://leetcode.com/problems/maximum-path-intersection-sum-in-a-grid/) | `LeetCode` | `Medium` | `maximumPathIntersectionSumInAGrid.js` | Key algorithmic application from Day 2026-12-06. |
+| [Divisible Game](https://leetcode.com/problems/divisible-game/) | `LeetCode` | `Medium` | `divisibleGame.js` | Key algorithmic application from Day 2026-12-06. |
+| [Maximum Trailing Zeros in a Cornered Path](https://leetcode.com/problems/maximum-trailing-zeros-in-a-cornered-path/) | `LeetCode` | `Medium` | `maximumTrailingZerosInACorneredPath.js` | Key algorithmic application from Day 2026-12-06. |
+| [The k Strongest Values in an Array](https://leetcode.com/problems/the-k-strongest-values-in-an-array/) | `LeetCode` | `Medium` | `theKStrongestValuesInAnArray.js` | Key algorithmic application from Day 2026-12-06. |
+| [Password Strength](https://leetcode.com/problems/password-strength/) | `LeetCode` | `Medium` | `passwordStrength.js` | Key algorithmic application from Day 2026-12-06. |
+| [Construct the Minimum Bitwise Array II](https://leetcode.com/problems/construct-the-minimum-bitwise-array-ii/) | `LeetCode` | `Medium` | `constructTheMinimumBitwiseArrayII.js` | Key algorithmic application from Day 2026-12-06. |
+| [Number of Ways to Arrive at Destination](https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/) | `LeetCode` | `Medium` | `numberOfWaysToArriveAtDestination.js` | Key algorithmic application from Day 2026-12-06. |
+| [Maximum Number of Operations to Move Ones to the End](https://leetcode.com/problems/maximum-number-of-operations-to-move-ones-to-the-end/) | `LeetCode` | `Medium` | `maximumNumberOfOperationsToMoveOnesToTheEnd.js` | Key algorithmic application from Day 2026-12-06. |
+| [Maximum Valid Pair Sum](https://leetcode.com/problems/maximum-valid-pair-sum/) | `LeetCode` | `Medium` | `maximumValidPairSum.js` | Key algorithmic application from Day 2026-12-06. |
+| [Minimize the Maximum Waiting Time at Synchronized Traffic Lights](https://leetcode.com/problems/minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/) | `LeetCode` | `Medium` | `minimizeTheMaximumWaitingTimeAtSynchronizedTrafficLights.js` | Key algorithmic application from Day 2026-12-06. |
+| [Apply Discount to Prices](https://leetcode.com/problems/apply-discount-to-prices/) | `LeetCode` | `Medium` | `applyDiscountToPrices.js` | Key algorithmic application from Day 2026-12-06. |
+| [Separate Squares I](https://leetcode.com/problems/separate-squares-i/) | `LeetCode` | `Medium` | `separateSquaresI.js` | Key algorithmic application from Day 2026-12-06. |
+| [Count Substrings That Can Be Rearranged to Contain a String I](https://leetcode.com/problems/count-substrings-that-can-be-rearranged-to-contain-a-string-i/) | `LeetCode` | `Medium` | `countSubstringsThatCanBeRearrangedToContainAStringI.js` | Key algorithmic application from Day 2026-12-06. |
+| [Minimum Operations to Make Array Palindromic](https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/) | `LeetCode` | `Medium` | `minimumOperationsToMakeArrayPalindromic.js` | Key algorithmic application from Day 2026-12-06. |
+| [Mark Elements on Array by Performing Queries](https://leetcode.com/problems/mark-elements-on-array-by-performing-queries/) | `LeetCode` | `Medium` | `markElementsOnArrayByPerformingQueries.js` | Key algorithmic application from Day 2026-12-06. |
+| [Minimum Days to Score Exactly N Points](https://leetcode.com/problems/minimum-days-to-score-exactly-n-points/) | `LeetCode` | `Medium` | `minimumDaysToScoreExactlyNPoints.js` | Key algorithmic application from Day 2026-12-06. |
+| [Minimum Operations to Maximize Last Elements in Arrays](https://leetcode.com/problems/minimum-operations-to-maximize-last-elements-in-arrays/) | `LeetCode` | `Medium` | `minimumOperationsToMaximizeLastElementsInArrays.js` | Key algorithmic application from Day 2026-12-06. |
+| [Find Maximum Number of Non Intersecting Substrings](https://leetcode.com/problems/find-maximum-number-of-non-intersecting-substrings/) | `LeetCode` | `Medium` | `findMaximumNumberOfNonIntersectingSubstrings.js` | Key algorithmic application from Day 2026-12-06. |
+| [Design Exam Scores Tracker](https://leetcode.com/problems/design-exam-scores-tracker/) | `LeetCode` | `Medium` | `designExamScoresTracker.js` | Key algorithmic application from Day 2026-12-06. |
+| [Count Elements With at Least K Greater Values](https://leetcode.com/problems/count-elements-with-at-least-k-greater-values/) | `LeetCode` | `Medium` | `countElementsWithAtLeastKGreaterValues.js` | Key algorithmic application from Day 2026-12-06. |
+| [Minimum Cost to Make Two Binary Strings Equal](https://leetcode.com/problems/minimum-cost-to-make-two-binary-strings-equal/) | `LeetCode` | `Medium` | `minimumCostToMakeTwoBinaryStringsEqual.js` | Key algorithmic application from Day 2026-12-06. |
+| [Last Visited Cell in a Directional Grid](https://leetcode.com/problems/last-visited-cell-in-a-directional-grid/) | `LeetCode` | `Medium` | `lastVisitedCellInADirectionalGrid.js` | Key algorithmic application from Day 2026-12-06. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

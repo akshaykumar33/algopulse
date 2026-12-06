@@ -674,6 +674,15 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Dima and Sequence](https://codeforces.com/problemset/problem/272/B) | `Codeforces` | `1400` | `dimaAndSequence.js` | Key algorithmic application from Day 2026-12-05. |
 | [Garage](https://codeforces.com/problemset/problem/1725/G) | `Codeforces` | `1500` | `garage.js` | Key algorithmic application from Day 2026-12-05. |
 | [Random Events](https://codeforces.com/problemset/problem/1461/C) | `Codeforces` | `1500` | `randomEvents.js` | Key algorithmic application from Day 2026-12-05. |
+| [Prime Matrix](https://codeforces.com/problemset/problem/271/B) | `Codeforces` | `1300` | `primeMatrix.js` | Key algorithmic application from Day 2026-12-06. |
+| [Paprika and Permutation](https://codeforces.com/problemset/problem/1617/C) | `Codeforces` | `1300` | `paprikaAndPermutation.js` | Key algorithmic application from Day 2026-12-06. |
+| [The Forbidden Permutation](https://codeforces.com/problemset/problem/1778/B) | `Codeforces` | `1300` | `theForbiddenPermutation.js` | Key algorithmic application from Day 2026-12-06. |
+| [Reorder the Array](https://codeforces.com/problemset/problem/1007/A) | `Codeforces` | `1300` | `reorderTheArray.js` | Key algorithmic application from Day 2026-12-06. |
+| [Jzzhu and Sequences](https://codeforces.com/problemset/problem/450/B) | `Codeforces` | `1300` | `jzzhuAndSequences.js` | Key algorithmic application from Day 2026-12-06. |
+| [Rubik's Cube Coloring (easy version)](https://codeforces.com/problemset/problem/1594/E1) | `Codeforces` | `1300` | `rubikSCubeColoringEasyVersion.js` | Key algorithmic application from Day 2026-12-06. |
+| [Shawarma Tent](https://codeforces.com/problemset/problem/1271/C) | `Codeforces` | `1300` | `shawarmaTent.js` | Key algorithmic application from Day 2026-12-06. |
+| [Charmed by the Game](https://codeforces.com/problemset/problem/1558/A) | `Codeforces` | `1300` | `charmedByTheGame.js` | Key algorithmic application from Day 2026-12-06. |
+| [Olympic Medal](https://codeforces.com/problemset/problem/215/B) | `Codeforces` | `1300` | `olympicMedal.js` | Key algorithmic application from Day 2026-12-06. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

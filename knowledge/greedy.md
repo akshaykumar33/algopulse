@@ -758,6 +758,18 @@ for (const x of arr) {
 | [Have Your Cake and Eat It Too](https://codeforces.com/problemset/problem/1983/C) | `Codeforces` | `1400` | `haveYourCakeAndEatItToo.js` | Key algorithmic application from Day 2026-12-05. |
 | [Min-Max Array Transformation](https://codeforces.com/problemset/problem/1721/C) | `Codeforces` | `1400` | `minMaxArrayTransformation.js` | Key algorithmic application from Day 2026-12-05. |
 | [Restoring Table](https://codeforces.com/problemset/problem/245/D) | `Codeforces` | `1500` | `restoringTable.js` | Key algorithmic application from Day 2026-12-05. |
+| [Slay the Dragon](https://codeforces.com/problemset/problem/1574/C) | `Codeforces` | `1300` | `slayTheDragon.js` | Key algorithmic application from Day 2026-12-06. |
+| [Paprika and Permutation](https://codeforces.com/problemset/problem/1617/C) | `Codeforces` | `1300` | `paprikaAndPermutation.js` | Key algorithmic application from Day 2026-12-06. |
+| [The Forbidden Permutation](https://codeforces.com/problemset/problem/1778/B) | `Codeforces` | `1300` | `theForbiddenPermutation.js` | Key algorithmic application from Day 2026-12-06. |
+| [Pokémon Army (easy version)](https://codeforces.com/problemset/problem/1420/C1) | `Codeforces` | `1300` | `pokMonArmyEasyVersion.js` | Key algorithmic application from Day 2026-12-06. |
+| [Shawarma Tent](https://codeforces.com/problemset/problem/1271/C) | `Codeforces` | `1300` | `shawarmaTent.js` | Key algorithmic application from Day 2026-12-06. |
+| [Sofia and the Lost Operations](https://codeforces.com/problemset/problem/1980/C) | `Codeforces` | `1300` | `sofiaAndTheLostOperations.js` | Key algorithmic application from Day 2026-12-06. |
+| [Summer sell-off](https://codeforces.com/problemset/problem/810/B) | `Codeforces` | `1300` | `summerSellOff.js` | Key algorithmic application from Day 2026-12-06. |
+| [Gambling](https://codeforces.com/problemset/problem/1038/C) | `Codeforces` | `1300` | `gambling.js` | Key algorithmic application from Day 2026-12-06. |
+| [Olympic Medal](https://codeforces.com/problemset/problem/215/B) | `Codeforces` | `1300` | `olympicMedal.js` | Key algorithmic application from Day 2026-12-06. |
+| [Our Tanya is Crying Out Loud](https://codeforces.com/problemset/problem/940/B) | `Codeforces` | `1400` | `ourTanyaIsCryingOutLoud.js` | Key algorithmic application from Day 2026-12-06. |
+| [Find The Array](https://codeforces.com/problemset/problem/1463/B) | `Codeforces` | `1400` | `findTheArray.js` | Key algorithmic application from Day 2026-12-06. |
+| [Unstable String](https://codeforces.com/problemset/problem/1535/C) | `Codeforces` | `1400` | `unstableString.js` | Key algorithmic application from Day 2026-12-06. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

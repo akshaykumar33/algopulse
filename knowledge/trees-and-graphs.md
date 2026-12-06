@@ -273,6 +273,7 @@ function dfsIterative(start, adj, n) {
 | [Trapped in the Witch's Labyrinth](https://codeforces.com/problemset/problem/2034/C) | `Codeforces` | `1400` | `trappedInTheWitchSLabyrinth.js` | Key algorithmic application from Day 2026-12-05. |
 | [Not Assigning](https://codeforces.com/problemset/problem/1627/C) | `Codeforces` | `1400` | `notAssigning.js` | Key algorithmic application from Day 2026-12-05. |
 | [Useful Decomposition](https://codeforces.com/problemset/problem/981/C) | `Codeforces` | `1400` | `usefulDecomposition.js` | Key algorithmic application from Day 2026-12-05. |
+| [White-Black Balanced Subtrees](https://codeforces.com/problemset/problem/1676/G) | `Codeforces` | `1300` | `whiteBlackBalancedSubtrees.js` | Key algorithmic application from Day 2026-12-06. |
 
 ---
 

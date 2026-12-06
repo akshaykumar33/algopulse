@@ -316,6 +316,11 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [New Year and Ascent Sequence](https://codeforces.com/problemset/problem/1284/B) | `Codeforces` | `1400` | `newYearAndAscentSequence.js` | Key algorithmic application from Day 2026-12-05. |
 | [Maximum Crossings (Hard Version)](https://codeforces.com/problemset/problem/1676/H2) | `Codeforces` | `1500` | `maximumCrossingsHardVersion.js` | Key algorithmic application from Day 2026-12-05. |
 | [Nastya Is Transposing Matrices](https://codeforces.com/problemset/problem/1136/C) | `Codeforces` | `1500` | `nastyaIsTransposingMatrices.js` | Key algorithmic application from Day 2026-12-05. |
+| [Slay the Dragon](https://codeforces.com/problemset/problem/1574/C) | `Codeforces` | `1300` | `slayTheDragon.js` | Key algorithmic application from Day 2026-12-06. |
+| [Paprika and Permutation](https://codeforces.com/problemset/problem/1617/C) | `Codeforces` | `1300` | `paprikaAndPermutation.js` | Key algorithmic application from Day 2026-12-06. |
+| [Reorder the Array](https://codeforces.com/problemset/problem/1007/A) | `Codeforces` | `1300` | `reorderTheArray.js` | Key algorithmic application from Day 2026-12-06. |
+| [Summer sell-off](https://codeforces.com/problemset/problem/810/B) | `Codeforces` | `1300` | `summerSellOff.js` | Key algorithmic application from Day 2026-12-06. |
+| [Gambling](https://codeforces.com/problemset/problem/1038/C) | `Codeforces` | `1300` | `gambling.js` | Key algorithmic application from Day 2026-12-06. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
