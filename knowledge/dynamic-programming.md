@@ -311,6 +311,12 @@ dp.fill(-1); // Memoization sentinel
 | [The Number of Products](https://codeforces.com/problemset/problem/1215/B) | `Codeforces` | `1400` | `theNumberOfProducts.js` | Key algorithmic application from Day 2026-12-05. |
 | [New Year and Ascent Sequence](https://codeforces.com/problemset/problem/1284/B) | `Codeforces` | `1400` | `newYearAndAscentSequence.js` | Key algorithmic application from Day 2026-12-05. |
 | [Random Events](https://codeforces.com/problemset/problem/1461/C) | `Codeforces` | `1500` | `randomEvents.js` | Key algorithmic application from Day 2026-12-05. |
+| [White-Black Balanced Subtrees](https://codeforces.com/problemset/problem/1676/G) | `Codeforces` | `1300` | `whiteBlackBalancedSubtrees.js` | Key algorithmic application from Day 2026-12-06. |
+| [Coin Rows](https://codeforces.com/problemset/problem/1555/C) | `Codeforces` | `1300` | `coinRows.js` | Key algorithmic application from Day 2026-12-06. |
+| [Pokémon Army (easy version)](https://codeforces.com/problemset/problem/1420/C1) | `Codeforces` | `1300` | `pokMonArmyEasyVersion.js` | Key algorithmic application from Day 2026-12-06. |
+| [Our Tanya is Crying Out Loud](https://codeforces.com/problemset/problem/940/B) | `Codeforces` | `1400` | `ourTanyaIsCryingOutLoud.js` | Key algorithmic application from Day 2026-12-06. |
+| [Unstable String](https://codeforces.com/problemset/problem/1535/C) | `Codeforces` | `1400` | `unstableString.js` | Key algorithmic application from Day 2026-12-06. |
+| [Three displays](https://codeforces.com/problemset/problem/987/C) | `Codeforces` | `1400` | `threeDisplays.js` | Key algorithmic application from Day 2026-12-06. |
 
 ---
 

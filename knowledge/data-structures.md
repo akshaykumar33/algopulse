@@ -292,6 +292,7 @@ class MinHeap {
 | [New Year and Ascent Sequence](https://codeforces.com/problemset/problem/1284/B) | `Codeforces` | `1400` | `newYearAndAscentSequence.js` | Key algorithmic application from Day 2026-12-05. |
 | [Maximum Crossings (Hard Version)](https://codeforces.com/problemset/problem/1676/H2) | `Codeforces` | `1500` | `maximumCrossingsHardVersion.js` | Key algorithmic application from Day 2026-12-05. |
 | [Sereja and Algorithm ](https://codeforces.com/problemset/problem/367/A) | `Codeforces` | `1500` | `serejaAndAlgorithm.js` | Key algorithmic application from Day 2026-12-05. |
+| [Reorder the Array](https://codeforces.com/problemset/problem/1007/A) | `Codeforces` | `1300` | `reorderTheArray.js` | Key algorithmic application from Day 2026-12-06. |
 
 ---
 

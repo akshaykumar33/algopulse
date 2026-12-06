@@ -432,6 +432,13 @@ function constructMatrix(n, m) {
 | [Not Assigning](https://codeforces.com/problemset/problem/1627/C) | `Codeforces` | `1400` | `notAssigning.js` | Key algorithmic application from Day 2026-12-05. |
 | [Nastya Is Transposing Matrices](https://codeforces.com/problemset/problem/1136/C) | `Codeforces` | `1500` | `nastyaIsTransposingMatrices.js` | Key algorithmic application from Day 2026-12-05. |
 | [Restoring Table](https://codeforces.com/problemset/problem/245/D) | `Codeforces` | `1500` | `restoringTable.js` | Key algorithmic application from Day 2026-12-05. |
+| [Island Puzzle](https://codeforces.com/problemset/problem/634/A) | `Codeforces` | `1300` | `islandPuzzle.js` | Key algorithmic application from Day 2026-12-06. |
+| [Gardener and the Array](https://codeforces.com/problemset/problem/1775/B) | `Codeforces` | `1300` | `gardenerAndTheArray.js` | Key algorithmic application from Day 2026-12-06. |
+| [Coin Rows](https://codeforces.com/problemset/problem/1555/C) | `Codeforces` | `1300` | `coinRows.js` | Key algorithmic application from Day 2026-12-06. |
+| [Pokémon Army (easy version)](https://codeforces.com/problemset/problem/1420/C1) | `Codeforces` | `1300` | `pokMonArmyEasyVersion.js` | Key algorithmic application from Day 2026-12-06. |
+| [Sofia and the Lost Operations](https://codeforces.com/problemset/problem/1980/C) | `Codeforces` | `1300` | `sofiaAndTheLostOperations.js` | Key algorithmic application from Day 2026-12-06. |
+| [Find The Array](https://codeforces.com/problemset/problem/1463/B) | `Codeforces` | `1400` | `findTheArray.js` | Key algorithmic application from Day 2026-12-06. |
+| [Three Garlands](https://codeforces.com/problemset/problem/911/C) | `Codeforces` | `1400` | `threeGarlands.js` | Key algorithmic application from Day 2026-12-06. |
 
 ---
 
