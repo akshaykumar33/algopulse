@@ -751,6 +751,13 @@ for (const x of arr) {
 | [awoo's Favorite Problem](https://codeforces.com/problemset/problem/1697/C) | `Codeforces` | `1400` | `awooSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-04. |
 | [Charming Meals](https://codeforces.com/problemset/problem/1949/B) | `Codeforces` | `1500` | `charmingMeals.js` | Key algorithmic application from Day 2026-12-04. |
 | [Liebig's Barrels](https://codeforces.com/problemset/problem/985/C) | `Codeforces` | `1500` | `liebigSBarrels.js` | Key algorithmic application from Day 2026-12-04. |
+| [Candy Box (easy version)](https://codeforces.com/problemset/problem/1183/D) | `Codeforces` | `1400` | `candyBoxEasyVersion.js` | Key algorithmic application from Day 2026-12-05. |
+| [GCD-sequence](https://codeforces.com/problemset/problem/1980/D) | `Codeforces` | `1400` | `gCDSequence.js` | Key algorithmic application from Day 2026-12-05. |
+| [Add, Divide and Floor](https://codeforces.com/problemset/problem/1901/C) | `Codeforces` | `1400` | `addDivideAndFloor.js` | Key algorithmic application from Day 2026-12-05. |
+| [Saraga](https://codeforces.com/problemset/problem/2045/C) | `Codeforces` | `1400` | `saraga.js` | Key algorithmic application from Day 2026-12-05. |
+| [Have Your Cake and Eat It Too](https://codeforces.com/problemset/problem/1983/C) | `Codeforces` | `1400` | `haveYourCakeAndEatItToo.js` | Key algorithmic application from Day 2026-12-05. |
+| [Min-Max Array Transformation](https://codeforces.com/problemset/problem/1721/C) | `Codeforces` | `1400` | `minMaxArrayTransformation.js` | Key algorithmic application from Day 2026-12-05. |
+| [Restoring Table](https://codeforces.com/problemset/problem/245/D) | `Codeforces` | `1500` | `restoringTable.js` | Key algorithmic application from Day 2026-12-05. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

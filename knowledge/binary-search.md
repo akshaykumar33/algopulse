@@ -293,6 +293,12 @@ function lowerBound(arr, target) {
 | [awoo's Favorite Problem](https://codeforces.com/problemset/problem/1697/C) | `Codeforces` | `1400` | `awooSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-04. |
 | [Final Boss](https://codeforces.com/problemset/problem/1985/F) | `Codeforces` | `1500` | `finalBoss.js` | Key algorithmic application from Day 2026-12-04. |
 | [Charming Meals](https://codeforces.com/problemset/problem/1949/B) | `Codeforces` | `1500` | `charmingMeals.js` | Key algorithmic application from Day 2026-12-04. |
+| [Non-square Equation](https://codeforces.com/problemset/problem/233/B) | `Codeforces` | `1400` | `nonSquareEquation.js` | Key algorithmic application from Day 2026-12-05. |
+| [New Year and Ascent Sequence](https://codeforces.com/problemset/problem/1284/B) | `Codeforces` | `1400` | `newYearAndAscentSequence.js` | Key algorithmic application from Day 2026-12-05. |
+| [Books](https://codeforces.com/problemset/problem/279/B) | `Codeforces` | `1400` | `books.js` | Key algorithmic application from Day 2026-12-05. |
+| [Have Your Cake and Eat It Too](https://codeforces.com/problemset/problem/1983/C) | `Codeforces` | `1400` | `haveYourCakeAndEatItToo.js` | Key algorithmic application from Day 2026-12-05. |
+| [Min-Max Array Transformation](https://codeforces.com/problemset/problem/1721/C) | `Codeforces` | `1400` | `minMaxArrayTransformation.js` | Key algorithmic application from Day 2026-12-05. |
+| [Garage](https://codeforces.com/problemset/problem/1725/G) | `Codeforces` | `1500` | `garage.js` | Key algorithmic application from Day 2026-12-05. |
 
 ---
 

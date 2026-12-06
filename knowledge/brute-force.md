@@ -423,6 +423,12 @@ function backtrack(index, currentSum, target, arr) {
 | [Sakurako, Kosuke, and the Permutation](https://codeforces.com/problemset/problem/2033/E) | `Codeforces` | `1400` | `sakurakoKosukeAndThePermutation.js` | Key algorithmic application from Day 2026-12-04. |
 | [Message Transmission Error (easy version)](https://codeforces.com/problemset/problem/2010/C1) | `Codeforces` | `1400` | `messageTransmissionErrorEasyVersion.js` | Key algorithmic application from Day 2026-12-04. |
 | [Charming Meals](https://codeforces.com/problemset/problem/1949/B) | `Codeforces` | `1500` | `charmingMeals.js` | Key algorithmic application from Day 2026-12-04. |
+| [Non-square Equation](https://codeforces.com/problemset/problem/233/B) | `Codeforces` | `1400` | `nonSquareEquation.js` | Key algorithmic application from Day 2026-12-05. |
+| [Alice, Bob, Two Teams](https://codeforces.com/problemset/problem/632/B) | `Codeforces` | `1400` | `aliceBobTwoTeams.js` | Key algorithmic application from Day 2026-12-05. |
+| [Mike and Cellphone](https://codeforces.com/problemset/problem/689/A) | `Codeforces` | `1400` | `mikeAndCellphone.js` | Key algorithmic application from Day 2026-12-05. |
+| [Heroes](https://codeforces.com/problemset/problem/77/A) | `Codeforces` | `1400` | `heroes.js` | Key algorithmic application from Day 2026-12-05. |
+| [Books](https://codeforces.com/problemset/problem/279/B) | `Codeforces` | `1400` | `books.js` | Key algorithmic application from Day 2026-12-05. |
+| [Have Your Cake and Eat It Too](https://codeforces.com/problemset/problem/1983/C) | `Codeforces` | `1400` | `haveYourCakeAndEatItToo.js` | Key algorithmic application from Day 2026-12-05. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

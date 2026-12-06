@@ -307,6 +307,10 @@ dp.fill(-1); // Memoization sentinel
 | [Anfisa the Monkey](https://codeforces.com/problemset/problem/44/E) | `Codeforces` | `1400` | `anfisaTheMonkey.js` | Key algorithmic application from Day 2026-12-04. |
 | [Diverse Garland](https://codeforces.com/problemset/problem/1108/D) | `Codeforces` | `1400` | `diverseGarland.js` | Key algorithmic application from Day 2026-12-04. |
 | [Balanced Substring](https://codeforces.com/problemset/problem/873/B) | `Codeforces` | `1500` | `balancedSubstring.js` | Key algorithmic application from Day 2026-12-04. |
+| [Vacations](https://codeforces.com/problemset/problem/698/A) | `Codeforces` | `1400` | `vacations.js` | Key algorithmic application from Day 2026-12-05. |
+| [The Number of Products](https://codeforces.com/problemset/problem/1215/B) | `Codeforces` | `1400` | `theNumberOfProducts.js` | Key algorithmic application from Day 2026-12-05. |
+| [New Year and Ascent Sequence](https://codeforces.com/problemset/problem/1284/B) | `Codeforces` | `1400` | `newYearAndAscentSequence.js` | Key algorithmic application from Day 2026-12-05. |
+| [Random Events](https://codeforces.com/problemset/problem/1461/C) | `Codeforces` | `1500` | `randomEvents.js` | Key algorithmic application from Day 2026-12-05. |
 
 ---
 

@@ -422,6 +422,16 @@ function constructMatrix(n, m) {
 | [Suffix Operations](https://codeforces.com/problemset/problem/1453/B) | `Codeforces` | `1400` | `suffixOperations.js` | Key algorithmic application from Day 2026-12-04. |
 | [awoo's Favorite Problem](https://codeforces.com/problemset/problem/1697/C) | `Codeforces` | `1400` | `awooSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-04. |
 | [Candies Distribution](https://codeforces.com/problemset/problem/1054/C) | `Codeforces` | `1500` | `candiesDistribution.js` | Key algorithmic application from Day 2026-12-04. |
+| [Dual (Easy Version)](https://codeforces.com/problemset/problem/1854/A1) | `Codeforces` | `1400` | `dualEasyVersion.js` | Key algorithmic application from Day 2026-12-05. |
+| [Palindromifier](https://codeforces.com/problemset/problem/1421/C) | `Codeforces` | `1400` | `palindromifier.js` | Key algorithmic application from Day 2026-12-05. |
+| [Trapped in the Witch's Labyrinth](https://codeforces.com/problemset/problem/2034/C) | `Codeforces` | `1400` | `trappedInTheWitchSLabyrinth.js` | Key algorithmic application from Day 2026-12-05. |
+| [AND Sequences](https://codeforces.com/problemset/problem/1513/B) | `Codeforces` | `1400` | `aNDSequences.js` | Key algorithmic application from Day 2026-12-05. |
+| [Add, Divide and Floor](https://codeforces.com/problemset/problem/1901/C) | `Codeforces` | `1400` | `addDivideAndFloor.js` | Key algorithmic application from Day 2026-12-05. |
+| [Alice, Bob, Two Teams](https://codeforces.com/problemset/problem/632/B) | `Codeforces` | `1400` | `aliceBobTwoTeams.js` | Key algorithmic application from Day 2026-12-05. |
+| [Mike and Cellphone](https://codeforces.com/problemset/problem/689/A) | `Codeforces` | `1400` | `mikeAndCellphone.js` | Key algorithmic application from Day 2026-12-05. |
+| [Not Assigning](https://codeforces.com/problemset/problem/1627/C) | `Codeforces` | `1400` | `notAssigning.js` | Key algorithmic application from Day 2026-12-05. |
+| [Nastya Is Transposing Matrices](https://codeforces.com/problemset/problem/1136/C) | `Codeforces` | `1500` | `nastyaIsTransposingMatrices.js` | Key algorithmic application from Day 2026-12-05. |
+| [Restoring Table](https://codeforces.com/problemset/problem/245/D) | `Codeforces` | `1500` | `restoringTable.js` | Key algorithmic application from Day 2026-12-05. |
 
 ---
 

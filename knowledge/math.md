@@ -664,6 +664,16 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Sakurako, Kosuke, and the Permutation](https://codeforces.com/problemset/problem/2033/E) | `Codeforces` | `1400` | `sakurakoKosukeAndThePermutation.js` | Key algorithmic application from Day 2026-12-04. |
 | [Number Game](https://codeforces.com/problemset/problem/1370/C) | `Codeforces` | `1400` | `numberGame.js` | Key algorithmic application from Day 2026-12-04. |
 | [Adding Digits](https://codeforces.com/problemset/problem/260/A) | `Codeforces` | `1400` | `addingDigits.js` | Key algorithmic application from Day 2026-12-04. |
+| [Dual (Easy Version)](https://codeforces.com/problemset/problem/1854/A1) | `Codeforces` | `1400` | `dualEasyVersion.js` | Key algorithmic application from Day 2026-12-05. |
+| [Non-square Equation](https://codeforces.com/problemset/problem/233/B) | `Codeforces` | `1400` | `nonSquareEquation.js` | Key algorithmic application from Day 2026-12-05. |
+| [AND Sequences](https://codeforces.com/problemset/problem/1513/B) | `Codeforces` | `1400` | `aNDSequences.js` | Key algorithmic application from Day 2026-12-05. |
+| [GCD-sequence](https://codeforces.com/problemset/problem/1980/D) | `Codeforces` | `1400` | `gCDSequence.js` | Key algorithmic application from Day 2026-12-05. |
+| [Add, Divide and Floor](https://codeforces.com/problemset/problem/1901/C) | `Codeforces` | `1400` | `addDivideAndFloor.js` | Key algorithmic application from Day 2026-12-05. |
+| [The Number of Products](https://codeforces.com/problemset/problem/1215/B) | `Codeforces` | `1400` | `theNumberOfProducts.js` | Key algorithmic application from Day 2026-12-05. |
+| [New Year and Ascent Sequence](https://codeforces.com/problemset/problem/1284/B) | `Codeforces` | `1400` | `newYearAndAscentSequence.js` | Key algorithmic application from Day 2026-12-05. |
+| [Dima and Sequence](https://codeforces.com/problemset/problem/272/B) | `Codeforces` | `1400` | `dimaAndSequence.js` | Key algorithmic application from Day 2026-12-05. |
+| [Garage](https://codeforces.com/problemset/problem/1725/G) | `Codeforces` | `1500` | `garage.js` | Key algorithmic application from Day 2026-12-05. |
+| [Random Events](https://codeforces.com/problemset/problem/1461/C) | `Codeforces` | `1500` | `randomEvents.js` | Key algorithmic application from Day 2026-12-05. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

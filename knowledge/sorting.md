@@ -312,6 +312,10 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [The Child and Toy](https://codeforces.com/problemset/problem/437/C) | `Codeforces` | `1400` | `theChildAndToy.js` | Key algorithmic application from Day 2026-12-04. |
 | [Charming Meals](https://codeforces.com/problemset/problem/1949/B) | `Codeforces` | `1500` | `charmingMeals.js` | Key algorithmic application from Day 2026-12-04. |
 | [Young Table](https://codeforces.com/problemset/problem/237/B) | `Codeforces` | `1500` | `youngTable.js` | Key algorithmic application from Day 2026-12-04. |
+| [Candy Box (easy version)](https://codeforces.com/problemset/problem/1183/D) | `Codeforces` | `1400` | `candyBoxEasyVersion.js` | Key algorithmic application from Day 2026-12-05. |
+| [New Year and Ascent Sequence](https://codeforces.com/problemset/problem/1284/B) | `Codeforces` | `1400` | `newYearAndAscentSequence.js` | Key algorithmic application from Day 2026-12-05. |
+| [Maximum Crossings (Hard Version)](https://codeforces.com/problemset/problem/1676/H2) | `Codeforces` | `1500` | `maximumCrossingsHardVersion.js` | Key algorithmic application from Day 2026-12-05. |
+| [Nastya Is Transposing Matrices](https://codeforces.com/problemset/problem/1136/C) | `Codeforces` | `1500` | `nastyaIsTransposingMatrices.js` | Key algorithmic application from Day 2026-12-05. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

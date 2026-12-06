@@ -289,6 +289,9 @@ class MinHeap {
 | [awoo's Favorite Problem](https://codeforces.com/problemset/problem/1697/C) | `Codeforces` | `1400` | `awooSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-04. |
 | [Rooks Defenders](https://codeforces.com/problemset/problem/1679/C) | `Codeforces` | `1400` | `rooksDefenders.js` | Key algorithmic application from Day 2026-12-04. |
 | [Final Boss](https://codeforces.com/problemset/problem/1985/F) | `Codeforces` | `1500` | `finalBoss.js` | Key algorithmic application from Day 2026-12-04. |
+| [New Year and Ascent Sequence](https://codeforces.com/problemset/problem/1284/B) | `Codeforces` | `1400` | `newYearAndAscentSequence.js` | Key algorithmic application from Day 2026-12-05. |
+| [Maximum Crossings (Hard Version)](https://codeforces.com/problemset/problem/1676/H2) | `Codeforces` | `1500` | `maximumCrossingsHardVersion.js` | Key algorithmic application from Day 2026-12-05. |
+| [Sereja and Algorithm ](https://codeforces.com/problemset/problem/367/A) | `Codeforces` | `1500` | `serejaAndAlgorithm.js` | Key algorithmic application from Day 2026-12-05. |
 
 ---
 
