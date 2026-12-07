@@ -436,6 +436,14 @@ function backtrack(index, currentSum, target, arr) {
 | [Charmed by the Game](https://codeforces.com/problemset/problem/1558/A) | `Codeforces` | `1300` | `charmedByTheGame.js` | Key algorithmic application from Day 2026-12-06. |
 | [Three Garlands](https://codeforces.com/problemset/problem/911/C) | `Codeforces` | `1400` | `threeGarlands.js` | Key algorithmic application from Day 2026-12-06. |
 | [Three displays](https://codeforces.com/problemset/problem/987/C) | `Codeforces` | `1400` | `threeDisplays.js` | Key algorithmic application from Day 2026-12-06. |
+| [Getting Zero](https://codeforces.com/problemset/problem/1661/B) | `Codeforces` | `1300` | `gettingZero.js` | Key algorithmic application from Day 2026-12-07. |
+| [I Love 1543](https://codeforces.com/problemset/problem/2036/D) | `Codeforces` | `1300` | `iLove1543.js` | Key algorithmic application from Day 2026-12-07. |
+| [Constructive Problem](https://codeforces.com/problemset/problem/1819/A) | `Codeforces` | `1300` | `constructiveProblem.js` | Key algorithmic application from Day 2026-12-07. |
+| [We Were Both Children](https://codeforces.com/problemset/problem/1850/F) | `Codeforces` | `1300` | `weWereBothChildren.js` | Key algorithmic application from Day 2026-12-07. |
+| [For Wizards, the Exam Is Easy, but I Couldn't Handle It](https://codeforces.com/problemset/problem/2072/D) | `Codeforces` | `1300` | `forWizardsTheExamIsEasyButICouldnTHandleIt.js` | Key algorithmic application from Day 2026-12-07. |
+| [Mike and Fun](https://codeforces.com/problemset/problem/548/B) | `Codeforces` | `1400` | `mikeAndFun.js` | Key algorithmic application from Day 2026-12-07. |
+| [Point on Spiral](https://codeforces.com/problemset/problem/279/A) | `Codeforces` | `1400` | `pointOnSpiral.js` | Key algorithmic application from Day 2026-12-07. |
+| [Trees in a Row](https://codeforces.com/problemset/problem/402/B) | `Codeforces` | `1400` | `treesInARow.js` | Key algorithmic application from Day 2026-12-07. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

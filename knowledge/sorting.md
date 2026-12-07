@@ -321,6 +321,10 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [Reorder the Array](https://codeforces.com/problemset/problem/1007/A) | `Codeforces` | `1300` | `reorderTheArray.js` | Key algorithmic application from Day 2026-12-06. |
 | [Summer sell-off](https://codeforces.com/problemset/problem/810/B) | `Codeforces` | `1300` | `summerSellOff.js` | Key algorithmic application from Day 2026-12-06. |
 | [Gambling](https://codeforces.com/problemset/problem/1038/C) | `Codeforces` | `1300` | `gambling.js` | Key algorithmic application from Day 2026-12-06. |
+| [Knapsack](https://codeforces.com/problemset/problem/1446/A) | `Codeforces` | `1300` | `knapsack.js` | Key algorithmic application from Day 2026-12-07. |
+| [Elemental Decompress](https://codeforces.com/problemset/problem/1768/C) | `Codeforces` | `1300` | `elementalDecompress.js` | Key algorithmic application from Day 2026-12-07. |
+| [Yet Another Problem About Pairs Satisfying an Inequality](https://codeforces.com/problemset/problem/1703/F) | `Codeforces` | `1300` | `yetAnotherProblemAboutPairsSatisfyingAnInequality.js` | Key algorithmic application from Day 2026-12-07. |
+| [Years](https://codeforces.com/problemset/problem/1424/G) | `Codeforces` | `1300` | `years.js` | Key algorithmic application from Day 2026-12-07. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

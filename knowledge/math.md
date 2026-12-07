@@ -683,6 +683,15 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Shawarma Tent](https://codeforces.com/problemset/problem/1271/C) | `Codeforces` | `1300` | `shawarmaTent.js` | Key algorithmic application from Day 2026-12-06. |
 | [Charmed by the Game](https://codeforces.com/problemset/problem/1558/A) | `Codeforces` | `1300` | `charmedByTheGame.js` | Key algorithmic application from Day 2026-12-06. |
 | [Olympic Medal](https://codeforces.com/problemset/problem/215/B) | `Codeforces` | `1300` | `olympicMedal.js` | Key algorithmic application from Day 2026-12-06. |
+| [Meme Problem](https://codeforces.com/problemset/problem/1076/C) | `Codeforces` | `1300` | `memeProblem.js` | Key algorithmic application from Day 2026-12-07. |
+| [Duff in Love](https://codeforces.com/problemset/problem/588/B) | `Codeforces` | `1300` | `duffInLove.js` | Key algorithmic application from Day 2026-12-07. |
+| [Permutation Partitions](https://codeforces.com/problemset/problem/1326/C) | `Codeforces` | `1300` | `permutationPartitions.js` | Key algorithmic application from Day 2026-12-07. |
+| [Cat, Fox and the Lonely Array](https://codeforces.com/problemset/problem/1973/B) | `Codeforces` | `1300` | `catFoxAndTheLonelyArray.js` | Key algorithmic application from Day 2026-12-07. |
+| [A Student's Dream](https://codeforces.com/problemset/problem/62/A) | `Codeforces` | `1300` | `aStudentSDream.js` | Key algorithmic application from Day 2026-12-07. |
+| [We Were Both Children](https://codeforces.com/problemset/problem/1850/F) | `Codeforces` | `1300` | `weWereBothChildren.js` | Key algorithmic application from Day 2026-12-07. |
+| [Point on Spiral](https://codeforces.com/problemset/problem/279/A) | `Codeforces` | `1400` | `pointOnSpiral.js` | Key algorithmic application from Day 2026-12-07. |
+| [Row Major](https://codeforces.com/problemset/problem/1844/D) | `Codeforces` | `1400` | `rowMajor.js` | Key algorithmic application from Day 2026-12-07. |
+| [Routine Problem](https://codeforces.com/problemset/problem/337/B) | `Codeforces` | `1400` | `routineProblem.js` | Key algorithmic application from Day 2026-12-07. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

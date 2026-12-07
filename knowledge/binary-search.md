@@ -303,6 +303,10 @@ function lowerBound(arr, target) {
 | [Prime Matrix](https://codeforces.com/problemset/problem/271/B) | `Codeforces` | `1300` | `primeMatrix.js` | Key algorithmic application from Day 2026-12-06. |
 | [Paprika and Permutation](https://codeforces.com/problemset/problem/1617/C) | `Codeforces` | `1300` | `paprikaAndPermutation.js` | Key algorithmic application from Day 2026-12-06. |
 | [Unstable String](https://codeforces.com/problemset/problem/1535/C) | `Codeforces` | `1400` | `unstableString.js` | Key algorithmic application from Day 2026-12-06. |
+| [Meme Problem](https://codeforces.com/problemset/problem/1076/C) | `Codeforces` | `1300` | `memeProblem.js` | Key algorithmic application from Day 2026-12-07. |
+| [Cat, Fox and the Lonely Array](https://codeforces.com/problemset/problem/1973/B) | `Codeforces` | `1300` | `catFoxAndTheLonelyArray.js` | Key algorithmic application from Day 2026-12-07. |
+| [Yet Another Problem About Pairs Satisfying an Inequality](https://codeforces.com/problemset/problem/1703/F) | `Codeforces` | `1300` | `yetAnotherProblemAboutPairsSatisfyingAnInequality.js` | Key algorithmic application from Day 2026-12-07. |
+| [Recursive Queries](https://codeforces.com/problemset/problem/932/B) | `Codeforces` | `1300` | `recursiveQueries.js` | Key algorithmic application from Day 2026-12-07. |
 
 ---
 

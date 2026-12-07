@@ -293,6 +293,12 @@ class MinHeap {
 | [Maximum Crossings (Hard Version)](https://codeforces.com/problemset/problem/1676/H2) | `Codeforces` | `1500` | `maximumCrossingsHardVersion.js` | Key algorithmic application from Day 2026-12-05. |
 | [Sereja and Algorithm ](https://codeforces.com/problemset/problem/367/A) | `Codeforces` | `1500` | `serejaAndAlgorithm.js` | Key algorithmic application from Day 2026-12-05. |
 | [Reorder the Array](https://codeforces.com/problemset/problem/1007/A) | `Codeforces` | `1300` | `reorderTheArray.js` | Key algorithmic application from Day 2026-12-06. |
+| [Cat, Fox and the Lonely Array](https://codeforces.com/problemset/problem/1973/B) | `Codeforces` | `1300` | `catFoxAndTheLonelyArray.js` | Key algorithmic application from Day 2026-12-07. |
+| [Sharky Surfing](https://codeforces.com/problemset/problem/2037/D) | `Codeforces` | `1300` | `sharkySurfing.js` | Key algorithmic application from Day 2026-12-07. |
+| [Yet Another Problem About Pairs Satisfying an Inequality](https://codeforces.com/problemset/problem/1703/F) | `Codeforces` | `1300` | `yetAnotherProblemAboutPairsSatisfyingAnInequality.js` | Key algorithmic application from Day 2026-12-07. |
+| [Recursive Queries](https://codeforces.com/problemset/problem/932/B) | `Codeforces` | `1300` | `recursiveQueries.js` | Key algorithmic application from Day 2026-12-07. |
+| [Years](https://codeforces.com/problemset/problem/1424/G) | `Codeforces` | `1300` | `years.js` | Key algorithmic application from Day 2026-12-07. |
+| [You Are So Beautiful](https://codeforces.com/problemset/problem/1883/F) | `Codeforces` | `1400` | `youAreSoBeautiful.js` | Key algorithmic application from Day 2026-12-07. |
 
 ---
 

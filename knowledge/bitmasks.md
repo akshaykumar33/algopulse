@@ -184,6 +184,9 @@ function missingNumber(nums) {
 | [Gardener and the Array](https://codeforces.com/problemset/problem/1775/B) | `Codeforces` | `1300` | `gardenerAndTheArray.js` | Key algorithmic application from Day 2026-12-06. |
 | [Find The Array](https://codeforces.com/problemset/problem/1463/B) | `Codeforces` | `1400` | `findTheArray.js` | Key algorithmic application from Day 2026-12-06. |
 | [Skibidi Table](https://codeforces.com/problemset/problem/2093/D) | `Codeforces` | `1400` | `skibidiTable.js` | Key algorithmic application from Day 2026-12-06. |
+| [Getting Zero](https://codeforces.com/problemset/problem/1661/B) | `Codeforces` | `1300` | `gettingZero.js` | Key algorithmic application from Day 2026-12-07. |
+| [Cat, Fox and the Lonely Array](https://codeforces.com/problemset/problem/1973/B) | `Codeforces` | `1300` | `catFoxAndTheLonelyArray.js` | Key algorithmic application from Day 2026-12-07. |
+| [New Year's Eve](https://codeforces.com/problemset/problem/912/B) | `Codeforces` | `1300` | `newYearSEve.js` | Key algorithmic application from Day 2026-12-07. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

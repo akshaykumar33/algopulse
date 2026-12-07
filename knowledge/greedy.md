@@ -770,6 +770,19 @@ for (const x of arr) {
 | [Our Tanya is Crying Out Loud](https://codeforces.com/problemset/problem/940/B) | `Codeforces` | `1400` | `ourTanyaIsCryingOutLoud.js` | Key algorithmic application from Day 2026-12-06. |
 | [Find The Array](https://codeforces.com/problemset/problem/1463/B) | `Codeforces` | `1400` | `findTheArray.js` | Key algorithmic application from Day 2026-12-06. |
 | [Unstable String](https://codeforces.com/problemset/problem/1535/C) | `Codeforces` | `1400` | `unstableString.js` | Key algorithmic application from Day 2026-12-06. |
+| [Getting Zero](https://codeforces.com/problemset/problem/1661/B) | `Codeforces` | `1300` | `gettingZero.js` | Key algorithmic application from Day 2026-12-07. |
+| [Permutation Partitions](https://codeforces.com/problemset/problem/1326/C) | `Codeforces` | `1300` | `permutationPartitions.js` | Key algorithmic application from Day 2026-12-07. |
+| [Elemental Decompress](https://codeforces.com/problemset/problem/1768/C) | `Codeforces` | `1300` | `elementalDecompress.js` | Key algorithmic application from Day 2026-12-07. |
+| [Constructive Problem](https://codeforces.com/problemset/problem/1819/A) | `Codeforces` | `1300` | `constructiveProblem.js` | Key algorithmic application from Day 2026-12-07. |
+| [Cat, Fox and the Lonely Array](https://codeforces.com/problemset/problem/1973/B) | `Codeforces` | `1300` | `catFoxAndTheLonelyArray.js` | Key algorithmic application from Day 2026-12-07. |
+| [Sharky Surfing](https://codeforces.com/problemset/problem/2037/D) | `Codeforces` | `1300` | `sharkySurfing.js` | Key algorithmic application from Day 2026-12-07. |
+| [Yet Another Problem About Pairs Satisfying an Inequality](https://codeforces.com/problemset/problem/1703/F) | `Codeforces` | `1300` | `yetAnotherProblemAboutPairsSatisfyingAnInequality.js` | Key algorithmic application from Day 2026-12-07. |
+| [A Student's Dream](https://codeforces.com/problemset/problem/62/A) | `Codeforces` | `1300` | `aStudentSDream.js` | Key algorithmic application from Day 2026-12-07. |
+| [For Wizards, the Exam Is Easy, but I Couldn't Handle It](https://codeforces.com/problemset/problem/2072/D) | `Codeforces` | `1300` | `forWizardsTheExamIsEasyButICouldnTHandleIt.js` | Key algorithmic application from Day 2026-12-07. |
+| [DZY Loves Chemistry](https://codeforces.com/problemset/problem/445/B) | `Codeforces` | `1400` | `dZYLovesChemistry.js` | Key algorithmic application from Day 2026-12-07. |
+| [Mike and Fun](https://codeforces.com/problemset/problem/548/B) | `Codeforces` | `1400` | `mikeAndFun.js` | Key algorithmic application from Day 2026-12-07. |
+| [Row Major](https://codeforces.com/problemset/problem/1844/D) | `Codeforces` | `1400` | `rowMajor.js` | Key algorithmic application from Day 2026-12-07. |
+| [Routine Problem](https://codeforces.com/problemset/problem/337/B) | `Codeforces` | `1400` | `routineProblem.js` | Key algorithmic application from Day 2026-12-07. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
