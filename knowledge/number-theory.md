@@ -247,6 +247,10 @@ function sieve(maxN) {
 | [GCD-sequence](https://codeforces.com/problemset/problem/1980/D) | `Codeforces` | `1400` | `gCDSequence.js` | Key algorithmic application from Day 2026-12-05. |
 | [Not Assigning](https://codeforces.com/problemset/problem/1627/C) | `Codeforces` | `1400` | `notAssigning.js` | Key algorithmic application from Day 2026-12-05. |
 | [Prime Matrix](https://codeforces.com/problemset/problem/271/B) | `Codeforces` | `1300` | `primeMatrix.js` | Key algorithmic application from Day 2026-12-06. |
+| [New Year's Eve](https://codeforces.com/problemset/problem/912/B) | `Codeforces` | `1300` | `newYearSEve.js` | Key algorithmic application from Day 2026-12-07. |
+| [We Were Both Children](https://codeforces.com/problemset/problem/1850/F) | `Codeforces` | `1300` | `weWereBothChildren.js` | Key algorithmic application from Day 2026-12-07. |
+| [Row Major](https://codeforces.com/problemset/problem/1844/D) | `Codeforces` | `1400` | `rowMajor.js` | Key algorithmic application from Day 2026-12-07. |
+| [Routine Problem](https://codeforces.com/problemset/problem/337/B) | `Codeforces` | `1400` | `routineProblem.js` | Key algorithmic application from Day 2026-12-07. |
 
 ---
 

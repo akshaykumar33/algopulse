@@ -439,6 +439,14 @@ function constructMatrix(n, m) {
 | [Sofia and the Lost Operations](https://codeforces.com/problemset/problem/1980/C) | `Codeforces` | `1300` | `sofiaAndTheLostOperations.js` | Key algorithmic application from Day 2026-12-06. |
 | [Find The Array](https://codeforces.com/problemset/problem/1463/B) | `Codeforces` | `1400` | `findTheArray.js` | Key algorithmic application from Day 2026-12-06. |
 | [Three Garlands](https://codeforces.com/problemset/problem/911/C) | `Codeforces` | `1400` | `threeGarlands.js` | Key algorithmic application from Day 2026-12-06. |
+| [Knapsack](https://codeforces.com/problemset/problem/1446/A) | `Codeforces` | `1300` | `knapsack.js` | Key algorithmic application from Day 2026-12-07. |
+| [I Love 1543](https://codeforces.com/problemset/problem/2036/D) | `Codeforces` | `1300` | `iLove1543.js` | Key algorithmic application from Day 2026-12-07. |
+| [Fill in the Matrix](https://codeforces.com/problemset/problem/1868/A) | `Codeforces` | `1300` | `fillInTheMatrix.js` | Key algorithmic application from Day 2026-12-07. |
+| [Elemental Decompress](https://codeforces.com/problemset/problem/1768/C) | `Codeforces` | `1300` | `elementalDecompress.js` | Key algorithmic application from Day 2026-12-07. |
+| [New Year's Eve](https://codeforces.com/problemset/problem/912/B) | `Codeforces` | `1300` | `newYearSEve.js` | Key algorithmic application from Day 2026-12-07. |
+| [An express train to reveries](https://codeforces.com/problemset/problem/814/B) | `Codeforces` | `1300` | `anExpressTrainToReveries.js` | Key algorithmic application from Day 2026-12-07. |
+| [Insert Zero and Invert Prefix](https://codeforces.com/problemset/problem/1839/C) | `Codeforces` | `1300` | `insertZeroAndInvertPrefix.js` | Key algorithmic application from Day 2026-12-07. |
+| [Row Major](https://codeforces.com/problemset/problem/1844/D) | `Codeforces` | `1400` | `rowMajor.js` | Key algorithmic application from Day 2026-12-07. |
 
 ---
 

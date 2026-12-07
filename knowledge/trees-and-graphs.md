@@ -274,6 +274,9 @@ function dfsIterative(start, adj, n) {
 | [Not Assigning](https://codeforces.com/problemset/problem/1627/C) | `Codeforces` | `1400` | `notAssigning.js` | Key algorithmic application from Day 2026-12-05. |
 | [Useful Decomposition](https://codeforces.com/problemset/problem/981/C) | `Codeforces` | `1400` | `usefulDecomposition.js` | Key algorithmic application from Day 2026-12-05. |
 | [White-Black Balanced Subtrees](https://codeforces.com/problemset/problem/1676/G) | `Codeforces` | `1300` | `whiteBlackBalancedSubtrees.js` | Key algorithmic application from Day 2026-12-06. |
+| [Getting Zero](https://codeforces.com/problemset/problem/1661/B) | `Codeforces` | `1300` | `gettingZero.js` | Key algorithmic application from Day 2026-12-07. |
+| [Recursive Queries](https://codeforces.com/problemset/problem/932/B) | `Codeforces` | `1300` | `recursiveQueries.js` | Key algorithmic application from Day 2026-12-07. |
+| [DZY Loves Chemistry](https://codeforces.com/problemset/problem/445/B) | `Codeforces` | `1400` | `dZYLovesChemistry.js` | Key algorithmic application from Day 2026-12-07. |
 
 ---
 

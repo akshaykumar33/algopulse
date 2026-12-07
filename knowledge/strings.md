@@ -227,6 +227,7 @@ function isPalindrome(s) {
 | [Palindromifier](https://codeforces.com/problemset/problem/1421/C) | `Codeforces` | `1400` | `palindromifier.js` | Key algorithmic application from Day 2026-12-05. |
 | [Saraga](https://codeforces.com/problemset/problem/2045/C) | `Codeforces` | `1400` | `saraga.js` | Key algorithmic application from Day 2026-12-05. |
 | [Unstable String](https://codeforces.com/problemset/problem/1535/C) | `Codeforces` | `1400` | `unstableString.js` | Key algorithmic application from Day 2026-12-06. |
+| [Row Major](https://codeforces.com/problemset/problem/1844/D) | `Codeforces` | `1400` | `rowMajor.js` | Key algorithmic application from Day 2026-12-07. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
