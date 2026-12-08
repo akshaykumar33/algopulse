@@ -1,0 +1,48 @@
+{
+  "id": "LC-4014",
+  "file": "minimumTotalPriceAfterApplyingDiscounts",
+  "samples": [
+    {
+      "input": [
+        [
+          30,
+          21,
+          10
+        ],
+        [
+          60,
+          50
+        ]
+      ],
+      "output": 32.5
+    },
+    {
+      "input": [
+        [
+          100,
+          70
+        ],
+        [
+          50,
+          40,
+          10
+        ]
+      ],
+      "output": 92
+    },
+    {
+      "input": [
+        [
+          9,
+          7,
+          3
+        ],
+        [
+          100,
+          100
+        ]
+      ],
+      "output": 3
+    }
+  ]
+}

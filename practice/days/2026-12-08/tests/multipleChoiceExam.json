@@ -1,0 +1,10 @@
+{
+  "id": "CC-EXAM1",
+  "file": "multipleChoiceExam",
+  "samples": [
+    {
+      "input": "3\r\n6\r\nABCDAB\r\nABCDAB\r\n8\r\nDDCABCCA\r\nDNCBBBBA\r\n3\r\nCDD\r\nNDC",
+      "output": "6\r\n3\r\n1"
+    }
+  ]
+}

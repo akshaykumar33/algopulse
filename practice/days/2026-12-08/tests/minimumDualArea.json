@@ -1,0 +1,10 @@
+{
+  "id": "CC-DAREA",
+  "file": "minimumDualArea",
+  "samples": [
+    {
+      "input": "3\r\n1\r\n100 100\r\n4\r\n1 100\r\n100 100\r\n100 1\r\n1 1\r\n5\r\n1 100\r\n100 100\r\n100 1\r\n1 1\r\n50 50",
+      "output": "0\r\n0\r\n4851"
+    }
+  ]
+}

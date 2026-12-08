@@ -1,0 +1,10 @@
+{
+  "id": "CC-VALIDSTK",
+  "file": "validStackOperations",
+  "samples": [
+    {
+      "input": "2\n5\n1 1 0 0 1\n5\n1 0 0 1 1\n",
+      "output": "Valid\nInvalid\n"
+    }
+  ]
+}

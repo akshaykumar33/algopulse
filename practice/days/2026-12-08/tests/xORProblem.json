@@ -1,0 +1,10 @@
+{
+  "id": "2271C",
+  "file": "xORProblem",
+  "samples": [
+    {
+      "input": "2\n1\n2",
+      "output": "3\n1 1 1\n7\n2 2 1 0 2 0 1"
+    }
+  ]
+}

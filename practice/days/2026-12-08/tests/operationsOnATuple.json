@@ -1,0 +1,10 @@
+{
+  "id": "CC-TTUPLE",
+  "file": "operationsOnATuple",
+  "samples": [
+    {
+      "input": "2\r\n3 5 7\r\n6 5 10\r\n8 6 3\r\n9 7 8",
+      "output": "1\r\n2"
+    }
+  ]
+}

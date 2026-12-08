@@ -1,0 +1,10 @@
+{
+  "id": "CC-TRPLSRT",
+  "file": "tripleSort",
+  "samples": [
+    {
+      "input": "1\r\n4 2\r\n3 2 4 1",
+      "output": "1\r\n1 3 4"
+    }
+  ]
+}

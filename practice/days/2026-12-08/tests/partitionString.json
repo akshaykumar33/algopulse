@@ -1,0 +1,28 @@
+{
+  "id": "LC-3597",
+  "file": "partitionString",
+  "samples": [
+    {
+      "input": [
+        "abbccccd"
+      ],
+      "output": [
+        "a",
+        "b",
+        "bc",
+        "c",
+        "cc",
+        "d"
+      ]
+    },
+    {
+      "input": [
+        "aaaa"
+      ],
+      "output": [
+        "a",
+        "aa"
+      ]
+    }
+  ]
+}

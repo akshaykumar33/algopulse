@@ -1,0 +1,10 @@
+{
+  "id": "2272C",
+  "file": "yetAnotherBlackCellProblem",
+  "samples": [
+    {
+      "input": "4\n2 0\n1 3\n2 1\n1 3\n3 1\n2 5 7\n10 2\n0 6 8 10 13 14 16 19 25 31",
+      "output": "2\n1\n2\n3"
+    }
+  ]
+}
