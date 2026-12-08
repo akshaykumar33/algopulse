@@ -1,0 +1,24 @@
+{
+  "id": "LC-935",
+  "file": "knightDialer",
+  "samples": [
+    {
+      "input": [
+        1
+      ],
+      "output": 10
+    },
+    {
+      "input": [
+        2
+      ],
+      "output": 20
+    },
+    {
+      "input": [
+        3131
+      ],
+      "output": 136006598
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "CC-ICM0013",
+  "file": "luckyBoundaries",
+  "samples": [
+    {
+      "input": "1\n3",
+      "output": "3"
+    }
+  ]
+}

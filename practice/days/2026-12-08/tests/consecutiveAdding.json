@@ -1,0 +1,10 @@
+{
+  "id": "CC-CONSADD",
+  "file": "consecutiveAdding",
+  "samples": [
+    {
+      "input": "3\r\n2 2 2\r\n1 2\r\n0 1\r\n0 0\r\n0 0\r\n2 2 2\r\n1 2\r\n0 1\r\n0 0\r\n-1 0\r\n3 2 2\r\n1 1\r\n2 2\r\n3 3\r\n1 0\r\n2 0\r\n3 0",
+      "output": "Yes\r\nNo\r\nNo"
+    }
+  ]
+}

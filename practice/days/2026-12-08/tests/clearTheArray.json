@@ -1,0 +1,10 @@
+{
+  "id": "CC-CLEARARR",
+  "file": "clearTheArray",
+  "samples": [
+    {
+      "input": "3\n5 2 7\n9 10 11 12 13\n5 0 7\n9 9 9 9 9\n5 2 7\n9 1 2 3 10\n",
+      "output": "23\n45\n13\n"
+    }
+  ]
+}

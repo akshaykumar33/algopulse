@@ -1,0 +1,32 @@
+{
+  "id": "LC-3397",
+  "file": "maximumNumberOfDistinctElementsAfterOperations",
+  "samples": [
+    {
+      "input": [
+        [
+          1,
+          2,
+          2,
+          3,
+          3,
+          4
+        ],
+        2
+      ],
+      "output": 6
+    },
+    {
+      "input": [
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        1
+      ],
+      "output": 3
+    }
+  ]
+}

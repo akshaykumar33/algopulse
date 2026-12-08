@@ -1,0 +1,10 @@
+{
+  "id": "CC-CUTBOARD",
+  "file": "cutTheBoard",
+  "samples": [
+    {
+      "input": "4\n2 4\n3 3\n6 8\n7 5",
+      "output": "3\n4\n35\n24"
+    }
+  ]
+}

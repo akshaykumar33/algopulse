@@ -1,0 +1,10 @@
+{
+  "id": "CC-GOLMINE",
+  "file": "goldMining",
+  "samples": [
+    {
+      "input": "2\r\n1\r\n30 2 1\r\n3\r\n10 1 1\r\n20 2 2\r\n30 3 3",
+      "output": "10.00000 20.00000\r\n30.00000 30.00000"
+    }
+  ]
+}

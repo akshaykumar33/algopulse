@@ -1,0 +1,18 @@
+{
+  "id": "LC-3234",
+  "file": "countTheNumberOfSubstringsWithDominantOnes",
+  "samples": [
+    {
+      "input": [
+        "00011"
+      ],
+      "output": 5
+    },
+    {
+      "input": [
+        "101101"
+      ],
+      "output": 16
+    }
+  ]
+}

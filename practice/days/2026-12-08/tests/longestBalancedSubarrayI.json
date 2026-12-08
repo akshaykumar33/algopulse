@@ -1,0 +1,40 @@
+{
+  "id": "LC-3719",
+  "file": "longestBalancedSubarrayI",
+  "samples": [
+    {
+      "input": [
+        [
+          2,
+          5,
+          4,
+          3
+        ]
+      ],
+      "output": 4
+    },
+    {
+      "input": [
+        [
+          3,
+          2,
+          2,
+          5,
+          4
+        ]
+      ],
+      "output": 5
+    },
+    {
+      "input": [
+        [
+          1,
+          2,
+          3,
+          2
+        ]
+      ],
+      "output": 3
+    }
+  ]
+}

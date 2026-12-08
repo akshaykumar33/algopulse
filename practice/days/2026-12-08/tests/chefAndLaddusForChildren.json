@@ -1,0 +1,10 @@
+{
+  "id": "CC-CCBTS03",
+  "file": "chefAndLaddusForChildren",
+  "samples": [
+    {
+      "input": "3\n4 1\n3 4 2 5\n5 2\n1 5 3 7 9\n6 3\n1 12 7 9 5 17\n",
+      "output": "0\n2\n4\n"
+    }
+  ]
+}
