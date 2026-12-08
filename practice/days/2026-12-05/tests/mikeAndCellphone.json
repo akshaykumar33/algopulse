@@ -1,0 +1,18 @@
+[
+  {
+    "input": "3\n586",
+    "expected": "NO"
+  },
+  {
+    "input": "2\n09",
+    "expected": "NO"
+  },
+  {
+    "input": "9\n123456789",
+    "expected": "YES"
+  },
+  {
+    "input": "3\n911",
+    "expected": "YES"
+  }
+]

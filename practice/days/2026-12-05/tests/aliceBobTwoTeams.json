@@ -1,0 +1,14 @@
+[
+  {
+    "input": "5\n1 2 3 4 5\nABABA",
+    "expected": "11"
+  },
+  {
+    "input": "5\n1 2 3 4 5\nAAAAA",
+    "expected": "15"
+  },
+  {
+    "input": "1\n1\nB",
+    "expected": "1"
+  }
+]

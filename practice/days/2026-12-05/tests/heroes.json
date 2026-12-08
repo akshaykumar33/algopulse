@@ -1,0 +1,10 @@
+[
+  {
+    "input": "3\nTroll likes Dracul\nDracul likes Anka\nSnowy likes Hexadecimal\n210 200 180",
+    "expected": "30 3"
+  },
+  {
+    "input": "2\nAnka likes Chapay\nChapay likes Anka\n10000 50 50",
+    "expected": "1950 2"
+  }
+]

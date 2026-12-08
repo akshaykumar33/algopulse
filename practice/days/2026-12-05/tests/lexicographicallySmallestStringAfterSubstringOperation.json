@@ -1,0 +1,26 @@
+[
+  {
+    "args": [
+      "cbabc"
+    ],
+    "expected": "baabc"
+  },
+  {
+    "args": [
+      "aa"
+    ],
+    "expected": "az"
+  },
+  {
+    "args": [
+      "acbbc"
+    ],
+    "expected": "abaab"
+  },
+  {
+    "args": [
+      "leetcode"
+    ],
+    "expected": "kddsbncd"
+  }
+]

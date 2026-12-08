@@ -1,0 +1,6 @@
+[
+  {
+    "input": "1\r\n2 Dee\r\n010\r\n101",
+    "expected": "Dee"
+  }
+]

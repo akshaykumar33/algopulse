@@ -1,0 +1,6 @@
+[
+  {
+    "input": "2\na\nabba",
+    "expected": "0\n2"
+  }
+]

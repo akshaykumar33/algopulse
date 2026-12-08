@@ -1,0 +1,6 @@
+[
+  {
+    "input": "1\nababc 2",
+    "expected": "6"
+  }
+]
