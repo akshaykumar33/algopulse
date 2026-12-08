@@ -1,22 +1,20 @@
+'use strict';
+
+const fs = require('fs');
+
 function solve() {
-  const input = require('fs').readFileSync(0, 'utf-8').trim().split(/\r?\n/);
-  let line = 0;
-  const t = parseInt(input[line++]);
+  const tokens = fs.readFileSync(0, 'utf8').trim().split(/\s+/);
+  if (!tokens[0]) return;
+  let ptr = 0;
+  const t = Number(tokens[ptr++]);
   const out = [];
-
   for (let i = 0; i < t; i++) {
-    let [n, m, k] = input[line++].split(' ').map(Number);
-
-    const diff = Math.abs(n - m);
-
-    if (diff <= k) {
-      out.push(Math.max(n, m));
-    } else {
-      out.push(Math.min(n, m) + k);
-    }
+    const n = Number(tokens[ptr++]);
+    const m = Number(tokens[ptr++]);
+    const k = Number(tokens[ptr++]);
+    out.push(Math.max(0, Math.abs(n - m) - k));
   }
-
-  console.log(out.join('\n'));
+  process.stdout.write(out.join('\n') + '\n');
 }
 
 solve();
