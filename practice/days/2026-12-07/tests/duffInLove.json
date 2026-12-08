@@ -1,0 +1,14 @@
+{
+  "id": "588B",
+  "file": "duffInLove",
+  "samples": [
+    {
+      "input": "10",
+      "output": "10"
+    },
+    {
+      "input": "12",
+      "output": "6"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "LC-3848",
+  "file": "checkDigitorialPermutation",
+  "samples": [
+    {
+      "input": [
+        145
+      ],
+      "output": true
+    },
+    {
+      "input": [
+        10
+      ],
+      "output": false
+    }
+  ]
+}

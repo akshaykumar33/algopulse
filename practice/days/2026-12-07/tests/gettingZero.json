@@ -1,0 +1,10 @@
+{
+  "id": "1661B",
+  "file": "gettingZero",
+  "samples": [
+    {
+      "input": "4\n19 32764 10240 49",
+      "output": "14 4 4 15"
+    }
+  ]
+}

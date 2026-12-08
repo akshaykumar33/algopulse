@@ -1,0 +1,14 @@
+{
+  "id": "1203C",
+  "file": "commonDivisors1203c",
+  "samples": [
+    {
+      "input": "5\n1 2 3 4 5",
+      "output": "1"
+    },
+    {
+      "input": "6\n6 90 12 18 30 18",
+      "output": "4"
+    }
+  ]
+}
