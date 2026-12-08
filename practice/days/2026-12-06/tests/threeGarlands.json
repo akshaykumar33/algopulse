@@ -1,0 +1,10 @@
+[
+  {
+    "input": "2 2 3",
+    "expected": "YES"
+  },
+  {
+    "input": "4 2 3",
+    "expected": "NO"
+  }
+]
