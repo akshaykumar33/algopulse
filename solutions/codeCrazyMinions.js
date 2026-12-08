@@ -8,10 +8,10 @@ function solve() {
   let out = [];
   while (t--) {
     let s = input[ptr++];
-    let instructions = 2; // 1 load + 1 print for first char
+    let instructions = 2;
     for (let i = 1; i < s.length; i++) {
       let diff = (s.charCodeAt(i) - s.charCodeAt(i - 1) + 26) % 26;
-      instructions += diff + 1; // diff increments + 1 print
+      instructions += diff + 1;
     }
     if (instructions <= 11 * s.length) {
       out.push('YES');
