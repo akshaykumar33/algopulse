@@ -107,15 +107,19 @@ async function submitCodeforces(page, problem, code, { filePath, timeout = 45000
   page.on('dialog', (dialog) => dialog.accept().catch(() => {}));
   const useProblemset = Number(contestId) < 100000;
   const targetSubmitUrl = useProblemset ? 'https://codeforces.com/problemset/submit' : `https://codeforces.com/contest/${contestId}/submit`;
-  try {
-    await page.goto(targetSubmitUrl, { waitUntil: 'domcontentloaded', timeout: 20000 });
-  } catch {
-    await page.goto('https://codeforces.com/problemset/submit', { waitUntil: 'domcontentloaded', timeout: 25000 }).catch(() => {});
+  for (let navAttempt = 0; navAttempt < 2; navAttempt++) {
+    try {
+      await page.goto(targetSubmitUrl, { waitUntil: 'commit', timeout: 30000 });
+    } catch {
+      await page.goto('https://codeforces.com/problemset/submit', { waitUntil: 'commit', timeout: 30000 }).catch(() => {});
+    }
+    if (page.url().includes('/submit')) break;
+    await page.waitForTimeout(1500);
   }
 
   if (!page.url().includes('/submit')) {
     console.log(`    [Codeforces] Submit page redirected to ${page.url()}, falling back to problemset/submit ...`);
-    await page.goto('https://codeforces.com/problemset/submit', { waitUntil: 'domcontentloaded', timeout: 25000 }).catch(() => {});
+    await page.goto('https://codeforces.com/problemset/submit', { waitUntil: 'commit', timeout: 30000 }).catch(() => {});
   }
 
   // 1. Verify Authentication
