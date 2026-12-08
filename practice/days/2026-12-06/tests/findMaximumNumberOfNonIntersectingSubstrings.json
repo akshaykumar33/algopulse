@@ -1,0 +1,14 @@
+[
+  {
+    "args": [
+      "abcdeafdef"
+    ],
+    "expected": 2
+  },
+  {
+    "args": [
+      "bcdaaaab"
+    ],
+    "expected": 1
+  }
+]
