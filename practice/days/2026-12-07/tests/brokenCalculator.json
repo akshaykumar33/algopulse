@@ -1,0 +1,27 @@
+{
+  "id": "LC-991",
+  "file": "brokenCalculator",
+  "samples": [
+    {
+      "input": [
+        2,
+        3
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        5,
+        8
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        3,
+        10
+      ],
+      "output": 3
+    }
+  ]
+}

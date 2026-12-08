@@ -1,0 +1,54 @@
+{
+  "id": "LC-1503",
+  "file": "lastMomentBeforeAllAntsFallOutOfAPlank",
+  "samples": [
+    {
+      "input": [
+        4,
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "output": 4
+    },
+    {
+      "input": [
+        7,
+        [],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "output": 7
+    },
+    {
+      "input": [
+        7,
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        []
+      ],
+      "output": 7
+    }
+  ]
+}

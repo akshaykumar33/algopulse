@@ -1,0 +1,30 @@
+{
+  "id": "LC-4044",
+  "file": "countGoodCyclicRotations",
+  "samples": [
+    {
+      "input": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "output": 3
+    },
+    {
+      "input": [
+        [
+          1,
+          2,
+          1,
+          2
+        ]
+      ],
+      "output": 0
+    }
+  ]
+}

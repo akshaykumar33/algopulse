@@ -1,0 +1,41 @@
+{
+  "id": "LC-3737",
+  "file": "countSubarraysWithMajorityElementI",
+  "samples": [
+    {
+      "input": [
+        [
+          1,
+          2,
+          2,
+          3
+        ],
+        2
+      ],
+      "output": 5
+    },
+    {
+      "input": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        1
+      ],
+      "output": 10
+    },
+    {
+      "input": [
+        [
+          1,
+          2,
+          3
+        ],
+        4
+      ],
+      "output": 0
+    }
+  ]
+}

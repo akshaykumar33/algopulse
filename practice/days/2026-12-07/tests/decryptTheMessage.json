@@ -1,0 +1,18 @@
+{
+  "id": "LC-4131",
+  "file": "decryptTheMessage",
+  "samples": [
+    {
+      "input": [
+        "abc#1"
+      ],
+      "output": "zab"
+    },
+    {
+      "input": [
+        "az#2 bcd#27"
+      ],
+      "output": "yx abc"
+    }
+  ]
+}

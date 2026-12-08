@@ -1,0 +1,22 @@
+{
+  "id": "1271B",
+  "file": "blocks",
+  "samples": [
+    {
+      "input": "8\nBWWWWWWB",
+      "output": "3\n6 2 4"
+    },
+    {
+      "input": "4\nBWBB",
+      "output": "-1"
+    },
+    {
+      "input": "5\nWWWWW",
+      "output": "0"
+    },
+    {
+      "input": "3\nBWB",
+      "output": "2\n2 1"
+    }
+  ]
+}

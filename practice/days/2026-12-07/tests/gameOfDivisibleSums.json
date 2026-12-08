@@ -1,0 +1,39 @@
+{
+  "id": "LC-4113",
+  "file": "gameOfDivisibleSums",
+  "samples": [
+    {
+      "input": [
+        [
+          3,
+          6,
+          4
+        ]
+      ],
+      "output": 5
+    },
+    {
+      "input": [
+        [
+          6,
+          1,
+          2,
+          1,
+          2
+        ]
+      ],
+      "output": 12
+    },
+    {
+      "input": [
+        [
+          3,
+          3,
+          4,
+          5
+        ]
+      ],
+      "output": -3
+    }
+  ]
+}
