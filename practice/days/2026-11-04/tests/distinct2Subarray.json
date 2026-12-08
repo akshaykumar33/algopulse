@@ -1,0 +1,10 @@
+{
+  "id": "CC-DIS2SUB",
+  "file": "distinct2Subarray",
+  "samples": [
+    {
+      "input": "3\n2\n5 3\n1\n1\n4\n7 7 5 5\n",
+      "output": "2\n-1\n2"
+    }
+  ]
+}

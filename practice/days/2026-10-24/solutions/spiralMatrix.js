@@ -1,43 +1,22 @@
-var solve = function(matrix) {
-  let ans = [];
-  if (!matrix || matrix.length === 0) return ans;
-  let top = 0, bottom = matrix.length - 1;
-  let left = 0, right = matrix[0].length - 1;
+var spiralOrder = function(matrix) {
+  const res = [];
+  let top = 0;
+  let bottom = matrix.length - 1;
+  let left = 0;
+  let right = matrix[0].length - 1;
   while (top <= bottom && left <= right) {
-    for (let i = left; i <= right; i++) ans.push(matrix[top][i]);
+    for (let c = left; c <= right; c++) res.push(matrix[top][c]);
     top++;
-    for (let i = top; i <= bottom; i++) ans.push(matrix[i][right]);
+    for (let r = top; r <= bottom; r++) res.push(matrix[r][right]);
     right--;
     if (top <= bottom) {
-      for (let i = right; i >= left; i--) ans.push(matrix[bottom][i]);
+      for (let c = right; c >= left; c--) res.push(matrix[bottom][c]);
       bottom--;
     }
     if (left <= right) {
-      for (let i = bottom; i >= top; i--) ans.push(matrix[i][left]);
+      for (let r = bottom; r >= top; r--) res.push(matrix[r][left]);
       left++;
     }
   }
-  return ans;
+  return res;
 };
-
-if (require.main === module) {
-  const fs = require('fs');
-  try {
-    const raw = fs.readFileSync(0, 'utf-8').trim();
-    if (raw) {
-      const lines = raw.split(/\r?\n/).filter(Boolean);
-      for (const line of lines) {
-        try {
-          const parsed = JSON.parse(line);
-          const result = Array.isArray(parsed) && solve.length > 1 ? solve(...parsed) : solve(parsed);
-          console.log(JSON.stringify(result));
-        } catch {
-          console.log(JSON.stringify(solve(line)));
-        }
-      }
-    }
-  } catch (err) {
-    console.error('Local runner error:', err.message);
-  }
-}
-module.exports = solve;
