@@ -1,0 +1,18 @@
+[
+  {
+    "input": "sarana\nolahraga",
+    "expected": "saga"
+  },
+  {
+    "input": "berhiber\nwortelhijau",
+    "expected": "berhijau"
+  },
+  {
+    "input": "icpc\nicpc",
+    "expected": "icpc"
+  },
+  {
+    "input": "icpc\njakarta",
+    "expected": "-1"
+  }
+]

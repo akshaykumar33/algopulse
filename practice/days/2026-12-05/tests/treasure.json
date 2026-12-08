@@ -1,0 +1,18 @@
+[
+  {
+    "input": "(((#)((#)",
+    "expected": "1\n2"
+  },
+  {
+    "input": "()((#((#(#()",
+    "expected": "2\n2\n1"
+  },
+  {
+    "input": "#",
+    "expected": "-1"
+  },
+  {
+    "input": "(#)",
+    "expected": "-1"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "input": "4\nA\nB\nC\nD\nA-B 1:1\nA-C 2:2\nA-D 1:0\nB-C 1:0\nB-D 0:3\nC-D 0:3",
+    "expected": "A\nD"
+  },
+  {
+    "input": "2\na\nA\na-A 2:1",
+    "expected": "a"
+  }
+]
