@@ -1,0 +1,14 @@
+{
+  "id": "912B",
+  "file": "newYearSEve",
+  "samples": [
+    {
+      "input": "4 3",
+      "output": "7"
+    },
+    {
+      "input": "6 6",
+      "output": "7"
+    }
+  ]
+}

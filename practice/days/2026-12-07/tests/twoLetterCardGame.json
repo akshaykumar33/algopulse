@@ -1,0 +1,41 @@
+{
+  "id": "LC-3664",
+  "file": "twoLetterCardGame",
+  "samples": [
+    {
+      "input": [
+        [
+          "aa",
+          "ab",
+          "ba",
+          "ac"
+        ],
+        "a"
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        [
+          "aa",
+          "ab",
+          "ba"
+        ],
+        "a"
+      ],
+      "output": 1
+    },
+    {
+      "input": [
+        [
+          "aa",
+          "ab",
+          "ba",
+          "ac"
+        ],
+        "b"
+      ],
+      "output": 0
+    }
+  ]
+}

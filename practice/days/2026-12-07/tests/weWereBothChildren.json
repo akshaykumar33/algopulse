@@ -1,0 +1,10 @@
+{
+  "id": "1850F",
+  "file": "weWereBothChildren",
+  "samples": [
+    {
+      "input": "7\n5\n1 2 3 4 5\n3\n2 2 2\n6\n3 1 3 4 9 10\n9\n1 3 2 4 2 3 7 8 5\n1\n10\n8\n7 11 6 8 12 4 4 8\n10\n9 11 9 12 1 7 2 5 8 10",
+      "output": "3\n3\n3\n5\n0\n4\n4"
+    }
+  ]
+}

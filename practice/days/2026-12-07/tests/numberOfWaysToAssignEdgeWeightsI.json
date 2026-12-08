@@ -1,0 +1,40 @@
+{
+  "id": "LC-3558",
+  "file": "numberOfWaysToAssignEdgeWeightsI",
+  "samples": [
+    {
+      "input": [
+        [
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "output": 1
+    },
+    {
+      "input": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      ],
+      "output": 2
+    }
+  ]
+}

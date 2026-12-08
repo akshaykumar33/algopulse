@@ -1,0 +1,24 @@
+{
+  "id": "LC-3863",
+  "file": "minimumOperationsToSortAString",
+  "samples": [
+    {
+      "input": [
+        "dog"
+      ],
+      "output": 1
+    },
+    {
+      "input": [
+        "card"
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        "gf"
+      ],
+      "output": -1
+    }
+  ]
+}

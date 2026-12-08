@@ -1,0 +1,40 @@
+{
+  "id": "LC-849",
+  "file": "maximizeDistanceToClosestPerson",
+  "samples": [
+    {
+      "input": [
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output": 3
+    },
+    {
+      "input": [
+        [
+          0,
+          1
+        ]
+      ],
+      "output": 1
+    }
+  ]
+}

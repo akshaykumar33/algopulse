@@ -1,0 +1,10 @@
+{
+  "id": "132A",
+  "file": "turingTape",
+  "samples": [
+    {
+      "input": "Hello, World!",
+      "output": "238\n108\n112\n0\n64\n194\n48\n26\n244\n168\n24\n16\n162"
+    }
+  ]
+}
