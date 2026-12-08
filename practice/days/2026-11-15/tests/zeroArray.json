@@ -1,0 +1,14 @@
+{
+  "id": "1201B",
+  "file": "zeroArray",
+  "samples": [
+    {
+      "input": "4\n1 1 2 2\n",
+      "output": "YES"
+    },
+    {
+      "input": "6\n1 2 3 4 5 6\n",
+      "output": "NO"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "748B",
+  "file": "santaClausAndKeyboardCheck",
+  "samples": [
+    {
+      "input": "helloworld\nehoolwlroz\n",
+      "output": "3\nh e\nl o\nd z"
+    },
+    {
+      "input": "hastalavistababy\nhastalavistababy\n",
+      "output": "0"
+    },
+    {
+      "input": "merrychristmas\nchristmasmerry\n",
+      "output": "-1"
+    }
+  ]
+}
