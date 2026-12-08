@@ -1,0 +1,14 @@
+[
+  {
+    "input": "9\nRBGRRBRGG",
+    "expected": "2\nRBGRGBRGR"
+  },
+  {
+    "input": "8\nBBBGBRRR",
+    "expected": "2\nBRBGBRGR"
+  },
+  {
+    "input": "13\nBBRRRRGGGGGRR",
+    "expected": "6\nBGRBRBGBGBGRG"
+  }
+]

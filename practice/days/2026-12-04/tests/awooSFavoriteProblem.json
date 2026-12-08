@@ -1,0 +1,6 @@
+[
+  {
+    "input": "5\n3\ncab\ncab\n1\na\nb\n6\nabbabc\nbbaacb\n10\nbcaabababc\ncbbababaac\n2\nba\nab",
+    "expected": "YES\nNO\nYES\nYES\nNO"
+  }
+]
