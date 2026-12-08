@@ -1,38 +1,15 @@
-var solve = function(nums) {
-  let dp = [];
-  for (let x of nums) {
-    let l = 0, r = dp.length;
+var lengthOfLIS = function(nums) {
+  const tails = [];
+  for (let i = 0; i < nums.length; i++) {
+    const x = nums[i];
+    let l = 0;
+    let r = tails.length;
     while (l < r) {
-      let mid = (l + r) >> 1;
-      if (dp[mid] < x) {
-        l = mid + 1;
-      } else {
-        r = mid;
-      }
+      const m = (l + r) >> 1;
+      if (tails[m] < x) l = m + 1;
+      else r = m;
     }
-    dp[l] = x;
+    tails[l] = x;
   }
-  return dp.length;
+  return tails.length;
 };
-
-if (require.main === module) {
-  const fs = require('fs');
-  try {
-    const raw = fs.readFileSync(0, 'utf-8').trim();
-    if (raw) {
-      const lines = raw.split(/\r?\n/).filter(Boolean);
-      for (const line of lines) {
-        try {
-          const parsed = JSON.parse(line);
-          const result = Array.isArray(parsed) && solve.length > 1 ? solve(...parsed) : solve(parsed);
-          console.log(JSON.stringify(result));
-        } catch {
-          console.log(JSON.stringify(solve(line)));
-        }
-      }
-    }
-  } catch (err) {
-    console.error('Local runner error:', err.message);
-  }
-}
-module.exports = solve;

@@ -1,27 +1,16 @@
 const fs = require('fs');
-
-function solve() {
-    const input = fs.readFileSync(0, 'utf-8').trim().split(/\r?\n/);
-    if (input.length === 0 || input[0] === '') return;
-    
-    let t = parseInt(input[0], 10);
-    let lineIdx = 1;
-    let out = [];
-    
-    while (t--) {
-        if (lineIdx >= input.length) break;
-        const parts = input[lineIdx++].trim().split(/\s+/);
-        const n = parseInt(parts[0], 10);
-        const k = parseInt(parts[1], 10);
-        
-        if (n % k === 0) {
-            out.push("YES");
-        } else {
-            out.push("NO");
-        }
-    }
-    
-    console.log(out.join('\n'));
+const toks = fs.readFileSync(0, 'utf8').trim().split(/\s+/);
+let ptr = 0;
+const t = +toks[ptr++];
+const out = [];
+for (let tc = 0; tc < t; tc++) {
+  const n = +toks[ptr++];
+  const x = +toks[ptr++];
+  let best = 0;
+  for (let i = 0; i < n; i++) {
+    const v = +toks[ptr++];
+    if (v % x === 0 && v > best) best = v;
+  }
+  out.push(best);
 }
-
-solve();
+console.log(out.join('\n'));

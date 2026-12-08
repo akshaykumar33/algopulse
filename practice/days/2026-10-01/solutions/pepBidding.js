@@ -1,39 +1,17 @@
 const fs = require('fs');
-
-function solve() {
-    const lines = fs.readFileSync(0, 'utf-8').trim().split(/\r?\n/);
-    if (lines.length === 0 || lines[0] === '') return;
-    
-    const t = parseInt(lines[0], 10);
-    let lineIdx = 1;
-    const out = [];
-    
-    for (let i = 0; i < t; i++) {
-        const n = parseInt(lines[lineIdx++], 10);
-        const aAttack = lines[lineIdx++].split(' ').map(Number);
-        const aDefense = lines[lineIdx++].split(' ').map(Number);
-        const cAttack = lines[lineIdx++].split(' ').map(Number);
-        const cDefense = lines[lineIdx++].split(' ').map(Number);
-        
-        const sumAAttack = aAttack.reduce((acc, val) => acc + val, 0);
-        const sumADefense = aDefense.reduce((acc, val) => acc + val, 0);
-        
-        const sumCAttack = cAttack.reduce((acc, val) => acc + val, 0);
-        const sumCDefense = cDefense.reduce((acc, val) => acc + val, 0);
-        
-        const totalA = sumAAttack + sumADefense;
-        const totalC = sumCAttack + sumCDefense;
-        
-        if (totalA > totalC) {
-            out.push('Draft');
-        } else if (totalC > totalA) {
-            out.push('Chestnut');
-        } else {
-            out.push('Draw');
-        }
-    }
-    
-    console.log(out.join('\n'));
+const toks = fs.readFileSync(0, 'utf8').trim().split(/\s+/);
+let ptr = 0;
+const t = +toks[ptr++];
+const out = [];
+for (let tc = 0; tc < t; tc++) {
+  const n = +toks[ptr++];
+  let attA = 0, defA = 0, attP = 0, defP = 0;
+  for (let i = 0; i < n; i++) attA += +toks[ptr++];
+  for (let i = 0; i < n; i++) defA += +toks[ptr++];
+  for (let i = 0; i < n; i++) attP += +toks[ptr++];
+  for (let i = 0; i < n; i++) defP += +toks[ptr++];
+  if (attA > attP && defA > defP) out.push('A');
+  else if (attP > attA && defP > defA) out.push('P');
+  else out.push('DRAW');
 }
-
-solve();
+console.log(out.join('\n'));
