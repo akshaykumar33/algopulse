@@ -1,1 +1,104 @@
-[]
+[
+  {
+    "ops": [
+      "RideSharingSystem",
+      "addRider",
+      "addDriver",
+      "addRider",
+      "matchDriverWithRider",
+      "addDriver",
+      "cancelRider",
+      "matchDriverWithRider",
+      "matchDriverWithRider"
+    ],
+    "args": [
+      [],
+      [
+        3
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [],
+      [
+        5
+      ],
+      [
+        3
+      ],
+      [],
+      []
+    ],
+    "expected": [
+      null,
+      null,
+      null,
+      null,
+      [
+        2,
+        3
+      ],
+      null,
+      null,
+      [
+        5,
+        1
+      ],
+      [
+        -1,
+        -1
+      ]
+    ]
+  },
+  {
+    "ops": [
+      "RideSharingSystem",
+      "addRider",
+      "addDriver",
+      "addDriver",
+      "matchDriverWithRider",
+      "addRider",
+      "cancelRider",
+      "matchDriverWithRider"
+    ],
+    "args": [
+      [],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [],
+      [
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "expected": [
+      null,
+      null,
+      null,
+      null,
+      [
+        8,
+        8
+      ],
+      null,
+      null,
+      [
+        -1,
+        -1
+      ]
+    ]
+  }
+]
