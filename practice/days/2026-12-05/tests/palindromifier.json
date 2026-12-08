@@ -1,0 +1,14 @@
+[
+  {
+    "input": "abac",
+    "expected": "2\nR 2\nR 5"
+  },
+  {
+    "input": "acccc",
+    "expected": "2\nL 4\nL 2"
+  },
+  {
+    "input": "hannah",
+    "expected": "0"
+  }
+]

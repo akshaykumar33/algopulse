@@ -1,0 +1,6 @@
+[
+  {
+    "input": "zyxxxxxxyyz\n5\n5 5\n1 3\n1 11\n1 4\n3 6",
+    "expected": "YES\nYES\nNO\nYES\nNO"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "args": [
+      "leetcoder"
+    ],
+    "expected": true
+  },
+  {
+    "args": [
+      "bbcd"
+    ],
+    "expected": false
+  }
+]

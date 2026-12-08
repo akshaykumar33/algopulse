@@ -1,0 +1,14 @@
+[
+  {
+    "input": "4\n1 3 2 0",
+    "expected": "2"
+  },
+  {
+    "input": "7\n1 3 3 2 1 2 3",
+    "expected": "0"
+  },
+  {
+    "input": "2\n2 2",
+    "expected": "1"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "args": [
+      [
+        "a==b",
+        "b!=a"
+      ]
+    ],
+    "expected": false
+  },
+  {
+    "args": [
+      [
+        "b==a",
+        "a==b"
+      ]
+    ],
+    "expected": true
+  }
+]
