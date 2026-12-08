@@ -1,0 +1,14 @@
+{
+  "id": "809A",
+  "file": "doYouWantADate",
+  "samples": [
+    {
+      "input": "2\n4 7\n",
+      "output": "3"
+    },
+    {
+      "input": "3\n4 3 1\n",
+      "output": "9"
+    }
+  ]
+}

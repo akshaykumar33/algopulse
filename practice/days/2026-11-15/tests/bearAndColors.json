@@ -1,0 +1,14 @@
+{
+  "id": "643A",
+  "file": "bearAndColors",
+  "samples": [
+    {
+      "input": "4\n1 2 1 2\n",
+      "output": "7 3 0 0"
+    },
+    {
+      "input": "3\n1 1 1\n",
+      "output": "6 0 0"
+    }
+  ]
+}

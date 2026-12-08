@@ -1,0 +1,14 @@
+[
+  {
+    "input": "[\"aa\",\"ab\",\"bc\"]\n",
+    "output": "4"
+  },
+  {
+    "input": "[\"ab\",\"b\"]\n",
+    "output": "2"
+  },
+  {
+    "input": "[\"aaa\",\"c\",\"aba\"]\n",
+    "output": "6"
+  }
+]
