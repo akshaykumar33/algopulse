@@ -1,32 +1,25 @@
+'use strict';
+
 const fs = require('fs');
 
 function solve() {
-    const lines = fs.readFileSync(0, 'utf-8').trim().split(/\r?\n/);
-    if (lines.length === 0 || lines[0] === '') return;
-    const t = parseInt(lines[0]);
-    const out = [];
-    let lineIdx = 1;
-    for (let i = 0; i < t; i++) {
-        const [n, x] = lines[lineIdx++].split(' ').map(Number);
-        const a = lines[lineIdx++].split(' ').map(Number);
-        a.sort((p, q) => p - q);
-        let cur = x;
-        let ok = true;
-        for (let j = 0; j < n; j++) {
-            if (a[j] <= cur) {
-                cur -= a[j];
-            } else {
-                ok = false;
-                break;
-            }
-        }
-        if (ok) {
-            out.push("YES");
-        } else {
-            out.push("NO");
-        }
+  const tokens = fs.readFileSync(0, 'utf8').trim().split(/\s+/);
+  if (!tokens[0]) return;
+  const delta = { p: 100, m: 50, c: 200, a: -50, i: -100, e: -150, 0: 0 };
+  let ptr = 0;
+  const t = Number(tokens[ptr++]);
+  const out = [];
+  for (let tc = 0; tc < t; tc++) {
+    const s = tokens[ptr++];
+    let cur = 0;
+    let mn = 0;
+    for (let j = 0; j < s.length; j++) {
+      cur += (delta[s[j]] || 0) - 10;
+      if (cur < mn) mn = cur;
     }
-    console.log(out.join('\n'));
+    out.push(-mn);
+  }
+  process.stdout.write(out.join('\n') + '\n');
 }
 
 solve();

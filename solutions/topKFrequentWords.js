@@ -1,37 +1,13 @@
 var topKFrequent = function(words, k) {
-  let freq = {};
-  for (let w of words) {
-    freq[w] = (freq[w] || 0) + 1;
+  const freq = new Map();
+  for (let i = 0; i < words.length; i++) {
+    freq.set(words[i], (freq.get(words[i]) || 0) + 1);
   }
-  let arr = Object.keys(freq);
-  arr.sort((a, b) => {
-    if (freq[b] !== freq[a]) {
-      return freq[b] - freq[a];
-    }
-    return a.localeCompare(b);
+  const uniq = Array.from(freq.keys());
+  uniq.sort((a, b) => {
+    const d = freq.get(b) - freq.get(a);
+    if (d !== 0) return d;
+    return a < b ? -1 : (a > b ? 1 : 0);
   });
-  return arr.slice(0, k);
+  return uniq.slice(0, k);
 };
-
-var solve = function(words, k) {
-  return topKFrequent(words, k);
-};
-
-if (require.main === module) {
-  const fs = require('fs');
-  try {
-    const raw = fs.readFileSync(0, 'utf-8').trim();
-    if (raw) {
-      const lines = raw.split(/\r?\n/).filter(Boolean);
-      for (let i = 0; i < lines.length; i += 2) {
-        const words = JSON.parse(lines[i]);
-        const k = JSON.parse(lines[i + 1]);
-        const result = solve(words, k);
-        console.log(JSON.stringify(result));
-      }
-    }
-  } catch (err) {
-    console.error('Local runner error:', err.message);
-  }
-}
-module.exports = solve;
