@@ -1,0 +1,20 @@
+[
+  {
+    "args": [
+      2
+    ],
+    "expected": 3
+  },
+  {
+    "args": [
+      9
+    ],
+    "expected": 6
+  },
+  {
+    "args": [
+      12
+    ],
+    "expected": 7
+  }
+]
