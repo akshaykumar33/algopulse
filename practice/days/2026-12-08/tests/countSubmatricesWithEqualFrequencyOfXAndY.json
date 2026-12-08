@@ -1,0 +1,53 @@
+{
+  "id": "LC-3212",
+  "file": "countSubmatricesWithEqualFrequencyOfXAndY",
+  "samples": [
+    {
+      "input": [
+        [
+          [
+            "X",
+            "Y",
+            "."
+          ],
+          [
+            "Y",
+            ".",
+            "."
+          ]
+        ]
+      ],
+      "output": 3
+    },
+    {
+      "input": [
+        [
+          [
+            "X",
+            "X"
+          ],
+          [
+            "X",
+            "Y"
+          ]
+        ]
+      ],
+      "output": 0
+    },
+    {
+      "input": [
+        [
+          [
+            ".",
+            "."
+          ],
+          [
+            ".",
+            "."
+          ]
+        ]
+      ],
+      "output": 0
+    }
+  ]
+}

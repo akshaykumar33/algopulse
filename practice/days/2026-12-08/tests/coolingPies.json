@@ -1,0 +1,10 @@
+{
+  "id": "CC-COOLING",
+  "file": "coolingPies",
+  "samples": [
+    {
+      "input": "2\n3\n10 30 20\n30 10 20\n5\n9 7 16 4 8\n8 3 14 10 10\n",
+      "output": "3\n4\n"
+    }
+  ]
+}

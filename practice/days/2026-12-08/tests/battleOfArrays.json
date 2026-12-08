@@ -1,0 +1,10 @@
+{
+  "id": "2181B",
+  "file": "battleOfArrays",
+  "samples": [
+    {
+      "input": "2\n1 1\n70\n90\n2 3\n30 30\n20 20 40",
+      "output": "Alice\nBob"
+    }
+  ]
+}

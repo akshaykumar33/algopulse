@@ -1,0 +1,10 @@
+{
+  "id": "CC-MEXSTR",
+  "file": "binaryStringMEX",
+  "samples": [
+    {
+      "input": "2\r\n1001011\r\n1111",
+      "output": "1100\r\n0"
+    }
+  ]
+}

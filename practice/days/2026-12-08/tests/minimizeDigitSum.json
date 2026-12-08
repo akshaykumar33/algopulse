@@ -1,0 +1,10 @@
+{
+  "id": "CC-MNDIGSUM",
+  "file": "minimizeDigitSum",
+  "samples": [
+    {
+      "input": "3\n216 2 7\n256 2 4\n31 3 5",
+      "output": "6\n2\n5"
+    }
+  ]
+}

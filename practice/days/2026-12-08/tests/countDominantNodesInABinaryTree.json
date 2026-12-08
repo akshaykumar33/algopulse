@@ -1,0 +1,32 @@
+{
+  "id": "LC-3997",
+  "file": "countDominantNodesInABinaryTree",
+  "samples": [
+    {
+      "input": [
+        [
+          5,
+          3,
+          8,
+          2,
+          4,
+          7,
+          1
+        ]
+      ],
+      "output": 5
+    },
+    {
+      "input": [
+        [
+          1,
+          2,
+          3,
+          1,
+          2
+        ]
+      ],
+      "output": 4
+    }
+  ]
+}

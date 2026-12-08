@@ -1,0 +1,10 @@
+{
+  "id": "CC-CONDEL",
+  "file": "consecutiveDeletions",
+  "samples": [
+    {
+      "input": "3\r\n5 3\r\n1 0 1 0 1\r\n4 4\r\n1 1 0 1\r\n3 1\r\n1 1 0",
+      "output": "3\r\n6\r\n2"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "2284C1",
+  "file": "disgustingPlusGCDConstructiveVersion",
+  "samples": [
+    {
+      "input": "3\n2\n7 12\n3\n7 9 12\n7\n8 76 49 26 24 80 99",
+      "output": "7 12\n7 25 12\n9 77 50 27 25 81 100"
+    }
+  ]
+}

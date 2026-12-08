@@ -1,0 +1,56 @@
+{
+  "id": "LC-3527",
+  "file": "findTheMostCommonResponse",
+  "samples": [
+    {
+      "input": [
+        [
+          [
+            "good",
+            "ok",
+            "good",
+            "ok"
+          ],
+          [
+            "ok",
+            "bad",
+            "good",
+            "ok",
+            "ok"
+          ],
+          [
+            "good"
+          ],
+          [
+            "bad"
+          ]
+        ]
+      ],
+      "output": "good"
+    },
+    {
+      "input": [
+        [
+          [
+            "good",
+            "ok",
+            "good"
+          ],
+          [
+            "ok",
+            "bad"
+          ],
+          [
+            "bad",
+            "notsure"
+          ],
+          [
+            "great",
+            "good"
+          ]
+        ]
+      ],
+      "output": "bad"
+    }
+  ]
+}

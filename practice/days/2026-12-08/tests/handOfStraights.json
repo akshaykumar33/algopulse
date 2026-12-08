@@ -1,0 +1,36 @@
+{
+  "id": "LC-846",
+  "file": "handOfStraights",
+  "samples": [
+    {
+      "input": [
+        [
+          1,
+          2,
+          3,
+          6,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        3
+      ],
+      "output": true
+    },
+    {
+      "input": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        4
+      ],
+      "output": false
+    }
+  ]
+}

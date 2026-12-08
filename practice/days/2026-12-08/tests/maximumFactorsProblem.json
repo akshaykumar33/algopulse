@@ -1,0 +1,10 @@
+{
+  "id": "CC-MXFACS",
+  "file": "maximumFactorsProblem",
+  "samples": [
+    {
+      "input": "3\n3\n4\n6\n",
+      "output": "3\n2\n2\n"
+    }
+  ]
+}
