@@ -1,0 +1,23 @@
+[
+  {
+    "args": [
+      "aa",
+      "aaaa"
+    ],
+    "expected": 3
+  },
+  {
+    "args": [
+      "xyz",
+      "xyzz"
+    ],
+    "expected": 2
+  },
+  {
+    "args": [
+      "cbc",
+      "cbcdbc"
+    ],
+    "expected": 4
+  }
+]

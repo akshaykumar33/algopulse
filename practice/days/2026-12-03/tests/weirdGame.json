@@ -1,0 +1,22 @@
+[
+  {
+    "input": "2\n0111\n0001",
+    "expected": "First"
+  },
+  {
+    "input": "3\n110110\n001001",
+    "expected": "First"
+  },
+  {
+    "input": "3\n111000\n000111",
+    "expected": "Draw"
+  },
+  {
+    "input": "4\n01010110\n00101101",
+    "expected": "First"
+  },
+  {
+    "input": "4\n01100000\n10010011",
+    "expected": "Second"
+  }
+]
