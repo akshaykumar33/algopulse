@@ -910,14 +910,14 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-ONP",
-      "name": "Transform the Expression",
-      "rating": 1250,
+      "id": "CC-MXSCWN",
+      "name": "Maximum Score",
+      "rating": 843,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/ONP",
-      "file": "transformTheExpression",
+      "url": "https://www.codechef.com/problems/MXSCWN",
+      "file": "maximumScore",
       "template": "templates/codechef.js"
     },
     {
@@ -1102,14 +1102,14 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-CHFIDEAL",
-      "name": "Chef and An Ideal Problem",
-      "rating": 1294,
+      "id": "CC-FINDK3",
+      "name": "FIND A and B",
+      "rating": 802,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/CHFIDEAL",
-      "file": "chefAndAnIdealProblem",
+      "url": "https://www.codechef.com/problems/FINDK3",
+      "file": "fINDAAndB",
       "template": "templates/codechef.js"
     },
     {

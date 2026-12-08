@@ -918,14 +918,14 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-UELPQ01",
-      "name": "Chef Solves Sudoku",
-      "rating": 1450,
+      "id": "CC-DIS2SUB",
+      "name": "Distinct 2 Subarray",
+      "rating": 870,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/UELPQ01",
-      "file": "chefSolvesSudoku",
+      "url": "https://www.codechef.com/problems/DIS2SUB",
+      "file": "distinct2Subarray",
       "template": "templates/codechef.js"
     },
     {

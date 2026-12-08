@@ -971,14 +971,14 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-GUESSIT",
-      "name": "Guess the Number",
-      "rating": 1660,
+      "id": "CC-CCISLAND",
+      "name": "Chef On Island",
+      "rating": 878,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/GUESSIT",
-      "file": "guessTheNumber",
+      "url": "https://www.codechef.com/problems/CCISLAND",
+      "file": "chefOnIsland",
       "template": "templates/codechef.js"
     },
     {
