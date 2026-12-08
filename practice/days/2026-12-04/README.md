@@ -1,9 +1,9 @@
 # Day 71 — 2026-12-04
 
-> **Day Status:** ✅ **FINISHED** (0/74 Verified, 0/74 Submissions Processed, 0 Accepted)
+> **Day Status:** ✅ **FINISHED** (0/99 Verified, 99/99 Submissions Processed, 99 Accepted)
 
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
-**Total Problems:** 74
+**Total Problems:** 99
 
 Solve each problem at the repo root starting from the designated template, then run the verifier:
 
@@ -81,11 +81,36 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 64 | `LeetCode` | [ ] | [LC-3723 — Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | Medium | `maximizeSumOfSquaresOfDigits.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/maximizeSumOfSquaresOfDigits.md) |
 | 65 | `LeetCode` | [ ] | [LC-3733 — Minimum Time to Complete All Deliveries](https://leetcode.com/problems/minimum-time-to-complete-all-deliveries/) | Medium | `minimumTimeToCompleteAllDeliveries.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumTimeToCompleteAllDeliveries.md) |
 | 66 | `LeetCode` | [ ] | [LC-1818 — Minimum Absolute Sum Difference](https://leetcode.com/problems/minimum-absolute-sum-difference/) | Medium | `minimumAbsoluteSumDifference.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumAbsoluteSumDifference.md) |
-| 67 | `CodeChef` | [ ] | [CC-STONEMOV — Stone Moving](https://www.codechef.com/problems/STONEMOV) | 1360 | `stoneMoving.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/stoneMoving.md) |
-| 68 | `CodeChef` | [ ] | [CC-GRIDMEX — Grid MEX](https://www.codechef.com/problems/GRIDMEX) | 1328 | `gridMEX.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/gridMEX.md) |
-| 69 | `CodeChef` | [ ] | [CC-MAXEQEASY — Equal Pairs (Easy)](https://www.codechef.com/problems/MAXEQEASY) | 1338 | `equalPairsEasy.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/equalPairsEasy.md) |
-| 70 | `CodeChef` | [ ] | [CC-FAOCU — Anagram Occurrences](https://www.codechef.com/problems/FAOCU) | 1350 | `anagramOccurrences.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/anagramOccurrences.md) |
-| 71 | `CodeChef` | [ ] | [CC-DISTARR — Distinct Arrays ](https://www.codechef.com/problems/DISTARR) | 1316 | `distinctArrays.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/distinctArrays.md) |
-| 72 | `CodeChef` | [ ] | [CC-ROYALTOUR — Royal Tour](https://www.codechef.com/problems/ROYALTOUR) | 1333 | `royalTour.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/royalTour.md) |
-| 73 | `CodeChef` | [ ] | [CC-LARGESUB — Largest Subsequence](https://www.codechef.com/problems/LARGESUB) | 1350 | `largestSubsequence.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/largestSubsequence.md) |
-| 74 | `CodeChef` | [ ] | [CC-SUMOFPROD1 — Sum of Product 1](https://www.codechef.com/problems/SUMOFPROD1) | 1340 | `sumOfProduct1.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/sumOfProduct1.md) |
+| 67 | `CodeChef` | [ ] | [CC-MYSARA — Mysterious Sequence](https://www.codechef.com/problems/MYSARA) | 1939 | `mysteriousSequence.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/mysteriousSequence.md) |
+| 68 | `CodeChef` | [ ] | [CC-SUB7NUM — Subsequence-Numbers Divisible by 7](https://www.codechef.com/problems/SUB7NUM) | 1943 | `subsequenceNumbersDivisibleBy7.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/subsequenceNumbersDivisibleBy7.md) |
+| 69 | `CodeChef` | [ ] | [CC-CHEFK1 — Chef Designed a Network](https://www.codechef.com/problems/CHEFK1) | 1945 | `chefDesignedANetwork.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefDesignedANetwork.md) |
+| 70 | `CodeChef` | [ ] | [CC-CONVSTR — Convert the String](https://www.codechef.com/problems/CONVSTR) | 1991 | `convertTheString.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/convertTheString.md) |
+| 71 | `CodeChef` | [ ] | [CC-NCOPRIMEN — Non Coprime Neighbours](https://www.codechef.com/problems/NCOPRIMEN) | 1950 | `nonCoprimeNeighbours.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/nonCoprimeNeighbours.md) |
+| 72 | `CodeChef` | [ ] | [CC-CIRCLEGAME — Aujasvit and the Circle Game](https://www.codechef.com/problems/CIRCLEGAME) | 1927 | `aujasvitAndTheCircleGame.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/aujasvitAndTheCircleGame.md) |
+| 73 | `CodeChef` | [ ] | [CC-MULTQ3 — Multiples of 3](https://www.codechef.com/problems/MULTQ3) | 1983 | `multiplesOf3.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/multiplesOf3.md) |
+| 74 | `CodeChef` | [ ] | [CC-CLBRKT — Doof fires Brackets](https://www.codechef.com/problems/CLBRKT) | 1983 | `doofFiresBrackets.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/doofFiresBrackets.md) |
+| 75 | `CodeChef` | [ ] | [CC-BSHUFFLE — Bad Shuffle](https://www.codechef.com/problems/BSHUFFLE) | 1861 | `badShuffle.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/badShuffle.md) |
+| 76 | `CodeChef` | [ ] | [CC-CHEFQUER — Chef and Queries](https://www.codechef.com/problems/CHEFQUER) | 1952 | `chefAndQueries.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndQueries.md) |
+| 77 | `CodeChef` | [ ] | [CC-GDPERM — Good Permutation](https://www.codechef.com/problems/GDPERM) | 1877 | `goodPermutation.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/goodPermutation.md) |
+| 78 | `CodeChef` | [ ] | [CC-CHEFGP — Chef and a great voluntary Program](https://www.codechef.com/problems/CHEFGP) | 1925 | `chefAndAGreatVoluntaryProgram.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndAGreatVoluntaryProgram.md) |
+| 79 | `CodeChef` | [ ] | [CC-NZXOR — Non Zero Xor](https://www.codechef.com/problems/NZXOR) | 1975 | `nonZeroXor.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/nonZeroXor.md) |
+| 80 | `CodeChef` | [ ] | [CC-ANDEQ — Equal After And](https://www.codechef.com/problems/ANDEQ) | 1945 | `equalAfterAnd.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/equalAfterAnd.md) |
+| 81 | `CodeChef` | [ ] | [CC-LOSTARRAY_ — The Lost Array](https://www.codechef.com/problems/LOSTARRAY_) | 1889 | `theLostArray.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/theLostArray.md) |
+| 82 | `CodeChef` | [ ] | [CC-CHMOD — Chef and Segments](https://www.codechef.com/problems/CHMOD) | 1939 | `chefAndSegments.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndSegments.md) |
+| 83 | `CodeChef` | [ ] | [CC-JS — Jump to Sibling](https://www.codechef.com/problems/JS) | 1888 | `jumpToSibling.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/jumpToSibling.md) |
+| 84 | `CodeChef` | [ ] | [CC-SLUSH — Drink Slush](https://www.codechef.com/problems/SLUSH) | 1884 | `drinkSlush.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/drinkSlush.md) |
+| 85 | `CodeChef` | [ ] | [CC-NSA — No Strings Attached](https://www.codechef.com/problems/NSA) | 1970 | `noStringsAttached.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/noStringsAttached.md) |
+| 86 | `CodeChef` | [ ] | [CC-GCDSET — Misha and Nice Sets](https://www.codechef.com/problems/GCDSET) | 1908 | `mishaAndNiceSets.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/mishaAndNiceSets.md) |
+| 87 | `CodeChef` | [ ] | [CC-GASOLINE — Gasoline](https://www.codechef.com/problems/GASOLINE) | 1995 | `gasoline.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/gasoline.md) |
+| 88 | `CodeChef` | [ ] | [CC-SLPCYCLE — Sleep Cycle](https://www.codechef.com/problems/SLPCYCLE) | 1978 | `sleepCycle.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/sleepCycle.md) |
+| 89 | `CodeChef` | [ ] | [CC-PIBRO — Pizza or Broccoli ](https://www.codechef.com/problems/PIBRO) | 2000 | `pizzaOrBroccoli.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/pizzaOrBroccoli.md) |
+| 90 | `CodeChef` | [ ] | [CC-SHKSTR — Sheokand and String](https://www.codechef.com/problems/SHKSTR) | 1983 | `sheokandAndString.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/sheokandAndString.md) |
+| 91 | `CodeChef` | [ ] | [CC-CTHREE — Chef and Tuples](https://www.codechef.com/problems/CTHREE) | 1937 | `chefAndTuples.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndTuples.md) |
+| 92 | `CodeChef` | [ ] | [CC-HIGHWAYC — Highway Crossing](https://www.codechef.com/problems/HIGHWAYC) | 1884 | `highwayCrossing.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/highwayCrossing.md) |
+| 93 | `CodeChef` | [ ] | [CC-BRTXORS — Brutal-Xors](https://www.codechef.com/problems/BRTXORS) | 1977 | `brutalXors.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/brutalXors.md) |
+| 94 | `CodeChef` | [ ] | [CC-FAKEBS — Fake Binary Search](https://www.codechef.com/problems/FAKEBS) | 1864 | `fakeBinarySearch.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/fakeBinarySearch.md) |
+| 95 | `CodeChef` | [ ] | [CC-STRGMNZ — Strange Minimization](https://www.codechef.com/problems/STRGMNZ) | 1928 | `strangeMinimization.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/strangeMinimization.md) |
+| 96 | `CodeChef` | [ ] | [CC-S04E23 — The One with Ross Wedding](https://www.codechef.com/problems/S04E23) | 1918 | `theOneWithRossWedding.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/theOneWithRossWedding.md) |
+| 97 | `CodeChef` | [ ] | [CC-ECODE — Exit code](https://www.codechef.com/problems/ECODE) | 1991 | `exitCode.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/exitCode.md) |
+| 98 | `CodeChef` | [ ] | [CC-CLESEQ — Clean The Sequence](https://www.codechef.com/problems/CLESEQ) | 1938 | `cleanTheSequence.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/cleanTheSequence.md) |
+| 99 | `CodeChef` | [ ] | [CC-STROPR — Chef and Strange Operations](https://www.codechef.com/problems/STROPR) | 1859 | `chefAndStrangeOperations.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndStrangeOperations.md) |
