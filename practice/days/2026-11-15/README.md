@@ -1,6 +1,6 @@
 # Day 52 — 2026-11-15
 
-> **Day Status:** ⏳ **IN PROGRESS** (0/69 Verified, 8/69 Submitted)
+> **Day Status:** ⏳ **IN PROGRESS** (3/69 Verified, 69/69 Submitted)
 
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 69
@@ -81,6 +81,6 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 64 | `LeetCode` | [ ] | [LC-2466 — Count Ways To Build Good Strings](https://leetcode.com/problems/count-ways-to-build-good-strings/) | Medium | `countWaysToBuildGoodStrings.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/countWaysToBuildGoodStrings.md) |
 | 65 | `LeetCode` | [ ] | [LC-2305 — Fair Distribution of Cookies](https://leetcode.com/problems/fair-distribution-of-cookies/) | Medium | `fairDistributionOfCookies.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/fairDistributionOfCookies.md) |
 | 66 | `LeetCode` | [ ] | [LC-955 — Delete Columns to Make Sorted II](https://leetcode.com/problems/delete-columns-to-make-sorted-ii/) | Medium | `deleteColumnsToMakeSortedII.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/deleteColumnsToMakeSortedII.md) |
-| 67 | `CodeChef` | [ ] | [CC-ICODER1 — A Numbers Game](https://www.codechef.com/problems/ICODER1) | 1510 | `aNumbersGame.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/aNumbersGame.md) |
-| 68 | `CodeChef` | [ ] | [CC-FIXFIX — FIXFIX](https://www.codechef.com/problems/FIXFIX) | 1536 | `fIXFIX.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/fIXFIX.md) |
-| 69 | `CodeChef` | [ ] | [CC-CRYCOLR — Crying Colours](https://www.codechef.com/problems/CRYCOLR) | 1533 | `cryingColours.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/cryingColours.md) |
+| 67 | `CodeChef` | [x] | [CC-ICODER1 — A Numbers Game](https://www.codechef.com/problems/ICODER1) | 1510 | `aNumbersGame.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/aNumbersGame.md) |
+| 68 | `CodeChef` | [x] | [CC-FIXFIX — FIXFIX](https://www.codechef.com/problems/FIXFIX) | 1536 | `fIXFIX.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/fIXFIX.md) |
+| 69 | `CodeChef` | [x] | [CC-CRYCOLR — Crying Colours](https://www.codechef.com/problems/CRYCOLR) | 1533 | `cryingColours.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/cryingColours.md) |

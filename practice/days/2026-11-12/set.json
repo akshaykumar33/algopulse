@@ -1080,14 +1080,14 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-DYNAMO",
-      "name": "Chef and Dynamo",
-      "rating": 1541,
+      "id": "CC-EGRANDR",
+      "name": "Andrash and Stipendium",
+      "rating": 1299,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/DYNAMO",
-      "file": "chefAndDynamo",
+      "url": "https://www.codechef.com/problems/EGRANDR",
+      "file": "andrashAndStipendium",
       "template": "templates/codechef.js"
     },
     {

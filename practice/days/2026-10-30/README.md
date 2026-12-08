@@ -1,5 +1,7 @@
 # Day 36 — 2026-10-30
 
+> **Day Status:** ✅ **FINISHED** (99/99 Verified, 99/99 Submissions Processed, 99 Accepted)
+
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 99
 
