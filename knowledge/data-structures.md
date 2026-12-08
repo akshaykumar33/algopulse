@@ -299,6 +299,14 @@ class MinHeap {
 | [Recursive Queries](https://codeforces.com/problemset/problem/932/B) | `Codeforces` | `1300` | `recursiveQueries.js` | Key algorithmic application from Day 2026-12-07. |
 | [Years](https://codeforces.com/problemset/problem/1424/G) | `Codeforces` | `1300` | `years.js` | Key algorithmic application from Day 2026-12-07. |
 | [You Are So Beautiful](https://codeforces.com/problemset/problem/1883/F) | `Codeforces` | `1400` | `youAreSoBeautiful.js` | Key algorithmic application from Day 2026-12-07. |
+| [Max Substitution](https://codeforces.com/problemset/problem/2285/C) | `Codeforces` | `1400` | `maxSubstitution.js` | Key algorithmic application from Day 2026-12-08. |
+| [Reverse and Double](https://codeforces.com/problemset/problem/2279/A) | `Codeforces` | `1400` | `reverseAndDouble.js` | Key algorithmic application from Day 2026-12-08. |
+| [Risky Tower](https://codeforces.com/problemset/problem/2252/C) | `Codeforces` | `1400` | `riskyTower.js` | Key algorithmic application from Day 2026-12-08. |
+| [Masha and the Garland](https://codeforces.com/problemset/problem/2244/E) | `Codeforces` | `1400` | `mashaAndTheGarland.js` | Key algorithmic application from Day 2026-12-08. |
+| [Unstable Elements](https://codeforces.com/problemset/problem/2242/C) | `Codeforces` | `1300` | `unstableElements.js` | Key algorithmic application from Day 2026-12-08. |
+| [It All Went Sideways](https://codeforces.com/problemset/problem/2227/E) | `Codeforces` | `1400` | `itAllWentSideways.js` | Key algorithmic application from Day 2026-12-08. |
+| [Lost Civilization (Easy Version)](https://codeforces.com/problemset/problem/2201/A1) | `Codeforces` | `1300` | `lostCivilizationEasyVersion.js` | Key algorithmic application from Day 2026-12-08. |
+| [Battle of Arrays](https://codeforces.com/problemset/problem/2181/B) | `Codeforces` | `1400` | `battleOfArrays.js` | Key algorithmic application from Day 2026-12-08. |
 
 ---
 

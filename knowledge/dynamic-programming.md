@@ -320,6 +320,19 @@ dp.fill(-1); // Memoization sentinel
 | [Getting Zero](https://codeforces.com/problemset/problem/1661/B) | `Codeforces` | `1300` | `gettingZero.js` | Key algorithmic application from Day 2026-12-07. |
 | [Yet Another Problem About Pairs Satisfying an Inequality](https://codeforces.com/problemset/problem/1703/F) | `Codeforces` | `1300` | `yetAnotherProblemAboutPairsSatisfyingAnInequality.js` | Key algorithmic application from Day 2026-12-07. |
 | [Mike and Fun](https://codeforces.com/problemset/problem/548/B) | `Codeforces` | `1400` | `mikeAndFun.js` | Key algorithmic application from Day 2026-12-07. |
+| [Block Sequence](https://codeforces.com/problemset/problem/1881/E) | `Codeforces` | `1500` | `blockSequence.js` | Key algorithmic application from Day 2026-12-03. |
+| [Odd sum](https://codeforces.com/problemset/problem/797/B) | `Codeforces` | `1400` | `oddSum797b.js` | Key algorithmic application from Day 2026-12-05. |
+| [Disgusting + GCD (Constructive Version)](https://codeforces.com/problemset/problem/2284/C1) | `Codeforces` | `1300` | `disgustingPlusGCDConstructiveVersion.js` | Key algorithmic application from Day 2026-12-08. |
+| [Lavencia Oranges](https://codeforces.com/problemset/problem/2273/A) | `Codeforces` | `1300` | `lavenciaOranges.js` | Key algorithmic application from Day 2026-12-08. |
+| [Yet Another Black Cell Problem](https://codeforces.com/problemset/problem/2272/C) | `Codeforces` | `1300` | `yetAnotherBlackCellProblem.js` | Key algorithmic application from Day 2026-12-08. |
+| [0mar and Alternating Sums](https://codeforces.com/problemset/problem/2246/C) | `Codeforces` | `1400` | `p0marAndAlternatingSums.js` | Key algorithmic application from Day 2026-12-08. |
+| [Masha and the Garland](https://codeforces.com/problemset/problem/2244/E) | `Codeforces` | `1400` | `mashaAndTheGarland.js` | Key algorithmic application from Day 2026-12-08. |
+| [Village Guilds](https://codeforces.com/problemset/problem/2238/C) | `Codeforces` | `1400` | `villageGuilds.js` | Key algorithmic application from Day 2026-12-08. |
+| [Cost of a Bracket Sequence](https://codeforces.com/problemset/problem/2233/C) | `Codeforces` | `1400` | `costOfABracketSequence.js` | Key algorithmic application from Day 2026-12-08. |
+| [We Be Flipping (Hard Version)](https://codeforces.com/problemset/problem/2229/C2) | `Codeforces` | `1400` | `weBeFlippingHardVersion.js` | Key algorithmic application from Day 2026-12-08. |
+| [It All Went Sideways](https://codeforces.com/problemset/problem/2227/E) | `Codeforces` | `1400` | `itAllWentSideways.js` | Key algorithmic application from Day 2026-12-08. |
+| [Product Queries](https://codeforces.com/problemset/problem/2193/E) | `Codeforces` | `1300` | `productQueries.js` | Key algorithmic application from Day 2026-12-08. |
+| [Sub-RBS (Easy Version)](https://codeforces.com/problemset/problem/2190/B1) | `Codeforces` | `1400` | `subRBSEasyVersion.js` | Key algorithmic application from Day 2026-12-08. |
 
 ---
 

@@ -277,6 +277,11 @@ function dfsIterative(start, adj, n) {
 | [Getting Zero](https://codeforces.com/problemset/problem/1661/B) | `Codeforces` | `1300` | `gettingZero.js` | Key algorithmic application from Day 2026-12-07. |
 | [Recursive Queries](https://codeforces.com/problemset/problem/932/B) | `Codeforces` | `1300` | `recursiveQueries.js` | Key algorithmic application from Day 2026-12-07. |
 | [DZY Loves Chemistry](https://codeforces.com/problemset/problem/445/B) | `Codeforces` | `1400` | `dZYLovesChemistry.js` | Key algorithmic application from Day 2026-12-07. |
+| [Disgusting + GCD (Constructive Version)](https://codeforces.com/problemset/problem/2284/C1) | `Codeforces` | `1300` | `disgustingPlusGCDConstructiveVersion.js` | Key algorithmic application from Day 2026-12-08. |
+| [Edge Addeleting](https://codeforces.com/problemset/problem/2277/C) | `Codeforces` | `1300` | `edgeAddeleting.js` | Key algorithmic application from Day 2026-12-08. |
+| [Caveman](https://codeforces.com/problemset/problem/2276/D) | `Codeforces` | `1400` | `caveman.js` | Key algorithmic application from Day 2026-12-08. |
+| [XOR Problem](https://codeforces.com/problemset/problem/2271/C) | `Codeforces` | `1400` | `xORProblem.js` | Key algorithmic application from Day 2026-12-08. |
+| [Village Guilds](https://codeforces.com/problemset/problem/2238/C) | `Codeforces` | `1400` | `villageGuilds.js` | Key algorithmic application from Day 2026-12-08. |
 
 ---
 
