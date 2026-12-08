@@ -1,0 +1,14 @@
+[
+  {
+    "input": "hhoowaaaareyyoouu",
+    "expected": "wre"
+  },
+  {
+    "input": "reallazy",
+    "expected": "rezy"
+  },
+  {
+    "input": "abacabaabacabaa",
+    "expected": "a"
+  }
+]

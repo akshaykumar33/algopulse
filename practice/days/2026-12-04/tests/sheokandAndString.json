@@ -1,0 +1,6 @@
+[
+  {
+    "input": "4\nabcd\nabce\nabcdex\nabcde\n3\n3 abcy\n3 abcde\n4 abcde",
+    "expected": "abcd\nabcdex\nabcde"
+  }
+]
