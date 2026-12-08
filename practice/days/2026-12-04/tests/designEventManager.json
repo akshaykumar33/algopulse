@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "ops": [
+      "EventManager",
+      "pollHighest",
+      "updatePriority",
+      "pollHighest",
+      "pollHighest"
+    ],
+    "args": [
+      [
+        [
+          [
+            5,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            9,
+            4
+          ]
+        ]
+      ],
+      [],
+      [
+        9,
+        7
+      ],
+      [],
+      []
+    ],
+    "expected": [
+      null,
+      2,
+      null,
+      5,
+      9
+    ]
+  },
+  {
+    "ops": [
+      "EventManager",
+      "pollHighest",
+      "pollHighest",
+      "pollHighest"
+    ],
+    "args": [
+      [
+        [
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      ],
+      [],
+      [],
+      []
+    ],
+    "expected": [
+      null,
+      7,
+      4,
+      -1
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {
+    "input": "9\n123\n322\n333333333333\n9997\n5472778912773\n1234567890\n23\n33\n52254522632\n",
+    "output": "NO\nYES\nYES\nNO\nNO\nYES\nNO\nYES\nYES"
+  }
+]
