@@ -1,0 +1,6 @@
+[
+  {
+    "input": "3\r\nabcd\r\naaaa\r\nababcdccdc",
+    "expected": "0\r\n1\r\n1"
+  }
+]
