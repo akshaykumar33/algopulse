@@ -1,0 +1,10 @@
+{
+  "id": "CC-CCISLAND",
+  "file": "chefOnIsland",
+  "samples": [
+    {
+      "input": "3\n4 2 1 1 1\n4 2 1 3 1\n4 2 4 2 2\n",
+      "output": "YES\nNO\nNO"
+    }
+  ]
+}
