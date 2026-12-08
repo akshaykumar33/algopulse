@@ -692,6 +692,21 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Point on Spiral](https://codeforces.com/problemset/problem/279/A) | `Codeforces` | `1400` | `pointOnSpiral.js` | Key algorithmic application from Day 2026-12-07. |
 | [Row Major](https://codeforces.com/problemset/problem/1844/D) | `Codeforces` | `1400` | `rowMajor.js` | Key algorithmic application from Day 2026-12-07. |
 | [Routine Problem](https://codeforces.com/problemset/problem/337/B) | `Codeforces` | `1400` | `routineProblem.js` | Key algorithmic application from Day 2026-12-07. |
+| [Max Substitution](https://codeforces.com/problemset/problem/2285/C) | `Codeforces` | `1400` | `maxSubstitution.js` | Key algorithmic application from Day 2026-12-08. |
+| [Disgusting + GCD (Constructive Version)](https://codeforces.com/problemset/problem/2284/C1) | `Codeforces` | `1300` | `disgustingPlusGCDConstructiveVersion.js` | Key algorithmic application from Day 2026-12-08. |
+| [Caveman](https://codeforces.com/problemset/problem/2276/D) | `Codeforces` | `1400` | `caveman.js` | Key algorithmic application from Day 2026-12-08. |
+| [XOR Problem](https://codeforces.com/problemset/problem/2271/C) | `Codeforces` | `1400` | `xORProblem.js` | Key algorithmic application from Day 2026-12-08. |
+| [Madamant's Skating Dynasty](https://codeforces.com/problemset/problem/2264/C) | `Codeforces` | `1400` | `madamantSSkatingDynasty.js` | Key algorithmic application from Day 2026-12-08. |
+| [Silhouette](https://codeforces.com/problemset/problem/2254/D) | `Codeforces` | `1300` | `silhouette.js` | Key algorithmic application from Day 2026-12-08. |
+| [0mar and Alternating Sums](https://codeforces.com/problemset/problem/2246/C) | `Codeforces` | `1400` | `p0marAndAlternatingSums.js` | Key algorithmic application from Day 2026-12-08. |
+| [Masha and the Garland](https://codeforces.com/problemset/problem/2244/E) | `Codeforces` | `1400` | `mashaAndTheGarland.js` | Key algorithmic application from Day 2026-12-08. |
+| [Nim Game Is XOR Game](https://codeforces.com/problemset/problem/2239/A) | `Codeforces` | `1300` | `nimGameIsXORGame.js` | Key algorithmic application from Day 2026-12-08. |
+| [Grid L](https://codeforces.com/problemset/problem/2219/A) | `Codeforces` | `1400` | `gridL.js` | Key algorithmic application from Day 2026-12-08. |
+| [Grid Covering](https://codeforces.com/problemset/problem/2217/C) | `Codeforces` | `1300` | `gridCovering.js` | Key algorithmic application from Day 2026-12-08. |
+| [Product Queries](https://codeforces.com/problemset/problem/2193/E) | `Codeforces` | `1300` | `productQueries.js` | Key algorithmic application from Day 2026-12-08. |
+| [Sub-RBS (Easy Version)](https://codeforces.com/problemset/problem/2190/B1) | `Codeforces` | `1400` | `subRBSEasyVersion.js` | Key algorithmic application from Day 2026-12-08. |
+| [Alphabet City](https://codeforces.com/problemset/problem/2181/A) | `Codeforces` | `1300` | `alphabetCity.js` | Key algorithmic application from Day 2026-12-08. |
+| [Slow Solution](https://www.codechef.com/problems/SLOWSOLN) | `CodeChef` | `1003` | `slowSolution.js` | Key algorithmic application from Day 2026-12-08. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

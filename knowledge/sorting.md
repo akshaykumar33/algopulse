@@ -325,6 +325,13 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [Elemental Decompress](https://codeforces.com/problemset/problem/1768/C) | `Codeforces` | `1300` | `elementalDecompress.js` | Key algorithmic application from Day 2026-12-07. |
 | [Yet Another Problem About Pairs Satisfying an Inequality](https://codeforces.com/problemset/problem/1703/F) | `Codeforces` | `1300` | `yetAnotherProblemAboutPairsSatisfyingAnInequality.js` | Key algorithmic application from Day 2026-12-07. |
 | [Years](https://codeforces.com/problemset/problem/1424/G) | `Codeforces` | `1300` | `years.js` | Key algorithmic application from Day 2026-12-07. |
+| [Max Substitution](https://codeforces.com/problemset/problem/2285/C) | `Codeforces` | `1400` | `maxSubstitution.js` | Key algorithmic application from Day 2026-12-08. |
+| [Madamant's Skating Dynasty](https://codeforces.com/problemset/problem/2264/C) | `Codeforces` | `1400` | `madamantSSkatingDynasty.js` | Key algorithmic application from Day 2026-12-08. |
+| [Silhouette](https://codeforces.com/problemset/problem/2254/D) | `Codeforces` | `1300` | `silhouette.js` | Key algorithmic application from Day 2026-12-08. |
+| [Risky Tower](https://codeforces.com/problemset/problem/2252/C) | `Codeforces` | `1400` | `riskyTower.js` | Key algorithmic application from Day 2026-12-08. |
+| [Unstable Elements](https://codeforces.com/problemset/problem/2242/C) | `Codeforces` | `1300` | `unstableElements.js` | Key algorithmic application from Day 2026-12-08. |
+| [Chipmunk Theo and Equality](https://codeforces.com/problemset/problem/2231/C) | `Codeforces` | `1400` | `chipmunkTheoAndEquality.js` | Key algorithmic application from Day 2026-12-08. |
+| [Restricted Sorting](https://codeforces.com/problemset/problem/2187/A) | `Codeforces` | `1300` | `restrictedSorting.js` | Key algorithmic application from Day 2026-12-08. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

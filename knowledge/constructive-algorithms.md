@@ -447,6 +447,17 @@ function constructMatrix(n, m) {
 | [An express train to reveries](https://codeforces.com/problemset/problem/814/B) | `Codeforces` | `1300` | `anExpressTrainToReveries.js` | Key algorithmic application from Day 2026-12-07. |
 | [Insert Zero and Invert Prefix](https://codeforces.com/problemset/problem/1839/C) | `Codeforces` | `1300` | `insertZeroAndInvertPrefix.js` | Key algorithmic application from Day 2026-12-07. |
 | [Row Major](https://codeforces.com/problemset/problem/1844/D) | `Codeforces` | `1400` | `rowMajor.js` | Key algorithmic application from Day 2026-12-07. |
+| [Disgusting + GCD (Constructive Version)](https://codeforces.com/problemset/problem/2284/C1) | `Codeforces` | `1300` | `disgustingPlusGCDConstructiveVersion.js` | Key algorithmic application from Day 2026-12-08. |
+| [Big XOR](https://codeforces.com/problemset/problem/2283/C) | `Codeforces` | `1300` | `bigXOR.js` | Key algorithmic application from Day 2026-12-08. |
+| [Swap and Negate](https://codeforces.com/problemset/problem/2278/E) | `Codeforces` | `1400` | `swapAndNegate.js` | Key algorithmic application from Day 2026-12-08. |
+| [Lavencia Oranges](https://codeforces.com/problemset/problem/2273/A) | `Codeforces` | `1300` | `lavenciaOranges.js` | Key algorithmic application from Day 2026-12-08. |
+| [Yet Another Black Cell Problem](https://codeforces.com/problemset/problem/2272/C) | `Codeforces` | `1300` | `yetAnotherBlackCellProblem.js` | Key algorithmic application from Day 2026-12-08. |
+| [XOR Problem](https://codeforces.com/problemset/problem/2271/C) | `Codeforces` | `1400` | `xORProblem.js` | Key algorithmic application from Day 2026-12-08. |
+| [Silhouette](https://codeforces.com/problemset/problem/2254/D) | `Codeforces` | `1300` | `silhouette.js` | Key algorithmic application from Day 2026-12-08. |
+| [Nim Game Is XOR Game](https://codeforces.com/problemset/problem/2239/A) | `Codeforces` | `1300` | `nimGameIsXORGame.js` | Key algorithmic application from Day 2026-12-08. |
+| [We Be Flipping (Hard Version)](https://codeforces.com/problemset/problem/2229/C2) | `Codeforces` | `1400` | `weBeFlippingHardVersion.js` | Key algorithmic application from Day 2026-12-08. |
+| [Grid L](https://codeforces.com/problemset/problem/2219/A) | `Codeforces` | `1400` | `gridL.js` | Key algorithmic application from Day 2026-12-08. |
+| [Sub-RBS (Easy Version)](https://codeforces.com/problemset/problem/2190/B1) | `Codeforces` | `1400` | `subRBSEasyVersion.js` | Key algorithmic application from Day 2026-12-08. |
 
 ---
 

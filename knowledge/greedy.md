@@ -783,6 +783,24 @@ for (const x of arr) {
 | [Mike and Fun](https://codeforces.com/problemset/problem/548/B) | `Codeforces` | `1400` | `mikeAndFun.js` | Key algorithmic application from Day 2026-12-07. |
 | [Row Major](https://codeforces.com/problemset/problem/1844/D) | `Codeforces` | `1400` | `rowMajor.js` | Key algorithmic application from Day 2026-12-07. |
 | [Routine Problem](https://codeforces.com/problemset/problem/337/B) | `Codeforces` | `1400` | `routineProblem.js` | Key algorithmic application from Day 2026-12-07. |
+| [Odd sum](https://codeforces.com/problemset/problem/797/B) | `Codeforces` | `1400` | `oddSum797b.js` | Key algorithmic application from Day 2026-12-05. |
+| [Disgusting + GCD (Constructive Version)](https://codeforces.com/problemset/problem/2284/C1) | `Codeforces` | `1300` | `disgustingPlusGCDConstructiveVersion.js` | Key algorithmic application from Day 2026-12-08. |
+| [Swap and Negate](https://codeforces.com/problemset/problem/2278/E) | `Codeforces` | `1400` | `swapAndNegate.js` | Key algorithmic application from Day 2026-12-08. |
+| [Edge Addeleting](https://codeforces.com/problemset/problem/2277/C) | `Codeforces` | `1300` | `edgeAddeleting.js` | Key algorithmic application from Day 2026-12-08. |
+| [Lavencia Oranges](https://codeforces.com/problemset/problem/2273/A) | `Codeforces` | `1300` | `lavenciaOranges.js` | Key algorithmic application from Day 2026-12-08. |
+| [Yet Another Black Cell Problem](https://codeforces.com/problemset/problem/2272/C) | `Codeforces` | `1300` | `yetAnotherBlackCellProblem.js` | Key algorithmic application from Day 2026-12-08. |
+| [XOR Problem](https://codeforces.com/problemset/problem/2271/C) | `Codeforces` | `1400` | `xORProblem.js` | Key algorithmic application from Day 2026-12-08. |
+| [Risky Tower](https://codeforces.com/problemset/problem/2252/C) | `Codeforces` | `1400` | `riskyTower.js` | Key algorithmic application from Day 2026-12-08. |
+| [Rank Subsequence](https://codeforces.com/problemset/problem/2249/A) | `Codeforces` | `1300` | `rankSubsequence.js` | Key algorithmic application from Day 2026-12-08. |
+| [Masha and the Garland](https://codeforces.com/problemset/problem/2244/E) | `Codeforces` | `1400` | `mashaAndTheGarland.js` | Key algorithmic application from Day 2026-12-08. |
+| [Nim Game Is XOR Game](https://codeforces.com/problemset/problem/2239/A) | `Codeforces` | `1300` | `nimGameIsXORGame.js` | Key algorithmic application from Day 2026-12-08. |
+| [Cost of a Bracket Sequence](https://codeforces.com/problemset/problem/2233/C) | `Codeforces` | `1400` | `costOfABracketSequence.js` | Key algorithmic application from Day 2026-12-08. |
+| [We Be Flipping (Hard Version)](https://codeforces.com/problemset/problem/2229/C2) | `Codeforces` | `1400` | `weBeFlippingHardVersion.js` | Key algorithmic application from Day 2026-12-08. |
+| [It All Went Sideways](https://codeforces.com/problemset/problem/2227/E) | `Codeforces` | `1400` | `itAllWentSideways.js` | Key algorithmic application from Day 2026-12-08. |
+| [THU Packing Puzzle](https://codeforces.com/problemset/problem/2216/B) | `Codeforces` | `1300` | `tHUPackingPuzzle.js` | Key algorithmic application from Day 2026-12-08. |
+| [Sub-RBS (Easy Version)](https://codeforces.com/problemset/problem/2190/B1) | `Codeforces` | `1400` | `subRBSEasyVersion.js` | Key algorithmic application from Day 2026-12-08. |
+| [Restricted Sorting](https://codeforces.com/problemset/problem/2187/A) | `Codeforces` | `1300` | `restrictedSorting.js` | Key algorithmic application from Day 2026-12-08. |
+| [Battle of Arrays](https://codeforces.com/problemset/problem/2181/B) | `Codeforces` | `1400` | `battleOfArrays.js` | Key algorithmic application from Day 2026-12-08. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

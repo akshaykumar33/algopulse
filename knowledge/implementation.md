@@ -3905,6 +3905,229 @@ function solve() {
 | [Rotated Digits](https://leetcode.com/problems/rotated-digits/) | `LeetCode` | `Medium` | `rotatedDigits.js` | Key algorithmic application from Day 2026-12-07. |
 | [Minimum Operations to Make a Rotated Palindrome I](https://leetcode.com/problems/minimum-operations-to-make-a-rotated-palindrome-i/) | `LeetCode` | `Medium` | `minimumOperationsToMakeARotatedPalindromeI.js` | Key algorithmic application from Day 2026-12-07. |
 | [Count Good Cyclic Rotations](https://leetcode.com/problems/count-good-cyclic-rotations/) | `LeetCode` | `Medium` | `countGoodCyclicRotations.js` | Key algorithmic application from Day 2026-12-07. |
+| [Paparazzi Gennady](https://www.codechef.com/problems/PAPARAZI) | `CodeChef` | `1939` | `paparazziGennady.js` | Key algorithmic application from Day 2026-12-03. |
+| [Atleast and Atmost](https://www.codechef.com/problems/ATAT) | `CodeChef` | `1870` | `atleastAndAtmost.js` | Key algorithmic application from Day 2026-12-03. |
+| [Root the Tree](https://www.codechef.com/problems/ROOTTREE) | `CodeChef` | `1934` | `rootTheTree.js` | Key algorithmic application from Day 2026-12-03. |
+| [Closest Ranking](https://www.codechef.com/problems/VOTING) | `CodeChef` | `1941` | `closestRanking.js` | Key algorithmic application from Day 2026-12-03. |
+| [Matrix XOR](https://www.codechef.com/problems/MATXOR) | `CodeChef` | `1864` | `matrixXOR.js` | Key algorithmic application from Day 2026-12-03. |
+| [Delivery Man](https://www.codechef.com/problems/TADELIVE) | `CodeChef` | `1980` | `deliveryMan.js` | Key algorithmic application from Day 2026-12-03. |
+| [Fetching Cooking Tools](https://www.codechef.com/problems/TOOLS) | `CodeChef` | `1987` | `fetchingCookingTools.js` | Key algorithmic application from Day 2026-12-03. |
+| [Product Pain](https://www.codechef.com/problems/PRDTPAIN) | `CodeChef` | `1993` | `productPain.js` | Key algorithmic application from Day 2026-12-03. |
+| [Maximum AND](https://www.codechef.com/problems/MAXAND18) | `CodeChef` | `1908` | `maximumAND.js` | Key algorithmic application from Day 2026-12-03. |
+| [Merged LIS](https://www.codechef.com/problems/MERGEDLIS) | `CodeChef` | `1978` | `mergedLIS.js` | Key algorithmic application from Day 2026-12-03. |
+| [Binary Inversion](https://www.codechef.com/problems/BININV) | `CodeChef` | `1865` | `binaryInversion.js` | Key algorithmic application from Day 2026-12-03. |
+| [Power Sum](https://www.codechef.com/problems/POWSUM) | `CodeChef` | `1906` | `powerSum.js` | Key algorithmic application from Day 2026-12-03. |
+| [PerMEXuation ](https://www.codechef.com/problems/PERMEX) | `CodeChef` | `1874` | `perMEXuation.js` | Key algorithmic application from Day 2026-12-03. |
+| [Minimize Digitsum](https://www.codechef.com/problems/MINDSUM) | `CodeChef` | `1862` | `minimizeDigitsum.js` | Key algorithmic application from Day 2026-12-03. |
+| [Chef, Chefina and Their Friendship](https://www.codechef.com/problems/CHEFSHIP) | `CodeChef` | `1894` | `chefChefinaAndTheirFriendship.js` | Key algorithmic application from Day 2026-12-03. |
+| [Chef and Trump Cards](https://www.codechef.com/problems/CRDGAME2) | `CodeChef` | `1984` | `chefAndTrumpCards.js` | Key algorithmic application from Day 2026-12-03. |
+| [ChefWM](https://www.codechef.com/problems/CHEFWM) | `CodeChef` | `1955` | `chefWM.js` | Key algorithmic application from Day 2026-12-03. |
+| [Vision](https://www.codechef.com/problems/VSN) | `CodeChef` | `1931` | `vision.js` | Key algorithmic application from Day 2026-12-03. |
+| [Maximise the bridges](https://www.codechef.com/problems/MAXBRIDGE) | `CodeChef` | `1972` | `maximiseTheBridges.js` | Key algorithmic application from Day 2026-12-03. |
+| [Add and Divide](https://www.codechef.com/problems/ADDNDIV) | `CodeChef` | `1935` | `addAndDivide.js` | Key algorithmic application from Day 2026-12-03. |
+| [Check Mate](https://www.codechef.com/problems/CHECKMATE) | `CodeChef` | `1853` | `checkMate.js` | Key algorithmic application from Day 2026-12-03. |
+| [Partition the numbers](https://www.codechef.com/problems/PRTITION) | `CodeChef` | `1884` | `partitionTheNumbers.js` | Key algorithmic application from Day 2026-12-03. |
+| [Bitwise Blend](https://www.codechef.com/problems/BITBLEND) | `CodeChef` | `1983` | `bitwiseBlend.js` | Key algorithmic application from Day 2026-12-03. |
+| [Positive Spewing](https://www.codechef.com/problems/POSSPEW) | `CodeChef` | `1892` | `positiveSpewing.js` | Key algorithmic application from Day 2026-12-03. |
+| [Permutation XOR Sum](https://www.codechef.com/problems/PERMXORSUM) | `CodeChef` | `1998` | `permutationXORSum.js` | Key algorithmic application from Day 2026-12-03. |
+| [Binary String on Steroids](https://www.codechef.com/problems/BNSONSTR) | `CodeChef` | `1930` | `binaryStringOnSteroids.js` | Key algorithmic application from Day 2026-12-03. |
+| [Binary XOR](https://www.codechef.com/problems/BINXOR) | `CodeChef` | `1932` | `binaryXOR.js` | Key algorithmic application from Day 2026-12-03. |
+| [Cheating Time](https://www.codechef.com/problems/CTIME) | `CodeChef` | `1933` | `cheatingTime.js` | Key algorithmic application from Day 2026-12-03. |
+| [Average Sorting](https://www.codechef.com/problems/AVGSORT) | `CodeChef` | `1996` | `averageSorting.js` | Key algorithmic application from Day 2026-12-03. |
+| [Maximise Islands](https://www.codechef.com/problems/MINIL) | `CodeChef` | `1932` | `maximiseIslands.js` | Key algorithmic application from Day 2026-12-03. |
+| [Different Neighbours](https://www.codechef.com/problems/DIFNEIGH) | `CodeChef` | `1881` | `differentNeighbours.js` | Key algorithmic application from Day 2026-12-03. |
+| [Mysterious Sequence](https://www.codechef.com/problems/MYSARA) | `CodeChef` | `1939` | `mysteriousSequence.js` | Key algorithmic application from Day 2026-12-04. |
+| [Subsequence-Numbers Divisible by 7](https://www.codechef.com/problems/SUB7NUM) | `CodeChef` | `1943` | `subsequenceNumbersDivisibleBy7.js` | Key algorithmic application from Day 2026-12-04. |
+| [Chef Designed a Network](https://www.codechef.com/problems/CHEFK1) | `CodeChef` | `1945` | `chefDesignedANetwork.js` | Key algorithmic application from Day 2026-12-04. |
+| [Convert the String](https://www.codechef.com/problems/CONVSTR) | `CodeChef` | `1991` | `convertTheString.js` | Key algorithmic application from Day 2026-12-04. |
+| [Non Coprime Neighbours](https://www.codechef.com/problems/NCOPRIMEN) | `CodeChef` | `1950` | `nonCoprimeNeighbours.js` | Key algorithmic application from Day 2026-12-04. |
+| [Aujasvit and the Circle Game](https://www.codechef.com/problems/CIRCLEGAME) | `CodeChef` | `1927` | `aujasvitAndTheCircleGame.js` | Key algorithmic application from Day 2026-12-04. |
+| [Multiples of 3](https://www.codechef.com/problems/MULTQ3) | `CodeChef` | `1983` | `multiplesOf3.js` | Key algorithmic application from Day 2026-12-04. |
+| [Doof fires Brackets](https://www.codechef.com/problems/CLBRKT) | `CodeChef` | `1983` | `doofFiresBrackets.js` | Key algorithmic application from Day 2026-12-04. |
+| [Bad Shuffle](https://www.codechef.com/problems/BSHUFFLE) | `CodeChef` | `1861` | `badShuffle.js` | Key algorithmic application from Day 2026-12-04. |
+| [Chef and Queries](https://www.codechef.com/problems/CHEFQUER) | `CodeChef` | `1952` | `chefAndQueries.js` | Key algorithmic application from Day 2026-12-04. |
+| [Chef and a great voluntary Program](https://www.codechef.com/problems/CHEFGP) | `CodeChef` | `1925` | `chefAndAGreatVoluntaryProgram.js` | Key algorithmic application from Day 2026-12-04. |
+| [Non Zero Xor](https://www.codechef.com/problems/NZXOR) | `CodeChef` | `1975` | `nonZeroXor.js` | Key algorithmic application from Day 2026-12-04. |
+| [Equal After And](https://www.codechef.com/problems/ANDEQ) | `CodeChef` | `1945` | `equalAfterAnd.js` | Key algorithmic application from Day 2026-12-04. |
+| [The Lost Array](https://www.codechef.com/problems/LOSTARRAY_) | `CodeChef` | `1889` | `theLostArray.js` | Key algorithmic application from Day 2026-12-04. |
+| [Chef and Segments](https://www.codechef.com/problems/CHMOD) | `CodeChef` | `1939` | `chefAndSegments.js` | Key algorithmic application from Day 2026-12-04. |
+| [Jump to Sibling](https://www.codechef.com/problems/JS) | `CodeChef` | `1888` | `jumpToSibling.js` | Key algorithmic application from Day 2026-12-04. |
+| [Drink Slush](https://www.codechef.com/problems/SLUSH) | `CodeChef` | `1884` | `drinkSlush.js` | Key algorithmic application from Day 2026-12-04. |
+| [No Strings Attached](https://www.codechef.com/problems/NSA) | `CodeChef` | `1970` | `noStringsAttached.js` | Key algorithmic application from Day 2026-12-04. |
+| [Misha and Nice Sets](https://www.codechef.com/problems/GCDSET) | `CodeChef` | `1908` | `mishaAndNiceSets.js` | Key algorithmic application from Day 2026-12-04. |
+| [Sleep Cycle](https://www.codechef.com/problems/SLPCYCLE) | `CodeChef` | `1978` | `sleepCycle.js` | Key algorithmic application from Day 2026-12-04. |
+| [Pizza or Broccoli ](https://www.codechef.com/problems/PIBRO) | `CodeChef` | `2000` | `pizzaOrBroccoli.js` | Key algorithmic application from Day 2026-12-04. |
+| [Sheokand and String](https://www.codechef.com/problems/SHKSTR) | `CodeChef` | `1983` | `sheokandAndString.js` | Key algorithmic application from Day 2026-12-04. |
+| [Chef and Tuples](https://www.codechef.com/problems/CTHREE) | `CodeChef` | `1937` | `chefAndTuples.js` | Key algorithmic application from Day 2026-12-04. |
+| [Highway Crossing](https://www.codechef.com/problems/HIGHWAYC) | `CodeChef` | `1884` | `highwayCrossing.js` | Key algorithmic application from Day 2026-12-04. |
+| [Brutal-Xors](https://www.codechef.com/problems/BRTXORS) | `CodeChef` | `1977` | `brutalXors.js` | Key algorithmic application from Day 2026-12-04. |
+| [Fake Binary Search](https://www.codechef.com/problems/FAKEBS) | `CodeChef` | `1864` | `fakeBinarySearch.js` | Key algorithmic application from Day 2026-12-04. |
+| [Strange Minimization](https://www.codechef.com/problems/STRGMNZ) | `CodeChef` | `1928` | `strangeMinimization.js` | Key algorithmic application from Day 2026-12-04. |
+| [The One with Ross Wedding](https://www.codechef.com/problems/S04E23) | `CodeChef` | `1918` | `theOneWithRossWedding.js` | Key algorithmic application from Day 2026-12-04. |
+| [Exit code](https://www.codechef.com/problems/ECODE) | `CodeChef` | `1991` | `exitCode.js` | Key algorithmic application from Day 2026-12-04. |
+| [Clean The Sequence](https://www.codechef.com/problems/CLESEQ) | `CodeChef` | `1938` | `cleanTheSequence.js` | Key algorithmic application from Day 2026-12-04. |
+| [Chef and Strange Operations](https://www.codechef.com/problems/STROPR) | `CodeChef` | `1859` | `chefAndStrangeOperations.js` | Key algorithmic application from Day 2026-12-04. |
+| [Odd sum](https://codeforces.com/problemset/problem/797/B) | `Codeforces` | `1400` | `oddSum797b.js` | Key algorithmic application from Day 2026-12-05. |
+| [D-Or](https://www.codechef.com/problems/DOR) | `CodeChef` | `1949` | `dOr.js` | Key algorithmic application from Day 2026-12-05. |
+| [Palindromic Binary Numbers](https://www.codechef.com/problems/PALSUM) | `CodeChef` | `1991` | `palindromicBinaryNumbers.js` | Key algorithmic application from Day 2026-12-05. |
+| [Minimize Blocked Roads](https://www.codechef.com/problems/MINBLOCK) | `CodeChef` | `1988` | `minimizeBlockedRoads.js` | Key algorithmic application from Day 2026-12-05. |
+| [Binary String Xor](https://www.codechef.com/problems/BSXOR) | `CodeChef` | `1943` | `binaryStringXor.js` | Key algorithmic application from Day 2026-12-05. |
+| [Where to Build the Roads](https://www.codechef.com/problems/WTBTR) | `CodeChef` | `1935` | `whereToBuildTheRoads.js` | Key algorithmic application from Day 2026-12-05. |
+| [Pied Piper vs Hooli](https://www.codechef.com/problems/PEWDSVTS) | `CodeChef` | `1910` | `piedPiperVsHooli.js` | Key algorithmic application from Day 2026-12-05. |
+| [Find the Sum](https://www.codechef.com/problems/PAIRSUM2) | `CodeChef` | `1923` | `findTheSum.js` | Key algorithmic application from Day 2026-12-05. |
+| [No Minimum No Maximum](https://www.codechef.com/problems/NMNMX) | `CodeChef` | `1957` | `noMinimumNoMaximum.js` | Key algorithmic application from Day 2026-12-05. |
+| [Opposite Cites](https://www.codechef.com/problems/OPPOSITE) | `CodeChef` | `1925` | `oppositeCites.js` | Key algorithmic application from Day 2026-12-05. |
+| [Ratings and Rankings](https://www.codechef.com/problems/ELOMAX) | `CodeChef` | `1978` | `ratingsAndRankings.js` | Key algorithmic application from Day 2026-12-05. |
+| [Two Variables](https://www.codechef.com/problems/TWOVRIBL) | `CodeChef` | `1973` | `twoVariables.js` | Key algorithmic application from Day 2026-12-05. |
+| [ChefTown Parade](https://www.codechef.com/problems/CHEFTOWN) | `CodeChef` | `1882` | `chefTownParade.js` | Key algorithmic application from Day 2026-12-05. |
+| [Box Game](https://www.codechef.com/problems/BOXGAM97) | `CodeChef` | `1883` | `boxGame.js` | Key algorithmic application from Day 2026-12-05. |
+| [Summing Slopes](https://www.codechef.com/problems/SUMSLOPE) | `CodeChef` | `1899` | `summingSlopes.js` | Key algorithmic application from Day 2026-12-05. |
+| [Minimum Edge Reversals](https://www.codechef.com/problems/MIEDRE) | `CodeChef` | `1879` | `minimumEdgeReversals.js` | Key algorithmic application from Day 2026-12-05. |
+| [Sereja and Graph](https://www.codechef.com/problems/SEAGRP) | `CodeChef` | `1986` | `serejaAndGraph.js` | Key algorithmic application from Day 2026-12-05. |
+| [Weird Question](https://www.codechef.com/problems/WEIRD2) | `CodeChef` | `1882` | `weirdQuestion.js` | Key algorithmic application from Day 2026-12-05. |
+| [Chef and Counting Test](https://www.codechef.com/problems/CK87GSUB) | `CodeChef` | `1925` | `chefAndCountingTest.js` | Key algorithmic application from Day 2026-12-05. |
+| [Chef and Rotation](https://www.codechef.com/problems/RECNDROT) | `CodeChef` | `1985` | `chefAndRotation.js` | Key algorithmic application from Day 2026-12-05. |
+| [C - Chef and Maths](https://www.codechef.com/problems/MATHL) | `CodeChef` | `1856` | `cChefAndMaths.js` | Key algorithmic application from Day 2026-12-05. |
+| [Reach Equilibrium](https://www.codechef.com/problems/EQUILIBR) | `CodeChef` | `1991` | `reachEquilibrium.js` | Key algorithmic application from Day 2026-12-05. |
+| [Binary Nim 2](https://www.codechef.com/problems/BINIM2) | `CodeChef` | `1929` | `binaryNim2.js` | Key algorithmic application from Day 2026-12-05. |
+| [Mathison and the Dynamo shuffle](https://www.codechef.com/problems/MATDYS) | `CodeChef` | `1920` | `mathisonAndTheDynamoShuffle.js` | Key algorithmic application from Day 2026-12-05. |
+| [Best Cake Ever](https://www.codechef.com/problems/KMXOR) | `CodeChef` | `1929` | `bestCakeEver.js` | Key algorithmic application from Day 2026-12-05. |
+| [Little Elephant and Mouses](https://www.codechef.com/problems/LEMOUSE) | `CodeChef` | `1941` | `littleElephantAndMouses.js` | Key algorithmic application from Day 2026-12-05. |
+| [Choosing from Buckets](https://www.codechef.com/problems/BUCKETS) | `CodeChef` | `1871` | `choosingFromBuckets.js` | Key algorithmic application from Day 2026-12-05. |
+| [Expected Candies](https://www.codechef.com/problems/EXPCAN) | `CodeChef` | `1940` | `expectedCandies.js` | Key algorithmic application from Day 2026-12-05. |
+| [Calculus](https://www.codechef.com/problems/CALCULUS) | `CodeChef` | `1943` | `calculus.js` | Key algorithmic application from Day 2026-12-05. |
+| [Product of divisors](https://www.codechef.com/problems/D1) | `CodeChef` | `1857` | `productOfDivisors.js` | Key algorithmic application from Day 2026-12-05. |
+| [Spaghetti Monsters](https://www.codechef.com/problems/B1) | `CodeChef` | `1962` | `spaghettiMonsters.js` | Key algorithmic application from Day 2026-12-05. |
+| [Count the squares](https://www.codechef.com/problems/D6) | `CodeChef` | `1865` | `countTheSquares.js` | Key algorithmic application from Day 2026-12-05. |
+| [Return of the Gargoyle King](https://www.codechef.com/problems/GARGOYLE) | `CodeChef` | `1861` | `returnOfTheGargoyleKing.js` | Key algorithmic application from Day 2026-12-06. |
+| [Dr Geros lab](https://www.codechef.com/problems/GOHAN) | `CodeChef` | `1889` | `drGerosLab.js` | Key algorithmic application from Day 2026-12-06. |
+| [Are These Equal](https://www.codechef.com/problems/ICM2002) | `CodeChef` | `1973` | `areTheseEqual.js` | Key algorithmic application from Day 2026-12-06. |
+| [Antimatching](https://www.codechef.com/problems/ANTMAT) | `CodeChef` | `1919` | `antimatching.js` | Key algorithmic application from Day 2026-12-06. |
+| [Strange Swaps](https://www.codechef.com/problems/STSWAP) | `CodeChef` | `1909` | `strangeSwaps.js` | Key algorithmic application from Day 2026-12-06. |
+| [Sam, The Charming Angel](https://www.codechef.com/problems/HARRYWND) | `CodeChef` | `1914` | `samTheCharmingAngel.js` | Key algorithmic application from Day 2026-12-06. |
+| [The Black and White Knights](https://www.codechef.com/problems/BWKNIGHT) | `CodeChef` | `1890` | `theBlackAndWhiteKnights.js` | Key algorithmic application from Day 2026-12-06. |
+| [Bombing](https://www.codechef.com/problems/BOMBING) | `CodeChef` | `1894` | `bombing.js` | Key algorithmic application from Day 2026-12-06. |
+| [Squash the Bugs](https://www.codechef.com/problems/B5) | `CodeChef` | `1881` | `squashTheBugs.js` | Key algorithmic application from Day 2026-12-06. |
+| [Logging Game](https://www.codechef.com/problems/LOGGERS) | `CodeChef` | `1914` | `loggingGame.js` | Key algorithmic application from Day 2026-12-06. |
+| [Bridge Crossing](https://www.codechef.com/problems/GEEK04) | `CodeChef` | `1860` | `bridgeCrossing.js` | Key algorithmic application from Day 2026-12-06. |
+| [Chefs Bad Day](https://www.codechef.com/problems/GRIDCHEF) | `CodeChef` | `1885` | `chefsBadDay.js` | Key algorithmic application from Day 2026-12-06. |
+| [Battleship V](https://www.codechef.com/problems/B3) | `CodeChef` | `1930` | `battleshipV.js` | Key algorithmic application from Day 2026-12-06. |
+| [Magic sequence](https://www.codechef.com/problems/F5) | `CodeChef` | `1915` | `magicSequence.js` | Key algorithmic application from Day 2026-12-06. |
+| [Quadratic Equations](https://www.codechef.com/problems/E4) | `CodeChef` | `1939` | `quadraticEquations.js` | Key algorithmic application from Day 2026-12-06. |
+| [The powerful sum](https://www.codechef.com/problems/C2) | `CodeChef` | `1977` | `thePowerfulSum.js` | Key algorithmic application from Day 2026-12-06. |
+| [Even Pair Sum](https://www.codechef.com/problems/EVENPSUM) | `CodeChef` | `1200` | `evenPairSum.js` | Key algorithmic application from Day 2026-12-06. |
+| [Chef and Icecream](https://www.codechef.com/problems/CHFICRM) | `CodeChef` | `1269` | `chefAndIcecream.js` | Key algorithmic application from Day 2026-12-06. |
+| [Chef And Salary Pay](https://www.codechef.com/problems/HCAGMAM1) | `CodeChef` | `1269` | `chefAndSalaryPay.js` | Key algorithmic application from Day 2026-12-06. |
+| [Weapon Value](https://www.codechef.com/problems/SC31) | `CodeChef` | `1204` | `weaponValue.js` | Key algorithmic application from Day 2026-12-06. |
+| [Jumping in the hills](https://www.codechef.com/problems/HILLS) | `CodeChef` | `1216` | `jumpingInTheHills.js` | Key algorithmic application from Day 2026-12-06. |
+| [A Big Sale](https://www.codechef.com/problems/BIGSALE) | `CodeChef` | `1260` | `aBigSale.js` | Key algorithmic application from Day 2026-12-06. |
+| [Split the Str Ing](https://www.codechef.com/problems/SPLITIT) | `CodeChef` | `1251` | `splitTheStrIng.js` | Key algorithmic application from Day 2026-12-06. |
+| [Avoid Fixed Points](https://www.codechef.com/problems/NOFIX) | `CodeChef` | `1250` | `avoidFixedPoints.js` | Key algorithmic application from Day 2026-12-06. |
+| [Chef And His Characters](https://www.codechef.com/problems/CHEFCHR) | `CodeChef` | `1283` | `chefAndHisCharacters.js` | Key algorithmic application from Day 2026-12-06. |
+| [Check Algorithm](https://www.codechef.com/problems/CHEALG) | `CodeChef` | `1273` | `checkAlgorithm.js` | Key algorithmic application from Day 2026-12-06. |
+| [Print Pattern](https://www.codechef.com/problems/PPATTERN) | `CodeChef` | `1283` | `printPattern.js` | Key algorithmic application from Day 2026-12-06. |
+| [Beat the Average](https://www.codechef.com/problems/ABOVEAVG) | `CodeChef` | `1278` | `beatTheAverage.js` | Key algorithmic application from Day 2026-12-06. |
+| [Cars at Maximum Speed](https://www.codechef.com/problems/CATMS) | `CodeChef` | `1264` | `carsAtMaximumSpeed.js` | Key algorithmic application from Day 2026-12-06. |
+| [Adjacent Sum Parity](https://www.codechef.com/problems/ADJSUMPAR) | `CodeChef` | `1013` | `adjacentSumParity.js` | Key algorithmic application from Day 2026-12-06. |
+| [Coin Flip](https://www.codechef.com/problems/CONFLIP) | `CodeChef` | `1135` | `coinFlip.js` | Key algorithmic application from Day 2026-12-06. |
+| [Break the Stick](https://www.codechef.com/problems/BREAKSTICK) | `CodeChef` | `1026` | `breakTheStick.js` | Key algorithmic application from Day 2026-12-07. |
+| [Playing with Strings](https://www.codechef.com/problems/PLAYSTR) | `CodeChef` | `1108` | `playingWithStrings.js` | Key algorithmic application from Day 2026-12-07. |
+| [Chef and Strings](https://www.codechef.com/problems/CHEFSTR1) | `CodeChef` | `1094` | `chefAndStrings.js` | Key algorithmic application from Day 2026-12-07. |
+| [Even-tual Reduction](https://www.codechef.com/problems/EVENTUAL) | `CodeChef` | `1040` | `evenTualReduction.js` | Key algorithmic application from Day 2026-12-07. |
+| [Buying New Tablet](https://www.codechef.com/problems/TABLET) | `CodeChef` | `1037` | `buyingNewTablet.js` | Key algorithmic application from Day 2026-12-07. |
+| [Chef and Card Game](https://www.codechef.com/problems/CRDGAME) | `CodeChef` | `1125` | `chefAndCardGame.js` | Key algorithmic application from Day 2026-12-07. |
+| [Hungry Ashish](https://www.codechef.com/problems/PIZZA_BURGER) | `CodeChef` | `1064` | `hungryAshish.js` | Key algorithmic application from Day 2026-12-07. |
+| [Mathison and pangrams](https://www.codechef.com/problems/MATPAN) | `CodeChef` | `1127` | `mathisonAndPangrams.js` | Key algorithmic application from Day 2026-12-07. |
+| [Chef and Groups](https://www.codechef.com/problems/GROUPS) | `CodeChef` | `1176` | `chefAndGroups.js` | Key algorithmic application from Day 2026-12-07. |
+| [Food Chain](https://www.codechef.com/problems/FODCHAIN) | `CodeChef` | `1062` | `foodChain.js` | Key algorithmic application from Day 2026-12-07. |
+| [Magician versus Chef](https://www.codechef.com/problems/MAGICHF) | `CodeChef` | `1088` | `magicianVersusChef.js` | Key algorithmic application from Day 2026-12-07. |
+| [Change It](https://www.codechef.com/problems/CHNGIT) | `CodeChef` | `1061` | `changeIt.js` | Key algorithmic application from Day 2026-12-07. |
+| [Binary String Cost](https://www.codechef.com/problems/BSCOST) | `CodeChef` | `1069` | `binaryStringCost.js` | Key algorithmic application from Day 2026-12-07. |
+| [A Problem on Sticks](https://www.codechef.com/problems/TREE2) | `CodeChef` | `1199` | `aProblemOnSticks.js` | Key algorithmic application from Day 2026-12-07. |
+| [Program Your Own CALCULATOR](https://www.codechef.com/problems/URCALC) | `CodeChef` | `1028` | `programYourOwnCALCULATOR.js` | Key algorithmic application from Day 2026-12-07. |
+| [Pseudo Sorted Array](https://www.codechef.com/problems/PSEUDOSORT) | `CodeChef` | `1067` | `pseudoSortedArray.js` | Key algorithmic application from Day 2026-12-07. |
+| [Digit Sum Parities](https://www.codechef.com/problems/DIGSMPAR) | `CodeChef` | `1077` | `digitSumParities.js` | Key algorithmic application from Day 2026-12-07. |
+| [Three Friends](https://www.codechef.com/problems/THREEFR) | `CodeChef` | `1074` | `threeFriends.js` | Key algorithmic application from Day 2026-12-07. |
+| [Non Adjacent Flips](https://www.codechef.com/problems/NONADJFLIP) | `CodeChef` | `1128` | `nonAdjacentFlips.js` | Key algorithmic application from Day 2026-12-07. |
+| [Path Parity](https://www.codechef.com/problems/PATHPAR) | `CodeChef` | `1098` | `pathParity.js` | Key algorithmic application from Day 2026-12-07. |
+| [A Balanced Contest](https://www.codechef.com/problems/PERFCONT) | `CodeChef` | `1184` | `aBalancedContest.js` | Key algorithmic application from Day 2026-12-07. |
+| [Laptop Recommendation ](https://www.codechef.com/problems/LAPTOPREC) | `CodeChef` | `1104` | `laptopRecommendation.js` | Key algorithmic application from Day 2026-12-07. |
+| [Fit in Data Type](https://www.codechef.com/problems/DATATYPE) | `CodeChef` | `1133` | `fitInDataType.js` | Key algorithmic application from Day 2026-12-07. |
+| [Akash and Function](https://www.codechef.com/problems/CHFDBT) | `CodeChef` | `1121` | `akashAndFunction.js` | Key algorithmic application from Day 2026-12-07. |
+| [Hostel Room](https://www.codechef.com/problems/HOSTELROOM) | `CodeChef` | `1169` | `hostelRoom.js` | Key algorithmic application from Day 2026-12-07. |
+| [Chef and Number Game](https://www.codechef.com/problems/CHNUM) | `CodeChef` | `1188` | `chefAndNumberGame.js` | Key algorithmic application from Day 2026-12-07. |
+| [Diagonal movement](https://www.codechef.com/problems/DIAGMOVE) | `CodeChef` | `1157` | `diagonalMovement.js` | Key algorithmic application from Day 2026-12-07. |
+| [Positive Products](https://www.codechef.com/problems/POSPROD) | `CodeChef` | `1178` | `positiveProducts.js` | Key algorithmic application from Day 2026-12-07. |
+| [The product mystery](https://www.codechef.com/problems/PRODUCT) | `CodeChef` | `1180` | `theProductMystery.js` | Key algorithmic application from Day 2026-12-07. |
+| [Trace of Matrix](https://www.codechef.com/problems/TRACE) | `CodeChef` | `1198` | `traceOfMatrix.js` | Key algorithmic application from Day 2026-12-07. |
+| [Three Dices](https://www.codechef.com/problems/THREDICE) | `CodeChef` | `1175` | `threeDices.js` | Key algorithmic application from Day 2026-12-07. |
+| [Game of Pooks](https://www.codechef.com/problems/POOK) | `CodeChef` | `1121` | `gameOfPooks.js` | Key algorithmic application from Day 2026-12-07. |
+| [Reverse and Double](https://codeforces.com/problemset/problem/2279/A) | `Codeforces` | `1400` | `reverseAndDouble.js` | Key algorithmic application from Day 2026-12-08. |
+| [Rank Subsequence](https://codeforces.com/problemset/problem/2249/A) | `Codeforces` | `1300` | `rankSubsequence.js` | Key algorithmic application from Day 2026-12-08. |
+| [Masha and the Garland](https://codeforces.com/problemset/problem/2244/E) | `Codeforces` | `1400` | `mashaAndTheGarland.js` | Key algorithmic application from Day 2026-12-08. |
+| [Unstable Elements](https://codeforces.com/problemset/problem/2242/C) | `Codeforces` | `1300` | `unstableElements.js` | Key algorithmic application from Day 2026-12-08. |
+| [Chipmunk Theo and Equality](https://codeforces.com/problemset/problem/2231/C) | `Codeforces` | `1400` | `chipmunkTheoAndEquality.js` | Key algorithmic application from Day 2026-12-08. |
+| [Knight Dialer](https://leetcode.com/problems/knight-dialer/) | `LeetCode` | `Medium` | `knightDialer.js` | Key algorithmic application from Day 2026-12-08. |
+| [Minimum Swaps to Sort by Digit Sum](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) | `LeetCode` | `Medium` | `minimumSwapsToSortByDigitSum.js` | Key algorithmic application from Day 2026-12-08. |
+| [Words Within Two Edits of Dictionary](https://leetcode.com/problems/words-within-two-edits-of-dictionary/) | `LeetCode` | `Medium` | `wordsWithinTwoEditsOfDictionary.js` | Key algorithmic application from Day 2026-12-08. |
+| [Maximum Number of Distinct Elements After Operations](https://leetcode.com/problems/maximum-number-of-distinct-elements-after-operations/) | `LeetCode` | `Medium` | `maximumNumberOfDistinctElementsAfterOperations.js` | Key algorithmic application from Day 2026-12-08. |
+| [Mirror Reflection](https://leetcode.com/problems/mirror-reflection/) | `LeetCode` | `Medium` | `mirrorReflection.js` | Key algorithmic application from Day 2026-12-08. |
+| [Total Waviness of Numbers in Range I](https://leetcode.com/problems/total-waviness-of-numbers-in-range-i/) | `LeetCode` | `Medium` | `totalWavinessOfNumbersInRangeI.js` | Key algorithmic application from Day 2026-12-08. |
+| [Count Magical Substring Pairs I](https://leetcode.com/problems/count-magical-substring-pairs-i/) | `LeetCode` | `Medium` | `countMagicalSubstringPairsI.js` | Key algorithmic application from Day 2026-12-08. |
+| [Count the Number of Substrings With Dominant Ones](https://leetcode.com/problems/count-the-number-of-substrings-with-dominant-ones/) | `LeetCode` | `Medium` | `countTheNumberOfSubstringsWithDominantOnes.js` | Key algorithmic application from Day 2026-12-08. |
+| [Zero Array Transformation IV](https://leetcode.com/problems/zero-array-transformation-iv/) | `LeetCode` | `Medium` | `zeroArrayTransformationIV.js` | Key algorithmic application from Day 2026-12-08. |
+| [Minimum Total Price After Applying Discounts](https://leetcode.com/problems/minimum-total-price-after-applying-discounts/) | `LeetCode` | `Medium` | `minimumTotalPriceAfterApplyingDiscounts.js` | Key algorithmic application from Day 2026-12-08. |
+| [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | `LeetCode` | `Medium` | `applyDiscountEveryNOrders.js` | Key algorithmic application from Day 2026-12-08. |
+| [Path Existence Queries in a Graph I](https://leetcode.com/problems/path-existence-queries-in-a-graph-i/) | `LeetCode` | `Medium` | `pathExistenceQueriesInAGraphI.js` | Key algorithmic application from Day 2026-12-08. |
+| [Maximum Number of Operations With the Same Score II](https://leetcode.com/problems/maximum-number-of-operations-with-the-same-score-ii/) | `LeetCode` | `Medium` | `maximumNumberOfOperationsWithTheSameScoreII.js` | Key algorithmic application from Day 2026-12-08. |
+| [Find the Length of the Longest Common Prefix](https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/) | `LeetCode` | `Medium` | `findTheLengthOfTheLongestCommonPrefix.js` | Key algorithmic application from Day 2026-12-08. |
+| [Sum of Digit Differences of All Pairs](https://leetcode.com/problems/sum-of-digit-differences-of-all-pairs/) | `LeetCode` | `Medium` | `sumOfDigitDifferencesOfAllPairs.js` | Key algorithmic application from Day 2026-12-08. |
+| [Count Dominant Nodes in a Binary Tree](https://leetcode.com/problems/count-dominant-nodes-in-a-binary-tree/) | `LeetCode` | `Medium` | `countDominantNodesInABinaryTree.js` | Key algorithmic application from Day 2026-12-08. |
+| [Minimum Increase to Maximize Special Indices](https://leetcode.com/problems/minimum-increase-to-maximize-special-indices/) | `LeetCode` | `Medium` | `minimumIncreaseToMaximizeSpecialIndices.js` | Key algorithmic application from Day 2026-12-08. |
+| [Minimum Rotations to Dial a Number II](https://leetcode.com/problems/minimum-rotations-to-dial-a-number-ii/) | `LeetCode` | `Medium` | `minimumRotationsToDialANumberII.js` | Key algorithmic application from Day 2026-12-08. |
+| [Find the Smallest Balanced Index](https://leetcode.com/problems/find-the-smallest-balanced-index/) | `LeetCode` | `Medium` | `findTheSmallestBalancedIndex.js` | Key algorithmic application from Day 2026-12-08. |
+| [Count the Number of Good Nodes](https://leetcode.com/problems/count-the-number-of-good-nodes/) | `LeetCode` | `Medium` | `countTheNumberOfGoodNodes.js` | Key algorithmic application from Day 2026-12-08. |
+| [Count Submatrices With Equal Frequency of X and Y](https://leetcode.com/problems/count-submatrices-with-equal-frequency-of-x-and-y/) | `LeetCode` | `Medium` | `countSubmatricesWithEqualFrequencyOfXAndY.js` | Key algorithmic application from Day 2026-12-08. |
+| [Longest Balanced Subarray I](https://leetcode.com/problems/longest-balanced-subarray-i/) | `LeetCode` | `Medium` | `longestBalancedSubarrayI.js` | Key algorithmic application from Day 2026-12-08. |
+| [Using a Robot to Print the Lexicographically Smallest String](https://leetcode.com/problems/using-a-robot-to-print-the-lexicographically-smallest-string/) | `LeetCode` | `Medium` | `usingARobotToPrintTheLexicographicallySmallestString.js` | Key algorithmic application from Day 2026-12-08. |
+| [Minimum Adjacent Swaps to Partition Array](https://leetcode.com/problems/minimum-adjacent-swaps-to-partition-array/) | `LeetCode` | `Medium` | `minimumAdjacentSwapsToPartitionArray.js` | Key algorithmic application from Day 2026-12-08. |
+| [Find the Most Common Response](https://leetcode.com/problems/find-the-most-common-response/) | `LeetCode` | `Medium` | `findTheMostCommonResponse.js` | Key algorithmic application from Day 2026-12-08. |
+| [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | `LeetCode` | `Medium` | `minimumAverageDifference.js` | Key algorithmic application from Day 2026-12-08. |
+| [Minimum Removals to Achieve Target XOR](https://leetcode.com/problems/minimum-removals-to-achieve-target-xor/) | `LeetCode` | `Medium` | `minimumRemovalsToAchieveTargetXOR.js` | Key algorithmic application from Day 2026-12-08. |
+| [Double Modular Exponentiation](https://leetcode.com/problems/double-modular-exponentiation/) | `LeetCode` | `Medium` | `doubleModularExponentiation.js` | Key algorithmic application from Day 2026-12-08. |
+| [Minimum Steps to Target Cell](https://leetcode.com/problems/minimum-steps-to-target-cell/) | `LeetCode` | `Medium` | `minimumStepsToTargetCell.js` | Key algorithmic application from Day 2026-12-08. |
+| [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | `LeetCode` | `Medium` | `maximumProductOfThreeElementsAfterOneReplacement.js` | Key algorithmic application from Day 2026-12-08. |
+| [Cut the Board](https://www.codechef.com/problems/CUTBOARD) | `CodeChef` | `1081` | `cutTheBoard.js` | Key algorithmic application from Day 2026-12-08. |
+| [Cooling Pies](https://www.codechef.com/problems/COOLING) | `CodeChef` | `1150` | `coolingPies.js` | Key algorithmic application from Day 2026-12-08. |
+| [Multiple Choice Exam](https://www.codechef.com/problems/EXAM1) | `CodeChef` | `1135` | `multipleChoiceExam.js` | Key algorithmic application from Day 2026-12-08. |
+| [Ping Paja Pong](https://www.codechef.com/problems/PAJAPONG) | `CodeChef` | `1172` | `pingPajaPong.js` | Key algorithmic application from Day 2026-12-08. |
+| [Closest Scores](https://www.codechef.com/problems/CLSC) | `CodeChef` | `1050` | `closestScores.js` | Key algorithmic application from Day 2026-12-08. |
+| [Lucky Boundaries](https://www.codechef.com/problems/ICM0013) | `CodeChef` | `1112` | `luckyBoundaries.js` | Key algorithmic application from Day 2026-12-08. |
+| [Random Pair](https://www.codechef.com/problems/RNDPAIR) | `CodeChef` | `1174` | `randomPair.js` | Key algorithmic application from Day 2026-12-08. |
+| [Valid Stack Operations](https://www.codechef.com/problems/VALIDSTK) | `CodeChef` | `1080` | `validStackOperations.js` | Key algorithmic application from Day 2026-12-08. |
+| [Chef and Laddus For Children](https://www.codechef.com/problems/CCBTS03) | `CodeChef` | `1050` | `chefAndLaddusForChildren.js` | Key algorithmic application from Day 2026-12-08. |
+| [The Way to a Friends House Is Never Too Long](https://www.codechef.com/problems/POINTS) | `CodeChef` | `1050` | `theWayToAFriendsHouseIsNeverTooLong.js` | Key algorithmic application from Day 2026-12-08. |
+| [Slow Solution](https://www.codechef.com/problems/SLOWSOLN) | `CodeChef` | `1003` | `slowSolution.js` | Key algorithmic application from Day 2026-12-08. |
+| [The Rumbling](https://www.codechef.com/problems/RUMBLING) | `CodeChef` | `2009` | `theRumbling.js` | Key algorithmic application from Day 2026-12-08. |
+| [Tree House](https://www.codechef.com/problems/THOUSES) | `CodeChef` | `2023` | `treeHouse.js` | Key algorithmic application from Day 2026-12-08. |
+| [Minimize Digit Sum](https://www.codechef.com/problems/MNDIGSUM) | `CodeChef` | `2167` | `minimizeDigitSum.js` | Key algorithmic application from Day 2026-12-08. |
+| [Binary String MEX](https://www.codechef.com/problems/MEXSTR) | `CodeChef` | `2048` | `binaryStringMEX.js` | Key algorithmic application from Day 2026-12-08. |
+| [Maximum Factors Problem](https://www.codechef.com/problems/MXFACS) | `CodeChef` | `2006` | `maximumFactorsProblem.js` | Key algorithmic application from Day 2026-12-08. |
+| [Minimum Dual Area](https://www.codechef.com/problems/DAREA) | `CodeChef` | `2032` | `minimumDualArea.js` | Key algorithmic application from Day 2026-12-08. |
+| [Consecutive Adding](https://www.codechef.com/problems/CONSADD) | `CodeChef` | `2038` | `consecutiveAdding.js` | Key algorithmic application from Day 2026-12-08. |
+| [K Distinct Array](https://www.codechef.com/problems/DISTK) | `CodeChef` | `2015` | `kDistinctArray.js` | Key algorithmic application from Day 2026-12-08. |
+| [Valid Paths](https://www.codechef.com/problems/VPATH) | `CodeChef` | `2061` | `validPaths.js` | Key algorithmic application from Day 2026-12-08. |
+| [Triple Sort](https://www.codechef.com/problems/TRPLSRT) | `CodeChef` | `2012` | `tripleSort.js` | Key algorithmic application from Day 2026-12-08. |
+| [Gold Mining](https://www.codechef.com/problems/GOLMINE) | `CodeChef` | `2033` | `goldMining.js` | Key algorithmic application from Day 2026-12-08. |
+| [Non Zero Subarray Xor](https://www.codechef.com/problems/SUBARRAYXOR) | `CodeChef` | `2101` | `nonZeroSubarrayXor.js` | Key algorithmic application from Day 2026-12-08. |
+| [Consecutive Deletions](https://www.codechef.com/problems/CONDEL) | `CodeChef` | `2008` | `consecutiveDeletions.js` | Key algorithmic application from Day 2026-12-08. |
+| [Chef and Line](https://www.codechef.com/problems/CARRAY) | `CodeChef` | `2005` | `chefAndLine.js` | Key algorithmic application from Day 2026-12-08. |
+| [Winter](https://www.codechef.com/problems/ELWINTER) | `CodeChef` | `2007` | `winter.js` | Key algorithmic application from Day 2026-12-08. |
+| [Operations on a Tuple](https://www.codechef.com/problems/TTUPLE) | `CodeChef` | `2146` | `operationsOnATuple.js` | Key algorithmic application from Day 2026-12-08. |
+| [2-D Point Meeting](https://www.codechef.com/problems/POINTMEE) | `CodeChef` | `2066` | `p2DPointMeeting.js` | Key algorithmic application from Day 2026-12-08. |
+| [Multiple Games](https://www.codechef.com/problems/MULGAME) | `CodeChef` | `2123` | `multipleGames.js` | Key algorithmic application from Day 2026-12-08. |
+| [Clear the Array](https://www.codechef.com/problems/CLEARARR) | `CodeChef` | `2037` | `clearTheArray.js` | Key algorithmic application from Day 2026-12-08. |
+| [Travelling in the Graph](https://www.codechef.com/problems/TRAVELLING) | `CodeChef` | `2108` | `travellingInTheGraph.js` | Key algorithmic application from Day 2026-12-08. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
