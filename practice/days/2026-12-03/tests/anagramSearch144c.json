@@ -1,0 +1,10 @@
+[
+  {
+    "input": "bb??x???\naab",
+    "expected": "2"
+  },
+  {
+    "input": "ab?c\nacb",
+    "expected": "2"
+  }
+]

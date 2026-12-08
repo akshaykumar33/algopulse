@@ -1,0 +1,22 @@
+[
+  {
+    "input": "6 4\n3 2 2 2 3 3",
+    "expected": "Yes"
+  },
+  {
+    "input": "8 3\n3 2 2 2 2 2 1 1",
+    "expected": "Yes"
+  },
+  {
+    "input": "7 8\n7 7 7 7 7 7 7",
+    "expected": "No"
+  },
+  {
+    "input": "10 5\n4 3 2 1 4 3 2 4 3 4",
+    "expected": "No"
+  },
+  {
+    "input": "2 500000\n499999 499999",
+    "expected": "No"
+  }
+]
