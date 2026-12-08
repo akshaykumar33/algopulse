@@ -1,23 +1,19 @@
 const fs = require('fs');
-
-function solve() {
-  const input = fs.readFileSync(0, 'utf-8').trim().split(/\s+/);
-  if (!input || input.length === 0 || input[0] === '') return;
-  const t = parseInt(input[0], 10);
-  let idx = 1;
-  const out = [];
-
-  for (let tc = 0; tc < t && idx < input.length; tc++) {
-    const n = parseInt(input[idx++], 10);
-    let count0 = 0;
-    let count1 = 0;
-    for (let i = 0; i < n; i++) {
-      if (input[idx++] === '1') count1++;
-      else count0++;
-    }
-    out.push(Math.min(count0, count1));
+const toks = fs.readFileSync(0, 'utf8').trim().split(/\s+/);
+let ptr = 0;
+const t = +toks[ptr++];
+const out = [];
+for (let tc = 0; tc < t; tc++) {
+  const n = +toks[ptr++];
+  const a = new Array(n);
+  let sum = 0;
+  for (let i = 0; i < n; i++) { a[i] = +toks[ptr++]; sum += a[i]; }
+  let minLoss = Infinity;
+  for (let i = 0; i < n; i++) {
+    const b = +toks[ptr++];
+    const loss = a[i] - b;
+    if (loss < minLoss) minLoss = loss;
   }
-  console.log(out.join('\n'));
+  out.push(sum - minLoss);
 }
-
-solve();
+console.log(out.join('\n'));
