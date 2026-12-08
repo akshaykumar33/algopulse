@@ -1,21 +1,29 @@
 const fs = require('fs');
 
 function solve() {
-    const input = fs.readFileSync(0, 'utf-8').trim().split(/\r?\n/);
-    if (!input || input.length === 0 || input[0] === '') return;
-    const t = parseInt(input[0], 10);
-    const out = [];
-    for (let i = 1; i <= t; i++) {
-        const n = parseInt(input[i], 10);
-        const dp = new Array(n + 1);
-        dp[0] = 1;
-        dp[1] = 1;
-        for (let j = 2; j <= n; j++) {
-            dp[j] = dp[j - 1] + dp[j - 2];
-        }
-        out.push(dp[n]);
-    }
-    console.log(out.join('\n'));
+  const toks = fs.readFileSync(0, 'utf8').trim().split(/\s+/);
+  if (!toks[0]) return;
+  const MOD = 1000000007;
+  const t = parseInt(toks[0], 10);
+  const qs = new Int32Array(t);
+  let maxN = 2;
+  for (let i = 0; i < t; i++) {
+    const v = parseInt(toks[i + 1], 10);
+    qs[i] = v;
+    if (v > maxN) maxN = v;
+  }
+  const dp = new Int32Array(maxN + 1);
+  dp[0] = 1;
+  dp[1] = 1;
+  dp[2] = 2;
+  for (let i = 3; i <= maxN; i++) {
+    dp[i] = (dp[i - 1] + dp[i - 2] + dp[i - 3]) % MOD;
+  }
+  const out = [];
+  for (let i = 0; i < t; i++) {
+    out.push(dp[qs[i]]);
+  }
+  console.log(out.join('\n'));
 }
 
 solve();

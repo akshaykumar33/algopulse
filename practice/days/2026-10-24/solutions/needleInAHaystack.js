@@ -1,50 +1,50 @@
+'use strict';
+
 const fs = require('fs');
 
 function solve() {
-    const lines = fs.readFileSync(0, 'utf-8').trim().split(/\r?\n/);
-    if (lines.length === 0 || lines[0] === '') return;
-    const t = parseInt(lines[0]);
-    let lineIdx = 1;
-    const out = [];
-    
-    for (let i = 0; i < t; i++) {
-        if (lineIdx >= lines.length) break;
-        const s = lines[lineIdx++];
-        const p = lines[lineIdx++];
-        
-        const cnt = new Array(26).fill(0);
-        for (let j = 0; j < s.length; j++) {
-            cnt[s.charCodeAt(j) - 97]++;
-        }
-        
-        let possible = true;
-        for (let j = 0; j < p.length; j++) {
-            const c = p.charCodeAt(j) - 97;
-            cnt[c]--;
-            if (cnt[c] < 0) {
-                possible = false;
-                break;
-            }
-        }
-        
-        if (!possible) {
-            out.push("NO");
-            continue;
-        }
-        
-        const rest = [];
-        for (let j = 0; j < 26; j++) {
-            for (let k = 0; k < cnt[j]; k++) {
-                rest.push(String.fromCharCode(97 + j));
-            }
-        }
-        
-        let res = p + rest.join('');
-        out.push("YES");
-        out.push(res);
+  const tokens = fs.readFileSync(0, 'utf8').trim().split(/\s+/);
+  if (!tokens[0]) return;
+  let ptr = 0;
+  const t = Number(tokens[ptr++]);
+  const out = [];
+  for (let tc = 0; tc < t; tc++) {
+    const s = tokens[ptr++];
+    const p = tokens[ptr++];
+    const rem = new Int32Array(26);
+    for (let i = 0; i < p.length; i++) rem[p.charCodeAt(i) - 97]++;
+    let ok = true;
+    for (let i = 0; i < s.length; i++) {
+      const c = s.charCodeAt(i) - 97;
+      if (--rem[c] < 0) {
+        ok = false;
+        break;
+      }
     }
-    
-    console.log(out.join('\n'));
+    if (!ok) {
+      out.push('Impossible');
+      continue;
+    }
+    const chars = [];
+    for (let i = 0; i < s.length; i++) {
+      const lim = s.charCodeAt(i) - 97;
+      for (let c = 0; c < lim; c++) {
+        while (rem[c] > 0) {
+          chars.push(String.fromCharCode(97 + c));
+          rem[c]--;
+        }
+      }
+      chars.push(s[i]);
+    }
+    for (let c = 0; c < 26; c++) {
+      while (rem[c] > 0) {
+        chars.push(String.fromCharCode(97 + c));
+        rem[c]--;
+      }
+    }
+    out.push(chars.join(''));
+  }
+  process.stdout.write(out.join('\n') + '\n');
 }
 
 solve();

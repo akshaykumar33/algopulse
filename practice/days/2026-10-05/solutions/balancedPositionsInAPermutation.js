@@ -13,7 +13,7 @@ function solve() {
     let cnt = 0;
     for (let i = 1; i <= n; i++) {
       const val = parseInt(tokens[ptr++], 10);
-      if (val === i) {
+      if (val + i === n + 1) {
         cnt++;
       }
     }
