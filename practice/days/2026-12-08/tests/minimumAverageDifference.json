@@ -1,0 +1,27 @@
+{
+  "id": "LC-2256",
+  "file": "minimumAverageDifference",
+  "samples": [
+    {
+      "input": [
+        [
+          2,
+          5,
+          3,
+          9,
+          5,
+          3
+        ]
+      ],
+      "output": 3
+    },
+    {
+      "input": [
+        [
+          0
+        ]
+      ],
+      "output": 0
+    }
+  ]
+}

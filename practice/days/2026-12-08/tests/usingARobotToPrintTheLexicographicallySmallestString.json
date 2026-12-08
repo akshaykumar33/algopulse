@@ -1,0 +1,24 @@
+{
+  "id": "LC-2434",
+  "file": "usingARobotToPrintTheLexicographicallySmallestString",
+  "samples": [
+    {
+      "input": [
+        "zza"
+      ],
+      "output": "azz"
+    },
+    {
+      "input": [
+        "bac"
+      ],
+      "output": "abc"
+    },
+    {
+      "input": [
+        "bdda"
+      ],
+      "output": "addb"
+    }
+  ]
+}

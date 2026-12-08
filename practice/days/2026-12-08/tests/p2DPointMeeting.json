@@ -1,0 +1,10 @@
+{
+  "id": "CC-POINTMEE",
+  "file": "p2DPointMeeting",
+  "samples": [
+    {
+      "input": "2\n3\n0 1 -4\n0 1 5\n3\n0 1 3\n1 1 -1\n\n",
+      "output": "3\n2\n"
+    }
+  ]
+}

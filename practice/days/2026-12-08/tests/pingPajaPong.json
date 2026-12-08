@@ -1,0 +1,10 @@
+{
+  "id": "CC-PAJAPONG",
+  "file": "pingPajaPong",
+  "samples": [
+    {
+      "input": "3\n1 3 3\n5 7 2\n38657 76322 564",
+      "output": "Paja\nChef\nPaja"
+    }
+  ]
+}

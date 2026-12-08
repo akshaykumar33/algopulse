@@ -1,0 +1,66 @@
+{
+  "id": "LC-3532",
+  "file": "pathExistenceQueriesInAGraphI",
+  "samples": [
+    {
+      "input": [
+        2,
+        [
+          1,
+          3
+        ],
+        1,
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "output": [
+        true,
+        false
+      ]
+    },
+    {
+      "input": [
+        4,
+        [
+          2,
+          5,
+          6,
+          8
+        ],
+        2,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "output": [
+        false,
+        false,
+        true,
+        true
+      ]
+    }
+  ]
+}

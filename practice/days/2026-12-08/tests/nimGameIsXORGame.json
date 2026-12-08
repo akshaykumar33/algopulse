@@ -1,0 +1,10 @@
+{
+  "id": "2239A",
+  "file": "nimGameIsXORGame",
+  "samples": [
+    {
+      "input": "5\n1\n1\n2\n1 2\n5\n1 4 5 2 6\n1\n1073741823\n3\n1 2 3",
+      "output": "0\n1\n3\n0\n1"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "LC-2452",
+  "file": "wordsWithinTwoEditsOfDictionary",
+  "samples": [
+    {
+      "input": [
+        [
+          "word",
+          "note",
+          "ants",
+          "wood"
+        ],
+        [
+          "wood",
+          "joke",
+          "moat"
+        ]
+      ],
+      "output": [
+        "word",
+        "note",
+        "wood"
+      ]
+    },
+    {
+      "input": [
+        [
+          "yes"
+        ],
+        [
+          "not"
+        ]
+      ],
+      "output": []
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "2190B1",
+  "file": "subRBSEasyVersion",
+  "samples": [
+    {
+      "input": "3\n2\n()\n8\n(()(()))\n6\n(())()",
+      "output": "-1\n6\n-1"
+    }
+  ]
+}

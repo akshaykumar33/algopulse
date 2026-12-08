@@ -1,0 +1,10 @@
+{
+  "id": "CC-SLOWSOLN",
+  "file": "slowSolution",
+  "samples": [
+    {
+      "input": "4\n10 100 200\n3 10 100\n1000 1000 2200\n100 100 100\n",
+      "output": "20000\n300\n2040000\n10000\n"
+    }
+  ]
+}

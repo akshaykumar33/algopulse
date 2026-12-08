@@ -1,0 +1,10 @@
+{
+  "id": "CC-RUMBLING",
+  "file": "theRumbling",
+  "samples": [
+    {
+      "input": "1\n5\nSENWS\n2 1",
+      "output": "4"
+    }
+  ]
+}

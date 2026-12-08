@@ -1,0 +1,20 @@
+{
+  "id": "LC-858",
+  "file": "mirrorReflection",
+  "samples": [
+    {
+      "input": [
+        2,
+        1
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        3,
+        1
+      ],
+      "output": 1
+    }
+  ]
+}
