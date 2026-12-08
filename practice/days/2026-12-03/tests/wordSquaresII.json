@@ -1,0 +1,37 @@
+[
+  {
+    "args": [
+      [
+        "able",
+        "area",
+        "echo",
+        "also"
+      ]
+    ],
+    "expected": [
+      [
+        "able",
+        "area",
+        "echo",
+        "also"
+      ],
+      [
+        "area",
+        "able",
+        "also",
+        "echo"
+      ]
+    ]
+  },
+  {
+    "args": [
+      [
+        "code",
+        "cafe",
+        "eden",
+        "edge"
+      ]
+    ],
+    "expected": []
+  }
+]

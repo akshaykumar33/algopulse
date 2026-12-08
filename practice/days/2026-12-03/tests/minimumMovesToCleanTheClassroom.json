@@ -1,0 +1,5 @@
+[
+  { "args": [["S.", "XL"], 2], "expected": 2 },
+  { "args": [["LS", "RL"], 4], "expected": 3 },
+  { "args": [["L.S", "RXL"], 3], "expected": -1 }
+]
