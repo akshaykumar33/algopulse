@@ -1,5 +1,7 @@
 # Day 2 — 2026-09-26
 
+> **Day Status:** ✅ **FINISHED** (10/10 Verified, 10/10 Submissions Processed, 10 Accepted)
+
 Target: 10 × 800
 
 Solve each one yourself first. Create `<file>.js` in `solutions/` (or `attempts/`), then check it:

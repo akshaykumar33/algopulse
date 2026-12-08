@@ -6,14 +6,14 @@
   "totalProblems": 30,
   "solutionsCount": 30,
   "testsCount": 30,
-  "explanationsCount": 30,
-  "verifiedCount": 30,
+  "explanationsCount": 29,
+  "verifiedCount": 29,
   "submittedCount": 30,
-  "acceptedCount": 29,
-  "dlqCount": 6,
-  "percentVerified": 100,
+  "acceptedCount": 30,
+  "dlqCount": 0,
+  "percentVerified": 97,
   "percentSubmitted": 100,
-  "percentAccepted": 97,
+  "percentAccepted": 100,
   "byPlatform": {
     "codeforces": {
       "name": "Codeforces",
@@ -35,10 +35,10 @@
       "name": "CodeChef",
       "total": 10,
       "solutions": 10,
-      "verified": 10,
+      "verified": 9,
       "submitted": 10,
-      "accepted": 9
+      "accepted": 10
     }
   },
-  "updatedAt": "2026-11-05T04:09:30.178Z"
+  "updatedAt": "2026-12-08T13:45:32.360Z"
 }

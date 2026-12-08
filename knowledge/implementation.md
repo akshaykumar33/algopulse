@@ -4128,6 +4128,13 @@ function solve() {
 | [Multiple Games](https://www.codechef.com/problems/MULGAME) | `CodeChef` | `2123` | `multipleGames.js` | Key algorithmic application from Day 2026-12-08. |
 | [Clear the Array](https://www.codechef.com/problems/CLEARARR) | `CodeChef` | `2037` | `clearTheArray.js` | Key algorithmic application from Day 2026-12-08. |
 | [Travelling in the Graph](https://www.codechef.com/problems/TRAVELLING) | `CodeChef` | `2108` | `travellingInTheGraph.js` | Key algorithmic application from Day 2026-12-08. |
+| [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | `LeetCode` | `Easy` | `palindromeNumber.js` | Key algorithmic application from Day 2026-09-28. |
+| [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | `LeetCode` | `Easy` | `lengthOfLastWord.js` | Key algorithmic application from Day 2026-09-28. |
+| [Plus One](https://leetcode.com/problems/plus-one/) | `LeetCode` | `Easy` | `plusOne.js` | Key algorithmic application from Day 2026-09-28. |
+| [Happy Number](https://leetcode.com/problems/happy-number/) | `LeetCode` | `Easy` | `happyNumber.js` | Key algorithmic application from Day 2026-09-29. |
+| [Distinct 2 Subarray](https://www.codechef.com/problems/DIS2SUB) | `CodeChef` | `870` | `distinct2Subarray.js` | Key algorithmic application from Day 2026-11-04. |
+| [Andrash and Stipendium](https://www.codechef.com/problems/EGRANDR) | `CodeChef` | `1299` | `andrashAndStipendium.js` | Key algorithmic application from Day 2026-11-12. |
+| [Chef On Island](https://www.codechef.com/problems/CCISLAND) | `CodeChef` | `878` | `chefOnIsland.js` | Key algorithmic application from Day 2026-11-16. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

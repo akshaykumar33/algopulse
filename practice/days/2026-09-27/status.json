@@ -1,19 +1,19 @@
 {
   "date": "2026-09-27",
   "day": 3,
-  "status": "IN_PROGRESS",
-  "finished": false,
+  "status": "FINISHED",
+  "finished": true,
   "totalProblems": 10,
   "solutionsCount": 10,
   "testsCount": 10,
   "explanationsCount": 10,
   "verifiedCount": 10,
-  "submittedCount": 0,
-  "acceptedCount": 0,
+  "submittedCount": 10,
+  "acceptedCount": 10,
   "dlqCount": 0,
   "percentVerified": 100,
-  "percentSubmitted": 0,
-  "percentAccepted": 0,
+  "percentSubmitted": 100,
+  "percentAccepted": 100,
   "byPlatform": {
     "codeforces": {
       "name": "Codeforces",
@@ -40,5 +40,5 @@
       "accepted": 0
     }
   },
-  "updatedAt": "2026-11-05T04:09:30.065Z"
+  "updatedAt": "2026-12-08T12:04:43.438Z"
 }

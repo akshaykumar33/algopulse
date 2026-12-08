@@ -331,14 +331,14 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-ANDOR",
-      "name": "AND Plus OR",
-      "rating": 1151,
+      "id": "CC-REMOVEBAD",
+      "name": "Remove Bad elements",
+      "rating": 1100,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/ANDOR",
-      "file": "aNDPlusOR",
+      "url": "https://www.codechef.com/problems/REMOVEBAD",
+      "file": "removeBadElements",
       "template": "templates/codechef.js"
     },
     {
