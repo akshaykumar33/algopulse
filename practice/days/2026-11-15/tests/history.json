@@ -1,0 +1,18 @@
+{
+  "id": "137C",
+  "file": "history",
+  "samples": [
+    {
+      "input": "5\n1 10\n2 9\n3 8\n4 7\n5 6\n",
+      "output": "4"
+    },
+    {
+      "input": "5\n1 100\n2 50\n51 99\n52 98\n10 60\n",
+      "output": "4"
+    },
+    {
+      "input": "1\n1 1000000000\n",
+      "output": "0"
+    }
+  ]
+}

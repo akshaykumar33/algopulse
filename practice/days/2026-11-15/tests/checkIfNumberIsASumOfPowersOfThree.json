@@ -1,0 +1,14 @@
+[
+  {
+    "input": "12\n",
+    "output": "true"
+  },
+  {
+    "input": "91\n",
+    "output": "true"
+  },
+  {
+    "input": "21\n",
+    "output": "false"
+  }
+]

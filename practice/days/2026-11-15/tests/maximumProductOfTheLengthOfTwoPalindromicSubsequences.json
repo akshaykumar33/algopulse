@@ -1,0 +1,14 @@
+[
+  {
+    "input": "\"leetcodecom\"\n",
+    "output": "9"
+  },
+  {
+    "input": "\"bb\"\n",
+    "output": "1"
+  },
+  {
+    "input": "\"accbcaxxcxx\"\n",
+    "output": "25"
+  }
+]

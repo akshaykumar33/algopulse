@@ -1,0 +1,14 @@
+[
+  {
+    "input": "[\"ca\",\"bb\",\"ac\"]\n",
+    "output": "1"
+  },
+  {
+    "input": "[\"xc\",\"yb\",\"za\"]\n",
+    "output": "0"
+  },
+  {
+    "input": "[\"zyx\",\"wvu\",\"tsr\"]\n",
+    "output": "3"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "input": "\"aba\"\n\"caa\"\n",
+    "output": "2"
+  },
+  {
+    "input": "\"dabadd\"\n\"cda\"\n",
+    "output": "3"
+  }
+]
