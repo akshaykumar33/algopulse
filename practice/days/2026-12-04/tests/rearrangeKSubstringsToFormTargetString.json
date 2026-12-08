@@ -1,0 +1,26 @@
+[
+  {
+    "args": [
+      "abcd",
+      "cdab",
+      2
+    ],
+    "expected": true
+  },
+  {
+    "args": [
+      "aabbcc",
+      "bbaacc",
+      3
+    ],
+    "expected": true
+  },
+  {
+    "args": [
+      "aabbcc",
+      "bbaacc",
+      2
+    ],
+    "expected": false
+  }
+]

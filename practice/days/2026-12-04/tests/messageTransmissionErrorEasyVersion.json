@@ -1,0 +1,22 @@
+[
+  {
+    "input": "abrakadabrabrakadabra",
+    "expected": "YES\nabrakadabra"
+  },
+  {
+    "input": "acacacaca",
+    "expected": "YES\nacaca"
+  },
+  {
+    "input": "abcabc",
+    "expected": "NO"
+  },
+  {
+    "input": "abababab",
+    "expected": "YES\nababab"
+  },
+  {
+    "input": "tatbt",
+    "expected": "NO"
+  }
+]

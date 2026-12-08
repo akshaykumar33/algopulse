@@ -1,0 +1,14 @@
+[
+  {
+    "args": [
+      "L_D_"
+    ],
+    "expected": 4
+  },
+  {
+    "args": [
+      "U_R"
+    ],
+    "expected": 3
+  }
+]

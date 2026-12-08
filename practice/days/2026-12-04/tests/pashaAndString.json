@@ -1,0 +1,14 @@
+[
+  {
+    "input": "abcdef\n1\n2",
+    "expected": "aedcbf"
+  },
+  {
+    "input": "vwxyz\n2\n2 2",
+    "expected": "vwxyz"
+  },
+  {
+    "input": "abcdef\n3\n1 2 3",
+    "expected": "fbdcea"
+  }
+]

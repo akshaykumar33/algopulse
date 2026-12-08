@@ -1,0 +1,10 @@
+[
+  {
+    "input": "5\nvasya 100\nvasya 200\nartem 100\nkolya 200\nigor 250",
+    "expected": "4\nartem noob\nigor pro\nkolya random\nvasya random"
+  },
+  {
+    "input": "3\nvasya 200\nkolya 1000\nvasya 1000",
+    "expected": "2\nkolya pro\nvasya pro"
+  }
+]

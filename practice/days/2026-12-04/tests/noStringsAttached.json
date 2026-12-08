@@ -1,0 +1,6 @@
+[
+  {
+    "input": "3\nabcd\ndbca\ndcba",
+    "expected": "6\n1\n0"
+  }
+]

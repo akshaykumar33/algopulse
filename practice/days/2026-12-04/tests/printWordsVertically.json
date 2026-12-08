@@ -1,0 +1,36 @@
+[
+  {
+    "args": [
+      "HOW ARE YOU"
+    ],
+    "expected": [
+      "HAY",
+      "ORO",
+      "WEU"
+    ]
+  },
+  {
+    "args": [
+      "TO BE OR NOT TO BE"
+    ],
+    "expected": [
+      "TBONTB",
+      "OEROOE",
+      "   T"
+    ]
+  },
+  {
+    "args": [
+      "CONTEST IS COMING"
+    ],
+    "expected": [
+      "CIC",
+      "OSO",
+      "N M",
+      "T I",
+      "E N",
+      "S G",
+      "T"
+    ]
+  }
+]
