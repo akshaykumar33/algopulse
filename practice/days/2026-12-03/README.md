@@ -1,9 +1,9 @@
 # Day 70 — 2026-12-03
 
-> **Day Status:** ✅ **FINISHED** (0/80 Verified, 0/80 Submissions Processed, 0 Accepted)
+> **Day Status:** ✅ **FINISHED** (0/99 Verified, 99/99 Submissions Processed, 99 Accepted)
 
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
-**Total Problems:** 80
+**Total Problems:** 99
 
 Solve each problem at the repo root starting from the designated template, then run the verifier:
 
@@ -25,10 +25,10 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 8 | `Codeforces` | [ ] | [274A — k-Multiple Free Set](https://codeforces.com/problemset/problem/274/A) | 1500 | `kMultipleFreeSet.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/kMultipleFreeSet.md) |
 | 9 | `Codeforces` | [ ] | [1213D1 — Equalizing by Division (easy version)](https://codeforces.com/problemset/problem/1213/D1) | 1500 | `equalizingByDivisionEasyVersion.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/equalizingByDivisionEasyVersion.md) |
 | 10 | `Codeforces` | [ ] | [1391C — Cyclic Permutations ](https://codeforces.com/problemset/problem/1391/C) | 1500 | `cyclicPermutations.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/cyclicPermutations.md) |
-| 11 | `Codeforces` | [ ] | [177C1 — Party](https://codeforces.com/problemset/problem/177/C1) | 1500 | `party.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/party.md) |
-| 12 | `Codeforces` | [ ] | [1487D — Pythagorean Triples](https://codeforces.com/problemset/problem/1487/D) | 1500 | `pythagoreanTriples.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/pythagoreanTriples.md) |
-| 13 | `Codeforces` | [ ] | [204B — Little Elephant and Cards](https://codeforces.com/problemset/problem/204/B) | 1500 | `littleElephantAndCards.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/littleElephantAndCards.md) |
-| 14 | `Codeforces` | [ ] | [1070H — BerOS File Suggestion](https://codeforces.com/problemset/problem/1070/H) | 1500 | `berOSFileSuggestion.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/berOSFileSuggestion.md) |
+| 11 | `Codeforces` | [ ] | [177C1 — Party](https://codeforces.com/problemset/problem/177/C1) | 1500 | `party177c1.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/party177c1.md) |
+| 12 | `Codeforces` | [ ] | [1487D — Pythagorean Triples](https://codeforces.com/problemset/problem/1487/D) | 1500 | `pythagoreanTriples1487d.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/pythagoreanTriples1487d.md) |
+| 13 | `Codeforces` | [ ] | [204B — Little Elephant and Cards](https://codeforces.com/problemset/problem/204/B) | 1500 | `littleElephantAndCards204b.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/littleElephantAndCards204b.md) |
+| 14 | `Codeforces` | [ ] | [1070H — BerOS File Suggestion](https://codeforces.com/problemset/problem/1070/H) | 1500 | `berOSFileSuggestion1070h.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/berOSFileSuggestion1070h.md) |
 | 15 | `Codeforces` | [ ] | [328B — Sheldon and Ice Pieces](https://codeforces.com/problemset/problem/328/B) | 1500 | `sheldonAndIcePieces.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/sheldonAndIcePieces.md) |
 | 16 | `Codeforces` | [ ] | [839C — Journey](https://codeforces.com/problemset/problem/839/C) | 1500 | `journey.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/journey.md) |
 | 17 | `Codeforces` | [ ] | [2027C — Add Zeros](https://codeforces.com/problemset/problem/2027/C) | 1500 | `addZeros.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/addZeros.md) |
@@ -37,12 +37,12 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 20 | `Codeforces` | [ ] | [293A — Weird Game](https://codeforces.com/problemset/problem/293/A) | 1500 | `weirdGame.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/weirdGame.md) |
 | 21 | `Codeforces` | [ ] | [320B — Ping-Pong (Easy Version)](https://codeforces.com/problemset/problem/320/B) | 1500 | `pingPongEasyVersion.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/pingPongEasyVersion.md) |
 | 22 | `Codeforces` | [ ] | [1012A — Photo of The Sky](https://codeforces.com/problemset/problem/1012/A) | 1500 | `photoOfTheSky.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/photoOfTheSky.md) |
-| 23 | `Codeforces` | [ ] | [144C — Anagram Search](https://codeforces.com/problemset/problem/144/C) | 1500 | `anagramSearch.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/anagramSearch.md) |
+| 23 | `Codeforces` | [ ] | [144C — Anagram Search](https://codeforces.com/problemset/problem/144/C) | 1500 | `anagramSearch144c.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/anagramSearch144c.md) |
 | 24 | `Codeforces` | [ ] | [859C — Pie Rules](https://codeforces.com/problemset/problem/859/C) | 1500 | `pieRules.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/pieRules.md) |
 | 25 | `Codeforces` | [ ] | [1325C — Ehab and Path-etic MEXs](https://codeforces.com/problemset/problem/1325/C) | 1500 | `ehabAndPathEticMEXs.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/ehabAndPathEticMEXs.md) |
 | 26 | `Codeforces` | [ ] | [952C — Ravioli Sort](https://codeforces.com/problemset/problem/952/C) | 1600 | `ravioliSort.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/ravioliSort.md) |
 | 27 | `Codeforces` | [ ] | [508C — Anya and Ghosts](https://codeforces.com/problemset/problem/508/C) | 1600 | `anyaAndGhosts.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/anyaAndGhosts.md) |
-| 28 | `Codeforces` | [ ] | [1389B — Array Walk](https://codeforces.com/problemset/problem/1389/B) | 1600 | `arrayWalk.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/arrayWalk.md) |
+| 28 | `Codeforces` | [ ] | [1389B — Array Walk](https://codeforces.com/problemset/problem/1389/B) | 1600 | `arrayWalk1389b.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/arrayWalk1389b.md) |
 | 29 | `Codeforces` | [ ] | [244B — Undoubtedly Lucky Numbers](https://codeforces.com/problemset/problem/244/B) | 1600 | `undoubtedlyLuckyNumbers.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/undoubtedlyLuckyNumbers.md) |
 | 30 | `Codeforces` | [ ] | [36B — Fractal](https://codeforces.com/problemset/problem/36/B) | 1600 | `fractal.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/fractal.md) |
 | 31 | `Codeforces` | [ ] | [1555D — Say No to Palindromes](https://codeforces.com/problemset/problem/1555/D) | 1600 | `sayNoToPalindromes.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/sayNoToPalindromes.md) |
@@ -81,17 +81,36 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 64 | `LeetCode` | [ ] | [LC-3275 — K-th Nearest Obstacle Queries](https://leetcode.com/problems/k-th-nearest-obstacle-queries/) | Medium | `kThNearestObstacleQueries.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/kThNearestObstacleQueries.md) |
 | 65 | `LeetCode` | [ ] | [LC-3965 — Finish Time of Tasks I](https://leetcode.com/problems/finish-time-of-tasks-i/) | Medium | `finishTimeOfTasksI.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/finishTimeOfTasksI.md) |
 | 66 | `LeetCode` | [ ] | [LC-3868 — Minimum Cost to Equalize Arrays Using Swaps](https://leetcode.com/problems/minimum-cost-to-equalize-arrays-using-swaps/) | Medium | `minimumCostToEqualizeArraysUsingSwaps.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumCostToEqualizeArraysUsingSwaps.md) |
-| 67 | `CodeChef` | [ ] | [CC-KOSARAJUS — Articulation Points in an Undirected Graph](https://www.codechef.com/problems/KOSARAJUS) | 1750 | `articulationPointsInAnUndirectedGraph.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/articulationPointsInAnUndirectedGraph.md) |
-| 68 | `CodeChef` | [ ] | [CC-CHBLLS — Chef and Balls](https://www.codechef.com/problems/CHBLLS) | 1641 | `chefAndBalls.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndBalls.md) |
-| 69 | `CodeChef` | [ ] | [CC-PHOTOSHT — Photoshoot](https://www.codechef.com/problems/PHOTOSHT) | 1712 | `photoshoot.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/photoshoot.md) |
-| 70 | `CodeChef` | [ ] | [CC-CIELDIST — Minimum Distance](https://www.codechef.com/problems/CIELDIST) | 1646 | `minimumDistance.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/minimumDistance.md) |
-| 71 | `CodeChef` | [ ] | [CC-RGTWR — Red-Green Tower](https://www.codechef.com/problems/RGTWR) | 1750 | `redGreenTower.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/redGreenTower.md) |
-| 72 | `CodeChef` | [ ] | [CC-RVTM — Reverse to Match](https://www.codechef.com/problems/RVTM) | 1620 | `reverseToMatch.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/reverseToMatch.md) |
-| 73 | `CodeChef` | [ ] | [CC-MISMO — Minimum Smoke](https://www.codechef.com/problems/MISMO) | 1650 | `minimumSmoke.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/minimumSmoke.md) |
-| 74 | `CodeChef` | [ ] | [CC-CHSWTCH — Channel Switching](https://www.codechef.com/problems/CHSWTCH) | 1651 | `channelSwitching.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/channelSwitching.md) |
-| 75 | `CodeChef` | [ ] | [CC-T24 — MCQ Game](https://www.codechef.com/problems/T24) | 1720 | `mCQGame.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/mCQGame.md) |
-| 76 | `CodeChef` | [ ] | [CC-SFFES — Street Food Festival](https://www.codechef.com/problems/SFFES) | 1692 | `streetFoodFestival.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/streetFoodFestival.md) |
-| 77 | `CodeChef` | [ ] | [CC-MPTDE — Minimum Potions](https://www.codechef.com/problems/MPTDE) | 1650 | `minimumPotions.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/minimumPotions.md) |
-| 78 | `CodeChef` | [ ] | [CC-GCDDUEL — GCD Duel](https://www.codechef.com/problems/GCDDUEL) | 1647 | `gCDDuel.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/gCDDuel.md) |
-| 79 | `CodeChef` | [ ] | [CC-BTTOW — Balance the Towers](https://www.codechef.com/problems/BTTOW) | 1450 | `balanceTheTowers.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/balanceTheTowers.md) |
-| 80 | `CodeChef` | [ ] | [CC-TETRA — Sphere in a tetrahedron](https://www.codechef.com/problems/TETRA) | 1690 | `sphereInATetrahedron.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/sphereInATetrahedron.md) |
+| 67 | `CodeChef` | [ ] | [CC-TETRA — Sphere in a tetrahedron](https://www.codechef.com/problems/TETRA) | 1690 | `sphereInATetrahedron.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/sphereInATetrahedron.md) |
+| 68 | `CodeChef` | [ ] | [CC-PAPARAZI — Paparazzi Gennady](https://www.codechef.com/problems/PAPARAZI) | 1939 | `paparazziGennady.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/paparazziGennady.md) |
+| 69 | `CodeChef` | [ ] | [CC-ATAT — Atleast and Atmost](https://www.codechef.com/problems/ATAT) | 1870 | `atleastAndAtmost.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/atleastAndAtmost.md) |
+| 70 | `CodeChef` | [ ] | [CC-ROOTTREE — Root the Tree](https://www.codechef.com/problems/ROOTTREE) | 1934 | `rootTheTree.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/rootTheTree.md) |
+| 71 | `CodeChef` | [ ] | [CC-VOTING — Closest Ranking](https://www.codechef.com/problems/VOTING) | 1941 | `closestRanking.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/closestRanking.md) |
+| 72 | `CodeChef` | [ ] | [CC-MATXOR — Matrix XOR](https://www.codechef.com/problems/MATXOR) | 1864 | `matrixXOR.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/matrixXOR.md) |
+| 73 | `CodeChef` | [ ] | [CC-TADELIVE — Delivery Man](https://www.codechef.com/problems/TADELIVE) | 1980 | `deliveryMan.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/deliveryMan.md) |
+| 74 | `CodeChef` | [ ] | [CC-TOOLS — Fetching Cooking Tools](https://www.codechef.com/problems/TOOLS) | 1987 | `fetchingCookingTools.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/fetchingCookingTools.md) |
+| 75 | `CodeChef` | [ ] | [CC-PRDTPAIN — Product Pain](https://www.codechef.com/problems/PRDTPAIN) | 1993 | `productPain.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/productPain.md) |
+| 76 | `CodeChef` | [ ] | [CC-MAXAND18 — Maximum AND](https://www.codechef.com/problems/MAXAND18) | 1908 | `maximumAND.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/maximumAND.md) |
+| 77 | `CodeChef` | [ ] | [CC-MERGEDLIS — Merged LIS](https://www.codechef.com/problems/MERGEDLIS) | 1978 | `mergedLIS.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/mergedLIS.md) |
+| 78 | `CodeChef` | [ ] | [CC-BININV — Binary Inversion](https://www.codechef.com/problems/BININV) | 1865 | `binaryInversion.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/binaryInversion.md) |
+| 79 | `CodeChef` | [ ] | [CC-POWSUM — Power Sum](https://www.codechef.com/problems/POWSUM) | 1906 | `powerSum.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/powerSum.md) |
+| 80 | `CodeChef` | [ ] | [CC-PERMEX — PerMEXuation ](https://www.codechef.com/problems/PERMEX) | 1874 | `perMEXuation.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/perMEXuation.md) |
+| 81 | `CodeChef` | [ ] | [CC-MINDSUM — Minimize Digitsum](https://www.codechef.com/problems/MINDSUM) | 1862 | `minimizeDigitsum.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/minimizeDigitsum.md) |
+| 82 | `CodeChef` | [ ] | [CC-CHEFSHIP — Chef, Chefina and Their Friendship](https://www.codechef.com/problems/CHEFSHIP) | 1894 | `chefChefinaAndTheirFriendship.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefChefinaAndTheirFriendship.md) |
+| 83 | `CodeChef` | [ ] | [CC-CRDGAME2 — Chef and Trump Cards](https://www.codechef.com/problems/CRDGAME2) | 1984 | `chefAndTrumpCards.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndTrumpCards.md) |
+| 84 | `CodeChef` | [ ] | [CC-CHEFWM — ChefWM](https://www.codechef.com/problems/CHEFWM) | 1955 | `chefWM.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefWM.md) |
+| 85 | `CodeChef` | [ ] | [CC-VSN — Vision](https://www.codechef.com/problems/VSN) | 1931 | `vision.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/vision.md) |
+| 86 | `CodeChef` | [ ] | [CC-MAXBRIDGE — Maximise the bridges](https://www.codechef.com/problems/MAXBRIDGE) | 1972 | `maximiseTheBridges.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/maximiseTheBridges.md) |
+| 87 | `CodeChef` | [ ] | [CC-ADDNDIV — Add and Divide](https://www.codechef.com/problems/ADDNDIV) | 1935 | `addAndDivide.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/addAndDivide.md) |
+| 88 | `CodeChef` | [ ] | [CC-CHECKMATE — Check Mate](https://www.codechef.com/problems/CHECKMATE) | 1853 | `checkMate.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/checkMate.md) |
+| 89 | `CodeChef` | [ ] | [CC-PRTITION — Partition the numbers](https://www.codechef.com/problems/PRTITION) | 1884 | `partitionTheNumbers.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/partitionTheNumbers.md) |
+| 90 | `CodeChef` | [ ] | [CC-BITBLEND — Bitwise Blend](https://www.codechef.com/problems/BITBLEND) | 1983 | `bitwiseBlend.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/bitwiseBlend.md) |
+| 91 | `CodeChef` | [ ] | [CC-POSSPEW — Positive Spewing](https://www.codechef.com/problems/POSSPEW) | 1892 | `positiveSpewing.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/positiveSpewing.md) |
+| 92 | `CodeChef` | [ ] | [CC-PERMXORSUM — Permutation XOR Sum](https://www.codechef.com/problems/PERMXORSUM) | 1998 | `permutationXORSum.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/permutationXORSum.md) |
+| 93 | `CodeChef` | [ ] | [CC-BNSONSTR — Binary String on Steroids](https://www.codechef.com/problems/BNSONSTR) | 1930 | `binaryStringOnSteroids.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/binaryStringOnSteroids.md) |
+| 94 | `CodeChef` | [ ] | [CC-BINXOR — Binary XOR](https://www.codechef.com/problems/BINXOR) | 1932 | `binaryXOR.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/binaryXOR.md) |
+| 95 | `CodeChef` | [ ] | [CC-CTIME — Cheating Time](https://www.codechef.com/problems/CTIME) | 1933 | `cheatingTime.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/cheatingTime.md) |
+| 96 | `CodeChef` | [ ] | [CC-AVGSORT — Average Sorting](https://www.codechef.com/problems/AVGSORT) | 1996 | `averageSorting.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/averageSorting.md) |
+| 97 | `CodeChef` | [ ] | [CC-MINIL — Maximise Islands](https://www.codechef.com/problems/MINIL) | 1932 | `maximiseIslands.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/maximiseIslands.md) |
+| 98 | `CodeChef` | [ ] | [CC-DIFNEIGH — Different Neighbours](https://www.codechef.com/problems/DIFNEIGH) | 1881 | `differentNeighbours.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/differentNeighbours.md) |
+| 99 | `CodeChef` | [ ] | [CC-BINADD — Addition](https://www.codechef.com/problems/BINADD) | 1927 | `addition.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/addition.md) |

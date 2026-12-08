@@ -859,98 +859,398 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-STONEMOV",
-      "name": "Stone Moving",
-      "rating": 1360,
+      "id": "CC-MYSARA",
+      "name": "Mysterious Sequence",
+      "rating": 1939,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/STONEMOV",
-      "file": "stoneMoving",
+      "url": "https://www.codechef.com/problems/MYSARA",
+      "file": "mysteriousSequence",
       "template": "templates/codechef.js"
     },
     {
       "platform": "CodeChef",
-      "id": "CC-GRIDMEX",
-      "name": "Grid MEX",
-      "rating": 1328,
+      "id": "CC-SUB7NUM",
+      "name": "Subsequence-Numbers Divisible by 7",
+      "rating": 1943,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/GRIDMEX",
-      "file": "gridMEX",
+      "url": "https://www.codechef.com/problems/SUB7NUM",
+      "file": "subsequenceNumbersDivisibleBy7",
       "template": "templates/codechef.js"
     },
     {
       "platform": "CodeChef",
-      "id": "CC-MAXEQEASY",
-      "name": "Equal Pairs (Easy)",
-      "rating": 1338,
+      "id": "CC-CHEFK1",
+      "name": "Chef Designed a Network",
+      "rating": 1945,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/MAXEQEASY",
-      "file": "equalPairsEasy",
+      "url": "https://www.codechef.com/problems/CHEFK1",
+      "file": "chefDesignedANetwork",
       "template": "templates/codechef.js"
     },
     {
       "platform": "CodeChef",
-      "id": "CC-FAOCU",
-      "name": "Anagram Occurrences",
-      "rating": 1350,
+      "id": "CC-CONVSTR",
+      "name": "Convert the String",
+      "rating": 1991,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/FAOCU",
-      "file": "anagramOccurrences",
+      "url": "https://www.codechef.com/problems/CONVSTR",
+      "file": "convertTheString",
       "template": "templates/codechef.js"
     },
     {
       "platform": "CodeChef",
-      "id": "CC-DISTARR",
-      "name": "Distinct Arrays ",
-      "rating": 1316,
+      "id": "CC-NCOPRIMEN",
+      "name": "Non Coprime Neighbours",
+      "rating": 1950,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/DISTARR",
-      "file": "distinctArrays",
+      "url": "https://www.codechef.com/problems/NCOPRIMEN",
+      "file": "nonCoprimeNeighbours",
       "template": "templates/codechef.js"
     },
     {
       "platform": "CodeChef",
-      "id": "CC-ROYALTOUR",
-      "name": "Royal Tour",
-      "rating": 1333,
+      "id": "CC-CIRCLEGAME",
+      "name": "Aujasvit and the Circle Game",
+      "rating": 1927,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/ROYALTOUR",
-      "file": "royalTour",
+      "url": "https://www.codechef.com/problems/CIRCLEGAME",
+      "file": "aujasvitAndTheCircleGame",
       "template": "templates/codechef.js"
     },
     {
       "platform": "CodeChef",
-      "id": "CC-LARGESUB",
-      "name": "Largest Subsequence",
-      "rating": 1350,
+      "id": "CC-MULTQ3",
+      "name": "Multiples of 3",
+      "rating": 1983,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/LARGESUB",
-      "file": "largestSubsequence",
+      "url": "https://www.codechef.com/problems/MULTQ3",
+      "file": "multiplesOf3",
       "template": "templates/codechef.js"
     },
     {
       "platform": "CodeChef",
-      "id": "CC-SUMOFPROD1",
-      "name": "Sum of Product 1",
-      "rating": 1340,
+      "id": "CC-CLBRKT",
+      "name": "Doof fires Brackets",
+      "rating": 1983,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/SUMOFPROD1",
-      "file": "sumOfProduct1",
+      "url": "https://www.codechef.com/problems/CLBRKT",
+      "file": "doofFiresBrackets",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-BSHUFFLE",
+      "name": "Bad Shuffle",
+      "rating": 1861,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/BSHUFFLE",
+      "file": "badShuffle",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHEFQUER",
+      "name": "Chef and Queries",
+      "rating": 1952,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CHEFQUER",
+      "file": "chefAndQueries",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-GDPERM",
+      "name": "Good Permutation",
+      "rating": 1877,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/GDPERM",
+      "file": "goodPermutation",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHEFGP",
+      "name": "Chef and a great voluntary Program",
+      "rating": 1925,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CHEFGP",
+      "file": "chefAndAGreatVoluntaryProgram",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-NZXOR",
+      "name": "Non Zero Xor",
+      "rating": 1975,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/NZXOR",
+      "file": "nonZeroXor",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-ANDEQ",
+      "name": "Equal After And",
+      "rating": 1945,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/ANDEQ",
+      "file": "equalAfterAnd",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-LOSTARRAY_",
+      "name": "The Lost Array",
+      "rating": 1889,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/LOSTARRAY_",
+      "file": "theLostArray",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHMOD",
+      "name": "Chef and Segments",
+      "rating": 1939,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CHMOD",
+      "file": "chefAndSegments",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-JS",
+      "name": "Jump to Sibling",
+      "rating": 1888,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/JS",
+      "file": "jumpToSibling",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-SLUSH",
+      "name": "Drink Slush",
+      "rating": 1884,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/SLUSH",
+      "file": "drinkSlush",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-NSA",
+      "name": "No Strings Attached",
+      "rating": 1970,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/NSA",
+      "file": "noStringsAttached",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-GCDSET",
+      "name": "Misha and Nice Sets",
+      "rating": 1908,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/GCDSET",
+      "file": "mishaAndNiceSets",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-GASOLINE",
+      "name": "Gasoline",
+      "rating": 1995,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/GASOLINE",
+      "file": "gasoline",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-SLPCYCLE",
+      "name": "Sleep Cycle",
+      "rating": 1978,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/SLPCYCLE",
+      "file": "sleepCycle",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-PIBRO",
+      "name": "Pizza or Broccoli ",
+      "rating": 2000,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/PIBRO",
+      "file": "pizzaOrBroccoli",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-SHKSTR",
+      "name": "Sheokand and String",
+      "rating": 1983,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/SHKSTR",
+      "file": "sheokandAndString",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CTHREE",
+      "name": "Chef and Tuples",
+      "rating": 1937,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CTHREE",
+      "file": "chefAndTuples",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-HIGHWAYC",
+      "name": "Highway Crossing",
+      "rating": 1884,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/HIGHWAYC",
+      "file": "highwayCrossing",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-BRTXORS",
+      "name": "Brutal-Xors",
+      "rating": 1977,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/BRTXORS",
+      "file": "brutalXors",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-FAKEBS",
+      "name": "Fake Binary Search",
+      "rating": 1864,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/FAKEBS",
+      "file": "fakeBinarySearch",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-STRGMNZ",
+      "name": "Strange Minimization",
+      "rating": 1928,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/STRGMNZ",
+      "file": "strangeMinimization",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-S04E23",
+      "name": "The One with Ross Wedding",
+      "rating": 1918,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/S04E23",
+      "file": "theOneWithRossWedding",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-ECODE",
+      "name": "Exit code",
+      "rating": 1991,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/ECODE",
+      "file": "exitCode",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CLESEQ",
+      "name": "Clean The Sequence",
+      "rating": 1938,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CLESEQ",
+      "file": "cleanTheSequence",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-STROPR",
+      "name": "Chef and Strange Operations",
+      "rating": 1859,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/STROPR",
+      "file": "chefAndStrangeOperations",
       "template": "templates/codechef.js"
     }
   ]
