@@ -1,0 +1,6 @@
+[
+  {
+    "input": "6\nab\n1 1\naab\n1 1\naabb\n1 2\naaaaab\n2 1\naaaa\n1 3\naaaaa\n2 2",
+    "expected": "ab\naba\nabba\naa*abaa\na*a*a*a\naa*aa*a"
+  }
+]
