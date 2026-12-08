@@ -1,0 +1,14 @@
+[
+  {
+    "input": "[\"O  \",\"   \",\"   \"]\n",
+    "output": "false"
+  },
+  {
+    "input": "[\"XOX\",\" X \",\"   \"]\n",
+    "output": "false"
+  },
+  {
+    "input": "[\"XOX\",\"O O\",\"XOX\"]\n",
+    "output": "true"
+  }
+]

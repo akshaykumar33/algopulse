@@ -1,0 +1,10 @@
+[
+  {
+    "input": "\"abc\"\n\"bca\"\n\"aaa\"\n",
+    "output": "\"aaabca\""
+  },
+  {
+    "input": "\"ab\"\n\"ba\"\n\"aba\"\n",
+    "output": "\"aba\""
+  }
+]
