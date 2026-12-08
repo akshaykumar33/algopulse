@@ -210,14 +210,14 @@
     },
     {
       "platform": "LeetCode",
-      "id": "LC-182",
-      "name": "Duplicate Emails",
+      "id": "LC-202",
+      "name": "Happy Number",
       "rating": "Easy",
       "tags": [
         "algorithms"
       ],
-      "url": "https://leetcode.com/problems/duplicate-emails/",
-      "file": "duplicateEmails",
+      "url": "https://leetcode.com/problems/happy-number/",
+      "file": "happyNumber",
       "template": "templates/leetcode.js"
     },
     {

@@ -1,5 +1,7 @@
 # Day 3 — 2026-09-27
 
+> **Day Status:** ✅ **FINISHED** (10/10 Verified, 10/10 Submissions Processed, 10 Accepted)
+
 Target: 10 × 800
 
 Solve each one yourself first. Create `<file>.js` at the repo root from `cp.js` (or the respective template), then check it:

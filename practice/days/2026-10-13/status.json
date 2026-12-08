@@ -10,7 +10,7 @@
   "verifiedCount": 30,
   "submittedCount": 30,
   "acceptedCount": 30,
-  "dlqCount": 1,
+  "dlqCount": 0,
   "percentVerified": 100,
   "percentSubmitted": 100,
   "percentAccepted": 100,
@@ -40,5 +40,5 @@
       "accepted": 10
     }
   },
-  "updatedAt": "2026-11-05T04:09:30.172Z"
+  "updatedAt": "2026-12-08T13:17:37.050Z"
 }

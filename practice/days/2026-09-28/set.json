@@ -198,14 +198,14 @@
     },
     {
       "platform": "LeetCode",
-      "id": "LC-1251",
-      "name": "Average Selling Price",
+      "id": "LC-9",
+      "name": "Palindrome Number",
       "rating": "Easy",
       "tags": [
         "algorithms"
       ],
-      "url": "https://leetcode.com/problems/average-selling-price/",
-      "file": "averageSellingPrice",
+      "url": "https://leetcode.com/problems/palindrome-number/",
+      "file": "palindromeNumber",
       "template": "templates/leetcode.js"
     },
     {
@@ -222,14 +222,14 @@
     },
     {
       "platform": "LeetCode",
-      "id": "LC-1633",
-      "name": "Percentage of Users Attended a Contest",
+      "id": "LC-58",
+      "name": "Length of Last Word",
       "rating": "Easy",
       "tags": [
         "algorithms"
       ],
-      "url": "https://leetcode.com/problems/percentage-of-users-attended-a-contest/",
-      "file": "percentageOfUsersAttendedAContest",
+      "url": "https://leetcode.com/problems/length-of-last-word/",
+      "file": "lengthOfLastWord",
       "template": "templates/leetcode.js"
     },
     {
@@ -246,14 +246,14 @@
     },
     {
       "platform": "LeetCode",
-      "id": "LC-1075",
-      "name": "Project Employees I",
+      "id": "LC-66",
+      "name": "Plus One",
       "rating": "Easy",
       "tags": [
         "algorithms"
       ],
-      "url": "https://leetcode.com/problems/project-employees-i/",
-      "file": "projectEmployeesI",
+      "url": "https://leetcode.com/problems/plus-one/",
+      "file": "plusOne",
       "template": "templates/leetcode.js"
     },
     {

@@ -1,5 +1,7 @@
 # Day 4 — 2026-09-28
 
+> **Day Status:** ✅ **FINISHED** (30/30 Verified, 10/30 Submissions Processed, 10 Accepted)
+
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 30
 

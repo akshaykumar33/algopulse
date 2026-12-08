@@ -1,5 +1,7 @@
 # Day 22 — 2026-10-16
 
+> **Day Status:** ⏳ **IN PROGRESS** (27/30 Verified, 30/30 Submitted)
+
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 30
 
