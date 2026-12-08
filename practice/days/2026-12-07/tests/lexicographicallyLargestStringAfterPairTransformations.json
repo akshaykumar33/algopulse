@@ -1,0 +1,34 @@
+{
+  "id": "LC-4036",
+  "file": "lexicographicallyLargestStringAfterPairTransformations",
+  "samples": [
+    {
+      "input": [
+        [
+          2,
+          5,
+          7
+        ]
+      ],
+      "output": [
+        "b",
+        "ca",
+        "cba"
+      ]
+    },
+    {
+      "input": [
+        [
+          3,
+          9,
+          1
+        ]
+      ],
+      "output": [
+        "ba",
+        "da",
+        "a"
+      ]
+    }
+  ]
+}

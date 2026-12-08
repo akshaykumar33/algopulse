@@ -1,0 +1,14 @@
+{
+  "id": "690F1",
+  "file": "treeOfLifeEasy",
+  "samples": [
+    {
+      "input": "4\n1 2\n1 3\n1 4",
+      "output": "3"
+    },
+    {
+      "input": "5\n1 2\n2 3\n3 4\n3 5",
+      "output": "4"
+    }
+  ]
+}

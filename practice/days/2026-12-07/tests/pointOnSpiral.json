@@ -1,0 +1,22 @@
+{
+  "id": "279A",
+  "file": "pointOnSpiral",
+  "samples": [
+    {
+      "input": "0 0",
+      "output": "0"
+    },
+    {
+      "input": "1 0",
+      "output": "0"
+    },
+    {
+      "input": "0 1",
+      "output": "2"
+    },
+    {
+      "input": "-1 -1",
+      "output": "3"
+    }
+  ]
+}
