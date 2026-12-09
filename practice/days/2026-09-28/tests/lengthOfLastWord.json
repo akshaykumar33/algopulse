@@ -1,0 +1,20 @@
+[
+  {
+    "args": [
+      "Hello World"
+    ],
+    "expected": 5
+  },
+  {
+    "args": [
+      "   fly me   to   the moon  "
+    ],
+    "expected": 4
+  },
+  {
+    "args": [
+      "luffy is still joyboy"
+    ],
+    "expected": 6
+  }
+]

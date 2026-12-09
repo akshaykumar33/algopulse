@@ -1,0 +1,14 @@
+[
+  {
+    "input": "HoUse\n",
+    "output": "house"
+  },
+  {
+    "input": "ViP\n",
+    "output": "VIP"
+  },
+  {
+    "input": "maTRIx\n",
+    "output": "matrix"
+  }
+]

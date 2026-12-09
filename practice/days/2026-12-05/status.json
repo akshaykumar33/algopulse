@@ -7,11 +7,11 @@
   "solutionsCount": 99,
   "testsCount": 99,
   "explanationsCount": 99,
-  "verifiedCount": 0,
+  "verifiedCount": 99,
   "submittedCount": 99,
   "acceptedCount": 99,
   "dlqCount": 0,
-  "percentVerified": 0,
+  "percentVerified": 100,
   "percentSubmitted": 100,
   "percentAccepted": 100,
   "byPlatform": {
@@ -19,7 +19,7 @@
       "name": "Codeforces",
       "total": 33,
       "solutions": 33,
-      "verified": 0,
+      "verified": 33,
       "submitted": 33,
       "accepted": 33
     },
@@ -27,7 +27,7 @@
       "name": "LeetCode",
       "total": 33,
       "solutions": 33,
-      "verified": 0,
+      "verified": 33,
       "submitted": 33,
       "accepted": 33
     },
@@ -35,10 +35,10 @@
       "name": "CodeChef",
       "total": 33,
       "solutions": 33,
-      "verified": 0,
+      "verified": 33,
       "submitted": 33,
       "accepted": 33
     }
   },
-  "updatedAt": "2026-12-08T08:32:24.974Z"
+  "updatedAt": "2026-12-09T08:12:16.543Z"
 }

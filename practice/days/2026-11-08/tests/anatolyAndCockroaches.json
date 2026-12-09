@@ -1,0 +1,14 @@
+[
+  {
+    "input": "5\nrbbrr\n",
+    "output": "1"
+  },
+  {
+    "input": "5\nbbbbb\n",
+    "output": "2"
+  },
+  {
+    "input": "3\nrbr\n",
+    "output": "0"
+  }
+]

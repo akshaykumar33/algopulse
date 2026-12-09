@@ -1,0 +1,14 @@
+[
+  {
+    "args": [
+      19
+    ],
+    "expected": true
+  },
+  {
+    "args": [
+      2
+    ],
+    "expected": false
+  }
+]
