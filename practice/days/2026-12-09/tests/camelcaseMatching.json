@@ -1,0 +1,5 @@
+[
+  { "args": [["FooBar", "FooBarTest", "FootBall", "FrameBuffer", "ForceFeedBack"], "FB"], "expected": [true, false, true, true, false] },
+  { "args": [["FooBar", "FooBarTest", "FootBall", "FrameBuffer", "ForceFeedBack"], "FoBa"], "expected": [true, false, true, false, false] },
+  { "args": [["FooBar", "FooBarTest", "FootBall", "FrameBuffer", "ForceFeedBack"], "FoBaT"], "expected": [false, true, false, false, false] }
+]

@@ -1,0 +1,5 @@
+[
+  { "ops": ["FrequencyTracker", "add", "add", "hasFrequency"], "args": [[], [3], [3], [2]], "expected": [null, null, null, true] },
+  { "ops": ["FrequencyTracker", "add", "deleteOne", "hasFrequency"], "args": [[], [1], [1], [1]], "expected": [null, null, null, false] },
+  { "ops": ["FrequencyTracker", "hasFrequency", "add", "hasFrequency"], "args": [[], [2], [3], [1]], "expected": [null, false, null, true] }
+]

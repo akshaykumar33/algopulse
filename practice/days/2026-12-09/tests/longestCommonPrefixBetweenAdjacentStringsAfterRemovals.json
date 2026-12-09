@@ -1,0 +1,4 @@
+[
+  { "args": [["jump", "run", "run", "jump", "run"]], "expected": [3, 0, 0, 3, 3] },
+  { "args": [["dog", "racer", "car"]], "expected": [0, 0, 0] }
+]

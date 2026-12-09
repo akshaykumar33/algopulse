@@ -1,0 +1,6 @@
+[
+  {
+    "input": "4\nabc\nabcdef\naA\nabAZ\naaa\na\nwhat\nnone",
+    "output": "3\n2\n1\n0"
+  }
+]
