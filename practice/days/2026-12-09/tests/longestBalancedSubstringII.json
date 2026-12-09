@@ -1,0 +1,5 @@
+[
+  { "args": ["abbac"], "expected": 4 },
+  { "args": ["aabcc"], "expected": 3 },
+  { "args": ["aba"], "expected": 2 }
+]

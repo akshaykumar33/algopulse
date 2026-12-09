@@ -1,0 +1,14 @@
+[
+  {
+    "input": "x\n",
+    "output": "x"
+  },
+  {
+    "input": "yxyxy\n",
+    "output": "y"
+  },
+  {
+    "input": "xxxxxy\n",
+    "output": "xxxx"
+  }
+]

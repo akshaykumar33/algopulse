@@ -1,0 +1,10 @@
+[
+  {
+    "input": "a1\nb2\n",
+    "output": "44"
+  },
+  {
+    "input": "a8\nd4\n",
+    "output": "38"
+  }
+]

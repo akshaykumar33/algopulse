@@ -1,0 +1,10 @@
+[
+  {
+    "input": "5\n1 3 3 2 1\n",
+    "output": "YES"
+  },
+  {
+    "input": "5\n1 2 3 4 5\n",
+    "output": "NO"
+  }
+]
