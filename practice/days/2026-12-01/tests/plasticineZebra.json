@@ -1,0 +1,10 @@
+[
+  {
+    "input": "bwwwbwwbw\n",
+    "output": "5"
+  },
+  {
+    "input": "bwwbwwb\n",
+    "output": "3"
+  }
+]
