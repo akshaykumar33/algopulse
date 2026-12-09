@@ -256,6 +256,10 @@ function sieve(maxN) {
 | [Grid L](https://codeforces.com/problemset/problem/2219/A) | `Codeforces` | `1400` | `gridL.js` | Key algorithmic application from Day 2026-12-08. |
 | [Grid Covering](https://codeforces.com/problemset/problem/2217/C) | `Codeforces` | `1300` | `gridCovering.js` | Key algorithmic application from Day 2026-12-08. |
 | [Product Queries](https://codeforces.com/problemset/problem/2193/E) | `Codeforces` | `1300` | `productQueries.js` | Key algorithmic application from Day 2026-12-08. |
+| [Sherlock and his girlfriend](https://codeforces.com/problemset/problem/776/B) | `Codeforces` | `1200` | `sherlockAndHisGirlfriend.js` | Key algorithmic application from Day 2026-12-09. |
+| [Nirvana](https://codeforces.com/problemset/problem/1143/B) | `Codeforces` | `1200` | `nirvana.js` | Key algorithmic application from Day 2026-12-09. |
+| [Co-prime Array](https://codeforces.com/problemset/problem/660/A) | `Codeforces` | `1200` | `coPrimeArray.js` | Key algorithmic application from Day 2026-12-09. |
+| [Divisiblity of Differences](https://codeforces.com/problemset/problem/876/B) | `Codeforces` | `1300` | `divisiblityOfDifferences.js` | Key algorithmic application from Day 2026-12-09. |
 
 ---
 

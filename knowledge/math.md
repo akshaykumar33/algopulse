@@ -707,6 +707,17 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Sub-RBS (Easy Version)](https://codeforces.com/problemset/problem/2190/B1) | `Codeforces` | `1400` | `subRBSEasyVersion.js` | Key algorithmic application from Day 2026-12-08. |
 | [Alphabet City](https://codeforces.com/problemset/problem/2181/A) | `Codeforces` | `1300` | `alphabetCity.js` | Key algorithmic application from Day 2026-12-08. |
 | [Slow Solution](https://www.codechef.com/problems/SLOWSOLN) | `CodeChef` | `1003` | `slowSolution.js` | Key algorithmic application from Day 2026-12-08. |
+| [Fancy Coins](https://codeforces.com/problemset/problem/1860/B) | `Codeforces` | `1200` | `fancyCoins.js` | Key algorithmic application from Day 2026-12-09. |
+| [Cells Not Under Attack](https://codeforces.com/problemset/problem/701/B) | `Codeforces` | `1200` | `cellsNotUnderAttack.js` | Key algorithmic application from Day 2026-12-09. |
+| [Numbers on the Chessboard](https://codeforces.com/problemset/problem/1027/B) | `Codeforces` | `1200` | `numbersOnTheChessboard.js` | Key algorithmic application from Day 2026-12-09. |
+| [Petya and Square](https://codeforces.com/problemset/problem/112/B) | `Codeforces` | `1200` | `petyaAndSquare.js` | Key algorithmic application from Day 2026-12-09. |
+| [Nirvana](https://codeforces.com/problemset/problem/1143/B) | `Codeforces` | `1200` | `nirvana.js` | Key algorithmic application from Day 2026-12-09. |
+| [Co-prime Array](https://codeforces.com/problemset/problem/660/A) | `Codeforces` | `1200` | `coPrimeArray.js` | Key algorithmic application from Day 2026-12-09. |
+| [Stand-up Comedian](https://codeforces.com/problemset/problem/1792/B) | `Codeforces` | `1200` | `standUpComedian.js` | Key algorithmic application from Day 2026-12-09. |
+| [Not Afraid](https://codeforces.com/problemset/problem/787/B) | `Codeforces` | `1300` | `notAfraid.js` | Key algorithmic application from Day 2026-12-09. |
+| [Matching Numbers](https://codeforces.com/problemset/problem/1788/C) | `Codeforces` | `1300` | `matchingNumbers.js` | Key algorithmic application from Day 2026-12-09. |
+| [Saving the City](https://codeforces.com/problemset/problem/1443/B) | `Codeforces` | `1300` | `savingTheCity.js` | Key algorithmic application from Day 2026-12-09. |
+| [Divisiblity of Differences](https://codeforces.com/problemset/problem/876/B) | `Codeforces` | `1300` | `divisiblityOfDifferences.js` | Key algorithmic application from Day 2026-12-09. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

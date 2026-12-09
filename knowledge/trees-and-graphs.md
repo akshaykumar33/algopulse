@@ -282,6 +282,7 @@ function dfsIterative(start, adj, n) {
 | [Caveman](https://codeforces.com/problemset/problem/2276/D) | `Codeforces` | `1400` | `caveman.js` | Key algorithmic application from Day 2026-12-08. |
 | [XOR Problem](https://codeforces.com/problemset/problem/2271/C) | `Codeforces` | `1400` | `xORProblem.js` | Key algorithmic application from Day 2026-12-08. |
 | [Village Guilds](https://codeforces.com/problemset/problem/2238/C) | `Codeforces` | `1400` | `villageGuilds.js` | Key algorithmic application from Day 2026-12-08. |
+| [Madoka and the Elegant Gift](https://codeforces.com/problemset/problem/1647/B) | `Codeforces` | `1200` | `madokaAndTheElegantGift.js` | Key algorithmic application from Day 2026-12-09. |
 
 ---
 
