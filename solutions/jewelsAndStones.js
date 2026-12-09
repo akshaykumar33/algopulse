@@ -1,31 +1,29 @@
-var numJewelsInStones = function(jewels, stones) {
-  const set = new Set(jewels);
-  let ans = 0;
-  for (let i = 0; i < stones.length; i++) {
-    if (set.has(stones[i])) {
-      ans++;
-    }
-  }
-  return ans;
-};
+const fs = require('fs');
+const buf = fs.readFileSync(0);
+let pos = 0;
 
-var solve = numJewelsInStones;
-
-if (require.main === module) {
-  const fs = require('fs');
-  try {
-    const raw = fs.readFileSync(0, 'utf-8').trim();
-    if (raw) {
-      const lines = raw.split(/\r?\n/).filter(Boolean);
-      for (let i = 0; i < lines.length; i += 2) {
-        const jewels = JSON.parse(lines[i]);
-        const stones = JSON.parse(lines[i + 1]);
-        const result = solve(jewels, stones);
-        console.log(JSON.stringify(result));
-      }
-    }
-  } catch (err) {
-    process.exit(0);
-  }
+function nextToken() {
+  while (pos < buf.length && buf[pos] <= 32) pos++;
+  const start = pos;
+  while (pos < buf.length && buf[pos] > 32) pos++;
+  return buf.toString('utf8', start, pos);
 }
-module.exports = solve;
+
+function solve() {
+  const t = parseInt(nextToken(), 10);
+  const out = [];
+  for (let tc = 0; tc < t; tc++) {
+    const j = nextToken();
+    const s = nextToken();
+    const seen = new Uint8Array(128);
+    for (let i = 0; i < j.length; i++) seen[j.charCodeAt(i)] = 1;
+    let ans = 0;
+    for (let i = 0; i < s.length; i++) {
+      if (seen[s.charCodeAt(i)]) ans++;
+    }
+    out.push(ans);
+  }
+  process.stdout.write(out.join('\n') + '\n');
+}
+
+solve();
