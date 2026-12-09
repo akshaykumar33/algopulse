@@ -1,0 +1,28 @@
+[
+  {
+    "args": [
+      [
+        "abcd",
+        "cdab",
+        "cbad",
+        "xyzz",
+        "zzxy",
+        "zzyx"
+      ]
+    ],
+    "expected": 3
+  },
+  {
+    "args": [
+      [
+        "abc",
+        "acb",
+        "bac",
+        "bca",
+        "cab",
+        "cba"
+      ]
+    ],
+    "expected": 3
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "args": [
+      "heeellooo",
+      [
+        "hello",
+        "hi",
+        "helo"
+      ]
+    ],
+    "expected": 1
+  },
+  {
+    "args": [
+      "zzzzzyyyyy",
+      [
+        "zzyy",
+        "zy",
+        "zyy"
+      ]
+    ],
+    "expected": 3
+  }
+]
