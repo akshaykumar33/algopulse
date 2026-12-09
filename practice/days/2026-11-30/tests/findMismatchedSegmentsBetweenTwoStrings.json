@@ -1,0 +1,37 @@
+[
+  {
+    "args": [
+      "earth",
+      "empty"
+    ],
+    "expected": [
+      [
+        "ar",
+        "mp"
+      ],
+      [
+        "h",
+        "y"
+      ]
+    ]
+  },
+  {
+    "args": [
+      "action",
+      "nation"
+    ],
+    "expected": [
+      [
+        "ac",
+        "na"
+      ]
+    ]
+  },
+  {
+    "args": [
+      "hot",
+      "hot"
+    ],
+    "expected": []
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "args": [
+      "NWSE",
+      1
+    ],
+    "expected": 3
+  },
+  {
+    "args": [
+      "NSWWEW",
+      3
+    ],
+    "expected": 6
+  }
+]
