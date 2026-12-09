@@ -1,17 +1,17 @@
 {
   "date": "2026-11-15",
   "day": 52,
-  "status": "IN_PROGRESS",
-  "finished": false,
+  "status": "FINISHED",
+  "finished": true,
   "totalProblems": 69,
   "solutionsCount": 69,
-  "testsCount": 67,
+  "testsCount": 69,
   "explanationsCount": 69,
-  "verifiedCount": 3,
+  "verifiedCount": 69,
   "submittedCount": 69,
   "acceptedCount": 69,
   "dlqCount": 0,
-  "percentVerified": 4,
+  "percentVerified": 100,
   "percentSubmitted": 100,
   "percentAccepted": 100,
   "byPlatform": {
@@ -19,7 +19,7 @@
       "name": "Codeforces",
       "total": 33,
       "solutions": 33,
-      "verified": 0,
+      "verified": 33,
       "submitted": 33,
       "accepted": 33
     },
@@ -27,7 +27,7 @@
       "name": "LeetCode",
       "total": 33,
       "solutions": 33,
-      "verified": 0,
+      "verified": 33,
       "submitted": 33,
       "accepted": 33
     },
@@ -40,5 +40,5 @@
       "accepted": 3
     }
   },
-  "updatedAt": "2026-12-08T13:47:56.526Z"
+  "updatedAt": "2026-12-09T08:12:15.834Z"
 }

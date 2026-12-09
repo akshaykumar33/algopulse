@@ -1,6 +1,6 @@
 # Day 5 — 2026-09-29
 
-> **Day Status:** ✅ **FINISHED** (30/30 Verified, 10/30 Submissions Processed, 10 Accepted)
+> **Day Status:** ✅ **FINISHED** (30/30 Verified, 30/30 Submissions Processed, 30 Accepted)
 
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 30
@@ -8,7 +8,7 @@
 Solve each problem at the repo root starting from the designated template, then run the verifier:
 
 ```bash
-node practice/verify 2026-09-29
+node src/cli/verify 2026-09-29
 ```
 
 Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagrams are in `explanations/`.
@@ -31,7 +31,7 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 14 | `LeetCode` | [x] | [LC-171 — Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | Easy | `excelSheetColumnNumber.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/excelSheetColumnNumber.md) |
 | 15 | `LeetCode` | [x] | [LC-268 — Missing Number](https://leetcode.com/problems/missing-number/) | Easy | `missingNumber.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/missingNumber.md) |
 | 16 | `LeetCode` | [x] | [LC-169 — Majority Element](https://leetcode.com/problems/majority-element/) | Easy | `majorityElement.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/majorityElement.md) |
-| 17 | `LeetCode` | [x] | [LC-182 — Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) | Easy | `duplicateEmails.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/duplicateEmails.md) |
+| 17 | `LeetCode` | [x] | [LC-202 — Happy Number](https://leetcode.com/problems/happy-number/) | Easy | `happyNumber.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/happyNumber.md) |
 | 18 | `LeetCode` | [x] | [LC-203 — Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Easy | `removeLinkedListElements.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/removeLinkedListElements.md) |
 | 19 | `LeetCode` | [x] | [LC-104 — Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | `maximumDepthOfBinaryTree.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/maximumDepthOfBinaryTree.md) |
 | 20 | `LeetCode` | [x] | [LC-108 — Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | `convertSortedArrayToBinarySearchTree.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/convertSortedArrayToBinarySearchTree.md) |

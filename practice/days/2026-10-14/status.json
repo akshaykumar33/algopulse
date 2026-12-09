@@ -6,12 +6,12 @@
   "totalProblems": 30,
   "solutionsCount": 30,
   "testsCount": 30,
-  "explanationsCount": 29,
-  "verifiedCount": 29,
+  "explanationsCount": 30,
+  "verifiedCount": 30,
   "submittedCount": 30,
   "acceptedCount": 30,
   "dlqCount": 0,
-  "percentVerified": 97,
+  "percentVerified": 100,
   "percentSubmitted": 100,
   "percentAccepted": 100,
   "byPlatform": {
@@ -35,10 +35,10 @@
       "name": "CodeChef",
       "total": 10,
       "solutions": 10,
-      "verified": 9,
+      "verified": 10,
       "submitted": 10,
       "accepted": 10
     }
   },
-  "updatedAt": "2026-12-08T13:45:32.360Z"
+  "updatedAt": "2026-12-09T08:12:14.980Z"
 }

@@ -1,6 +1,6 @@
 # Day 20 — 2026-10-14
 
-> **Day Status:** ✅ **FINISHED** (29/30 Verified, 30/30 Submissions Processed, 30 Accepted)
+> **Day Status:** ✅ **FINISHED** (30/30 Verified, 30/30 Submissions Processed, 30 Accepted)
 
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 30
@@ -8,7 +8,7 @@
 Solve each problem at the repo root starting from the designated template, then run the verifier:
 
 ```bash
-node practice/verify 2026-10-14
+node src/cli/verify 2026-10-14
 ```
 
 Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagrams are in `explanations/`.
@@ -41,7 +41,7 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 24 | `CodeChef` | [x] | [CC-CNDLOVE — Candy Love](https://www.codechef.com/problems/CNDLOVE) | 1054 | `candyLove.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/candyLove.md) |
 | 25 | `CodeChef` | [x] | [CC-CHSERVE — Chef and Serves](https://www.codechef.com/problems/CHSERVE) | 1101 | `chefAndServes.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndServes.md) |
 | 26 | `CodeChef` | [x] | [CC-ADACRA — Ada and crayons](https://www.codechef.com/problems/ADACRA) | 1099 | `adaAndCrayons.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/adaAndCrayons.md) |
-| 27 | `CodeChef` | [x] | [CC-ANDOR — AND Plus OR](https://www.codechef.com/problems/ANDOR) | 1151 | `aNDPlusOR.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/aNDPlusOR.md) |
+| 27 | `CodeChef` | [x] | [CC-REMOVEBAD — Remove Bad elements](https://www.codechef.com/problems/REMOVEBAD) | 1100 | `removeBadElements.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/removeBadElements.md) |
 | 28 | `CodeChef` | [x] | [CC-COMM3 — Three Way Communications](https://www.codechef.com/problems/COMM3) | 1083 | `threeWayCommunications.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/threeWayCommunications.md) |
 | 29 | `CodeChef` | [x] | [CC-MINMXOR — Minimum XOR](https://www.codechef.com/problems/MINMXOR) | 1154 | `minimumXOR.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/minimumXOR.md) |
 | 30 | `CodeChef` | [x] | [CC-BOLT — World Record](https://www.codechef.com/problems/BOLT) | 1128 | `worldRecord.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/worldRecord.md) |

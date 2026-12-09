@@ -1,5 +1,7 @@
 # Day 39 — 2026-11-02
 
+> **Day Status:** ✅ **FINISHED** (99/99 Verified, 99/99 Submissions Processed, 99 Accepted)
+
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 99
 
@@ -84,14 +86,14 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 69 | `CodeChef` | [x] | [CC-REDUARRAY — Redundant Array](https://www.codechef.com/problems/REDUARRAY) | 1499 | `redundantArray.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/redundantArray.md) |
 | 70 | `CodeChef` | [x] | [CC-HRYQX01 — Chef Builds Twitter](https://www.codechef.com/problems/HRYQX01) | 1450 | `chefBuildsTwitter.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefBuildsTwitter.md) |
 | 71 | `CodeChef` | [x] | [CC-DUPLET — Dull Operation](https://www.codechef.com/problems/DUPLET) | 1490 | `dullOperation.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/dullOperation.md) |
-| 72 | `CodeChef` | [x] | [CC-ABC7 — AB or C](https://www.codechef.com/problems/ABC7) | 1373 | `aBOrC.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/aBOrC.md) |
+| 72 | `CodeChef` | [x] | [CC-PENALTY — Penalty Shots](https://www.codechef.com/problems/PENALTY) | 925 | `penaltyShots.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/penaltyShots.md) |
 | 73 | `CodeChef` | [x] | [CC-EXKEYPAD — The Sticky Keypad](https://www.codechef.com/problems/EXKEYPAD) | 1481 | `theStickyKeypad.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/theStickyKeypad.md) |
 | 74 | `CodeChef` | [x] | [CC-TREATS — Trick Or Treat](https://www.codechef.com/problems/TREATS) | 1425 | `trickOrTreat.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/trickOrTreat.md) |
 | 75 | `CodeChef` | [x] | [CC-PROBDIFF — Problem Difficulties](https://www.codechef.com/problems/PROBDIFF) | 1321 | `problemDifficulties.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/problemDifficulties.md) |
-| 76 | `CodeChef` | [x] | [CC-MNMXDEL — Min-Max Deletion](https://www.codechef.com/problems/MNMXDEL) | 1411 | `minMaxDeletion.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/minMaxDeletion.md) |
+| 76 | `CodeChef` | [x] | [CC-KTTABLE — Kitchen Timetable](https://www.codechef.com/problems/KTTABLE) | 950 | `kitchenTimetable.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/kitchenTimetable.md) |
 | 77 | `CodeChef` | [x] | [CC-CHCOINSG — Chef and Coins Game](https://www.codechef.com/problems/CHCOINSG) | 1442 | `chefAndCoinsGame.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndCoinsGame.md) |
 | 78 | `CodeChef` | [x] | [CC-MISSSUMS — Missing Sums](https://www.codechef.com/problems/MISSSUMS) | 1374 | `missingSums.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/missingSums.md) |
-| 79 | `CodeChef` | [x] | [CC-GOODRANK2 — Good Ranking (Pair)](https://www.codechef.com/problems/GOODRANK2) | 1439 | `goodRankingPair.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/goodRankingPair.md) |
+| 79 | `CodeChef` | [x] | [CC-CCOOK — Chef and Cook-Off](https://www.codechef.com/problems/CCOOK) | 961 | `chefAndCookOff.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndCookOff.md) |
 | 80 | `CodeChef` | [x] | [CC-COLOUR — Maximize Colours](https://www.codechef.com/problems/COLOUR) | 1415 | `maximizeColours.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/maximizeColours.md) |
 | 81 | `CodeChef` | [x] | [CC-EVENM — Even Matrix](https://www.codechef.com/problems/EVENM) | 1376 | `evenMatrix.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/evenMatrix.md) |
 | 82 | `CodeChef` | [x] | [CC-DLSB — Make Bob Win ](https://www.codechef.com/problems/DLSB) | 1450 | `makeBobWin.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/makeBobWin.md) |
@@ -99,7 +101,7 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 84 | `CodeChef` | [x] | [CC-POSPREFS — Positive Prefixes](https://www.codechef.com/problems/POSPREFS) | 1498 | `positivePrefixes.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/positivePrefixes.md) |
 | 85 | `CodeChef` | [x] | [CC-TWEED — Tweedle-Dee and Tweedle-Dum ](https://www.codechef.com/problems/TWEED) | 1484 | `tweedleDeeAndTweedleDum.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/tweedleDeeAndTweedleDum.md) |
 | 86 | `CodeChef` | [x] | [CC-GOODSUBSETEZ — Good Subset (Easy)](https://www.codechef.com/problems/GOODSUBSETEZ) | 1401 | `goodSubsetEasy.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/goodSubsetEasy.md) |
-| 87 | `CodeChef` | [x] | [CC-MATNEARESTO — Distance to Nearest 0](https://www.codechef.com/problems/MATNEARESTO) | 1450 | `distanceToNearest0.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/distanceToNearest0.md) |
+| 87 | `CodeChef` | [x] | [CC-THREEQ — The Old Saint And Three Questions](https://www.codechef.com/problems/THREEQ) | 954 | `theOldSaintAndThreeQuestions.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/theOldSaintAndThreeQuestions.md) |
 | 88 | `CodeChef` | [x] | [CC-XORSMALL — XOR Smaller](https://www.codechef.com/problems/XORSMALL) | 1488 | `xORSmaller.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/xORSmaller.md) |
 | 89 | `CodeChef` | [x] | [CC-CAOS1 — CAO Stage-1](https://www.codechef.com/problems/CAOS1) | 1488 | `cAOStage1.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/cAOStage1.md) |
 | 90 | `CodeChef` | [x] | [CC-LUCKY5 — Lucky Long](https://www.codechef.com/problems/LUCKY5) | 1478 | `luckyLong.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/luckyLong.md) |
@@ -108,7 +110,7 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 93 | `CodeChef` | [x] | [CC-DIFFMED — Different Medians](https://www.codechef.com/problems/DIFFMED) | 1408 | `differentMedians.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/differentMedians.md) |
 | 94 | `CodeChef` | [x] | [CC-ISPAR — Is this priority or parity!](https://www.codechef.com/problems/ISPAR) | 1305 | `isThisPriorityOrParity.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/isThisPriorityOrParity.md) |
 | 95 | `CodeChef` | [x] | [CC-VCOUPLE — B - Valentine Couples](https://www.codechef.com/problems/VCOUPLE) | 1412 | `bValentineCouples.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/bValentineCouples.md) |
-| 96 | `CodeChef` | [x] | [CC-BTFEA — Birthday Feast](https://www.codechef.com/problems/BTFEA) | 1450 | `birthdayFeast.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/birthdayFeast.md) |
+| 96 | `CodeChef` | [x] | [CC-CIELRCPT — Ciel and Receipt](https://www.codechef.com/problems/CIELRCPT) | 936 | `cielAndReceipt.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/cielAndReceipt.md) |
 | 97 | `CodeChef` | [x] | [CC-MAANDI — Maxim and Dividers](https://www.codechef.com/problems/MAANDI) | 1466 | `maximAndDividers.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/maximAndDividers.md) |
 | 98 | `CodeChef` | [x] | [CC-BINBASBASIC — Binary Base Basics](https://www.codechef.com/problems/BINBASBASIC) | 1447 | `binaryBaseBasics.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/binaryBaseBasics.md) |
 | 99 | `CodeChef` | [x] | [CC-TAKENOTLESS — Take Not Less](https://www.codechef.com/problems/TAKENOTLESS) | 1432 | `takeNotLess.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/takeNotLess.md) |

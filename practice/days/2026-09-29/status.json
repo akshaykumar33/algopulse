@@ -8,12 +8,12 @@
   "testsCount": 30,
   "explanationsCount": 30,
   "verifiedCount": 30,
-  "submittedCount": 10,
-  "acceptedCount": 10,
+  "submittedCount": 30,
+  "acceptedCount": 30,
   "dlqCount": 0,
   "percentVerified": 100,
-  "percentSubmitted": 33,
-  "percentAccepted": 33,
+  "percentSubmitted": 100,
+  "percentAccepted": 100,
   "byPlatform": {
     "codeforces": {
       "name": "Codeforces",
@@ -28,17 +28,17 @@
       "total": 10,
       "solutions": 10,
       "verified": 10,
-      "submitted": 0,
-      "accepted": 0
+      "submitted": 10,
+      "accepted": 10
     },
     "codechef": {
       "name": "CodeChef",
       "total": 10,
       "solutions": 10,
       "verified": 10,
-      "submitted": 0,
-      "accepted": 0
+      "submitted": 10,
+      "accepted": 10
     }
   },
-  "updatedAt": "2026-12-08T12:04:43.468Z"
+  "updatedAt": "2026-12-09T08:12:14.849Z"
 }

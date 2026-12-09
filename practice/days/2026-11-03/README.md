@@ -1,7 +1,9 @@
 # Day 40 — 2026-11-03
 
+> **Day Status:** ✅ **FINISHED** (99/99 Verified, 99/99 Submissions Processed, 99 Accepted)
+
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
-**Total Problems:** 96
+**Total Problems:** 99
 
 Solve each problem at the repo root starting from the designated template, then run the verifier:
 
@@ -109,3 +111,6 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 94 | `CodeChef` | [x] | [CC-CHCUBE — Chef and Cube](https://www.codechef.com/problems/CHCUBE) | 1320 | `chefAndCube.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndCube.md) |
 | 95 | `CodeChef` | [x] | [CC-SUPVIL — Superheroes and villains](https://www.codechef.com/problems/SUPVIL) | 1446 | `superheroesAndVillains.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/superheroesAndVillains.md) |
 | 96 | `CodeChef` | [x] | [CC-N1VALUES — Exactly N plus 1 Values](https://www.codechef.com/problems/N1VALUES) | 1495 | `exactlyNPlus1Values.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/exactlyNPlus1Values.md) |
+| 97 | `LeetCode` | [x] | [LC-926 — Flip String to Monotone Increasing](https://leetcode.com/problems/flip-string-to-monotone-increasing/) | Medium | `flipStringToMonotoneIncreasing.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/flipStringToMonotoneIncreasing.md) |
+| 98 | `LeetCode` | [x] | [LC-1744 — Can You Eat Your Favorite Candy on Your Favorite Day?](https://leetcode.com/problems/can-you-eat-your-favorite-candy-on-your-favorite-day/) | Medium | `canYouEatYourFavoriteCandyOnYourFavoriteDay.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/canYouEatYourFavoriteCandyOnYourFavoriteDay.md) |
+| 99 | `LeetCode` | [x] | [LC-2007 — Find Original Array From Doubled Array](https://leetcode.com/problems/find-original-array-from-doubled-array/) | Medium | `findOriginalArrayFromDoubledArray.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/findOriginalArrayFromDoubledArray.md) |

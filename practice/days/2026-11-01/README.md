@@ -1,5 +1,7 @@
 # Day 38 — 2026-11-01
 
+> **Day Status:** ✅ **FINISHED** (99/99 Verified, 99/99 Submissions Processed, 99 Accepted)
+
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 99
 
@@ -30,11 +32,11 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 15 | `Codeforces` | [x] | [1810C — Make It Permutation](https://codeforces.com/problemset/problem/1810/C) | 1300 | `makeItPermutation.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/makeItPermutation.md) |
 | 16 | `Codeforces` | [x] | [1037C — Equalize](https://codeforces.com/problemset/problem/1037/C) | 1300 | `equalize.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/equalize.md) |
 | 17 | `Codeforces` | [x] | [92B — Binary Number](https://codeforces.com/problemset/problem/92/B) | 1300 | `binaryNumber.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/binaryNumber.md) |
-| 18 | `Codeforces` | [x] | [2108B — SUMdamental Decomposition](https://codeforces.com/problemset/problem/2108/B) | 1300 | `sUMdamentalDecomposition.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/sUMdamentalDecomposition.md) |
+| 18 | `Codeforces` | [x] | [1343C — Alternating Subsequence](https://codeforces.com/problemset/problem/1343/C) | 1200 | `alternatingSubsequence.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/alternatingSubsequence.md) |
 | 19 | `Codeforces` | [x] | [304B — Calendar](https://codeforces.com/problemset/problem/304/B) | 1300 | `calendar.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/calendar.md) |
 | 20 | `Codeforces` | [x] | [486B — OR in Matrix](https://codeforces.com/problemset/problem/486/B) | 1300 | `oRInMatrix.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/oRInMatrix.md) |
 | 21 | `Codeforces` | [x] | [94B — Friends](https://codeforces.com/problemset/problem/94/B) | 1300 | `friends.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/friends.md) |
-| 22 | `Codeforces` | [x] | [1807E — Interview](https://codeforces.com/problemset/problem/1807/E) | 1300 | `interview.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/interview.md) |
+| 22 | `Codeforces` | [x] | [489B — BerSU Ball](https://codeforces.com/problemset/problem/489/B) | 1200 | `berSUBall.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/berSUBall.md) |
 | 23 | `Codeforces` | [x] | [1176C — Lose it!](https://codeforces.com/problemset/problem/1176/C) | 1300 | `loseIt.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/loseIt.md) |
 | 24 | `Codeforces` | [x] | [2064C — Remove the Ends](https://codeforces.com/problemset/problem/2064/C) | 1300 | `removeTheEnds.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/removeTheEnds.md) |
 | 25 | `Codeforces` | [x] | [1615B — And It's Non-Zero](https://codeforces.com/problemset/problem/1615/B) | 1300 | `andItSNonZero.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/andItSNonZero.md) |
@@ -68,7 +70,7 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 53 | `LeetCode` | [x] | [LC-672 — Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | `bulbSwitcherII.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/bulbSwitcherII.md) |
 | 54 | `LeetCode` | [x] | [LC-648 — Replace Words](https://leetcode.com/problems/replace-words/) | Medium | `replaceWords.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/replaceWords.md) |
 | 55 | `LeetCode` | [x] | [LC-698 — Partition to K Equal Sum Subsets](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/) | Medium | `partitionToKEqualSumSubsets.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/partitionToKEqualSumSubsets.md) |
-| 56 | `LeetCode` | [x] | [LC-585 — Investments in 2016](https://leetcode.com/problems/investments-in-2016/) | Medium | `investmentsIn2016.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/investmentsIn2016.md) |
+| 56 | `LeetCode` | [x] | [LC-452 — Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | `minimumNumberOfArrowsToBurstBalloons.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/minimumNumberOfArrowsToBurstBalloons.md) |
 | 57 | `LeetCode` | [x] | [LC-435 — Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | `nonOverlappingIntervals.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/nonOverlappingIntervals.md) |
 | 58 | `LeetCode` | [x] | [LC-166 — Fraction to Recurring Decimal](https://leetcode.com/problems/fraction-to-recurring-decimal/) | Medium | `fractionToRecurringDecimal.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/fractionToRecurringDecimal.md) |
 | 59 | `LeetCode` | [x] | [LC-99 — Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Medium | `recoverBinarySearchTree.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/recoverBinarySearchTree.md) |
@@ -106,7 +108,7 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 91 | `CodeChef` | [x] | [CC-CAPPLE — Chef and Apple Trees](https://www.codechef.com/problems/CAPPLE) | 1301 | `chefAndAppleTrees.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndAppleTrees.md) |
 | 92 | `CodeChef` | [x] | [CC-WATMELON — Watermelon](https://www.codechef.com/problems/WATMELON) | 1365 | `watermelon.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/watermelon.md) |
 | 93 | `CodeChef` | [x] | [CC-ACBALL — Akhil And Colored Balls](https://www.codechef.com/problems/ACBALL) | 1329 | `akhilAndColoredBalls.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/akhilAndColoredBalls.md) |
-| 94 | `CodeChef` | [x] | [CC-FIRSTNDLAST — First and last occurrence of a given number](https://www.codechef.com/problems/FIRSTNDLAST) | 1250 | `firstAndLastOccurrenceOfAGivenNumber.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/firstAndLastOccurrenceOfAGivenNumber.md) |
+| 94 | `CodeChef` | [x] | [CC-FIRSTANDLAST — First and Last](https://www.codechef.com/problems/FIRSTANDLAST) | 1250 | `firstAndLastOccurrenceOfAGivenNumber.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/firstAndLastOccurrenceOfAGivenNumber.md) |
 | 95 | `CodeChef` | [x] | [CC-CNOTE — Chef and Notebooks](https://www.codechef.com/problems/CNOTE) | 1255 | `chefAndNotebooks.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndNotebooks.md) |
 | 96 | `CodeChef` | [x] | [CC-CHCHCL — Chef and Chocolate](https://www.codechef.com/problems/CHCHCL) | 1343 | `chefAndChocolate.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndChocolate.md) |
 | 97 | `CodeChef` | [x] | [CC-EVALMAS — Valid Expression](https://www.codechef.com/problems/EVALMAS) | 1354 | `validExpression.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/validExpression.md) |

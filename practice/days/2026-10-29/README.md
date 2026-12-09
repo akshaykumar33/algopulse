@@ -1,6 +1,6 @@
 # Day 35 — 2026-10-29
 
-> **Day Status:** ✅ **FINISHED** (97/99 Verified, 99/99 Submissions Processed, 99 Accepted)
+> **Day Status:** ✅ **FINISHED** (99/99 Verified, 99/99 Submissions Processed, 99 Accepted)
 
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 99
@@ -86,7 +86,7 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 69 | `CodeChef` | [x] | [CC-SAD — Gift Rift](https://www.codechef.com/problems/SAD) | 1306 | `giftRift.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/giftRift.md) |
 | 70 | `CodeChef` | [x] | [CC-NODESDIST — Distance between two nodes](https://www.codechef.com/problems/NODESDIST) | 1250 | `distanceBetweenTwoNodes.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/distanceBetweenTwoNodes.md) |
 | 71 | `CodeChef` | [x] | [CC-CHEFGRD — Akash and Grid](https://www.codechef.com/problems/CHEFGRD) | 1311 | `akashAndGrid.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/akashAndGrid.md) |
-| 72 | `CodeChef` | [x] | [CC-ONP — Transform the Expression](https://www.codechef.com/problems/ONP) | 1250 | `transformTheExpression.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/transformTheExpression.md) |
+| 72 | `CodeChef` | [x] | [CC-MXSCWN — Maximum Score](https://www.codechef.com/problems/MXSCWN) | 843 | `maximumScore.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/maximumScore.md) |
 | 73 | `CodeChef` | [x] | [CC-GRANAMA — Granama Recipes](https://www.codechef.com/problems/GRANAMA) | 1337 | `granamaRecipes.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/granamaRecipes.md) |
 | 74 | `CodeChef` | [x] | [CC-TRANCHAIN — Transfusion Chain](https://www.codechef.com/problems/TRANCHAIN) | 1214 | `transfusionChain.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/transfusionChain.md) |
 | 75 | `CodeChef` | [x] | [CC-BIGARRAY — Obtain the Sum](https://www.codechef.com/problems/BIGARRAY) | 1368 | `obtainTheSum.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/obtainTheSum.md) |
@@ -102,7 +102,7 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 85 | `CodeChef` | [x] | [CC-PROPOSAL — Primary Proposal](https://www.codechef.com/problems/PROPOSAL) | 1300 | `primaryProposal.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/primaryProposal.md) |
 | 86 | `CodeChef` | [x] | [CC-ICL1801 — Matrix Game](https://www.codechef.com/problems/ICL1801) | 1279 | `matrixGame.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/matrixGame.md) |
 | 87 | `CodeChef` | [x] | [CC-DIVNINE — Divisibility by 9](https://www.codechef.com/problems/DIVNINE) | 1400 | `divisibilityBy9.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/divisibilityBy9.md) |
-| 88 | `CodeChef` | [x] | [CC-CHFIDEAL — Chef and An Ideal Problem](https://www.codechef.com/problems/CHFIDEAL) | 1294 | `chefAndAnIdealProblem.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndAnIdealProblem.md) |
+| 88 | `CodeChef` | [x] | [CC-FINDK3 — FIND A and B](https://www.codechef.com/problems/FINDK3) | 802 | `fINDAAndB.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/fINDAAndB.md) |
 | 89 | `CodeChef` | [x] | [CC-XORMAX — Maximise XOR](https://www.codechef.com/problems/XORMAX) | 1229 | `maximiseXOR.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/maximiseXOR.md) |
 | 90 | `CodeChef` | [x] | [CC-LOGICIAN — 3 Logicians Walk into a Bar](https://www.codechef.com/problems/LOGICIAN) | 1269 | `p3LogiciansWalkIntoABar.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/p3LogiciansWalkIntoABar.md) |
 | 91 | `CodeChef` | [x] | [CC-CFMM — Making a Meal](https://www.codechef.com/problems/CFMM) | 1214 | `makingAMeal.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/makingAMeal.md) |

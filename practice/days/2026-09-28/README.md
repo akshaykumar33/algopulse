@@ -1,6 +1,6 @@
 # Day 4 — 2026-09-28
 
-> **Day Status:** ✅ **FINISHED** (30/30 Verified, 10/30 Submissions Processed, 10 Accepted)
+> **Day Status:** ✅ **FINISHED** (30/30 Verified, 30/30 Submissions Processed, 30 Accepted)
 
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 30
@@ -8,7 +8,7 @@
 Solve each problem at the repo root starting from the designated template, then run the verifier:
 
 ```bash
-node practice/verify 2026-09-28
+node src/cli/verify 2026-09-28
 ```
 
 Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagrams are in `explanations/`.
@@ -30,11 +30,11 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 13 | `LeetCode` | [x] | [LC-520 — Detect Capital](https://leetcode.com/problems/detect-capital/) | Easy | `detectCapital.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/detectCapital.md) |
 | 14 | `LeetCode` | [x] | [LC-21 — Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | `mergeTwoSortedLists.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/mergeTwoSortedLists.md) |
 | 15 | `LeetCode` | [x] | [LC-645 — Set Mismatch](https://leetcode.com/problems/set-mismatch/) | Easy | `setMismatch.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/setMismatch.md) |
-| 16 | `LeetCode` | [x] | [LC-1251 — Average Selling Price](https://leetcode.com/problems/average-selling-price/) | Easy | `averageSellingPrice.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/averageSellingPrice.md) |
+| 16 | `LeetCode` | [x] | [LC-9 — Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | `palindromeNumber.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/palindromeNumber.md) |
 | 17 | `LeetCode` | [x] | [LC-83 — Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | `removeDuplicatesFromSortedList.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/removeDuplicatesFromSortedList.md) |
-| 18 | `LeetCode` | [x] | [LC-1633 — Percentage of Users Attended a Contest](https://leetcode.com/problems/percentage-of-users-attended-a-contest/) | Easy | `percentageOfUsersAttendedAContest.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/percentageOfUsersAttendedAContest.md) |
+| 18 | `LeetCode` | [x] | [LC-58 — Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | `lengthOfLastWord.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/lengthOfLastWord.md) |
 | 19 | `LeetCode` | [x] | [LC-342 — Power of Four](https://leetcode.com/problems/power-of-four/) | Easy | `powerOfFour.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/powerOfFour.md) |
-| 20 | `LeetCode` | [x] | [LC-1075 — Project Employees I](https://leetcode.com/problems/project-employees-i/) | Easy | `projectEmployeesI.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/projectEmployeesI.md) |
+| 20 | `LeetCode` | [x] | [LC-66 — Plus One](https://leetcode.com/problems/plus-one/) | Easy | `plusOne.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/plusOne.md) |
 | 21 | `CodeChef` | [x] | [CC-TYRES — Cars and Bikes](https://www.codechef.com/problems/TYRES) | 809 | `carsAndBikes.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/carsAndBikes.md) |
 | 22 | `CodeChef` | [x] | [CC-SALE2 — Buy 2 Get 1 Free](https://www.codechef.com/problems/SALE2) | 821 | `buy2Get1Free.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/buy2Get1Free.md) |
 | 23 | `CodeChef` | [x] | [CC-MXSCWN — Maximum Score](https://www.codechef.com/problems/MXSCWN) | 843 | `maximumScore.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/maximumScore.md) |

@@ -1,6 +1,6 @@
 # Day 62 — 2026-11-25
 
-> **Day Status:** ✅ **FINISHED** (99/99 Verified, 99/99 Submissions Processed, 97 Accepted)
+> **Day Status:** ✅ **FINISHED** (99/99 Verified, 99/99 Submissions Processed, 99 Accepted)
 
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 99
@@ -88,29 +88,29 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 71 | `CodeChef` | [x] | [CC-SWAPUNITE — Swap and Unite](https://www.codechef.com/problems/SWAPUNITE) | 1731 | `swapAndUnite.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/swapAndUnite.md) |
 | 72 | `CodeChef` | [x] | [CC-STR_REVERSE — String Reverse](https://www.codechef.com/problems/STR_REVERSE) | 1792 | `stringReverse.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/stringReverse.md) |
 | 73 | `CodeChef` | [x] | [CC-HILLSEQ — Hill Sequence](https://www.codechef.com/problems/HILLSEQ) | 1743 | `hillSequence.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/hillSequence.md) |
-| 74 | `CodeChef` | [x] | [CC-T24 — MCQ Game](https://www.codechef.com/problems/T24) | 1720 | `mCQGame.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/mCQGame.md) |
-| 75 | `CodeChef` | [x] | [CC-BTAR — Beautiful Array](https://www.codechef.com/problems/BTAR) | 1800 | `beautifulArray.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/beautifulArray.md) |
-| 76 | `CodeChef` | [x] | [CC-FINDALL — Finding All](https://www.codechef.com/problems/FINDALL) | 1721 | `findingAll.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/findingAll.md) |
-| 77 | `CodeChef` | [x] | [CC-COVID19B — Coronavirus Spread 2](https://www.codechef.com/problems/COVID19B) | 1780 | `coronavirusSpread2.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/coronavirusSpread2.md) |
-| 78 | `CodeChef` | [x] | [CC-FARSWAP — Far Swapping (Ver 2)](https://www.codechef.com/problems/FARSWAP) | 1703 | `farSwappingVer2.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/farSwappingVer2.md) |
-| 79 | `CodeChef` | [x] | [CC-P4235 — Sorted Groups](https://www.codechef.com/problems/P4235) | 1786 | `sortedGroups.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/sortedGroups.md) |
-| 80 | `CodeChef` | [x] | [CC-MXPERST — Subarray Maximums](https://www.codechef.com/problems/MXPERST) | 1745 | `subarrayMaximums.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/subarrayMaximums.md) |
-| 81 | `CodeChef` | [x] | [CC-KFOLD — K-Foldable String](https://www.codechef.com/problems/KFOLD) | 1742 | `kFoldableString.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/kFoldableString.md) |
-| 82 | `CodeChef` | [x] | [CC-ANDORUNI — And Or Union](https://www.codechef.com/problems/ANDORUNI) | 1728 | `andOrUnion.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/andOrUnion.md) |
-| 83 | `CodeChef` | [x] | [CC-WENOTI — Chef and String](https://www.codechef.com/problems/WENOTI) | 1712 | `chefAndString.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndString.md) |
-| 84 | `CodeChef` | [x] | [CC-FGFS — Bon Appetit](https://www.codechef.com/problems/FGFS) | 1734 | `bonAppetit.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/bonAppetit.md) |
-| 85 | `CodeChef` | [x] | [CC-MAXEP — Max and Electrical Panel](https://www.codechef.com/problems/MAXEP) | 1783 | `maxAndElectricalPanel.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/maxAndElectricalPanel.md) |
-| 86 | `CodeChef` | [x] | [CC-XORGAND — Mystical Numbers](https://www.codechef.com/problems/XORGAND) | 1702 | `mysticalNumbers.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/mysticalNumbers.md) |
-| 87 | `CodeChef` | [x] | [CC-GOODMATRIX — The Best Matrix](https://www.codechef.com/problems/GOODMATRIX) | 1710 | `theBestMatrix.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/theBestMatrix.md) |
-| 88 | `CodeChef` | [x] | [CC-SUBSEQDIST — Add to Subsequence](https://www.codechef.com/problems/SUBSEQDIST) | 1737 | `addToSubsequence.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/addToSubsequence.md) |
-| 89 | `CodeChef` | [x] | [CC-MEANDIFF — Mean Difference (Easy)](https://www.codechef.com/problems/MEANDIFF) | 1792 | `meanDifferenceEasy.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/meanDifferenceEasy.md) |
-| 90 | `CodeChef` | [x] | [CC-PALINT — XOR Equal](https://www.codechef.com/problems/PALINT) | 1731 | `xOREqual.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/xOREqual.md) |
-| 91 | `CodeChef` | [x] | [CC-ARMTRN — Army Training](https://www.codechef.com/problems/ARMTRN) | 1742 | `armyTraining.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/armyTraining.md) |
-| 92 | `CodeChef` | [x] | [CC-ABREPEAT — Bear and AB](https://www.codechef.com/problems/ABREPEAT) | 1754 | `bearAndAB.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/bearAndAB.md) |
-| 93 | `CodeChef` | [x] | [CC-CEILSUM — Ceiling Sum](https://www.codechef.com/problems/CEILSUM) | 1712 | `ceilingSum.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/ceilingSum.md) |
-| 94 | `CodeChef` | [x] | [CC-IC26CB — D - Curio Packing](https://www.codechef.com/problems/IC26CB) | 1750 | `dCurioPacking.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/dCurioPacking.md) |
-| 95 | `CodeChef` | [x] | [CC-MONMED — Monotone Median](https://www.codechef.com/problems/MONMED) | 1768 | `monotoneMedian.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/monotoneMedian.md) |
-| 96 | `CodeChef` | [x] | [CC-MUL2 — Multiply 2 to Minimize](https://www.codechef.com/problems/MUL2) | 1785 | `multiply2ToMinimize.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/multiply2ToMinimize.md) |
-| 97 | `CodeChef` | [x] | [CC-SHORTPALINDR — Shortest Palindrome](https://www.codechef.com/problems/SHORTPALINDR) | 1750 | `shortestPalindrome.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/shortestPalindrome.md) |
-| 98 | `CodeChef` | [x] | [CC-SUBMEDIA — Meet In The Median](https://www.codechef.com/problems/SUBMEDIA) | 1750 | `meetInTheMedian.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/meetInTheMedian.md) |
-| 99 | `CodeChef` | [x] | [CC-SHUFFLE — Another Birthday Present!](https://www.codechef.com/problems/SHUFFLE) | 1757 | `anotherBirthdayPresent.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/anotherBirthdayPresent.md) |
+| 74 | `CodeChef` | [x] | [CC-BTAR — Beautiful Array](https://www.codechef.com/problems/BTAR) | 1800 | `beautifulArray.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/beautifulArray.md) |
+| 75 | `CodeChef` | [x] | [CC-FINDALL — Finding All](https://www.codechef.com/problems/FINDALL) | 1721 | `findingAll.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/findingAll.md) |
+| 76 | `CodeChef` | [x] | [CC-COVID19B — Coronavirus Spread 2](https://www.codechef.com/problems/COVID19B) | 1780 | `coronavirusSpread2.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/coronavirusSpread2.md) |
+| 77 | `CodeChef` | [x] | [CC-FARSWAP — Far Swapping (Ver 2)](https://www.codechef.com/problems/FARSWAP) | 1703 | `farSwappingVer2.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/farSwappingVer2.md) |
+| 78 | `CodeChef` | [x] | [CC-P4235 — Sorted Groups](https://www.codechef.com/problems/P4235) | 1786 | `sortedGroups.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/sortedGroups.md) |
+| 79 | `CodeChef` | [x] | [CC-MXPERST — Subarray Maximums](https://www.codechef.com/problems/MXPERST) | 1745 | `subarrayMaximums.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/subarrayMaximums.md) |
+| 80 | `CodeChef` | [x] | [CC-KFOLD — K-Foldable String](https://www.codechef.com/problems/KFOLD) | 1742 | `kFoldableString.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/kFoldableString.md) |
+| 81 | `CodeChef` | [x] | [CC-ANDORUNI — And Or Union](https://www.codechef.com/problems/ANDORUNI) | 1728 | `andOrUnion.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/andOrUnion.md) |
+| 82 | `CodeChef` | [x] | [CC-WENOTI — Chef and String](https://www.codechef.com/problems/WENOTI) | 1712 | `chefAndString.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndString.md) |
+| 83 | `CodeChef` | [x] | [CC-FGFS — Bon Appetit](https://www.codechef.com/problems/FGFS) | 1734 | `bonAppetit.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/bonAppetit.md) |
+| 84 | `CodeChef` | [x] | [CC-XORGAND — Mystical Numbers](https://www.codechef.com/problems/XORGAND) | 1702 | `mysticalNumbers.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/mysticalNumbers.md) |
+| 85 | `CodeChef` | [x] | [CC-GOODMATRIX — The Best Matrix](https://www.codechef.com/problems/GOODMATRIX) | 1710 | `theBestMatrix.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/theBestMatrix.md) |
+| 86 | `CodeChef` | [x] | [CC-SUBSEQDIST — Add to Subsequence](https://www.codechef.com/problems/SUBSEQDIST) | 1737 | `addToSubsequence.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/addToSubsequence.md) |
+| 87 | `CodeChef` | [x] | [CC-MEANDIFF — Mean Difference (Easy)](https://www.codechef.com/problems/MEANDIFF) | 1792 | `meanDifferenceEasy.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/meanDifferenceEasy.md) |
+| 88 | `CodeChef` | [x] | [CC-PALINT — XOR Equal](https://www.codechef.com/problems/PALINT) | 1731 | `xOREqual.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/xOREqual.md) |
+| 89 | `CodeChef` | [x] | [CC-ARMTRN — Army Training](https://www.codechef.com/problems/ARMTRN) | 1742 | `armyTraining.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/armyTraining.md) |
+| 90 | `CodeChef` | [x] | [CC-ABREPEAT — Bear and AB](https://www.codechef.com/problems/ABREPEAT) | 1754 | `bearAndAB.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/bearAndAB.md) |
+| 91 | `CodeChef` | [x] | [CC-CEILSUM — Ceiling Sum](https://www.codechef.com/problems/CEILSUM) | 1712 | `ceilingSum.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/ceilingSum.md) |
+| 92 | `CodeChef` | [x] | [CC-IC26CB — D - Curio Packing](https://www.codechef.com/problems/IC26CB) | 1750 | `dCurioPacking.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/dCurioPacking.md) |
+| 93 | `CodeChef` | [x] | [CC-MONMED — Monotone Median](https://www.codechef.com/problems/MONMED) | 1768 | `monotoneMedian.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/monotoneMedian.md) |
+| 94 | `CodeChef` | [x] | [CC-MUL2 — Multiply 2 to Minimize](https://www.codechef.com/problems/MUL2) | 1785 | `multiply2ToMinimize.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/multiply2ToMinimize.md) |
+| 95 | `CodeChef` | [x] | [CC-SHORTPALINDR — Shortest Palindrome](https://www.codechef.com/problems/SHORTPALINDR) | 1750 | `shortestPalindrome.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/shortestPalindrome.md) |
+| 96 | `CodeChef` | [x] | [CC-SUBMEDIA — Meet In The Median](https://www.codechef.com/problems/SUBMEDIA) | 1750 | `meetInTheMedian.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/meetInTheMedian.md) |
+| 97 | `CodeChef` | [x] | [CC-SHUFFLE — Another Birthday Present!](https://www.codechef.com/problems/SHUFFLE) | 1757 | `anotherBirthdayPresent.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/anotherBirthdayPresent.md) |
+| 98 | `CodeChef` | [x] | [CC-H1 — A puzzle game](https://www.codechef.com/problems/H1) | 1848 | `aPuzzleGame.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/aPuzzleGame.md) |
+| 99 | `CodeChef` | [x] | [CC-ORSUBSORT — Subsequence Sort](https://www.codechef.com/problems/ORSUBSORT) | 1821 | `subsequenceSort.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/subsequenceSort.md) |
