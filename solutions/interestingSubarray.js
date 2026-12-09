@@ -1,41 +1,40 @@
 const fs = require('fs');
 
 function solve() {
-  const tokens = fs.readFileSync(0, 'utf-8').trim().split(/\s+/);
-  if (!tokens || tokens.length === 0 || tokens[0] === '') return;
-  let ptr = 0;
-  const t = parseInt(tokens[ptr++], 10);
-  const out = [];
-
-  for (let tc = 0; tc < t; tc++) {
-    const n = parseInt(tokens[ptr++], 10);
-    let minVal = BigInt(tokens[ptr++]);
-    let maxVal = minVal;
-
-    for (let i = 1; i < n; i++) {
-      const v = BigInt(tokens[ptr++]);
-      if (v < minVal) minVal = v;
-      if (v > maxVal) maxVal = v;
+  const buf = fs.readFileSync(0);
+  let pos = 0;
+  const len = buf.length;
+  function nextInt() {
+    while (pos < len && buf[pos] <= 32) pos++;
+    if (pos >= len) return null;
+    let res = 0;
+    while (pos < len && buf[pos] > 32) {
+      res = res * 10 + (buf[pos] - 48);
+      pos++;
     }
-
-    let minAns;
-    if (minVal >= 0n) {
-      minAns = minVal * minVal;
-    } else if (maxVal <= 0n) {
-      minAns = maxVal * maxVal;
-    } else {
-      minAns = minVal * maxVal;
-    }
-
-    const sq1 = minVal * minVal;
-    const sq2 = maxVal * maxVal;
-    const maxAns = sq1 > sq2 ? sq1 : sq2;
-
-    out.push(`${minAns.toString()} ${maxAns.toString()}`);
+    return res;
   }
-
+  const t = nextInt();
+  if (t === null) return;
+  const out = [];
+  for (let tc = 0; tc < t; tc++) {
+    const n = nextInt();
+    let prev = nextInt();
+    let idx = -1;
+    for (let i = 1; i < n; i++) {
+      const cur = nextInt();
+      if (idx === -1 && Math.abs(cur - prev) >= 2) {
+        idx = i;
+      }
+      prev = cur;
+    }
+    if (idx === -1) {
+      out.push('NO');
+    } else {
+      out.push('YES\n' + idx + ' ' + (idx + 1));
+    }
+  }
   console.log(out.join('\n'));
 }
 
 solve();
-
