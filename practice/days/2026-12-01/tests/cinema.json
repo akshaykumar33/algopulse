@@ -1,0 +1,10 @@
+[
+  {
+    "input": "5 3\n1 2 3\n6\nfirstfilm\n3\n0 0 0\nsecondfilm\n4\n0 0 4 5\nthirdfilm\n1\n2\nfourthfilm\n1\n5\nfifthfilm\n1\n4\nsixthfilm\n2\n1 0\n",
+    "output": "2\n2\n1\n1\n1\n2"
+  },
+  {
+    "input": "5 3\n1 3 5\n4\njumanji\n3\n0 0 0\ntheeagle\n5\n1 2 3 4 0\nmatrix\n3\n2 4 0\nsourcecode\n2\n2 4\n",
+    "output": "2\n0\n1\n1"
+  }
+]

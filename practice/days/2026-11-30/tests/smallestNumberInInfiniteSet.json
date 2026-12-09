@@ -1,0 +1,41 @@
+[
+  {
+    "ops": [
+      "SmallestInfiniteSet",
+      "addBack",
+      "popSmallest",
+      "popSmallest",
+      "popSmallest",
+      "addBack",
+      "popSmallest",
+      "popSmallest",
+      "popSmallest"
+    ],
+    "args": [
+      [],
+      [
+        2
+      ],
+      [],
+      [],
+      [],
+      [
+        1
+      ],
+      [],
+      [],
+      []
+    ],
+    "expected": [
+      null,
+      null,
+      1,
+      2,
+      3,
+      null,
+      1,
+      4,
+      5
+    ]
+  }
+]
