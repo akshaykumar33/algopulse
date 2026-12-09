@@ -1,0 +1,23 @@
+[
+  {
+    "args": [
+      "letsleetcode",
+      2
+    ],
+    "expected": "let"
+  },
+  {
+    "args": [
+      "bb",
+      2
+    ],
+    "expected": "b"
+  },
+  {
+    "args": [
+      "ab",
+      2
+    ],
+    "expected": ""
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "args": [
+      "CAKE"
+    ],
+    "expected": 3
+  },
+  {
+    "args": [
+      "HAPPY"
+    ],
+    "expected": 6
+  }
+]
