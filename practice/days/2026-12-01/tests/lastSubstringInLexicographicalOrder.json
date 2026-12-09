@@ -1,0 +1,14 @@
+[
+  {
+    "args": [
+      "abab"
+    ],
+    "expected": "bab"
+  },
+  {
+    "args": [
+      "leetcode"
+    ],
+    "expected": "tcode"
+  }
+]

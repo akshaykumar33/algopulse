@@ -1,0 +1,14 @@
+[
+  {
+    "input": "technocup\n",
+    "output": "1.000000000000000"
+  },
+  {
+    "input": "tictictactac\n",
+    "output": "0.333333333333333"
+  },
+  {
+    "input": "bbaabaabbb\n",
+    "output": "0.100000000000000"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "args": [
+      123
+    ],
+    "expected": "One Hundred Twenty Three"
+  },
+  {
+    "args": [
+      12345
+    ],
+    "expected": "Twelve Thousand Three Hundred Forty Five"
+  },
+  {
+    "args": [
+      1234567
+    ],
+    "expected": "One Million Two Hundred Thirty Four Thousand Five Hundred Sixty Seven"
+  }
+]
