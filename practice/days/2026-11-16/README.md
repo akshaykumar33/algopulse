@@ -1,6 +1,6 @@
 # Day 53 — 2026-11-16
 
-> **Day Status:** ✅ **FINISHED** (98/99 Verified, 99/99 Submissions Processed, 99 Accepted)
+> **Day Status:** ✅ **FINISHED** (99/99 Verified, 99/99 Submissions Processed, 99 Accepted)
 
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 99
@@ -91,7 +91,7 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 74 | `CodeChef` | [x] | [CC-FAKESWAP — Fake Swaps](https://www.codechef.com/problems/FAKESWAP) | 1695 | `fakeSwaps.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/fakeSwaps.md) |
 | 75 | `CodeChef` | [x] | [CC-PUPPYGM — Puppy and game](https://www.codechef.com/problems/PUPPYGM) | 1666 | `puppyAndGame.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/puppyAndGame.md) |
 | 76 | `CodeChef` | [x] | [CC-ASP — Almost Sorted Permutation](https://www.codechef.com/problems/ASP) | 1686 | `almostSortedPermutation.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/almostSortedPermutation.md) |
-| 77 | `CodeChef` | [x] | [CC-GUESSIT — Guess the Number](https://www.codechef.com/problems/GUESSIT) | 1660 | `guessTheNumber.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/guessTheNumber.md) |
+| 77 | `CodeChef` | [x] | [CC-CCISLAND — Chef On Island](https://www.codechef.com/problems/CCISLAND) | 878 | `chefOnIsland.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefOnIsland.md) |
 | 78 | `CodeChef` | [x] | [CC-ICPC16F — Chef and Bipartite Graphs](https://www.codechef.com/problems/ICPC16F) | 1650 | `chefAndBipartiteGraphs.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndBipartiteGraphs.md) |
 | 79 | `CodeChef` | [x] | [CC-PRCO — Palindrome Counter](https://www.codechef.com/problems/PRCO) | 1650 | `palindromeCounter.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/palindromeCounter.md) |
 | 80 | `CodeChef` | [x] | [CC-TOURMAP — Sridhar Likes Travelling](https://www.codechef.com/problems/TOURMAP) | 1656 | `sridharLikesTravelling.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/sridharLikesTravelling.md) |

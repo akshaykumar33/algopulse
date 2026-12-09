@@ -1,6 +1,6 @@
 # Day 49 — 2026-11-12
 
-> **Day Status:** ✅ **FINISHED** (98/99 Verified, 99/99 Submissions Processed, 99 Accepted)
+> **Day Status:** ✅ **FINISHED** (99/99 Verified, 99/99 Submissions Processed, 99 Accepted)
 
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 99
@@ -99,7 +99,7 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 82 | `CodeChef` | [x] | [CC-CONCATPAL — Concat Palindrome](https://www.codechef.com/problems/CONCATPAL) | 1520 | `concatPalindrome.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/concatPalindrome.md) |
 | 83 | `CodeChef` | [x] | [CC-SEAARASU — Sereja and Array and Subtracting](https://www.codechef.com/problems/SEAARASU) | 1559 | `serejaAndArrayAndSubtracting.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/serejaAndArrayAndSubtracting.md) |
 | 84 | `CodeChef` | [x] | [CC-SPLITPAL — Palindrome by Splitting](https://www.codechef.com/problems/SPLITPAL) | 1540 | `palindromeBySplitting.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/palindromeBySplitting.md) |
-| 85 | `CodeChef` | [x] | [CC-DYNAMO — Chef and Dynamo](https://www.codechef.com/problems/DYNAMO) | 1541 | `chefAndDynamo.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndDynamo.md) |
+| 85 | `CodeChef` | [x] | [CC-EGRANDR — Andrash and Stipendium](https://www.codechef.com/problems/EGRANDR) | 1299 | `andrashAndStipendium.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/andrashAndStipendium.md) |
 | 86 | `CodeChef` | [x] | [CC-RESCALC — Chef and calculation](https://www.codechef.com/problems/RESCALC) | 1571 | `chefAndCalculation.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndCalculation.md) |
 | 87 | `CodeChef` | [x] | [CC-HELLO — Hello Hello](https://www.codechef.com/problems/HELLO) | 1517 | `helloHello.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/helloHello.md) |
 | 88 | `CodeChef` | [x] | [CC-EQUATEST — Equate S and T](https://www.codechef.com/problems/EQUATEST) | 1587 | `equateSAndT.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/equateSAndT.md) |

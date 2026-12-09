@@ -1,6 +1,6 @@
 # Day 41 — 2026-11-04
 
-> **Day Status:** ✅ **FINISHED** (98/99 Verified, 99/99 Submissions Processed, 99 Accepted)
+> **Day Status:** ✅ **FINISHED** (99/99 Verified, 99/99 Submissions Processed, 99 Accepted)
 
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 99
@@ -86,7 +86,7 @@ Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagram
 | 69 | `CodeChef` | [x] | [CC-ROTATION — Fun with Rotation](https://www.codechef.com/problems/ROTATION) | 1446 | `funWithRotation.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/funWithRotation.md) |
 | 70 | `CodeChef` | [x] | [CC-TRMAG — BIT Magazine](https://www.codechef.com/problems/TRMAG) | 1463 | `bITMagazine.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/bITMagazine.md) |
 | 71 | `CodeChef` | [x] | [CC-DEPCHEF — Deputy Chef](https://www.codechef.com/problems/DEPCHEF) | 1397 | `deputyChef.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/deputyChef.md) |
-| 72 | `CodeChef` | [x] | [CC-UELPQ01 — Chef Solves Sudoku](https://www.codechef.com/problems/UELPQ01) | 1450 | `chefSolvesSudoku.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefSolvesSudoku.md) |
+| 72 | `CodeChef` | [x] | [CC-DIS2SUB — Distinct 2 Subarray](https://www.codechef.com/problems/DIS2SUB) | 870 | `distinct2Subarray.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/distinct2Subarray.md) |
 | 73 | `CodeChef` | [x] | [CC-FBMT — Football Match](https://www.codechef.com/problems/FBMT) | 1379 | `footballMatch.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/footballMatch.md) |
 | 74 | `CodeChef` | [x] | [CC-MGCSET — Magic Set](https://www.codechef.com/problems/MGCSET) | 1472 | `magicSet.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/magicSet.md) |
 | 75 | `CodeChef` | [x] | [CC-DECREM — Decreasing Srrnmieeda](https://www.codechef.com/problems/DECREM) | 1423 | `decreasingSrrnmieeda.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/decreasingSrrnmieeda.md) |

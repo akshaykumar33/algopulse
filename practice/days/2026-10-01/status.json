@@ -9,11 +9,11 @@
   "explanationsCount": 30,
   "verifiedCount": 30,
   "submittedCount": 30,
-  "acceptedCount": 27,
+  "acceptedCount": 30,
   "dlqCount": 0,
   "percentVerified": 100,
   "percentSubmitted": 100,
-  "percentAccepted": 90,
+  "percentAccepted": 100,
   "byPlatform": {
     "codeforces": {
       "name": "Codeforces",
@@ -37,8 +37,8 @@
       "solutions": 10,
       "verified": 10,
       "submitted": 10,
-      "accepted": 7
+      "accepted": 10
     }
   },
-  "updatedAt": "2026-11-05T04:09:30.091Z"
+  "updatedAt": "2026-12-09T08:12:14.872Z"
 }
