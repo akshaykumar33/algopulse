@@ -1,0 +1,10 @@
+[
+  {
+    "input": "4\n>= 1 Y\n< 3 N\n<= -3 N\n> 55 N\n",
+    "output": "17"
+  },
+  {
+    "input": "2\n> 100 Y\n< -100 Y\n",
+    "output": "Impossible"
+  }
+]
