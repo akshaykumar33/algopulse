@@ -1,0 +1,4 @@
+[
+  { "args": [["time", "me", "bell"]], "expected": 10 },
+  { "args": [["t"]], "expected": 2 }
+]

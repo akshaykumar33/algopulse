@@ -1,0 +1,6 @@
+[
+  {
+    "input": "4\n4\nabab\n5\ncbcba\n4\nabcd\n6\npqprqr\n",
+    "output": "YES\nNO\nNO\nYES"
+  }
+]
