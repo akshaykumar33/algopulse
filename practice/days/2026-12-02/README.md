@@ -1,105 +1,116 @@
-# Day 69 (2026-12-02)
+# Day 69 — 2026-12-02
 
-Total problems: 99
+> **Day Status:** ✅ **FINISHED** (99/99 Verified, 99/99 Submissions Processed, 99 Accepted)
 
-| # | Platform | ID | Name | File |
-|---|---|---|---|---|
-| 1 | Codeforces | [231B](https://codeforces.com/problemset/problem/231/B) | Magic, Wizardry and Wonders | `magicWizardryAndWonders.js` |
-| 2 | Codeforces | [1552B](https://codeforces.com/problemset/problem/1552/B) | Running for Gold | `runningForGold.js` |
-| 3 | Codeforces | [1760F](https://codeforces.com/problemset/problem/1760/F) | Quests | `quests.js` |
-| 4 | Codeforces | [31B](https://codeforces.com/problemset/problem/31/B) | Sysadmin Bob | `sysadminBob.js` |
-| 5 | Codeforces | [1323B](https://codeforces.com/problemset/problem/1323/B) | Count Subrectangles | `countSubrectangles.js` |
-| 6 | Codeforces | [845C](https://codeforces.com/problemset/problem/845/C) | Two TVs | `twoTVs.js` |
-| 7 | Codeforces | [742B](https://codeforces.com/problemset/problem/742/B) | Arpa’s obvious problem and Mehrdad’s terrible solution | `arpaSObviousProblemAndMehrdadSTerribleSolution.js` |
-| 8 | Codeforces | [901A](https://codeforces.com/problemset/problem/901/A) | Hashing Trees | `hashingTrees.js` |
-| 9 | Codeforces | [1971E](https://codeforces.com/problemset/problem/1971/E) | Find the Car | `findTheCar.js` |
-| 10 | Codeforces | [329A](https://codeforces.com/problemset/problem/329/A) | Purification | `purification.js` |
-| 11 | Codeforces | [1296D](https://codeforces.com/problemset/problem/1296/D) | Fight with Monsters | `fightWithMonsters.js` |
-| 12 | Codeforces | [1915F](https://codeforces.com/problemset/problem/1915/F) | Greetings | `greetings.js` |
-| 13 | Codeforces | [191A](https://codeforces.com/problemset/problem/191/A) | Dynasty Puzzles | `dynastyPuzzles.js` |
-| 14 | Codeforces | [148B](https://codeforces.com/problemset/problem/148/B) | Escape | `escape.js` |
-| 15 | Codeforces | [1872E](https://codeforces.com/problemset/problem/1872/E) | Data Structures Fan | `dataStructuresFan.js` |
-| 16 | Codeforces | [1482B](https://codeforces.com/problemset/problem/1482/B) | Restore Modulo | `restoreModulo.js` |
-| 17 | Codeforces | [1426D](https://codeforces.com/problemset/problem/1426/D) | Non-zero Segments | `nonZeroSegments.js` |
-| 18 | Codeforces | [212E](https://codeforces.com/problemset/problem/212/E) | IT Restaurants | `iTRestaurants.js` |
-| 19 | Codeforces | [329B](https://codeforces.com/problemset/problem/329/B) | Biridian Forest | `biridianForest.js` |
-| 20 | Codeforces | [204A](https://codeforces.com/problemset/problem/204/A) | Little Elephant and Interval | `littleElephantAndInterval.js` |
-| 21 | Codeforces | [858C](https://codeforces.com/problemset/problem/858/C) | Did you mean... | `didYouMean.js` |
-| 22 | Codeforces | [1732D1](https://codeforces.com/problemset/problem/1732/D1) | Balance (Easy version) | `balanceEasyVersion.js` |
-| 23 | Codeforces | [1516B](https://codeforces.com/problemset/problem/1516/B) | AGAGA XOOORRR | `aGAGAXOOORRR.js` |
-| 24 | Codeforces | [744A](https://codeforces.com/problemset/problem/744/A) | Hongcow Builds A Nation | `hongcowBuildsANation.js` |
-| 25 | Codeforces | [707C](https://codeforces.com/problemset/problem/707/C) | Pythagorean Triples | `pythagoreanTriples.js` |
-| 26 | Codeforces | [1327C](https://codeforces.com/problemset/problem/1327/C) | Game with Chips | `gameWithChips.js` |
-| 27 | Codeforces | [1833E](https://codeforces.com/problemset/problem/1833/E) | Round Dance | `roundDance.js` |
-| 28 | Codeforces | [2046B](https://codeforces.com/problemset/problem/2046/B) | Move Back at a Cost | `moveBackAtACost.js` |
-| 29 | Codeforces | [1363C](https://codeforces.com/problemset/problem/1363/C) | Game On Leaves | `gameOnLeaves.js` |
-| 30 | Codeforces | [59C](https://codeforces.com/problemset/problem/59/C) | Title | `title.js` |
-| 31 | Codeforces | [733D](https://codeforces.com/problemset/problem/733/D) | Kostya the Sculptor | `kostyaTheSculptor.js` |
-| 32 | Codeforces | [1349A](https://codeforces.com/problemset/problem/1349/A) | Orac and LCM | `oracAndLCM.js` |
-| 33 | Codeforces | [2258B2](https://codeforces.com/problemset/problem/2258/B2) | Carrot Chopdown (Hard Version) | `carrotChopdownHardVersion.js` |
-| 34 | LeetCode | [LC-2013](https://leetcode.com/problems/detect-squares/) | Detect Squares | `detectSquares.js` |
-| 35 | LeetCode | [LC-3122](https://leetcode.com/problems/minimum-number-of-operations-to-satisfy-conditions/) | Minimum Number of Operations to Satisfy Conditions | `minimumNumberOfOperationsToSatisfyConditions.js` |
-| 36 | LeetCode | [LC-3325](https://leetcode.com/problems/count-substrings-with-k-frequency-characters-i/) | Count Substrings With K-Frequency Characters I | `countSubstringsWithKFrequencyCharactersI.js` |
-| 37 | LeetCode | [LC-3644](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | Maximum K to Sort a Permutation | `maximumKToSortAPermutation.js` |
-| 38 | LeetCode | [LC-2170](https://leetcode.com/problems/minimum-operations-to-make-the-array-alternating/) | Minimum Operations to Make the Array Alternating | `minimumOperationsToMakeTheArrayAlternating.js` |
-| 39 | LeetCode | [LC-1462](https://leetcode.com/problems/course-schedule-iv/) | Course Schedule IV | `courseScheduleIV.js` |
-| 40 | LeetCode | [LC-1590](https://leetcode.com/problems/make-sum-divisible-by-p/) | Make Sum Divisible by P | `makeSumDivisibleByP.js` |
-| 41 | LeetCode | [LC-2280](https://leetcode.com/problems/minimum-lines-to-represent-a-line-chart/) | Minimum Lines to Represent a Line Chart | `minimumLinesToRepresentALineChart.js` |
-| 42 | LeetCode | [LC-3814](https://leetcode.com/problems/maximum-capacity-within-budget/) | Maximum Capacity Within Budget | `maximumCapacityWithinBudget.js` |
-| 43 | LeetCode | [LC-4035](https://leetcode.com/problems/maximum-valid-split-positions-i/) | Maximum Valid Split Positions I | `maximumValidSplitPositionsI.js` |
-| 44 | LeetCode | [LC-2034](https://leetcode.com/problems/stock-price-fluctuation/) | Stock Price Fluctuation  | `stockPriceFluctuation.js` |
-| 45 | LeetCode | [LC-3727](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | Maximum Alternating Sum of Squares | `maximumAlternatingSumOfSquares.js` |
-| 46 | LeetCode | [LC-2024](https://leetcode.com/problems/maximize-the-confusion-of-an-exam/) | Maximize the Confusion of an Exam | `maximizeTheConfusionOfAnExam.js` |
-| 47 | LeetCode | [LC-1975](https://leetcode.com/problems/maximum-matrix-sum/) | Maximum Matrix Sum | `maximumMatrixSum.js` |
-| 48 | LeetCode | [LC-3738](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Longest Non-Decreasing Subarray After Replacing at Most One Element | `longestNonDecreasingSubarrayAfterReplacingAtMostOneElement.js` |
-| 49 | LeetCode | [LC-2957](https://leetcode.com/problems/remove-adjacent-almost-equal-characters/) | Remove Adjacent Almost-Equal Characters | `removeAdjacentAlmostEqualCharacters.js` |
-| 50 | LeetCode | [LC-4012](https://leetcode.com/problems/count-of-unfinished-tasks-after-each-shift/) | Count of Unfinished Tasks After Each Shift | `countOfUnfinishedTasksAfterEachShift.js` |
-| 51 | LeetCode | [LC-2457](https://leetcode.com/problems/minimum-addition-to-make-integer-beautiful/) | Minimum Addition to Make Integer Beautiful | `minimumAdditionToMakeIntegerBeautiful.js` |
-| 52 | LeetCode | [LC-3771](https://leetcode.com/problems/total-score-of-dungeon-runs/) | Total Score of Dungeon Runs | `totalScoreOfDungeonRuns.js` |
-| 53 | LeetCode | [LC-3106](https://leetcode.com/problems/lexicographically-smallest-string-after-operations-with-constraint/) | Lexicographically Smallest String After Operations With Constraint | `lexicographicallySmallestStringAfterOperationsWithConstraint.js` |
-| 54 | LeetCode | [LC-4008](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | Minimum Initial Strength to Defeat All Monsters | `minimumInitialStrengthToDefeatAllMonsters.js` |
-| 55 | LeetCode | [LC-2523](https://leetcode.com/problems/closest-prime-numbers-in-range/) | Closest Prime Numbers in Range | `closestPrimeNumbersInRange.js` |
-| 56 | LeetCode | [LC-2536](https://leetcode.com/problems/increment-submatrices-by-one/) | Increment Submatrices by One | `incrementSubmatricesByOne.js` |
-| 57 | LeetCode | [LC-3324](https://leetcode.com/problems/find-the-sequence-of-strings-appeared-on-the-screen/) | Find the Sequence of Strings Appeared on the Screen | `findTheSequenceOfStringsAppearedOnTheScreen.js` |
-| 58 | LeetCode | [LC-3342](https://leetcode.com/problems/find-minimum-time-to-reach-last-room-ii/) | Find Minimum Time to Reach Last Room II | `findMinimumTimeToReachLastRoomII.js` |
-| 59 | LeetCode | [LC-3840](https://leetcode.com/problems/house-robber-v/) | House Robber V | `houseRobberV.js` |
-| 60 | LeetCode | [LC-3922](https://leetcode.com/problems/minimum-flips-to-make-binary-string-coherent/) | Minimum Flips to Make Binary String Coherent | `minimumFlipsToMakeBinaryStringCoherent.js` |
-| 61 | LeetCode | [LC-3720](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/) | Lexicographically Smallest Permutation Greater Than Target | `lexicographicallySmallestPermutationGreaterThanTarget.js` |
-| 62 | LeetCode | [LC-3993](https://leetcode.com/problems/maximum-value-of-an-alternating-sequence/) | Maximum Value of an Alternating Sequence | `maximumValueOfAnAlternatingSequence.js` |
-| 63 | LeetCode | [LC-3766](https://leetcode.com/problems/minimum-operations-to-make-binary-palindrome/) | Minimum Operations to Make Binary Palindrome | `minimumOperationsToMakeBinaryPalindrome.js` |
-| 64 | LeetCode | [LC-1162](https://leetcode.com/problems/as-far-from-land-as-possible/) | As Far from Land as Possible | `asFarFromLandAsPossible.js` |
-| 65 | LeetCode | [LC-3770](https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/) | Largest Prime from Consecutive Prime Sum | `largestPrimeFromConsecutivePrimeSum.js` |
-| 66 | LeetCode | [LC-3702](https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/) | Longest Subsequence With Non-Zero Bitwise XOR | `longestSubsequenceWithNonZeroBitwiseXOR.js` |
-| 67 | CodeChef | [CC-UNPALIN](https://www.codechef.com/problems/UNPALIN) | Unpalindrome | `unpalindrome.js` |
-| 68 | CodeChef | [CC-CHEFWED](https://www.codechef.com/problems/CHEFWED) | Chef and Wedding Arrangements | `chefAndWeddingArrangements.js` |
-| 69 | CodeChef | [CC-KAVGMAT](https://www.codechef.com/problems/KAVGMAT) | Worthy Matrix | `worthyMatrix.js` |
-| 70 | CodeChef | [CC-MAGNETSORT](https://www.codechef.com/problems/MAGNETSORT) | Magnet Sort | `magnetSort.js` |
-| 71 | CodeChef | [CC-EQLIS](https://www.codechef.com/problems/EQLIS) | Equal LIS | `equalLIS.js` |
-| 72 | CodeChef | [CC-MGAME](https://www.codechef.com/problems/MGAME) | Chef and Modulo Game | `chefAndModuloGame.js` |
-| 73 | CodeChef | [CC-S07E09](https://www.codechef.com/problems/S07E09) | The One with All the Candy | `theOneWithAllTheCandy.js` |
-| 74 | CodeChef | [CC-ALBOFACE](https://www.codechef.com/problems/ALBOFACE) | Alice vs Bob Faceoff | `aliceVsBobFaceoff.js` |
-| 75 | CodeChef | [CC-JOKRBTMN](https://www.codechef.com/problems/JOKRBTMN) | Joker and Batman | `jokerAndBatman.js` |
-| 76 | CodeChef | [CC-CLFIBD](https://www.codechef.com/problems/CLFIBD) | Fibonacci String | `fibonacciString.js` |
-| 77 | CodeChef | [CC-CHEFCOUN](https://www.codechef.com/problems/CHEFCOUN) | Counter Test For CHEFSUM | `counterTestForCHEFSUM.js` |
-| 78 | CodeChef | [CC-PRTAGN](https://www.codechef.com/problems/PRTAGN) | Parity Again | `parityAgain.js` |
-| 79 | CodeChef | [CC-CHEFHPAL](https://www.codechef.com/problems/CHEFHPAL) | Chef Hates Palindromes | `chefHatesPalindromes.js` |
-| 80 | CodeChef | [CC-PEPPERON](https://www.codechef.com/problems/PEPPERON) | Chef and Pepperoni Pizza | `chefAndPepperoniPizza.js` |
-| 81 | CodeChef | [CC-GOODPERM](https://www.codechef.com/problems/GOODPERM) | Good Permutations | `goodPermutations.js` |
-| 82 | CodeChef | [CC-MAXEXPR](https://www.codechef.com/problems/MAXEXPR) | Maximize an Expression | `maximizeAnExpression.js` |
-| 83 | CodeChef | [CC-ICL1901](https://www.codechef.com/problems/ICL1901) | A Weird Device | `aWeirdDevice.js` |
-| 84 | CodeChef | [CC-XDS](https://www.codechef.com/problems/XDS) | XD Subsequences | `xDSubsequences.js` |
-| 85 | CodeChef | [CC-DISBAT](https://www.codechef.com/problems/DISBAT) | Dish Battle | `dishBattle.js` |
-| 86 | CodeChef | [CC-GRUBAN](https://www.codechef.com/problems/GRUBAN) | Gru is Handing Out Bananas | `gruIsHandingOutBananas.js` |
-| 87 | CodeChef | [CC-CLBATH](https://www.codechef.com/problems/CLBATH) | Bathwater | `bathwater.js` |
-| 88 | CodeChef | [CC-K2](https://www.codechef.com/problems/K2) | Palindromic Numbers | `palindromicNumbers.js` |
-| 89 | CodeChef | [CC-C4](https://www.codechef.com/problems/C4) | Healthy dinner party | `healthyDinnerParty.js` |
-| 90 | CodeChef | [CC-MULTHREE](https://www.codechef.com/problems/MULTHREE) | Multiple of 3 | `multipleOf3.js` |
-| 91 | CodeChef | [CC-COLGLF4](https://www.codechef.com/problems/COLGLF4) | College Life 4 | `collegeLife4.js` |
-| 92 | CodeChef | [CC-ARRFILL](https://www.codechef.com/problems/ARRFILL) | Array Filling | `arrayFilling.js` |
-| 93 | CodeChef | [CC-NOTALLFL](https://www.codechef.com/problems/NOTALLFL) | Not All Flavours | `notAllFlavours.js` |
-| 94 | CodeChef | [CC-HMAPPY](https://www.codechef.com/problems/HMAPPY) | Appy and Balloons  | `appyAndBalloons.js` |
-| 95 | CodeChef | [CC-REMOVEADD](https://www.codechef.com/problems/REMOVEADD) | Remove and Add | `removeAndAdd.js` |
-| 96 | CodeChef | [CC-NUMCOMP1](https://www.codechef.com/problems/NUMCOMP1) | Total Components | `totalComponents.js` |
-| 97 | CodeChef | [CC-CHEFORA](https://www.codechef.com/problems/CHEFORA) | Chef vs Bharat | `chefVsBharat.js` |
-| 98 | CodeChef | [CC-CHECHOC](https://www.codechef.com/problems/CHECHOC) | Maximum Candies | `maximumCandies.js` |
-| 99 | CodeChef | [CC-KS1](https://www.codechef.com/problems/KS1) | Guddu and his Mother | `gudduAndHisMother.js` |
+**Curriculum Platforms:** Codeforces, LeetCode, CodeChef
+**Total Problems:** 99
+
+Solve each problem at the repo root starting from the designated template, then run the verifier:
+
+```bash
+node src/cli/verify 2026-12-02
+```
+
+Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagrams are in `explanations/`.
+
+| # | Platform | Done | Problem | Rating / Difficulty | Solution File | Template | Explanations & Diagrams |
+|---|:---:|:---:|---|:---:|---|---|:---:|
+| 1 | `Codeforces` | [x] | [231B — Magic, Wizardry and Wonders](https://codeforces.com/problemset/problem/231/B) | 1500 | `magicWizardryAndWonders.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/magicWizardryAndWonders.md) |
+| 2 | `Codeforces` | [x] | [1552B — Running for Gold](https://codeforces.com/problemset/problem/1552/B) | 1500 | `runningForGold.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/runningForGold.md) |
+| 3 | `Codeforces` | [x] | [1760F — Quests](https://codeforces.com/problemset/problem/1760/F) | 1500 | `quests.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/quests.md) |
+| 4 | `Codeforces` | [x] | [31B — Sysadmin Bob](https://codeforces.com/problemset/problem/31/B) | 1500 | `sysadminBob.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/sysadminBob.md) |
+| 5 | `Codeforces` | [x] | [1323B — Count Subrectangles](https://codeforces.com/problemset/problem/1323/B) | 1500 | `countSubrectangles.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/countSubrectangles.md) |
+| 6 | `Codeforces` | [x] | [845C — Two TVs](https://codeforces.com/problemset/problem/845/C) | 1500 | `twoTVs.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/twoTVs.md) |
+| 7 | `Codeforces` | [x] | [742B — Arpa’s obvious problem and Mehrdad’s terrible solution](https://codeforces.com/problemset/problem/742/B) | 1500 | `arpaSObviousProblemAndMehrdadSTerribleSolution.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/arpaSObviousProblemAndMehrdadSTerribleSolution.md) |
+| 8 | `Codeforces` | [x] | [901A — Hashing Trees](https://codeforces.com/problemset/problem/901/A) | 1500 | `hashingTrees.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/hashingTrees.md) |
+| 9 | `Codeforces` | [x] | [1971E — Find the Car](https://codeforces.com/problemset/problem/1971/E) | 1500 | `findTheCar.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/findTheCar.md) |
+| 10 | `Codeforces` | [x] | [329A — Purification](https://codeforces.com/problemset/problem/329/A) | 1500 | `purification.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/purification.md) |
+| 11 | `Codeforces` | [x] | [1296D — Fight with Monsters](https://codeforces.com/problemset/problem/1296/D) | 1500 | `fightWithMonsters.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/fightWithMonsters.md) |
+| 12 | `Codeforces` | [x] | [1915F — Greetings](https://codeforces.com/problemset/problem/1915/F) | 1500 | `greetings.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/greetings.md) |
+| 13 | `Codeforces` | [x] | [191A — Dynasty Puzzles](https://codeforces.com/problemset/problem/191/A) | 1500 | `dynastyPuzzles.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/dynastyPuzzles.md) |
+| 14 | `Codeforces` | [x] | [148B — Escape](https://codeforces.com/problemset/problem/148/B) | 1500 | `escape.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/escape.md) |
+| 15 | `Codeforces` | [x] | [1872E — Data Structures Fan](https://codeforces.com/problemset/problem/1872/E) | 1500 | `dataStructuresFan.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/dataStructuresFan.md) |
+| 16 | `Codeforces` | [x] | [1482B — Restore Modulo](https://codeforces.com/problemset/problem/1482/B) | 1500 | `restoreModulo.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/restoreModulo.md) |
+| 17 | `Codeforces` | [x] | [1426D — Non-zero Segments](https://codeforces.com/problemset/problem/1426/D) | 1500 | `nonZeroSegments.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/nonZeroSegments.md) |
+| 18 | `Codeforces` | [x] | [212E — IT Restaurants](https://codeforces.com/problemset/problem/212/E) | 1500 | `iTRestaurants.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/iTRestaurants.md) |
+| 19 | `Codeforces` | [x] | [329B — Biridian Forest](https://codeforces.com/problemset/problem/329/B) | 1500 | `biridianForest.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/biridianForest.md) |
+| 20 | `Codeforces` | [x] | [204A — Little Elephant and Interval](https://codeforces.com/problemset/problem/204/A) | 1500 | `littleElephantAndInterval.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/littleElephantAndInterval.md) |
+| 21 | `Codeforces` | [x] | [858C — Did you mean...](https://codeforces.com/problemset/problem/858/C) | 1500 | `didYouMean.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/didYouMean.md) |
+| 22 | `Codeforces` | [x] | [1732D1 — Balance (Easy version)](https://codeforces.com/problemset/problem/1732/D1) | 1500 | `balanceEasyVersion.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/balanceEasyVersion.md) |
+| 23 | `Codeforces` | [x] | [1516B — AGAGA XOOORRR](https://codeforces.com/problemset/problem/1516/B) | 1500 | `aGAGAXOOORRR.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/aGAGAXOOORRR.md) |
+| 24 | `Codeforces` | [x] | [744A — Hongcow Builds A Nation](https://codeforces.com/problemset/problem/744/A) | 1500 | `hongcowBuildsANation.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/hongcowBuildsANation.md) |
+| 25 | `Codeforces` | [x] | [707C — Pythagorean Triples](https://codeforces.com/problemset/problem/707/C) | 1500 | `pythagoreanTriples.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/pythagoreanTriples.md) |
+| 26 | `Codeforces` | [x] | [1327C — Game with Chips](https://codeforces.com/problemset/problem/1327/C) | 1600 | `gameWithChips.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/gameWithChips.md) |
+| 27 | `Codeforces` | [x] | [1833E — Round Dance](https://codeforces.com/problemset/problem/1833/E) | 1600 | `roundDance.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/roundDance.md) |
+| 28 | `Codeforces` | [x] | [2046B — Move Back at a Cost](https://codeforces.com/problemset/problem/2046/B) | 1600 | `moveBackAtACost.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/moveBackAtACost.md) |
+| 29 | `Codeforces` | [x] | [1363C — Game On Leaves](https://codeforces.com/problemset/problem/1363/C) | 1600 | `gameOnLeaves.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/gameOnLeaves.md) |
+| 30 | `Codeforces` | [x] | [59C — Title](https://codeforces.com/problemset/problem/59/C) | 1600 | `title.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/title.md) |
+| 31 | `Codeforces` | [x] | [733D — Kostya the Sculptor](https://codeforces.com/problemset/problem/733/D) | 1600 | `kostyaTheSculptor.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/kostyaTheSculptor.md) |
+| 32 | `Codeforces` | [x] | [1349A — Orac and LCM](https://codeforces.com/problemset/problem/1349/A) | 1600 | `oracAndLCM.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/oracAndLCM.md) |
+| 33 | `Codeforces` | [x] | [2258B2 — Carrot Chopdown (Hard Version)](https://codeforces.com/problemset/problem/2258/B2) | 1600 | `carrotChopdownHardVersion.js` | `templates/codeforces.js` | [View Docs & Diagrams](explanations/carrotChopdownHardVersion.md) |
+| 34 | `LeetCode` | [x] | [LC-2013 — Detect Squares](https://leetcode.com/problems/detect-squares/) | Medium | `detectSquares.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/detectSquares.md) |
+| 35 | `LeetCode` | [x] | [LC-3122 — Minimum Number of Operations to Satisfy Conditions](https://leetcode.com/problems/minimum-number-of-operations-to-satisfy-conditions/) | Medium | `minimumNumberOfOperationsToSatisfyConditions.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumNumberOfOperationsToSatisfyConditions.md) |
+| 36 | `LeetCode` | [x] | [LC-3325 — Count Substrings With K-Frequency Characters I](https://leetcode.com/problems/count-substrings-with-k-frequency-characters-i/) | Medium | `countSubstringsWithKFrequencyCharactersI.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/countSubstringsWithKFrequencyCharactersI.md) |
+| 37 | `LeetCode` | [x] | [LC-3644 — Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | Medium | `maximumKToSortAPermutation.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/maximumKToSortAPermutation.md) |
+| 38 | `LeetCode` | [x] | [LC-2170 — Minimum Operations to Make the Array Alternating](https://leetcode.com/problems/minimum-operations-to-make-the-array-alternating/) | Medium | `minimumOperationsToMakeTheArrayAlternating.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumOperationsToMakeTheArrayAlternating.md) |
+| 39 | `LeetCode` | [x] | [LC-1462 — Course Schedule IV](https://leetcode.com/problems/course-schedule-iv/) | Medium | `courseScheduleIV.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/courseScheduleIV.md) |
+| 40 | `LeetCode` | [x] | [LC-1590 — Make Sum Divisible by P](https://leetcode.com/problems/make-sum-divisible-by-p/) | Medium | `makeSumDivisibleByP.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/makeSumDivisibleByP.md) |
+| 41 | `LeetCode` | [x] | [LC-2280 — Minimum Lines to Represent a Line Chart](https://leetcode.com/problems/minimum-lines-to-represent-a-line-chart/) | Medium | `minimumLinesToRepresentALineChart.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumLinesToRepresentALineChart.md) |
+| 42 | `LeetCode` | [x] | [LC-3814 — Maximum Capacity Within Budget](https://leetcode.com/problems/maximum-capacity-within-budget/) | Medium | `maximumCapacityWithinBudget.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/maximumCapacityWithinBudget.md) |
+| 43 | `LeetCode` | [x] | [LC-4035 — Maximum Valid Split Positions I](https://leetcode.com/problems/maximum-valid-split-positions-i/) | Medium | `maximumValidSplitPositionsI.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/maximumValidSplitPositionsI.md) |
+| 44 | `LeetCode` | [x] | [LC-2034 — Stock Price Fluctuation ](https://leetcode.com/problems/stock-price-fluctuation/) | Medium | `stockPriceFluctuation.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/stockPriceFluctuation.md) |
+| 45 | `LeetCode` | [x] | [LC-3727 — Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | Medium | `maximumAlternatingSumOfSquares.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/maximumAlternatingSumOfSquares.md) |
+| 46 | `LeetCode` | [x] | [LC-2024 — Maximize the Confusion of an Exam](https://leetcode.com/problems/maximize-the-confusion-of-an-exam/) | Medium | `maximizeTheConfusionOfAnExam.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/maximizeTheConfusionOfAnExam.md) |
+| 47 | `LeetCode` | [x] | [LC-1975 — Maximum Matrix Sum](https://leetcode.com/problems/maximum-matrix-sum/) | Medium | `maximumMatrixSum.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/maximumMatrixSum.md) |
+| 48 | `LeetCode` | [x] | [LC-3738 — Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | `longestNonDecreasingSubarrayAfterReplacingAtMostOneElement.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/longestNonDecreasingSubarrayAfterReplacingAtMostOneElement.md) |
+| 49 | `LeetCode` | [x] | [LC-2957 — Remove Adjacent Almost-Equal Characters](https://leetcode.com/problems/remove-adjacent-almost-equal-characters/) | Medium | `removeAdjacentAlmostEqualCharacters.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/removeAdjacentAlmostEqualCharacters.md) |
+| 50 | `LeetCode` | [x] | [LC-4012 — Count of Unfinished Tasks After Each Shift](https://leetcode.com/problems/count-of-unfinished-tasks-after-each-shift/) | Medium | `countOfUnfinishedTasksAfterEachShift.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/countOfUnfinishedTasksAfterEachShift.md) |
+| 51 | `LeetCode` | [x] | [LC-2457 — Minimum Addition to Make Integer Beautiful](https://leetcode.com/problems/minimum-addition-to-make-integer-beautiful/) | Medium | `minimumAdditionToMakeIntegerBeautiful.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumAdditionToMakeIntegerBeautiful.md) |
+| 52 | `LeetCode` | [x] | [LC-3771 — Total Score of Dungeon Runs](https://leetcode.com/problems/total-score-of-dungeon-runs/) | Medium | `totalScoreOfDungeonRuns.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/totalScoreOfDungeonRuns.md) |
+| 53 | `LeetCode` | [x] | [LC-3106 — Lexicographically Smallest String After Operations With Constraint](https://leetcode.com/problems/lexicographically-smallest-string-after-operations-with-constraint/) | Medium | `lexicographicallySmallestStringAfterOperationsWithConstraint.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/lexicographicallySmallestStringAfterOperationsWithConstraint.md) |
+| 54 | `LeetCode` | [x] | [LC-4008 — Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | Medium | `minimumInitialStrengthToDefeatAllMonsters.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumInitialStrengthToDefeatAllMonsters.md) |
+| 55 | `LeetCode` | [x] | [LC-2523 — Closest Prime Numbers in Range](https://leetcode.com/problems/closest-prime-numbers-in-range/) | Medium | `closestPrimeNumbersInRange.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/closestPrimeNumbersInRange.md) |
+| 56 | `LeetCode` | [x] | [LC-2536 — Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/) | Medium | `incrementSubmatricesByOne.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/incrementSubmatricesByOne.md) |
+| 57 | `LeetCode` | [x] | [LC-3324 — Find the Sequence of Strings Appeared on the Screen](https://leetcode.com/problems/find-the-sequence-of-strings-appeared-on-the-screen/) | Medium | `findTheSequenceOfStringsAppearedOnTheScreen.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/findTheSequenceOfStringsAppearedOnTheScreen.md) |
+| 58 | `LeetCode` | [x] | [LC-3342 — Find Minimum Time to Reach Last Room II](https://leetcode.com/problems/find-minimum-time-to-reach-last-room-ii/) | Medium | `findMinimumTimeToReachLastRoomII.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/findMinimumTimeToReachLastRoomII.md) |
+| 59 | `LeetCode` | [x] | [LC-3840 — House Robber V](https://leetcode.com/problems/house-robber-v/) | Medium | `houseRobberV.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/houseRobberV.md) |
+| 60 | `LeetCode` | [x] | [LC-3922 — Minimum Flips to Make Binary String Coherent](https://leetcode.com/problems/minimum-flips-to-make-binary-string-coherent/) | Medium | `minimumFlipsToMakeBinaryStringCoherent.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumFlipsToMakeBinaryStringCoherent.md) |
+| 61 | `LeetCode` | [x] | [LC-3720 — Lexicographically Smallest Permutation Greater Than Target](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/) | Medium | `lexicographicallySmallestPermutationGreaterThanTarget.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/lexicographicallySmallestPermutationGreaterThanTarget.md) |
+| 62 | `LeetCode` | [x] | [LC-3993 — Maximum Value of an Alternating Sequence](https://leetcode.com/problems/maximum-value-of-an-alternating-sequence/) | Medium | `maximumValueOfAnAlternatingSequence.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/maximumValueOfAnAlternatingSequence.md) |
+| 63 | `LeetCode` | [x] | [LC-3766 — Minimum Operations to Make Binary Palindrome](https://leetcode.com/problems/minimum-operations-to-make-binary-palindrome/) | Medium | `minimumOperationsToMakeBinaryPalindrome.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumOperationsToMakeBinaryPalindrome.md) |
+| 64 | `LeetCode` | [x] | [LC-1162 — As Far from Land as Possible](https://leetcode.com/problems/as-far-from-land-as-possible/) | Medium | `asFarFromLandAsPossible.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/asFarFromLandAsPossible.md) |
+| 65 | `LeetCode` | [x] | [LC-3770 — Largest Prime from Consecutive Prime Sum](https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/) | Medium | `largestPrimeFromConsecutivePrimeSum.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/largestPrimeFromConsecutivePrimeSum.md) |
+| 66 | `LeetCode` | [x] | [LC-3702 — Longest Subsequence With Non-Zero Bitwise XOR](https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/) | Medium | `longestSubsequenceWithNonZeroBitwiseXOR.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/longestSubsequenceWithNonZeroBitwiseXOR.md) |
+| 67 | `CodeChef` | [x] | [CC-UNPALIN — Unpalindrome](https://www.codechef.com/problems/UNPALIN) | 1583 | `unpalindrome.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/unpalindrome.md) |
+| 68 | `CodeChef` | [x] | [CC-CHEFWED — Chef and Wedding Arrangements](https://www.codechef.com/problems/CHEFWED) | 1841 | `chefAndWeddingArrangements.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndWeddingArrangements.md) |
+| 69 | `CodeChef` | [x] | [CC-KAVGMAT — Worthy Matrix](https://www.codechef.com/problems/KAVGMAT) | 1817 | `worthyMatrix.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/worthyMatrix.md) |
+| 70 | `CodeChef` | [x] | [CC-MAGNETSORT — Magnet Sort](https://www.codechef.com/problems/MAGNETSORT) | 1804 | `magnetSort.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/magnetSort.md) |
+| 71 | `CodeChef` | [x] | [CC-EQLIS — Equal LIS](https://www.codechef.com/problems/EQLIS) | 1848 | `equalLIS.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/equalLIS.md) |
+| 72 | `CodeChef` | [x] | [CC-MGAME — Chef and Modulo Game](https://www.codechef.com/problems/MGAME) | 1813 | `chefAndModuloGame.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndModuloGame.md) |
+| 73 | `CodeChef` | [x] | [CC-S07E09 — The One with All the Candy](https://www.codechef.com/problems/S07E09) | 1804 | `theOneWithAllTheCandy.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/theOneWithAllTheCandy.md) |
+| 74 | `CodeChef` | [x] | [CC-ALBOFACE — Alice vs Bob Faceoff](https://www.codechef.com/problems/ALBOFACE) | 1837 | `aliceVsBobFaceoff.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/aliceVsBobFaceoff.md) |
+| 75 | `CodeChef` | [x] | [CC-JOKRBTMN — Joker and Batman](https://www.codechef.com/problems/JOKRBTMN) | 1816 | `jokerAndBatman.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/jokerAndBatman.md) |
+| 76 | `CodeChef` | [x] | [CC-CLFIBD — Fibonacci String](https://www.codechef.com/problems/CLFIBD) | 1819 | `fibonacciString.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/fibonacciString.md) |
+| 77 | `CodeChef` | [x] | [CC-CHEFCOUN — Counter Test For CHEFSUM](https://www.codechef.com/problems/CHEFCOUN) | 1802 | `counterTestForCHEFSUM.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/counterTestForCHEFSUM.md) |
+| 78 | `CodeChef` | [x] | [CC-PRTAGN — Parity Again](https://www.codechef.com/problems/PRTAGN) | 1831 | `parityAgain.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/parityAgain.md) |
+| 79 | `CodeChef` | [x] | [CC-CHEFHPAL — Chef Hates Palindromes](https://www.codechef.com/problems/CHEFHPAL) | 1804 | `chefHatesPalindromes.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefHatesPalindromes.md) |
+| 80 | `CodeChef` | [x] | [CC-PEPPERON — Chef and Pepperoni Pizza](https://www.codechef.com/problems/PEPPERON) | 1810 | `chefAndPepperoniPizza.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefAndPepperoniPizza.md) |
+| 81 | `CodeChef` | [x] | [CC-GOODPERM — Good Permutations](https://www.codechef.com/problems/GOODPERM) | 1823 | `goodPermutations.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/goodPermutations.md) |
+| 82 | `CodeChef` | [x] | [CC-MAXEXPR — Maximize an Expression](https://www.codechef.com/problems/MAXEXPR) | 1809 | `maximizeAnExpression.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/maximizeAnExpression.md) |
+| 83 | `CodeChef` | [x] | [CC-ICL1901 — A Weird Device](https://www.codechef.com/problems/ICL1901) | 1810 | `aWeirdDevice.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/aWeirdDevice.md) |
+| 84 | `CodeChef` | [x] | [CC-XDS — XD Subsequences](https://www.codechef.com/problems/XDS) | 1813 | `xDSubsequences.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/xDSubsequences.md) |
+| 85 | `CodeChef` | [x] | [CC-DISBAT — Dish Battle](https://www.codechef.com/problems/DISBAT) | 1848 | `dishBattle.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/dishBattle.md) |
+| 86 | `CodeChef` | [x] | [CC-GRUBAN — Gru is Handing Out Bananas](https://www.codechef.com/problems/GRUBAN) | 1837 | `gruIsHandingOutBananas.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/gruIsHandingOutBananas.md) |
+| 87 | `CodeChef` | [x] | [CC-CLBATH — Bathwater](https://www.codechef.com/problems/CLBATH) | 1831 | `bathwater.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/bathwater.md) |
+| 88 | `CodeChef` | [x] | [CC-K2 — Palindromic Numbers](https://www.codechef.com/problems/K2) | 1833 | `palindromicNumbers.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/palindromicNumbers.md) |
+| 89 | `CodeChef` | [x] | [CC-C4 — Healthy dinner party](https://www.codechef.com/problems/C4) | 1841 | `healthyDinnerParty.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/healthyDinnerParty.md) |
+| 90 | `CodeChef` | [x] | [CC-MULTHREE — Multiple of 3](https://www.codechef.com/problems/MULTHREE) | 1925 | `multipleOf3.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/multipleOf3.md) |
+| 91 | `CodeChef` | [x] | [CC-COLGLF4 — College Life 4](https://www.codechef.com/problems/COLGLF4) | 1856 | `collegeLife4.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/collegeLife4.md) |
+| 92 | `CodeChef` | [x] | [CC-ARRFILL — Array Filling](https://www.codechef.com/problems/ARRFILL) | 1887 | `arrayFilling.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/arrayFilling.md) |
+| 93 | `CodeChef` | [x] | [CC-NOTALLFL — Not All Flavours](https://www.codechef.com/problems/NOTALLFL) | 1856 | `notAllFlavours.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/notAllFlavours.md) |
+| 94 | `CodeChef` | [x] | [CC-HMAPPY — Appy and Balloons ](https://www.codechef.com/problems/HMAPPY) | 1947 | `appyAndBalloons.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/appyAndBalloons.md) |
+| 95 | `CodeChef` | [x] | [CC-REMOVEADD — Remove and Add](https://www.codechef.com/problems/REMOVEADD) | 1877 | `removeAndAdd.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/removeAndAdd.md) |
+| 96 | `CodeChef` | [x] | [CC-NUMCOMP1 — Total Components](https://www.codechef.com/problems/NUMCOMP1) | 1893 | `totalComponents.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/totalComponents.md) |
+| 97 | `CodeChef` | [x] | [CC-CHEFORA — Chef vs Bharat](https://www.codechef.com/problems/CHEFORA) | 1866 | `chefVsBharat.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/chefVsBharat.md) |
+| 98 | `CodeChef` | [x] | [CC-CHECHOC — Maximum Candies](https://www.codechef.com/problems/CHECHOC) | 1896 | `maximumCandies.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/maximumCandies.md) |
+| 99 | `CodeChef` | [x] | [CC-KS1 — Guddu and his Mother](https://www.codechef.com/problems/KS1) | 1913 | `gudduAndHisMother.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/gudduAndHisMother.md) |

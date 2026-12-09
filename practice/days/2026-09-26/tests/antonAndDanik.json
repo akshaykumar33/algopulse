@@ -1,0 +1,14 @@
+[
+  {
+    "input": "6\nADAAAA\n",
+    "output": "Anton"
+  },
+  {
+    "input": "7\nDDDAADA\n",
+    "output": "Danik"
+  },
+  {
+    "input": "6\nDADADA\n",
+    "output": "Friendship"
+  }
+]
