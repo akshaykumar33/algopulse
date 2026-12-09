@@ -1,0 +1,18 @@
+[
+  {
+    "input": "3 3\nabc\n",
+    "output": "aca"
+  },
+  {
+    "input": "3 2\nabc\n",
+    "output": "ac"
+  },
+  {
+    "input": "3 3\nayy\n",
+    "output": "yaa"
+  },
+  {
+    "input": "2 3\nba\n",
+    "output": "baa"
+  }
+]

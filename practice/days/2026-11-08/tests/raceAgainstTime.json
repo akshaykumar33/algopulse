@@ -1,0 +1,14 @@
+[
+  {
+    "input": "12 30 45 3 11\n",
+    "output": "NO"
+  },
+  {
+    "input": "12 0 1 12 1\n",
+    "output": "YES"
+  },
+  {
+    "input": "3 47 0 4 9\n",
+    "output": "YES"
+  }
+]
