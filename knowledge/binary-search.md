@@ -315,6 +315,7 @@ function lowerBound(arr, target) {
 | [It All Went Sideways](https://codeforces.com/problemset/problem/2227/E) | `Codeforces` | `1400` | `itAllWentSideways.js` | Key algorithmic application from Day 2026-12-08. |
 | [Time Display Stickers](https://codeforces.com/problemset/problem/2206/K) | `Codeforces` | `1300` | `timeDisplayStickers.js` | Key algorithmic application from Day 2026-12-08. |
 | [Alphabet City](https://codeforces.com/problemset/problem/2181/A) | `Codeforces` | `1300` | `alphabetCity.js` | Key algorithmic application from Day 2026-12-08. |
+| [Fancy Coins](https://codeforces.com/problemset/problem/1860/B) | `Codeforces` | `1200` | `fancyCoins.js` | Key algorithmic application from Day 2026-12-09. |
 
 ---
 

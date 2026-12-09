@@ -451,6 +451,12 @@ function backtrack(index, currentSum, target, arr) {
 | [Unstable Elements](https://codeforces.com/problemset/problem/2242/C) | `Codeforces` | `1300` | `unstableElements.js` | Key algorithmic application from Day 2026-12-08. |
 | [Cost of a Bracket Sequence](https://codeforces.com/problemset/problem/2233/C) | `Codeforces` | `1400` | `costOfABracketSequence.js` | Key algorithmic application from Day 2026-12-08. |
 | [Grid L](https://codeforces.com/problemset/problem/2219/A) | `Codeforces` | `1400` | `gridL.js` | Key algorithmic application from Day 2026-12-08. |
+| [Left and Right Houses](https://codeforces.com/problemset/problem/1945/C) | `Codeforces` | `1200` | `leftAndRightHouses.js` | Key algorithmic application from Day 2026-12-09. |
+| [Madoka and the Elegant Gift](https://codeforces.com/problemset/problem/1647/B) | `Codeforces` | `1200` | `madokaAndTheElegantGift.js` | Key algorithmic application from Day 2026-12-09. |
+| [Fancy Coins](https://codeforces.com/problemset/problem/1860/B) | `Codeforces` | `1200` | `fancyCoins.js` | Key algorithmic application from Day 2026-12-09. |
+| [Nirvana](https://codeforces.com/problemset/problem/1143/B) | `Codeforces` | `1200` | `nirvana.js` | Key algorithmic application from Day 2026-12-09. |
+| [Clothes](https://codeforces.com/problemset/problem/102/A) | `Codeforces` | `1200` | `clothes.js` | Key algorithmic application from Day 2026-12-09. |
+| [The Text Splitting](https://codeforces.com/problemset/problem/612/A) | `Codeforces` | `1300` | `theTextSplitting.js` | Key algorithmic application from Day 2026-12-09. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

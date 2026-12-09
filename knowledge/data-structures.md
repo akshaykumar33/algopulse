@@ -307,6 +307,9 @@ class MinHeap {
 | [It All Went Sideways](https://codeforces.com/problemset/problem/2227/E) | `Codeforces` | `1400` | `itAllWentSideways.js` | Key algorithmic application from Day 2026-12-08. |
 | [Lost Civilization (Easy Version)](https://codeforces.com/problemset/problem/2201/A1) | `Codeforces` | `1300` | `lostCivilizationEasyVersion.js` | Key algorithmic application from Day 2026-12-08. |
 | [Battle of Arrays](https://codeforces.com/problemset/problem/2181/B) | `Codeforces` | `1400` | `battleOfArrays.js` | Key algorithmic application from Day 2026-12-08. |
+| [Cells Not Under Attack](https://codeforces.com/problemset/problem/701/B) | `Codeforces` | `1200` | `cellsNotUnderAttack.js` | Key algorithmic application from Day 2026-12-09. |
+| [Stone Age Problem](https://codeforces.com/problemset/problem/1679/B) | `Codeforces` | `1200` | `stoneAgeProblem.js` | Key algorithmic application from Day 2026-12-09. |
+| [Order Book](https://codeforces.com/problemset/problem/572/B) | `Codeforces` | `1300` | `orderBook.js` | Key algorithmic application from Day 2026-12-09. |
 
 ---
 

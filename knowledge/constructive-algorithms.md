@@ -458,6 +458,10 @@ function constructMatrix(n, m) {
 | [We Be Flipping (Hard Version)](https://codeforces.com/problemset/problem/2229/C2) | `Codeforces` | `1400` | `weBeFlippingHardVersion.js` | Key algorithmic application from Day 2026-12-08. |
 | [Grid L](https://codeforces.com/problemset/problem/2219/A) | `Codeforces` | `1400` | `gridL.js` | Key algorithmic application from Day 2026-12-08. |
 | [Sub-RBS (Easy Version)](https://codeforces.com/problemset/problem/2190/B1) | `Codeforces` | `1400` | `subRBSEasyVersion.js` | Key algorithmic application from Day 2026-12-08. |
+| [Sherlock and his girlfriend](https://codeforces.com/problemset/problem/776/B) | `Codeforces` | `1200` | `sherlockAndHisGirlfriend.js` | Key algorithmic application from Day 2026-12-09. |
+| [Madoka and the Elegant Gift](https://codeforces.com/problemset/problem/1647/B) | `Codeforces` | `1200` | `madokaAndTheElegantGift.js` | Key algorithmic application from Day 2026-12-09. |
+| [Paranoid String](https://codeforces.com/problemset/problem/1694/B) | `Codeforces` | `1200` | `paranoidString.js` | Key algorithmic application from Day 2026-12-09. |
+| [Matching Numbers](https://codeforces.com/problemset/problem/1788/C) | `Codeforces` | `1300` | `matchingNumbers.js` | Key algorithmic application from Day 2026-12-09. |
 
 ---
 

@@ -801,6 +801,18 @@ for (const x of arr) {
 | [Sub-RBS (Easy Version)](https://codeforces.com/problemset/problem/2190/B1) | `Codeforces` | `1400` | `subRBSEasyVersion.js` | Key algorithmic application from Day 2026-12-08. |
 | [Restricted Sorting](https://codeforces.com/problemset/problem/2187/A) | `Codeforces` | `1300` | `restrictedSorting.js` | Key algorithmic application from Day 2026-12-08. |
 | [Battle of Arrays](https://codeforces.com/problemset/problem/2181/B) | `Codeforces` | `1400` | `battleOfArrays.js` | Key algorithmic application from Day 2026-12-08. |
+| [Tanya and Toys](https://codeforces.com/problemset/problem/659/C) | `Codeforces` | `1200` | `tanyaAndToys.js` | Key algorithmic application from Day 2026-12-09. |
+| [Fancy Coins](https://codeforces.com/problemset/problem/1860/B) | `Codeforces` | `1200` | `fancyCoins.js` | Key algorithmic application from Day 2026-12-09. |
+| [Paranoid String](https://codeforces.com/problemset/problem/1694/B) | `Codeforces` | `1200` | `paranoidString.js` | Key algorithmic application from Day 2026-12-09. |
+| [Kvass and the Fair Nut](https://codeforces.com/problemset/problem/1084/B) | `Codeforces` | `1200` | `kvassAndTheFairNut.js` | Key algorithmic application from Day 2026-12-09. |
+| [Co-prime Array](https://codeforces.com/problemset/problem/660/A) | `Codeforces` | `1200` | `coPrimeArray.js` | Key algorithmic application from Day 2026-12-09. |
+| [Stand-up Comedian](https://codeforces.com/problemset/problem/1792/B) | `Codeforces` | `1200` | `standUpComedian.js` | Key algorithmic application from Day 2026-12-09. |
+| [Kill `Em All](https://codeforces.com/problemset/problem/1238/B) | `Codeforces` | `1300` | `killEmAll.js` | Key algorithmic application from Day 2026-12-09. |
+| [Just Eat It!](https://codeforces.com/problemset/problem/1285/B) | `Codeforces` | `1300` | `justEatIt.js` | Key algorithmic application from Day 2026-12-09. |
+| [Not Afraid](https://codeforces.com/problemset/problem/787/B) | `Codeforces` | `1300` | `notAfraid.js` | Key algorithmic application from Day 2026-12-09. |
+| [Matching Numbers](https://codeforces.com/problemset/problem/1788/C) | `Codeforces` | `1300` | `matchingNumbers.js` | Key algorithmic application from Day 2026-12-09. |
+| [Saving the City](https://codeforces.com/problemset/problem/1443/B) | `Codeforces` | `1300` | `savingTheCity.js` | Key algorithmic application from Day 2026-12-09. |
+| [Order Book](https://codeforces.com/problemset/problem/572/B) | `Codeforces` | `1300` | `orderBook.js` | Key algorithmic application from Day 2026-12-09. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

@@ -332,6 +332,11 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [Unstable Elements](https://codeforces.com/problemset/problem/2242/C) | `Codeforces` | `1300` | `unstableElements.js` | Key algorithmic application from Day 2026-12-08. |
 | [Chipmunk Theo and Equality](https://codeforces.com/problemset/problem/2231/C) | `Codeforces` | `1400` | `chipmunkTheoAndEquality.js` | Key algorithmic application from Day 2026-12-08. |
 | [Restricted Sorting](https://codeforces.com/problemset/problem/2187/A) | `Codeforces` | `1300` | `restrictedSorting.js` | Key algorithmic application from Day 2026-12-08. |
+| [Filya and Homework](https://codeforces.com/problemset/problem/714/B) | `Codeforces` | `1200` | `filyaAndHomework.js` | Key algorithmic application from Day 2026-12-09. |
+| [Kuriyama Mirai's Stones](https://codeforces.com/problemset/problem/433/B) | `Codeforces` | `1200` | `kuriyamaMiraiSStones.js` | Key algorithmic application from Day 2026-12-09. |
+| [Kill `Em All](https://codeforces.com/problemset/problem/1238/B) | `Codeforces` | `1300` | `killEmAll.js` | Key algorithmic application from Day 2026-12-09. |
+| [Saving the City](https://codeforces.com/problemset/problem/1443/B) | `Codeforces` | `1300` | `savingTheCity.js` | Key algorithmic application from Day 2026-12-09. |
+| [Order Book](https://codeforces.com/problemset/problem/572/B) | `Codeforces` | `1300` | `orderBook.js` | Key algorithmic application from Day 2026-12-09. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
