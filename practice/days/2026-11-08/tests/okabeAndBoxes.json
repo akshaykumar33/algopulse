@@ -1,0 +1,10 @@
+[
+  {
+    "input": "3\nadd 1\nremove\nadd 2\nadd 3\nremove\nremove\n",
+    "output": "1"
+  },
+  {
+    "input": "7\nadd 3\nadd 2\nadd 1\nremove\nadd 4\nremove\nremove\nremove\nadd 6\nadd 7\nadd 5\nremove\nremove\nremove\n",
+    "output": "2"
+  }
+]

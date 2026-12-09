@@ -1,0 +1,14 @@
+[
+  {
+    "input": "0 0 2 0 0 1\n",
+    "output": "RIGHT"
+  },
+  {
+    "input": "2 3 4 5 6 6\n",
+    "output": "NEITHER"
+  },
+  {
+    "input": "-1 0 2 0 0 1\n",
+    "output": "ALMOST"
+  }
+]
