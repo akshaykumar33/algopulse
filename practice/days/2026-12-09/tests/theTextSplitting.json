@@ -1,0 +1,6 @@
+[
+  { "input": "5 2 3\nHello\n", "output": "2\nHe\nllo\n" },
+  { "input": "10 9 5\nCodeforces\n", "output": "2\nCodef\norces\n" },
+  { "input": "6 4 5\nPrivet\n", "output": "-1\n" },
+  { "input": "8 1 1\nabacabac\n", "output": "8\na\nb\na\nc\na\nb\na\nc\n" }
+]

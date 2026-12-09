@@ -1,0 +1,22 @@
+[
+  {
+    "input": "4\n31 31 30 31\n",
+    "output": "YES"
+  },
+  {
+    "input": "2\n30 30\n",
+    "output": "NO"
+  },
+  {
+    "input": "5\n29 31 30 31 30\n",
+    "output": "YES"
+  },
+  {
+    "input": "3\n31 28 30\n",
+    "output": "NO"
+  },
+  {
+    "input": "3\n31 31 28\n",
+    "output": "YES"
+  }
+]

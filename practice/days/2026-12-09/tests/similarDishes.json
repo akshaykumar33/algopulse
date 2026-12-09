@@ -1,0 +1,6 @@
+[
+  {
+    "input": "5\neggs sugar flour salt\nsugar eggs milk flour\naa ab ac ad\nac ad ae af\ncookies sugar grass lemon\nlemon meat chili wood\none two three four\none two three four\ngibberish jibberish lalalalala popopopopo\njibberisz gibberisz popopopopu lalalalalu",
+    "output": "similar\nsimilar\ndissimilar\nsimilar\ndissimilar"
+  }
+]
