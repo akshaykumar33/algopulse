@@ -1,0 +1,22 @@
+[
+  {
+    "args": [
+      "adefaddaccc"
+    ],
+    "expected": [
+      "e",
+      "f",
+      "ccc"
+    ]
+  },
+  {
+    "args": [
+      "abbaccd"
+    ],
+    "expected": [
+      "d",
+      "bb",
+      "cc"
+    ]
+  }
+]
