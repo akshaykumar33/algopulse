@@ -457,6 +457,11 @@ function backtrack(index, currentSum, target, arr) {
 | [Nirvana](https://codeforces.com/problemset/problem/1143/B) | `Codeforces` | `1200` | `nirvana.js` | Key algorithmic application from Day 2026-12-09. |
 | [Clothes](https://codeforces.com/problemset/problem/102/A) | `Codeforces` | `1200` | `clothes.js` | Key algorithmic application from Day 2026-12-09. |
 | [The Text Splitting](https://codeforces.com/problemset/problem/612/A) | `Codeforces` | `1300` | `theTextSplitting.js` | Key algorithmic application from Day 2026-12-09. |
+| [Remove Exactly Two](https://codeforces.com/problemset/problem/2063/C) | `Codeforces` | `1600` | `removeExactlyTwo.js` | Key algorithmic application from Day 2026-12-10. |
+| [Number of Ways](https://codeforces.com/problemset/problem/466/C) | `Codeforces` | `1700` | `numberOfWays.js` | Key algorithmic application from Day 2026-12-10. |
+| [Running Miles](https://codeforces.com/problemset/problem/1826/D) | `Codeforces` | `1700` | `runningMiles.js` | Key algorithmic application from Day 2026-12-10. |
+| [Zero Path](https://codeforces.com/problemset/problem/1695/C) | `Codeforces` | `1700` | `zeroPath.js` | Key algorithmic application from Day 2026-12-10. |
+| [Array Destruction](https://codeforces.com/problemset/problem/1474/C) | `Codeforces` | `1700` | `arrayDestruction.js` | Key algorithmic application from Day 2026-12-10. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

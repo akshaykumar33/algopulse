@@ -337,6 +337,8 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [Kill `Em All](https://codeforces.com/problemset/problem/1238/B) | `Codeforces` | `1300` | `killEmAll.js` | Key algorithmic application from Day 2026-12-09. |
 | [Saving the City](https://codeforces.com/problemset/problem/1443/B) | `Codeforces` | `1300` | `savingTheCity.js` | Key algorithmic application from Day 2026-12-09. |
 | [Order Book](https://codeforces.com/problemset/problem/572/B) | `Codeforces` | `1300` | `orderBook.js` | Key algorithmic application from Day 2026-12-09. |
+| [Remove Exactly Two](https://codeforces.com/problemset/problem/2063/C) | `Codeforces` | `1600` | `removeExactlyTwo.js` | Key algorithmic application from Day 2026-12-10. |
+| [Array Destruction](https://codeforces.com/problemset/problem/1474/C) | `Codeforces` | `1700` | `arrayDestruction.js` | Key algorithmic application from Day 2026-12-10. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

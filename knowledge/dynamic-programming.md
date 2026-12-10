@@ -336,6 +336,21 @@ dp.fill(-1); // Memoization sentinel
 | [Kuriyama Mirai's Stones](https://codeforces.com/problemset/problem/433/B) | `Codeforces` | `1200` | `kuriyamaMiraiSStones.js` | Key algorithmic application from Day 2026-12-09. |
 | [Just Eat It!](https://codeforces.com/problemset/problem/1285/B) | `Codeforces` | `1300` | `justEatIt.js` | Key algorithmic application from Day 2026-12-09. |
 | [Saving the City](https://codeforces.com/problemset/problem/1443/B) | `Codeforces` | `1300` | `savingTheCity.js` | Key algorithmic application from Day 2026-12-09. |
+| [Remove Exactly Two](https://codeforces.com/problemset/problem/2063/C) | `Codeforces` | `1600` | `removeExactlyTwo.js` | Key algorithmic application from Day 2026-12-10. |
+| [Building a Fence](https://codeforces.com/problemset/problem/1469/C) | `Codeforces` | `1600` | `buildingAFence.js` | Key algorithmic application from Day 2026-12-10. |
+| [Obtain The String](https://codeforces.com/problemset/problem/1295/C) | `Codeforces` | `1600` | `obtainTheString.js` | Key algorithmic application from Day 2026-12-10. |
+| [Number of Ways](https://codeforces.com/problemset/problem/466/C) | `Codeforces` | `1700` | `numberOfWays.js` | Key algorithmic application from Day 2026-12-10. |
+| [Flowers](https://codeforces.com/problemset/problem/474/D) | `Codeforces` | `1700` | `flowers.js` | Key algorithmic application from Day 2026-12-10. |
+| [Consecutive Subsequence](https://codeforces.com/problemset/problem/977/F) | `Codeforces` | `1700` | `consecutiveSubsequence.js` | Key algorithmic application from Day 2026-12-10. |
+| [Caesar's Legions](https://codeforces.com/problemset/problem/118/D) | `Codeforces` | `1700` | `caesarSLegions.js` | Key algorithmic application from Day 2026-12-10. |
+| [Greg and Graph](https://codeforces.com/problemset/problem/295/B) | `Codeforces` | `1700` | `gregAndGraph.js` | Key algorithmic application from Day 2026-12-10. |
+| [Sleeping Schedule](https://codeforces.com/problemset/problem/1324/E) | `Codeforces` | `1700` | `sleepingSchedule.js` | Key algorithmic application from Day 2026-12-10. |
+| [George and Job](https://codeforces.com/problemset/problem/467/C) | `Codeforces` | `1700` | `georgeAndJob.js` | Key algorithmic application from Day 2026-12-10. |
+| [Little Girl and Maximum XOR](https://codeforces.com/problemset/problem/276/D) | `Codeforces` | `1700` | `littleGirlAndMaximumXOR.js` | Key algorithmic application from Day 2026-12-10. |
+| [Running Miles](https://codeforces.com/problemset/problem/1826/D) | `Codeforces` | `1700` | `runningMiles.js` | Key algorithmic application from Day 2026-12-10. |
+| [Color the Fence](https://codeforces.com/problemset/problem/349/B) | `Codeforces` | `1700` | `colorTheFence.js` | Key algorithmic application from Day 2026-12-10. |
+| [Zero Path](https://codeforces.com/problemset/problem/1695/C) | `Codeforces` | `1700` | `zeroPath.js` | Key algorithmic application from Day 2026-12-10. |
+| [Baby Ehab Partitions Again](https://codeforces.com/problemset/problem/1516/C) | `Codeforces` | `1700` | `babyEhabPartitionsAgain.js` | Key algorithmic application from Day 2026-12-10. |
 
 ---
 

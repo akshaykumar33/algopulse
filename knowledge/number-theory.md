@@ -260,6 +260,8 @@ function sieve(maxN) {
 | [Nirvana](https://codeforces.com/problemset/problem/1143/B) | `Codeforces` | `1200` | `nirvana.js` | Key algorithmic application from Day 2026-12-09. |
 | [Co-prime Array](https://codeforces.com/problemset/problem/660/A) | `Codeforces` | `1200` | `coPrimeArray.js` | Key algorithmic application from Day 2026-12-09. |
 | [Divisiblity of Differences](https://codeforces.com/problemset/problem/876/B) | `Codeforces` | `1300` | `divisiblityOfDifferences.js` | Key algorithmic application from Day 2026-12-09. |
+| [Ehab the Xorcist](https://codeforces.com/problemset/problem/1325/D) | `Codeforces` | `1700` | `ehabTheXorcist.js` | Key algorithmic application from Day 2026-12-10. |
+| [Another Problem About Dividing Numbers](https://codeforces.com/problemset/problem/1538/D) | `Codeforces` | `1700` | `anotherProblemAboutDividingNumbers.js` | Key algorithmic application from Day 2026-12-10. |
 
 ---
 

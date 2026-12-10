@@ -310,6 +310,14 @@ class MinHeap {
 | [Cells Not Under Attack](https://codeforces.com/problemset/problem/701/B) | `Codeforces` | `1200` | `cellsNotUnderAttack.js` | Key algorithmic application from Day 2026-12-09. |
 | [Stone Age Problem](https://codeforces.com/problemset/problem/1679/B) | `Codeforces` | `1200` | `stoneAgeProblem.js` | Key algorithmic application from Day 2026-12-09. |
 | [Order Book](https://codeforces.com/problemset/problem/572/B) | `Codeforces` | `1300` | `orderBook.js` | Key algorithmic application from Day 2026-12-09. |
+| [Remove Exactly Two](https://codeforces.com/problemset/problem/2063/C) | `Codeforces` | `1600` | `removeExactlyTwo.js` | Key algorithmic application from Day 2026-12-10. |
+| [Alternating Current](https://codeforces.com/problemset/problem/343/B) | `Codeforces` | `1600` | `alternatingCurrent.js` | Key algorithmic application from Day 2026-12-10. |
+| [Number of Ways](https://codeforces.com/problemset/problem/466/C) | `Codeforces` | `1700` | `numberOfWays.js` | Key algorithmic application from Day 2026-12-10. |
+| [Xenia and Bit Operations](https://codeforces.com/problemset/problem/339/D) | `Codeforces` | `1700` | `xeniaAndBitOperations.js` | Key algorithmic application from Day 2026-12-10. |
+| [Color the Fence](https://codeforces.com/problemset/problem/349/B) | `Codeforces` | `1700` | `colorTheFence.js` | Key algorithmic application from Day 2026-12-10. |
+| [Zero Path](https://codeforces.com/problemset/problem/1695/C) | `Codeforces` | `1700` | `zeroPath.js` | Key algorithmic application from Day 2026-12-10. |
+| [Array Destruction](https://codeforces.com/problemset/problem/1474/C) | `Codeforces` | `1700` | `arrayDestruction.js` | Key algorithmic application from Day 2026-12-10. |
+| [Prefix Flip (Hard Version)](https://codeforces.com/problemset/problem/1381/A2) | `Codeforces` | `1700` | `prefixFlipHardVersion.js` | Key algorithmic application from Day 2026-12-10. |
 
 ---
 
