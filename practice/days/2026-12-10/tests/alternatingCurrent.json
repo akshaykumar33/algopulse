@@ -1,0 +1,18 @@
+[
+  {
+    "input": "-++-\n",
+    "output": "Yes"
+  },
+  {
+    "input": "+-\n",
+    "output": "No"
+  },
+  {
+    "input": "++\n",
+    "output": "Yes"
+  },
+  {
+    "input": "-\n",
+    "output": "No"
+  }
+]
