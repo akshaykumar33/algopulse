@@ -1,0 +1,14 @@
+[
+  {
+    "args": [
+      "aababbb"
+    ],
+    "expected": 3
+  },
+  {
+    "args": [
+      "abcde"
+    ],
+    "expected": 0
+  }
+]
