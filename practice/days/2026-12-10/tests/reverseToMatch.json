@@ -1,0 +1,10 @@
+[
+  {
+    "input": "abba\naabb\n",
+    "output": "1"
+  },
+  {
+    "input": "caxcab\ncacxab\n",
+    "output": "2"
+  }
+]
