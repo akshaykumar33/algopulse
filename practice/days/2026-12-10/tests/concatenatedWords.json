@@ -1,0 +1,33 @@
+[
+  {
+    "args": [
+      [
+        "cat",
+        "cats",
+        "catsdogcats",
+        "dog",
+        "dogcatsdog",
+        "hippopotamuses",
+        "rat",
+        "ratcatdogcat"
+      ]
+    ],
+    "expected": [
+      "catsdogcats",
+      "dogcatsdog",
+      "ratcatdogcat"
+    ]
+  },
+  {
+    "args": [
+      [
+        "cat",
+        "dog",
+        "catdog"
+      ]
+    ],
+    "expected": [
+      "catdog"
+    ]
+  }
+]

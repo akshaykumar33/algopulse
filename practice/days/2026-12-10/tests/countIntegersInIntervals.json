@@ -1,0 +1,37 @@
+[
+  {
+    "ops": [
+      "CountIntervals",
+      "add",
+      "add",
+      "count",
+      "add",
+      "count"
+    ],
+    "args": [
+      [],
+      [
+        2,
+        3
+      ],
+      [
+        7,
+        10
+      ],
+      [],
+      [
+        5,
+        8
+      ],
+      []
+    ],
+    "expected": [
+      null,
+      null,
+      null,
+      6,
+      null,
+      8
+    ]
+  }
+]

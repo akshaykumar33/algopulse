@@ -1,0 +1,6 @@
+[
+  {
+    "input": "8\n36 48 2\n36 48 3\n36 48 4\n2 8 1\n2 8 2\n1000000000 1000000000 1000000000\n1 2 1\n2 2 1\n",
+    "output": "YES\nYES\nYES\nYES\nYES\nNO\nYES\nNO"
+  }
+]
