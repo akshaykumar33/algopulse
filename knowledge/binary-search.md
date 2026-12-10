@@ -316,6 +316,10 @@ function lowerBound(arr, target) {
 | [Time Display Stickers](https://codeforces.com/problemset/problem/2206/K) | `Codeforces` | `1300` | `timeDisplayStickers.js` | Key algorithmic application from Day 2026-12-08. |
 | [Alphabet City](https://codeforces.com/problemset/problem/2181/A) | `Codeforces` | `1300` | `alphabetCity.js` | Key algorithmic application from Day 2026-12-08. |
 | [Fancy Coins](https://codeforces.com/problemset/problem/1860/B) | `Codeforces` | `1200` | `fancyCoins.js` | Key algorithmic application from Day 2026-12-09. |
+| [Maximum Subrectangle](https://codeforces.com/problemset/problem/1060/C) | `Codeforces` | `1600` | `maximumSubrectangle.js` | Key algorithmic application from Day 2026-12-10. |
+| [Number of Ways](https://codeforces.com/problemset/problem/466/C) | `Codeforces` | `1700` | `numberOfWays.js` | Key algorithmic application from Day 2026-12-10. |
+| [Password](https://codeforces.com/problemset/problem/126/B) | `Codeforces` | `1700` | `password.js` | Key algorithmic application from Day 2026-12-10. |
+| [Mixing Water](https://codeforces.com/problemset/problem/1359/C) | `Codeforces` | `1700` | `mixingWater.js` | Key algorithmic application from Day 2026-12-10. |
 
 ---
 

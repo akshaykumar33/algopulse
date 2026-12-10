@@ -283,6 +283,15 @@ function dfsIterative(start, adj, n) {
 | [XOR Problem](https://codeforces.com/problemset/problem/2271/C) | `Codeforces` | `1400` | `xORProblem.js` | Key algorithmic application from Day 2026-12-08. |
 | [Village Guilds](https://codeforces.com/problemset/problem/2238/C) | `Codeforces` | `1400` | `villageGuilds.js` | Key algorithmic application from Day 2026-12-08. |
 | [Madoka and the Elegant Gift](https://codeforces.com/problemset/problem/1647/B) | `Codeforces` | `1200` | `madokaAndTheElegantGift.js` | Key algorithmic application from Day 2026-12-09. |
+| [Remove Exactly Two](https://codeforces.com/problemset/problem/2063/C) | `Codeforces` | `1600` | `removeExactlyTwo.js` | Key algorithmic application from Day 2026-12-10. |
+| [Xenia and Bit Operations](https://codeforces.com/problemset/problem/339/D) | `Codeforces` | `1700` | `xeniaAndBitOperations.js` | Key algorithmic application from Day 2026-12-10. |
+| [Solve The Maze](https://codeforces.com/problemset/problem/1365/D) | `Codeforces` | `1700` | `solveTheMaze.js` | Key algorithmic application from Day 2026-12-10. |
+| [Valid BFS?](https://codeforces.com/problemset/problem/1037/D) | `Codeforces` | `1700` | `validBFS.js` | Key algorithmic application from Day 2026-12-10. |
+| [Greg and Graph](https://codeforces.com/problemset/problem/295/B) | `Codeforces` | `1700` | `gregAndGraph.js` | Key algorithmic application from Day 2026-12-10. |
+| [Checkposts](https://codeforces.com/problemset/problem/427/C) | `Codeforces` | `1700` | `checkposts.js` | Key algorithmic application from Day 2026-12-10. |
+| [Graph Without Long Directed Paths](https://codeforces.com/problemset/problem/1144/F) | `Codeforces` | `1700` | `graphWithoutLongDirectedPaths.js` | Key algorithmic application from Day 2026-12-10. |
+| [Zero Path](https://codeforces.com/problemset/problem/1695/C) | `Codeforces` | `1700` | `zeroPath.js` | Key algorithmic application from Day 2026-12-10. |
+| [Cover it!](https://codeforces.com/problemset/problem/1176/E) | `Codeforces` | `1700` | `coverIt.js` | Key algorithmic application from Day 2026-12-10. |
 
 ---
 

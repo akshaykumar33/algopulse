@@ -189,6 +189,10 @@ function missingNumber(nums) {
 | [New Year's Eve](https://codeforces.com/problemset/problem/912/B) | `Codeforces` | `1300` | `newYearSEve.js` | Key algorithmic application from Day 2026-12-07. |
 | [Big XOR](https://codeforces.com/problemset/problem/2283/C) | `Codeforces` | `1300` | `bigXOR.js` | Key algorithmic application from Day 2026-12-08. |
 | [XOR Problem](https://codeforces.com/problemset/problem/2271/C) | `Codeforces` | `1400` | `xORProblem.js` | Key algorithmic application from Day 2026-12-08. |
+| [Ehab the Xorcist](https://codeforces.com/problemset/problem/1325/D) | `Codeforces` | `1700` | `ehabTheXorcist.js` | Key algorithmic application from Day 2026-12-10. |
+| [Little Girl and Maximum XOR](https://codeforces.com/problemset/problem/276/D) | `Codeforces` | `1700` | `littleGirlAndMaximumXOR.js` | Key algorithmic application from Day 2026-12-10. |
+| [Baby Ehab Partitions Again](https://codeforces.com/problemset/problem/1516/C) | `Codeforces` | `1700` | `babyEhabPartitionsAgain.js` | Key algorithmic application from Day 2026-12-10. |
+| [AND, OR and square sum](https://codeforces.com/problemset/problem/1368/D) | `Codeforces` | `1700` | `aNDORAndSquareSum.js` | Key algorithmic application from Day 2026-12-10. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
