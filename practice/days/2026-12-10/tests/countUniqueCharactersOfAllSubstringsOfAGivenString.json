@@ -1,0 +1,20 @@
+[
+  {
+    "args": [
+      "ABC"
+    ],
+    "expected": 10
+  },
+  {
+    "args": [
+      "ABA"
+    ],
+    "expected": 8
+  },
+  {
+    "args": [
+      "LEETCODE"
+    ],
+    "expected": 92
+  }
+]
