@@ -1,0 +1,26 @@
+[
+  {
+    "args": [
+      "{a,b}{c,{d,e}}"
+    ],
+    "expected": [
+      "ac",
+      "ad",
+      "ae",
+      "bc",
+      "bd",
+      "be"
+    ]
+  },
+  {
+    "args": [
+      "{{a,z},a{b,c},{ab,z}}"
+    ],
+    "expected": [
+      "a",
+      "ab",
+      "ac",
+      "z"
+    ]
+  }
+]
