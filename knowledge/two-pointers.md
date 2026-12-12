@@ -218,6 +218,18 @@ for (let right = 0; right < arr.length; right++) {
 | [Number of Ways](https://codeforces.com/problemset/problem/466/C) | `Codeforces` | `1700` | `numberOfWays.js` | Key algorithmic application from Day 2026-12-10. |
 | [Checkposts](https://codeforces.com/problemset/problem/427/C) | `Codeforces` | `1700` | `checkposts.js` | Key algorithmic application from Day 2026-12-10. |
 | [Prefix Flip (Hard Version)](https://codeforces.com/problemset/problem/1381/A2) | `Codeforces` | `1700` | `prefixFlipHardVersion.js` | Key algorithmic application from Day 2026-12-10. |
+| [Array Painting](https://codeforces.com/problemset/problem/1849/D) | `Codeforces` | `1700` | `arrayPainting.js` | Key algorithmic application from Day 2026-12-11. |
+| [Eugene and an array](https://codeforces.com/problemset/problem/1333/C) | `Codeforces` | `1700` | `eugeneAndAnArray.js` | Key algorithmic application from Day 2026-12-11. |
+| [Constant Palindrome Sum](https://codeforces.com/problemset/problem/1343/D) | `Codeforces` | `1700` | `constantPalindromeSum.js` | Key algorithmic application from Day 2026-12-11. |
+| [Quiz Master](https://codeforces.com/problemset/problem/1777/C) | `Codeforces` | `1700` | `quizMaster.js` | Key algorithmic application from Day 2026-12-11. |
+| [Tandem Repeats?](https://codeforces.com/problemset/problem/1948/D) | `Codeforces` | `1700` | `tandemRepeats.js` | Key algorithmic application from Day 2026-12-11. |
+| [Xenia and Colorful Gems](https://codeforces.com/problemset/problem/1336/B) | `Codeforces` | `1700` | `xeniaAndColorfulGems.js` | Key algorithmic application from Day 2026-12-11. |
+| [Neutral Tonality](https://codeforces.com/problemset/problem/1893/B) | `Codeforces` | `1700` | `neutralTonality.js` | Key algorithmic application from Day 2026-12-11. |
+| [Monsters And Spells](https://codeforces.com/problemset/problem/1626/C) | `Codeforces` | `1700` | `monstersAndSpells.js` | Key algorithmic application from Day 2026-12-11. |
+| [Close Tuples (hard version)](https://codeforces.com/problemset/problem/1462/E2) | `Codeforces` | `1700` | `closeTuplesHardVersion.js` | Key algorithmic application from Day 2026-12-11. |
+| [Three Blocks Palindrome (easy version)](https://codeforces.com/problemset/problem/1335/E1) | `Codeforces` | `1700` | `threeBlocksPalindromeEasyVersion.js` | Key algorithmic application from Day 2026-12-12. |
+| [String Transformation 1](https://codeforces.com/problemset/problem/1383/A) | `Codeforces` | `1700` | `stringTransformation1.js` | Key algorithmic application from Day 2026-12-12. |
+| [Ira and Flamenco](https://codeforces.com/problemset/problem/1833/F) | `Codeforces` | `1700` | `iraAndFlamenco.js` | Key algorithmic application from Day 2026-12-12. |
 
 ---
 

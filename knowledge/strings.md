@@ -235,6 +235,15 @@ function isPalindrome(s) {
 | [Obtain The String](https://codeforces.com/problemset/problem/1295/C) | `Codeforces` | `1600` | `obtainTheString.js` | Key algorithmic application from Day 2026-12-10. |
 | [Password](https://codeforces.com/problemset/problem/126/B) | `Codeforces` | `1700` | `password.js` | Key algorithmic application from Day 2026-12-10. |
 | [Prefix Flip (Hard Version)](https://codeforces.com/problemset/problem/1381/A2) | `Codeforces` | `1700` | `prefixFlipHardVersion.js` | Key algorithmic application from Day 2026-12-10. |
+| [Spy-string](https://codeforces.com/problemset/problem/1360/F) | `Codeforces` | `1700` | `spyString.js` | Key algorithmic application from Day 2026-12-11. |
+| [String Game](https://codeforces.com/problemset/problem/778/A) | `Codeforces` | `1700` | `stringGame778a.js` | Key algorithmic application from Day 2026-12-11. |
+| [Tandem Repeats?](https://codeforces.com/problemset/problem/1948/D) | `Codeforces` | `1700` | `tandemRepeats.js` | Key algorithmic application from Day 2026-12-11. |
+| [Peculiar Movie Preferences](https://codeforces.com/problemset/problem/1628/B) | `Codeforces` | `1700` | `peculiarMoviePreferences.js` | Key algorithmic application from Day 2026-12-11. |
+| [Equivalent Strings](https://codeforces.com/problemset/problem/559/B) | `Codeforces` | `1700` | `equivalentStrings.js` | Key algorithmic application from Day 2026-12-11. |
+| [Program](https://codeforces.com/problemset/problem/1473/D) | `Codeforces` | `1700` | `program.js` | Key algorithmic application from Day 2026-12-12. |
+| [String Transformation 1](https://codeforces.com/problemset/problem/1383/A) | `Codeforces` | `1700` | `stringTransformation1.js` | Key algorithmic application from Day 2026-12-12. |
+| [The Smallest String Concatenation](https://codeforces.com/problemset/problem/632/C) | `Codeforces` | `1700` | `theSmallestStringConcatenation.js` | Key algorithmic application from Day 2026-12-12. |
+| [Novice's Mistake](https://codeforces.com/problemset/problem/1992/E) | `Codeforces` | `1700` | `noviceSMistake.js` | Key algorithmic application from Day 2026-12-12. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

@@ -470,6 +470,18 @@ function constructMatrix(n, m) {
 | [Baby Ehab Partitions Again](https://codeforces.com/problemset/problem/1516/C) | `Codeforces` | `1700` | `babyEhabPartitionsAgain.js` | Key algorithmic application from Day 2026-12-10. |
 | [Array Destruction](https://codeforces.com/problemset/problem/1474/C) | `Codeforces` | `1700` | `arrayDestruction.js` | Key algorithmic application from Day 2026-12-10. |
 | [Prefix Flip (Hard Version)](https://codeforces.com/problemset/problem/1381/A2) | `Codeforces` | `1700` | `prefixFlipHardVersion.js` | Key algorithmic application from Day 2026-12-10. |
+| [Array Painting](https://codeforces.com/problemset/problem/1849/D) | `Codeforces` | `1700` | `arrayPainting.js` | Key algorithmic application from Day 2026-12-11. |
+| [Soldier and Number Game](https://codeforces.com/problemset/problem/546/D) | `Codeforces` | `1700` | `soldierAndNumberGame.js` | Key algorithmic application from Day 2026-12-11. |
+| [Spy-string](https://codeforces.com/problemset/problem/1360/F) | `Codeforces` | `1700` | `spyString.js` | Key algorithmic application from Day 2026-12-11. |
+| [Helping the Nature](https://codeforces.com/problemset/problem/1700/C) | `Codeforces` | `1700` | `helpingTheNature.js` | Key algorithmic application from Day 2026-12-11. |
+| [Link Cut Centroids](https://codeforces.com/problemset/problem/1406/C) | `Codeforces` | `1700` | `linkCutCentroids.js` | Key algorithmic application from Day 2026-12-11. |
+| [Neutral Tonality](https://codeforces.com/problemset/problem/1893/B) | `Codeforces` | `1700` | `neutralTonality.js` | Key algorithmic application from Day 2026-12-11. |
+| [Swap Dilemma](https://codeforces.com/problemset/problem/1983/D) | `Codeforces` | `1700` | `swapDilemma.js` | Key algorithmic application from Day 2026-12-11. |
+| [Moamen and XOR](https://codeforces.com/problemset/problem/1557/C) | `Codeforces` | `1700` | `moamenAndXOR.js` | Key algorithmic application from Day 2026-12-12. |
+| [Pinkie Pie Eats Patty-cakes](https://codeforces.com/problemset/problem/1393/C) | `Codeforces` | `1700` | `pinkiePieEatsPattyCakes.js` | Key algorithmic application from Day 2026-12-12. |
+| [Novice's Mistake](https://codeforces.com/problemset/problem/1992/E) | `Codeforces` | `1700` | `noviceSMistake.js` | Key algorithmic application from Day 2026-12-12. |
+| [Ira and Flamenco](https://codeforces.com/problemset/problem/1833/F) | `Codeforces` | `1700` | `iraAndFlamenco.js` | Key algorithmic application from Day 2026-12-12. |
+| [The Third Problem](https://codeforces.com/problemset/problem/1699/C) | `Codeforces` | `1700` | `theThirdProblem.js` | Key algorithmic application from Day 2026-12-12. |
 
 ---
 
