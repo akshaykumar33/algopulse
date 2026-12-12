@@ -1,0 +1,42 @@
+[
+  {
+    "args": [
+      "barfoothefoobarman",
+      [
+        "foo",
+        "bar"
+      ]
+    ],
+    "expected": [
+      0,
+      9
+    ]
+  },
+  {
+    "args": [
+      "wordgoodgoodgoodbestword",
+      [
+        "word",
+        "good",
+        "best",
+        "word"
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "args": [
+      "barfoofoobarthefoobarman",
+      [
+        "bar",
+        "foo",
+        "the"
+      ]
+    ],
+    "expected": [
+      6,
+      9,
+      12
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "args": [
+      "leet",
+      3,
+      "e",
+      1
+    ],
+    "expected": "eet"
+  },
+  {
+    "args": [
+      "leetcode",
+      4,
+      "e",
+      2
+    ],
+    "expected": "ecde"
+  },
+  {
+    "args": [
+      "bb",
+      2,
+      "b",
+      2
+    ],
+    "expected": "bb"
+  }
+]
