@@ -1,0 +1,48 @@
+[
+  {
+    "args": [
+      "catsanddog",
+      [
+        "cat",
+        "cats",
+        "and",
+        "sand",
+        "dog"
+      ]
+    ],
+    "expected": [
+      "cats and dog",
+      "cat sand dog"
+    ]
+  },
+  {
+    "args": [
+      "pineapplepenapple",
+      [
+        "apple",
+        "pen",
+        "applepen",
+        "pine",
+        "pineapple"
+      ]
+    ],
+    "expected": [
+      "pine apple pen apple",
+      "pineapple pen apple",
+      "pine applepen apple"
+    ]
+  },
+  {
+    "args": [
+      "catsandog",
+      [
+        "cats",
+        "dog",
+        "sand",
+        "and",
+        "cat"
+      ]
+    ],
+    "expected": []
+  }
+]
