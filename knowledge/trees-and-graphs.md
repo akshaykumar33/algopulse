@@ -292,6 +292,17 @@ function dfsIterative(start, adj, n) {
 | [Graph Without Long Directed Paths](https://codeforces.com/problemset/problem/1144/F) | `Codeforces` | `1700` | `graphWithoutLongDirectedPaths.js` | Key algorithmic application from Day 2026-12-10. |
 | [Zero Path](https://codeforces.com/problemset/problem/1695/C) | `Codeforces` | `1700` | `zeroPath.js` | Key algorithmic application from Day 2026-12-10. |
 | [Cover it!](https://codeforces.com/problemset/problem/1176/E) | `Codeforces` | `1700` | `coverIt.js` | Key algorithmic application from Day 2026-12-10. |
+| [Igor In the Museum](https://codeforces.com/problemset/problem/598/D) | `Codeforces` | `1700` | `igorInTheMuseum.js` | Key algorithmic application from Day 2026-12-11. |
+| [Choosing Capital for Treeland](https://codeforces.com/problemset/problem/219/D) | `Codeforces` | `1700` | `choosingCapitalForTreeland.js` | Key algorithmic application from Day 2026-12-11. |
+| [Substring](https://codeforces.com/problemset/problem/919/D) | `Codeforces` | `1700` | `substring.js` | Key algorithmic application from Day 2026-12-11. |
+| [Chat Screenshots](https://codeforces.com/problemset/problem/1931/F) | `Codeforces` | `1700` | `chatScreenshots.js` | Key algorithmic application from Day 2026-12-11. |
+| [Link Cut Centroids](https://codeforces.com/problemset/problem/1406/C) | `Codeforces` | `1700` | `linkCutCentroids.js` | Key algorithmic application from Day 2026-12-11. |
+| [Beautiful Graph](https://codeforces.com/problemset/problem/1093/D) | `Codeforces` | `1700` | `beautifulGraph.js` | Key algorithmic application from Day 2026-12-11. |
+| [0, 1, 2, Tree!](https://codeforces.com/problemset/problem/1950/F) | `Codeforces` | `1700` | `p012Tree.js` | Key algorithmic application from Day 2026-12-12. |
+| [String Transformation 1](https://codeforces.com/problemset/problem/1383/A) | `Codeforces` | `1700` | `stringTransformation1.js` | Key algorithmic application from Day 2026-12-12. |
+| [SlavicG's Favorite Problem](https://codeforces.com/problemset/problem/1760/G) | `Codeforces` | `1700` | `slavicGSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-12. |
+| [Cow and Snacks](https://codeforces.com/problemset/problem/1209/D) | `Codeforces` | `1700` | `cowAndSnacks.js` | Key algorithmic application from Day 2026-12-12. |
+| [Required Length](https://codeforces.com/problemset/problem/1681/D) | `Codeforces` | `1700` | `requiredLength.js` | Key algorithmic application from Day 2026-12-12. |
 
 ---
 

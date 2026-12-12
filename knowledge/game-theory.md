@@ -112,6 +112,7 @@ function determineWinner(a, b, c) {
 | [Number Game](https://codeforces.com/problemset/problem/1370/C) | `Codeforces` | `1400` | `numberGame.js` | Key algorithmic application from Day 2026-12-04. |
 | [Nim Game Is XOR Game](https://codeforces.com/problemset/problem/2239/A) | `Codeforces` | `1300` | `nimGameIsXORGame.js` | Key algorithmic application from Day 2026-12-08. |
 | [Battle of Arrays](https://codeforces.com/problemset/problem/2181/B) | `Codeforces` | `1400` | `battleOfArrays.js` | Key algorithmic application from Day 2026-12-08. |
+| [Deleting Divisors](https://codeforces.com/problemset/problem/1537/D) | `Codeforces` | `1700` | `deletingDivisors.js` | Key algorithmic application from Day 2026-12-11. |
 
 ---
 

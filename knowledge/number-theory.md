@@ -262,6 +262,15 @@ function sieve(maxN) {
 | [Divisiblity of Differences](https://codeforces.com/problemset/problem/876/B) | `Codeforces` | `1300` | `divisiblityOfDifferences.js` | Key algorithmic application from Day 2026-12-09. |
 | [Ehab the Xorcist](https://codeforces.com/problemset/problem/1325/D) | `Codeforces` | `1700` | `ehabTheXorcist.js` | Key algorithmic application from Day 2026-12-10. |
 | [Another Problem About Dividing Numbers](https://codeforces.com/problemset/problem/1538/D) | `Codeforces` | `1700` | `anotherProblemAboutDividingNumbers.js` | Key algorithmic application from Day 2026-12-10. |
+| [Soldier and Number Game](https://codeforces.com/problemset/problem/546/D) | `Codeforces` | `1700` | `soldierAndNumberGame.js` | Key algorithmic application from Day 2026-12-11. |
+| [Deleting Divisors](https://codeforces.com/problemset/problem/1537/D) | `Codeforces` | `1700` | `deletingDivisors.js` | Key algorithmic application from Day 2026-12-11. |
+| [Quiz Master](https://codeforces.com/problemset/problem/1777/C) | `Codeforces` | `1700` | `quizMaster.js` | Key algorithmic application from Day 2026-12-11. |
+| [Even Subarrays](https://codeforces.com/problemset/problem/1731/C) | `Codeforces` | `1700` | `evenSubarrays.js` | Key algorithmic application from Day 2026-12-11. |
+| [Maximum modulo equality](https://codeforces.com/problemset/problem/2050/F) | `Codeforces` | `1700` | `maximumModuloEquality.js` | Key algorithmic application from Day 2026-12-11. |
+| [Floor and Mod](https://codeforces.com/problemset/problem/1485/C) | `Codeforces` | `1700` | `floorAndMod.js` | Key algorithmic application from Day 2026-12-12. |
+| [Multiplicity](https://codeforces.com/problemset/problem/1061/C) | `Codeforces` | `1700` | `multiplicity.js` | Key algorithmic application from Day 2026-12-12. |
+| [Beautiful Array](https://codeforces.com/problemset/problem/1986/E) | `Codeforces` | `1700` | `beautifulArray1986e.js` | Key algorithmic application from Day 2026-12-12. |
+| [Bear and Prime Numbers](https://codeforces.com/problemset/problem/385/C) | `Codeforces` | `1700` | `bearAndPrimeNumbers.js` | Key algorithmic application from Day 2026-12-12. |
 
 ---
 

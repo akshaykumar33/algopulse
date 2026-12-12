@@ -826,6 +826,27 @@ for (const x of arr) {
 | [Zero Path](https://codeforces.com/problemset/problem/1695/C) | `Codeforces` | `1700` | `zeroPath.js` | Key algorithmic application from Day 2026-12-10. |
 | [Array Destruction](https://codeforces.com/problemset/problem/1474/C) | `Codeforces` | `1700` | `arrayDestruction.js` | Key algorithmic application from Day 2026-12-10. |
 | [AND, OR and square sum](https://codeforces.com/problemset/problem/1368/D) | `Codeforces` | `1700` | `aNDORAndSquareSum.js` | Key algorithmic application from Day 2026-12-10. |
+| [Array Painting](https://codeforces.com/problemset/problem/1849/D) | `Codeforces` | `1700` | `arrayPainting.js` | Key algorithmic application from Day 2026-12-11. |
+| [Cobb](https://codeforces.com/problemset/problem/1554/B) | `Codeforces` | `1700` | `cobb.js` | Key algorithmic application from Day 2026-12-11. |
+| [Constant Palindrome Sum](https://codeforces.com/problemset/problem/1343/D) | `Codeforces` | `1700` | `constantPalindromeSum.js` | Key algorithmic application from Day 2026-12-11. |
+| [String Game](https://codeforces.com/problemset/problem/778/A) | `Codeforces` | `1700` | `stringGame778a.js` | Key algorithmic application from Day 2026-12-11. |
+| [Peculiar Movie Preferences](https://codeforces.com/problemset/problem/1628/B) | `Codeforces` | `1700` | `peculiarMoviePreferences.js` | Key algorithmic application from Day 2026-12-11. |
+| [Palindrome Transformation](https://codeforces.com/problemset/problem/486/C) | `Codeforces` | `1700` | `palindromeTransformation.js` | Key algorithmic application from Day 2026-12-11. |
+| [Helping the Nature](https://codeforces.com/problemset/problem/1700/C) | `Codeforces` | `1700` | `helpingTheNature.js` | Key algorithmic application from Day 2026-12-11. |
+| [Xenia and Colorful Gems](https://codeforces.com/problemset/problem/1336/B) | `Codeforces` | `1700` | `xeniaAndColorfulGems.js` | Key algorithmic application from Day 2026-12-11. |
+| [Neutral Tonality](https://codeforces.com/problemset/problem/1893/B) | `Codeforces` | `1700` | `neutralTonality.js` | Key algorithmic application from Day 2026-12-11. |
+| [Monsters And Spells](https://codeforces.com/problemset/problem/1626/C) | `Codeforces` | `1700` | `monstersAndSpells.js` | Key algorithmic application from Day 2026-12-11. |
+| [Swap Dilemma](https://codeforces.com/problemset/problem/1983/D) | `Codeforces` | `1700` | `swapDilemma.js` | Key algorithmic application from Day 2026-12-11. |
+| [RPG Protagonist](https://codeforces.com/problemset/problem/1400/B) | `Codeforces` | `1700` | `rPGProtagonist.js` | Key algorithmic application from Day 2026-12-12. |
+| [0, 1, 2, Tree!](https://codeforces.com/problemset/problem/1950/F) | `Codeforces` | `1700` | `p012Tree.js` | Key algorithmic application from Day 2026-12-12. |
+| [String Transformation 1](https://codeforces.com/problemset/problem/1383/A) | `Codeforces` | `1700` | `stringTransformation1.js` | Key algorithmic application from Day 2026-12-12. |
+| [Beautiful Array](https://codeforces.com/problemset/problem/1986/E) | `Codeforces` | `1700` | `beautifulArray1986e.js` | Key algorithmic application from Day 2026-12-12. |
+| [Yet Another Tournament](https://codeforces.com/problemset/problem/1783/C) | `Codeforces` | `1700` | `yetAnotherTournament.js` | Key algorithmic application from Day 2026-12-12. |
+| [Pinkie Pie Eats Patty-cakes](https://codeforces.com/problemset/problem/1393/C) | `Codeforces` | `1700` | `pinkiePieEatsPattyCakes.js` | Key algorithmic application from Day 2026-12-12. |
+| [Long Inversions](https://codeforces.com/problemset/problem/1955/E) | `Codeforces` | `1700` | `longInversions.js` | Key algorithmic application from Day 2026-12-12. |
+| [Manhattan Subarrays](https://codeforces.com/problemset/problem/1550/C) | `Codeforces` | `1700` | `manhattanSubarrays.js` | Key algorithmic application from Day 2026-12-12. |
+| [Water the Trees](https://codeforces.com/problemset/problem/1661/C) | `Codeforces` | `1700` | `waterTheTrees.js` | Key algorithmic application from Day 2026-12-12. |
+| [Rorororobot](https://codeforces.com/problemset/problem/1709/D) | `Codeforces` | `1700` | `rorororobot.js` | Key algorithmic application from Day 2026-12-12. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

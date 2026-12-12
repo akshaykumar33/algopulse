@@ -351,6 +351,21 @@ dp.fill(-1); // Memoization sentinel
 | [Color the Fence](https://codeforces.com/problemset/problem/349/B) | `Codeforces` | `1700` | `colorTheFence.js` | Key algorithmic application from Day 2026-12-10. |
 | [Zero Path](https://codeforces.com/problemset/problem/1695/C) | `Codeforces` | `1700` | `zeroPath.js` | Key algorithmic application from Day 2026-12-10. |
 | [Baby Ehab Partitions Again](https://codeforces.com/problemset/problem/1516/C) | `Codeforces` | `1700` | `babyEhabPartitionsAgain.js` | Key algorithmic application from Day 2026-12-10. |
+| [Soldier and Number Game](https://codeforces.com/problemset/problem/546/D) | `Codeforces` | `1700` | `soldierAndNumberGame.js` | Key algorithmic application from Day 2026-12-11. |
+| [Road Optimization](https://codeforces.com/problemset/problem/1625/C) | `Codeforces` | `1700` | `roadOptimization.js` | Key algorithmic application from Day 2026-12-11. |
+| [Spy-string](https://codeforces.com/problemset/problem/1360/F) | `Codeforces` | `1700` | `spyString.js` | Key algorithmic application from Day 2026-12-11. |
+| [Choosing Capital for Treeland](https://codeforces.com/problemset/problem/219/D) | `Codeforces` | `1700` | `choosingCapitalForTreeland.js` | Key algorithmic application from Day 2026-12-11. |
+| [Minimizing the Sum](https://codeforces.com/problemset/problem/1969/C) | `Codeforces` | `1700` | `minimizingTheSum.js` | Key algorithmic application from Day 2026-12-11. |
+| [Monsters And Spells](https://codeforces.com/problemset/problem/1626/C) | `Codeforces` | `1700` | `monstersAndSpells.js` | Key algorithmic application from Day 2026-12-11. |
+| [Three Blocks Palindrome (easy version)](https://codeforces.com/problemset/problem/1335/E1) | `Codeforces` | `1700` | `threeBlocksPalindromeEasyVersion.js` | Key algorithmic application from Day 2026-12-12. |
+| [Don't Blame Me](https://codeforces.com/problemset/problem/1829/H) | `Codeforces` | `1700` | `donTBlameMe.js` | Key algorithmic application from Day 2026-12-12. |
+| [Sum of XOR Functions](https://codeforces.com/problemset/problem/1879/D) | `Codeforces` | `1700` | `sumOfXORFunctions.js` | Key algorithmic application from Day 2026-12-12. |
+| [By Elevator or Stairs?](https://codeforces.com/problemset/problem/1249/E) | `Codeforces` | `1700` | `byElevatorOrStairs.js` | Key algorithmic application from Day 2026-12-12. |
+| [Multiplicity](https://codeforces.com/problemset/problem/1061/C) | `Codeforces` | `1700` | `multiplicity.js` | Key algorithmic application from Day 2026-12-12. |
+| [Kavi on Pairing Duty](https://codeforces.com/problemset/problem/1528/B) | `Codeforces` | `1700` | `kaviOnPairingDuty.js` | Key algorithmic application from Day 2026-12-12. |
+| [Moamen and XOR](https://codeforces.com/problemset/problem/1557/C) | `Codeforces` | `1700` | `moamenAndXOR.js` | Key algorithmic application from Day 2026-12-12. |
+| [Required Length](https://codeforces.com/problemset/problem/1681/D) | `Codeforces` | `1700` | `requiredLength.js` | Key algorithmic application from Day 2026-12-12. |
+| [Bear and Prime Numbers](https://codeforces.com/problemset/problem/385/C) | `Codeforces` | `1700` | `bearAndPrimeNumbers.js` | Key algorithmic application from Day 2026-12-12. |
 
 ---
 
