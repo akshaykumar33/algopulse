@@ -1,0 +1,6 @@
+[
+  {
+    "input": "3 5\naabcbcbca\n3 5\nbaaaababababbababbab\n1 4\nabcd\n0 0\n",
+    "output": "2 4\n6 3\n1 4"
+  }
+]

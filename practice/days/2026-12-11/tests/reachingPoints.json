@@ -1,0 +1,29 @@
+[
+  {
+    "args": [
+      1,
+      1,
+      3,
+      5
+    ],
+    "expected": true
+  },
+  {
+    "args": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "expected": false
+  },
+  {
+    "args": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "expected": true
+  }
+]

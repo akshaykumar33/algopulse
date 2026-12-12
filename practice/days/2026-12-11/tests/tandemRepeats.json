@@ -1,0 +1,6 @@
+[
+  {
+    "input": "4\nzaabaabz\n?????\ncode?????s\ncodeforces\n",
+    "output": "6\n4\n10\n0"
+  }
+]

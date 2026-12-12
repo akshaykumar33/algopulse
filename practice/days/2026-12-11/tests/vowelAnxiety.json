@@ -1,0 +1,6 @@
+[
+  {
+    "input": "2\n10\nabcdefghij\n7\nbcadage\n",
+    "output": "hgfeabcdij\ngacbade"
+  }
+]
