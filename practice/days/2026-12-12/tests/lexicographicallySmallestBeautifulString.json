@@ -1,0 +1,16 @@
+[
+  {
+    "args": [
+      "abcz",
+      26
+    ],
+    "expected": "abda"
+  },
+  {
+    "args": [
+      "dc",
+      4
+    ],
+    "expected": ""
+  }
+]
