@@ -1,0 +1,10 @@
+[
+  {
+    "input": "aaba\nabaa\n",
+    "output": "YES"
+  },
+  {
+    "input": "aabb\nabab\n",
+    "output": "NO"
+  }
+]

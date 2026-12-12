@@ -1,0 +1,26 @@
+[
+  {
+    "args": [
+      "acckzz",
+      [
+        "acckzz",
+        "ccbazz",
+        "eiowzz",
+        "abcczz"
+      ],
+      10
+    ],
+    "expected": true
+  },
+  {
+    "args": [
+      "hamada",
+      [
+        "hamada",
+        "khaled"
+      ],
+      10
+    ],
+    "expected": true
+  }
+]
