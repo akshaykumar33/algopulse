@@ -1,0 +1,6 @@
+[
+  {
+    "input": "3\ncodechef\n2\ncode\nchef\nfoo\n1\nbar\nmississippi\n4\nssissi\nmippi\nmi\nppi\n",
+    "output": "Tracy\nTracy\nTeddy"
+  }
+]

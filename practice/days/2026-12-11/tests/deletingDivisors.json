@@ -1,0 +1,6 @@
+[
+  {
+    "input": "4\n1\n4\n12\n69\n",
+    "output": "Bob\nAlice\nAlice\nBob"
+  }
+]
