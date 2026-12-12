@@ -1,0 +1,23 @@
+[
+  {
+    "args": [
+      "cbaaaabc",
+      [
+        "aaa",
+        "cb"
+      ]
+    ],
+    "expected": 4
+  },
+  {
+    "args": [
+      "leetcode",
+      [
+        "de",
+        "le",
+        "e"
+      ]
+    ],
+    "expected": 4
+  }
+]

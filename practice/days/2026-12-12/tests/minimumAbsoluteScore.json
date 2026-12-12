@@ -1,0 +1,6 @@
+[
+  {
+    "input": "4\n3\nabb\nbaz\n3\nzzc\naaa\n4\nfxbs\ndkrc\n5\neaufq\ndrtkn\n",
+    "output": "2\n0\n11\n9"
+  }
+]
