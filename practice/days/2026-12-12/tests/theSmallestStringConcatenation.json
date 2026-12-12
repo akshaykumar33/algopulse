@@ -1,0 +1,14 @@
+[
+  {
+    "input": "4\nabba\nabacaba\nbcd\ner\n",
+    "output": "abacabaabbabcder"
+  },
+  {
+    "input": "5\nx\nxx\nxxa\nxxaa\nxxaaa\n",
+    "output": "xxaaaxxaaxxaxxx"
+  },
+  {
+    "input": "3\nc\ncb\ncba\n",
+    "output": "cbacbc"
+  }
+]
