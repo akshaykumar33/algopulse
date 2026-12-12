@@ -1,0 +1,22 @@
+[
+  {
+    "args": [
+      "leetcode",
+      7,
+      20,
+      2,
+      0
+    ],
+    "expected": "ee"
+  },
+  {
+    "args": [
+      "fbxzaad",
+      31,
+      100,
+      3,
+      32
+    ],
+    "expected": "fbx"
+  }
+]

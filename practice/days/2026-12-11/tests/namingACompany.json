@@ -1,0 +1,22 @@
+[
+  {
+    "args": [
+      [
+        "coffee",
+        "donuts",
+        "time",
+        "toffee"
+      ]
+    ],
+    "expected": 6
+  },
+  {
+    "args": [
+      [
+        "lack",
+        "back"
+      ]
+    ],
+    "expected": 0
+  }
+]
