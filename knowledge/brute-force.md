@@ -479,6 +479,13 @@ function backtrack(index, currentSum, target, arr) {
 | [Manhattan Subarrays](https://codeforces.com/problemset/problem/1550/C) | `Codeforces` | `1700` | `manhattanSubarrays.js` | Key algorithmic application from Day 2026-12-12. |
 | [Required Length](https://codeforces.com/problemset/problem/1681/D) | `Codeforces` | `1700` | `requiredLength.js` | Key algorithmic application from Day 2026-12-12. |
 | [Bear and Prime Numbers](https://codeforces.com/problemset/problem/385/C) | `Codeforces` | `1700` | `bearAndPrimeNumbers.js` | Key algorithmic application from Day 2026-12-12. |
+| [Constructing Tests](https://codeforces.com/problemset/problem/938/C) | `Codeforces` | `1700` | `constructingTests.js` | Key algorithmic application from Day 2026-12-13. |
+| [k-th equality](https://codeforces.com/problemset/problem/1835/A) | `Codeforces` | `1700` | `kThEquality.js` | Key algorithmic application from Day 2026-12-13. |
+| [Anadi and Domino](https://codeforces.com/problemset/problem/1210/A) | `Codeforces` | `1700` | `anadiAndDomino.js` | Key algorithmic application from Day 2026-12-13. |
+| [Short Task](https://codeforces.com/problemset/problem/1512/G) | `Codeforces` | `1700` | `shortTask.js` | Key algorithmic application from Day 2026-12-13. |
+| [Average Superhero Gang Power ](https://codeforces.com/problemset/problem/1111/B) | `Codeforces` | `1700` | `averageSuperheroGangPower.js` | Key algorithmic application from Day 2026-12-13. |
+| [Very Suspicious](https://codeforces.com/problemset/problem/1670/D) | `Codeforces` | `1700` | `verySuspicious.js` | Key algorithmic application from Day 2026-12-13. |
+| [Problem with Random Tests](https://codeforces.com/problemset/problem/1743/D) | `Codeforces` | `1700` | `problemWithRandomTests.js` | Key algorithmic application from Day 2026-12-13. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

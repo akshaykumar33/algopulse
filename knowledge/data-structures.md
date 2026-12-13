@@ -333,6 +333,9 @@ class MinHeap {
 | [Rorororobot](https://codeforces.com/problemset/problem/1709/D) | `Codeforces` | `1700` | `rorororobot.js` | Key algorithmic application from Day 2026-12-12. |
 | [Bear and Prime Numbers](https://codeforces.com/problemset/problem/385/C) | `Codeforces` | `1700` | `bearAndPrimeNumbers.js` | Key algorithmic application from Day 2026-12-12. |
 | [Monoblock](https://codeforces.com/problemset/problem/1715/C) | `Codeforces` | `1700` | `monoblock.js` | Key algorithmic application from Day 2026-12-12. |
+| [Correct Bracket Sequence Editor](https://codeforces.com/problemset/problem/670/E) | `Codeforces` | `1700` | `correctBracketSequenceEditor.js` | Key algorithmic application from Day 2026-12-13. |
+| [Refined Product Optimality](https://codeforces.com/problemset/problem/2053/D) | `Codeforces` | `1700` | `refinedProductOptimality.js` | Key algorithmic application from Day 2026-12-13. |
+| [Cross Coloring](https://codeforces.com/problemset/problem/1644/D) | `Codeforces` | `1700` | `crossColoring.js` | Key algorithmic application from Day 2026-12-13. |
 
 ---
 

@@ -271,6 +271,10 @@ function sieve(maxN) {
 | [Multiplicity](https://codeforces.com/problemset/problem/1061/C) | `Codeforces` | `1700` | `multiplicity.js` | Key algorithmic application from Day 2026-12-12. |
 | [Beautiful Array](https://codeforces.com/problemset/problem/1986/E) | `Codeforces` | `1700` | `beautifulArray1986e.js` | Key algorithmic application from Day 2026-12-12. |
 | [Bear and Prime Numbers](https://codeforces.com/problemset/problem/385/C) | `Codeforces` | `1700` | `bearAndPrimeNumbers.js` | Key algorithmic application from Day 2026-12-12. |
+| [Mike and gcd problem](https://codeforces.com/problemset/problem/798/C) | `Codeforces` | `1700` | `mikeAndGcdProblem.js` | Key algorithmic application from Day 2026-12-13. |
+| [Shohag Loves GCD](https://codeforces.com/problemset/problem/2039/D) | `Codeforces` | `1700` | `shohagLovesGCD.js` | Key algorithmic application from Day 2026-12-13. |
+| [Iterated Linear Function](https://codeforces.com/problemset/problem/678/D) | `Codeforces` | `1700` | `iteratedLinearFunction.js` | Key algorithmic application from Day 2026-12-13. |
+| [Short Task](https://codeforces.com/problemset/problem/1512/G) | `Codeforces` | `1700` | `shortTask.js` | Key algorithmic application from Day 2026-12-13. |
 
 ---
 

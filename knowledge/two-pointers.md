@@ -230,6 +230,7 @@ for (let right = 0; right < arr.length; right++) {
 | [Three Blocks Palindrome (easy version)](https://codeforces.com/problemset/problem/1335/E1) | `Codeforces` | `1700` | `threeBlocksPalindromeEasyVersion.js` | Key algorithmic application from Day 2026-12-12. |
 | [String Transformation 1](https://codeforces.com/problemset/problem/1383/A) | `Codeforces` | `1700` | `stringTransformation1.js` | Key algorithmic application from Day 2026-12-12. |
 | [Ira and Flamenco](https://codeforces.com/problemset/problem/1833/F) | `Codeforces` | `1700` | `iraAndFlamenco.js` | Key algorithmic application from Day 2026-12-12. |
+| [The Tower is Going Home](https://codeforces.com/problemset/problem/1044/A) | `Codeforces` | `1700` | `theTowerIsGoingHome.js` | Key algorithmic application from Day 2026-12-13. |
 
 ---
 

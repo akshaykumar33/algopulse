@@ -482,6 +482,11 @@ function constructMatrix(n, m) {
 | [Novice's Mistake](https://codeforces.com/problemset/problem/1992/E) | `Codeforces` | `1700` | `noviceSMistake.js` | Key algorithmic application from Day 2026-12-12. |
 | [Ira and Flamenco](https://codeforces.com/problemset/problem/1833/F) | `Codeforces` | `1700` | `iraAndFlamenco.js` | Key algorithmic application from Day 2026-12-12. |
 | [The Third Problem](https://codeforces.com/problemset/problem/1699/C) | `Codeforces` | `1700` | `theThirdProblem.js` | Key algorithmic application from Day 2026-12-12. |
+| [Constructing Tests](https://codeforces.com/problemset/problem/938/C) | `Codeforces` | `1700` | `constructingTests.js` | Key algorithmic application from Day 2026-12-13. |
+| [Long Beautiful Integer](https://codeforces.com/problemset/problem/1268/A) | `Codeforces` | `1700` | `longBeautifulInteger.js` | Key algorithmic application from Day 2026-12-13. |
+| [Shohag Loves GCD](https://codeforces.com/problemset/problem/2039/D) | `Codeforces` | `1700` | `shohagLovesGCD.js` | Key algorithmic application from Day 2026-12-13. |
+| [Iris and Game on the Tree](https://codeforces.com/problemset/problem/2006/A) | `Codeforces` | `1700` | `irisAndGameOnTheTree.js` | Key algorithmic application from Day 2026-12-13. |
+| [Headquarters](https://codeforces.com/problemset/problem/183/A) | `Codeforces` | `1700` | `headquarters.js` | Key algorithmic application from Day 2026-12-13. |
 
 ---
 

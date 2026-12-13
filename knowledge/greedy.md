@@ -847,6 +847,17 @@ for (const x of arr) {
 | [Manhattan Subarrays](https://codeforces.com/problemset/problem/1550/C) | `Codeforces` | `1700` | `manhattanSubarrays.js` | Key algorithmic application from Day 2026-12-12. |
 | [Water the Trees](https://codeforces.com/problemset/problem/1661/C) | `Codeforces` | `1700` | `waterTheTrees.js` | Key algorithmic application from Day 2026-12-12. |
 | [Rorororobot](https://codeforces.com/problemset/problem/1709/D) | `Codeforces` | `1700` | `rorororobot.js` | Key algorithmic application from Day 2026-12-12. |
+| [Long Beautiful Integer](https://codeforces.com/problemset/problem/1268/A) | `Codeforces` | `1700` | `longBeautifulInteger.js` | Key algorithmic application from Day 2026-12-13. |
+| [Mike and gcd problem](https://codeforces.com/problemset/problem/798/C) | `Codeforces` | `1700` | `mikeAndGcdProblem.js` | Key algorithmic application from Day 2026-12-13. |
+| [Road to Cinema](https://codeforces.com/problemset/problem/729/C) | `Codeforces` | `1700` | `roadToCinema.js` | Key algorithmic application from Day 2026-12-13. |
+| [Shohag Loves GCD](https://codeforces.com/problemset/problem/2039/D) | `Codeforces` | `1700` | `shohagLovesGCD.js` | Key algorithmic application from Day 2026-12-13. |
+| [Increasing Subsequence (hard version)](https://codeforces.com/problemset/problem/1157/C2) | `Codeforces` | `1700` | `increasingSubsequenceHardVersion.js` | Key algorithmic application from Day 2026-12-13. |
+| [Refined Product Optimality](https://codeforces.com/problemset/problem/2053/D) | `Codeforces` | `1700` | `refinedProductOptimality.js` | Key algorithmic application from Day 2026-12-13. |
+| [Serval and Parenthesis Sequence](https://codeforces.com/problemset/problem/1153/C) | `Codeforces` | `1700` | `servalAndParenthesisSequence.js` | Key algorithmic application from Day 2026-12-13. |
+| [Very Suspicious](https://codeforces.com/problemset/problem/1670/D) | `Codeforces` | `1700` | `verySuspicious.js` | Key algorithmic application from Day 2026-12-13. |
+| [Iris and Game on the Tree](https://codeforces.com/problemset/problem/2006/A) | `Codeforces` | `1700` | `irisAndGameOnTheTree.js` | Key algorithmic application from Day 2026-12-13. |
+| [Problem with Random Tests](https://codeforces.com/problemset/problem/1743/D) | `Codeforces` | `1700` | `problemWithRandomTests.js` | Key algorithmic application from Day 2026-12-13. |
+| [Yet Another Monster Fight](https://codeforces.com/problemset/problem/1901/D) | `Codeforces` | `1700` | `yetAnotherMonsterFight.js` | Key algorithmic application from Day 2026-12-13. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
