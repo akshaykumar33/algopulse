@@ -1,0 +1,26 @@
+[
+  {
+    "args": ["84532", "34852"],
+    "expected": true
+  },
+  {
+    "args": ["34521", "23415"],
+    "expected": true
+  },
+  {
+    "args": ["12345", "12435"],
+    "expected": false
+  },
+  {
+    "args": ["1", "1"],
+    "expected": true
+  },
+  {
+    "args": ["1", "2"],
+    "expected": false
+  },
+  {
+    "args": ["9876543210", "0123456789"],
+    "expected": true
+  }
+]

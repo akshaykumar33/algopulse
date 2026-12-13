@@ -1,0 +1,22 @@
+[
+  {
+    "args": [[1, 2, 3]],
+    "expected": 6
+  },
+  {
+    "args": [[-10, 9, 20, null, null, 15, 7]],
+    "expected": 42
+  },
+  {
+    "args": [[-3]],
+    "expected": -3
+  },
+  {
+    "args": [[-2, -1]],
+    "expected": -1
+  },
+  {
+    "args": [[5, 4, 8, 11, null, 13, 4, 7, 2, null, null, null, 1]],
+    "expected": 48
+  }
+]
