@@ -303,6 +303,11 @@ function dfsIterative(start, adj, n) {
 | [SlavicG's Favorite Problem](https://codeforces.com/problemset/problem/1760/G) | `Codeforces` | `1700` | `slavicGSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-12. |
 | [Cow and Snacks](https://codeforces.com/problemset/problem/1209/D) | `Codeforces` | `1700` | `cowAndSnacks.js` | Key algorithmic application from Day 2026-12-12. |
 | [Required Length](https://codeforces.com/problemset/problem/1681/D) | `Codeforces` | `1700` | `requiredLength.js` | Key algorithmic application from Day 2026-12-12. |
+| [Minimum Maximum Distance](https://codeforces.com/problemset/problem/1881/F) | `Codeforces` | `1700` | `minimumMaximumDistance.js` | Key algorithmic application from Day 2026-12-13. |
+| [Anadi and Domino](https://codeforces.com/problemset/problem/1210/A) | `Codeforces` | `1700` | `anadiAndDomino.js` | Key algorithmic application from Day 2026-12-13. |
+| [Nephren gives a riddle](https://codeforces.com/problemset/problem/896/A) | `Codeforces` | `1700` | `nephrenGivesARiddle.js` | Key algorithmic application from Day 2026-12-13. |
+| [Iris and Game on the Tree](https://codeforces.com/problemset/problem/2006/A) | `Codeforces` | `1700` | `irisAndGameOnTheTree.js` | Key algorithmic application from Day 2026-12-13. |
+| [Mike and Stamps](https://www.codechef.com/problems/MIKE3) | `CodeChef` | `1903` | `mikeAndStamps.js` | Key algorithmic application from Day 2026-12-13. |
 
 ---
 

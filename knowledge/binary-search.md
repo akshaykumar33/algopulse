@@ -333,6 +333,16 @@ function lowerBound(arr, target) {
 | [Water the Trees](https://codeforces.com/problemset/problem/1661/C) | `Codeforces` | `1700` | `waterTheTrees.js` | Key algorithmic application from Day 2026-12-12. |
 | [Rorororobot](https://codeforces.com/problemset/problem/1709/D) | `Codeforces` | `1700` | `rorororobot.js` | Key algorithmic application from Day 2026-12-12. |
 | [Bear and Prime Numbers](https://codeforces.com/problemset/problem/385/C) | `Codeforces` | `1700` | `bearAndPrimeNumbers.js` | Key algorithmic application from Day 2026-12-12. |
+| [Climbing the Tree](https://codeforces.com/problemset/problem/1810/D) | `Codeforces` | `1700` | `climbingTheTree.js` | Key algorithmic application from Day 2026-12-13. |
+| [Constructing Tests](https://codeforces.com/problemset/problem/938/C) | `Codeforces` | `1700` | `constructingTests.js` | Key algorithmic application from Day 2026-12-13. |
+| [Ciel and Robot](https://codeforces.com/problemset/problem/321/A) | `Codeforces` | `1700` | `cielAndRobot.js` | Key algorithmic application from Day 2026-12-13. |
+| [Save Energy!](https://codeforces.com/problemset/problem/936/A) | `Codeforces` | `1700` | `saveEnergy.js` | Key algorithmic application from Day 2026-12-13. |
+| [Road to Cinema](https://codeforces.com/problemset/problem/729/C) | `Codeforces` | `1700` | `roadToCinema.js` | Key algorithmic application from Day 2026-12-13. |
+| [Refined Product Optimality](https://codeforces.com/problemset/problem/2053/D) | `Codeforces` | `1700` | `refinedProductOptimality.js` | Key algorithmic application from Day 2026-12-13. |
+| [Nephren gives a riddle](https://codeforces.com/problemset/problem/896/A) | `Codeforces` | `1700` | `nephrenGivesARiddle.js` | Key algorithmic application from Day 2026-12-13. |
+| [The Tower is Going Home](https://codeforces.com/problemset/problem/1044/A) | `Codeforces` | `1700` | `theTowerIsGoingHome.js` | Key algorithmic application from Day 2026-12-13. |
+| [Very Suspicious](https://codeforces.com/problemset/problem/1670/D) | `Codeforces` | `1700` | `verySuspicious.js` | Key algorithmic application from Day 2026-12-13. |
+| [Yet Another Monster Fight](https://codeforces.com/problemset/problem/1901/D) | `Codeforces` | `1700` | `yetAnotherMonsterFight.js` | Key algorithmic application from Day 2026-12-13. |
 
 ---
 

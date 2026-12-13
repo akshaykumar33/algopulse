@@ -354,6 +354,8 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [Long Inversions](https://codeforces.com/problemset/problem/1955/E) | `Codeforces` | `1700` | `longInversions.js` | Key algorithmic application from Day 2026-12-12. |
 | [Ira and Flamenco](https://codeforces.com/problemset/problem/1833/F) | `Codeforces` | `1700` | `iraAndFlamenco.js` | Key algorithmic application from Day 2026-12-12. |
 | [Nezzar and Symmetric Array](https://codeforces.com/problemset/problem/1478/C) | `Codeforces` | `1700` | `nezzarAndSymmetricArray.js` | Key algorithmic application from Day 2026-12-12. |
+| [Road to Cinema](https://codeforces.com/problemset/problem/729/C) | `Codeforces` | `1700` | `roadToCinema.js` | Key algorithmic application from Day 2026-12-13. |
+| [Refined Product Optimality](https://codeforces.com/problemset/problem/2053/D) | `Codeforces` | `1700` | `refinedProductOptimality.js` | Key algorithmic application from Day 2026-12-13. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

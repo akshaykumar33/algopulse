@@ -755,6 +755,24 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Bear and Prime Numbers](https://codeforces.com/problemset/problem/385/C) | `Codeforces` | `1700` | `bearAndPrimeNumbers.js` | Key algorithmic application from Day 2026-12-12. |
 | [Monoblock](https://codeforces.com/problemset/problem/1715/C) | `Codeforces` | `1700` | `monoblock.js` | Key algorithmic application from Day 2026-12-12. |
 | [Nezzar and Symmetric Array](https://codeforces.com/problemset/problem/1478/C) | `Codeforces` | `1700` | `nezzarAndSymmetricArray.js` | Key algorithmic application from Day 2026-12-12. |
+| [About Bacteria](https://codeforces.com/problemset/problem/198/A) | `Codeforces` | `1700` | `aboutBacteria.js` | Key algorithmic application from Day 2026-12-13. |
+| [Superhero Battle](https://codeforces.com/problemset/problem/1141/E) | `Codeforces` | `1700` | `superheroBattle.js` | Key algorithmic application from Day 2026-12-13. |
+| [Climbing the Tree](https://codeforces.com/problemset/problem/1810/D) | `Codeforces` | `1700` | `climbingTheTree.js` | Key algorithmic application from Day 2026-12-13. |
+| [XOR Equation](https://codeforces.com/problemset/problem/627/A) | `Codeforces` | `1700` | `xOREquation.js` | Key algorithmic application from Day 2026-12-13. |
+| [Ciel and Robot](https://codeforces.com/problemset/problem/321/A) | `Codeforces` | `1700` | `cielAndRobot.js` | Key algorithmic application from Day 2026-12-13. |
+| [Save Energy!](https://codeforces.com/problemset/problem/936/A) | `Codeforces` | `1700` | `saveEnergy.js` | Key algorithmic application from Day 2026-12-13. |
+| [Shohag Loves GCD](https://codeforces.com/problemset/problem/2039/D) | `Codeforces` | `1700` | `shohagLovesGCD.js` | Key algorithmic application from Day 2026-12-13. |
+| [Iterated Linear Function](https://codeforces.com/problemset/problem/678/D) | `Codeforces` | `1700` | `iteratedLinearFunction.js` | Key algorithmic application from Day 2026-12-13. |
+| [k-th equality](https://codeforces.com/problemset/problem/1835/A) | `Codeforces` | `1700` | `kThEquality.js` | Key algorithmic application from Day 2026-12-13. |
+| [Hit Ball](https://codeforces.com/problemset/problem/203/D) | `Codeforces` | `1700` | `hitBall.js` | Key algorithmic application from Day 2026-12-13. |
+| [Efim and Strange Grade](https://codeforces.com/problemset/problem/718/A) | `Codeforces` | `1700` | `efimAndStrangeGrade.js` | Key algorithmic application from Day 2026-12-13. |
+| [Refined Product Optimality](https://codeforces.com/problemset/problem/2053/D) | `Codeforces` | `1700` | `refinedProductOptimality.js` | Key algorithmic application from Day 2026-12-13. |
+| [Short Task](https://codeforces.com/problemset/problem/1512/G) | `Codeforces` | `1700` | `shortTask.js` | Key algorithmic application from Day 2026-12-13. |
+| [Average Superhero Gang Power ](https://codeforces.com/problemset/problem/1111/B) | `Codeforces` | `1700` | `averageSuperheroGangPower.js` | Key algorithmic application from Day 2026-12-13. |
+| [Very Suspicious](https://codeforces.com/problemset/problem/1670/D) | `Codeforces` | `1700` | `verySuspicious.js` | Key algorithmic application from Day 2026-12-13. |
+| [Headquarters](https://codeforces.com/problemset/problem/183/A) | `Codeforces` | `1700` | `headquarters.js` | Key algorithmic application from Day 2026-12-13. |
+| [Cross Coloring](https://codeforces.com/problemset/problem/1644/D) | `Codeforces` | `1700` | `crossColoring.js` | Key algorithmic application from Day 2026-12-13. |
+| [Yet Another Monster Fight](https://codeforces.com/problemset/problem/1901/D) | `Codeforces` | `1700` | `yetAnotherMonsterFight.js` | Key algorithmic application from Day 2026-12-13. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
