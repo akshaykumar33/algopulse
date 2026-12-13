@@ -1,0 +1,10 @@
+[
+  {
+    "input": "4\n3\nacb\nabc\n5\nacbcb\nccbab\n5\nabacc\ncbcaa\n9\nabcbaabcb\nabcbaabcb\n",
+    "output": "No\nYes\nNo\nYes"
+  },
+  {
+    "input": "4\n1\na\na\n1\na\nc\n5\nacbac\ncabca\n5\naacbc\ncacba\n",
+    "output": "Yes\nNo\nNo\nYes"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "args": [1],
+    "expected": 5
+  },
+  {
+    "args": [2],
+    "expected": 10
+  },
+  {
+    "args": [5],
+    "expected": 68
+  },
+  {
+    "args": [20000],
+    "expected": 759959057
+  }
+]

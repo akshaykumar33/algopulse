@@ -1,0 +1,10 @@
+[
+  {
+    "input": "4\n3\n-1 0\n0 1\n3 5\n1\n0 1\n3\n-2 -1\n-2 -1\n-2 0\n4\n4 6\n3 5\n-1 1\n1 2",
+    "output": "9\nR+L+R+L+R+L+R+L+R+\n0\n\n1\nR+\n13\nL-R-L-L-L-L-R-R-R-R-L+R+L+"
+  },
+  {
+    "input": "3\n1\n-5 5\n2\n0 1\n0 1\n2\n0 1\n-2 2\n",
+    "output": "0\n\n0\n\n3\nL-L-R+"
+  }
+]
