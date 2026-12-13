@@ -1,0 +1,26 @@
+[
+  {
+    "input": "3 4",
+    "output": "12"
+  },
+  {
+    "input": "4 1",
+    "output": "2"
+  },
+  {
+    "input": "1 2",
+    "output": "2"
+  },
+  {
+    "input": "1 1\n",
+    "output": "2"
+  },
+  {
+    "input": "2 4\n",
+    "output": "2"
+  },
+  {
+    "input": "1000 2000\n",
+    "output": "2"
+  }
+]

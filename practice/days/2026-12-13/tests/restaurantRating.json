@@ -1,0 +1,14 @@
+[
+  {
+    "input": "10\n1 1\n1 7\n2\n1 9\n1 21\n1 8\n1 5\n2\n1 9\n2\n",
+    "output": "No reviews yet\n9\n9"
+  },
+  {
+    "input": "9\n2\n1 5\n2\n1 3\n2\n1 10\n2\n1 10\n1 10\n",
+    "output": "No reviews yet\nNo reviews yet\nNo reviews yet\n10"
+  },
+  {
+    "input": "8\n1 1000000000\n1 1\n1 500000000\n2\n1 250000000\n1 750000000\n1 600000000\n2\n",
+    "output": "1000000000\n750000000"
+  }
+]

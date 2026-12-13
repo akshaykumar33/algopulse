@@ -1,0 +1,30 @@
+[
+  {
+    "input": "2 2\nRU",
+    "output": "Yes"
+  },
+  {
+    "input": "1 2\nRU",
+    "output": "No"
+  },
+  {
+    "input": "-1 1000000000\nLRRLU",
+    "output": "Yes"
+  },
+  {
+    "input": "0 0\nD",
+    "output": "Yes"
+  },
+  {
+    "input": "0 1\nUDLR\n",
+    "output": "Yes"
+  },
+  {
+    "input": "2 2\nUDLR\n",
+    "output": "No"
+  },
+  {
+    "input": "-1000000000 -1000000000\nLD\n",
+    "output": "Yes"
+  }
+]

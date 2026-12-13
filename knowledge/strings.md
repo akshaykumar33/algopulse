@@ -244,6 +244,10 @@ function isPalindrome(s) {
 | [String Transformation 1](https://codeforces.com/problemset/problem/1383/A) | `Codeforces` | `1700` | `stringTransformation1.js` | Key algorithmic application from Day 2026-12-12. |
 | [The Smallest String Concatenation](https://codeforces.com/problemset/problem/632/C) | `Codeforces` | `1700` | `theSmallestStringConcatenation.js` | Key algorithmic application from Day 2026-12-12. |
 | [Novice's Mistake](https://codeforces.com/problemset/problem/1992/E) | `Codeforces` | `1700` | `noviceSMistake.js` | Key algorithmic application from Day 2026-12-12. |
+| [Long Beautiful Integer](https://codeforces.com/problemset/problem/1268/A) | `Codeforces` | `1700` | `longBeautifulInteger.js` | Key algorithmic application from Day 2026-12-13. |
+| [Periodic integer number](https://codeforces.com/problemset/problem/1219/C) | `Codeforces` | `1700` | `periodicIntegerNumber.js` | Key algorithmic application from Day 2026-12-13. |
+| [Correct Bracket Sequence Editor](https://codeforces.com/problemset/problem/670/E) | `Codeforces` | `1700` | `correctBracketSequenceEditor.js` | Key algorithmic application from Day 2026-12-13. |
+| [Serval and Parenthesis Sequence](https://codeforces.com/problemset/problem/1153/C) | `Codeforces` | `1700` | `servalAndParenthesisSequence.js` | Key algorithmic application from Day 2026-12-13. |
 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) | `LeetCode` | `Hard` | `smallestBalancedSplitQueries.js` | Only 351 distinct letter ranges exist, so memoize per range. For a range, f(i) = leftDistinct - rightDistinct is nondecreasing and only jumps at first/last occurrences, so the smallest zero lies in {0, first[c], last[c]}: O(351 * 52 * 26) total, independent of q. |
 
 

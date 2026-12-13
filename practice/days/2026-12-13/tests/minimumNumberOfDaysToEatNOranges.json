@@ -1,0 +1,8 @@
+[
+  { "args": [10], "expected": 4 },
+  { "args": [6], "expected": 3 },
+  { "args": [1], "expected": 1 },
+  { "args": [2], "expected": 2 },
+  { "args": [3], "expected": 2 },
+  { "args": [9], "expected": 3 }
+]

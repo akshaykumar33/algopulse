@@ -202,6 +202,8 @@ function missingNumber(nums) {
 | [0, 1, 2, Tree!](https://codeforces.com/problemset/problem/1950/F) | `Codeforces` | `1700` | `p012Tree.js` | Key algorithmic application from Day 2026-12-12. |
 | [SlavicG's Favorite Problem](https://codeforces.com/problemset/problem/1760/G) | `Codeforces` | `1700` | `slavicGSFavoriteProblem.js` | Key algorithmic application from Day 2026-12-12. |
 | [Moamen and XOR](https://codeforces.com/problemset/problem/1557/C) | `Codeforces` | `1700` | `moamenAndXOR.js` | Key algorithmic application from Day 2026-12-12. |
+| [Bicolorings](https://codeforces.com/problemset/problem/1051/D) | `Codeforces` | `1700` | `bicolorings.js` | Key algorithmic application from Day 2026-12-13. |
+| [Mike and Stamps](https://www.codechef.com/problems/MIKE3) | `CodeChef` | `1903` | `mikeAndStamps.js` | Key algorithmic application from Day 2026-12-13. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

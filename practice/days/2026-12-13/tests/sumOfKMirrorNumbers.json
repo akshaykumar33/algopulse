@@ -1,0 +1,7 @@
+[
+  { "args": [2, 5], "expected": 25 },
+  { "args": [3, 7], "expected": 499 },
+  { "args": [7, 17], "expected": 20379000 },
+  { "args": [2, 1], "expected": 1 },
+  { "args": [9, 1], "expected": 1 }
+]

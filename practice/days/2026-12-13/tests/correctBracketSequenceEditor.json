@@ -1,0 +1,22 @@
+[
+  {
+    "input": "8 4 5\n(())()()\nRDLD",
+    "output": "()"
+  },
+  {
+    "input": "12 5 3\n((()())(()))\nRRDLD",
+    "output": "(()(()))"
+  },
+  {
+    "input": "8 8 8\n(())()()\nLLLLLLDD",
+    "output": "()()"
+  },
+  {
+    "input": "2 1 1\n()\nR\n",
+    "output": "()"
+  },
+  {
+    "input": "4 3 4\n(())\nLLD\n",
+    "output": "()"
+  }
+]
