@@ -1,0 +1,23 @@
+[
+  {
+    "args": [
+      ["Graph", "shortestPath", "shortestPath", "addEdge", "shortestPath"],
+      [[4, [[0, 2, 5], [0, 1, 2], [1, 2, 1], [3, 0, 3]]], [3, 2], [0, 3], [[1, 3, 4]], [0, 3]]
+    ],
+    "expected": [null, 6, -1, null, 6]
+  },
+  {
+    "args": [
+      ["Graph", "shortestPath", "addEdge", "shortestPath", "addEdge", "shortestPath"],
+      [[3, []], [0, 2], [[0, 1, 5]], [0, 1], [[1, 2, 7]], [0, 2]]
+    ],
+    "expected": [null, -1, null, 5, null, 12]
+  },
+  {
+    "args": [
+      ["Graph", "shortestPath"],
+      [[1, []], [0, 0]]
+    ],
+    "expected": [null, 0]
+  }
+]
