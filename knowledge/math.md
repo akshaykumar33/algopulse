@@ -773,6 +773,7 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Headquarters](https://codeforces.com/problemset/problem/183/A) | `Codeforces` | `1700` | `headquarters.js` | Key algorithmic application from Day 2026-12-13. |
 | [Cross Coloring](https://codeforces.com/problemset/problem/1644/D) | `Codeforces` | `1700` | `crossColoring.js` | Key algorithmic application from Day 2026-12-13. |
 | [Yet Another Monster Fight](https://codeforces.com/problemset/problem/1901/D) | `Codeforces` | `1700` | `yetAnotherMonsterFight.js` | Key algorithmic application from Day 2026-12-13. |
+| [Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | `LeetCode` | `Medium` | `countPairsWithEqualDigitSumAndIndexGap.js` | Digit sum of values up to 1e9 is at most 81, so bucket by it. Sweep j and admit index j-d into the count table just before querying: this enforces the gap j-i >= d in O(n). Total pairs reach ~5e9, still a safe Number. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
