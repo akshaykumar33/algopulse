@@ -1,0 +1,18 @@
+[
+  {
+    "input": "3\nUR\nUL\nULDR",
+    "output": "9"
+  },
+  {
+    "input": "2\nDR\nDL",
+    "output": "4"
+  },
+  {
+    "input": "1\nULDR\n",
+    "output": "4"
+  },
+  {
+    "input": "1\nUL\n",
+    "output": "2"
+  }
+]
