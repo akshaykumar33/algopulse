@@ -366,6 +366,8 @@ dp.fill(-1); // Memoization sentinel
 | [Moamen and XOR](https://codeforces.com/problemset/problem/1557/C) | `Codeforces` | `1700` | `moamenAndXOR.js` | Key algorithmic application from Day 2026-12-12. |
 | [Required Length](https://codeforces.com/problemset/problem/1681/D) | `Codeforces` | `1700` | `requiredLength.js` | Key algorithmic application from Day 2026-12-12. |
 | [Bear and Prime Numbers](https://codeforces.com/problemset/problem/385/C) | `Codeforces` | `1700` | `bearAndPrimeNumbers.js` | Key algorithmic application from Day 2026-12-12. |
+| [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | `LeetCode` | `Easy` | `longestSubsequenceWithPrimeDifferencesI.js` | `dp[i] = 1 + max dp[j]` over prime gaps `i-j` (sieve up to n); values are irrelevant and the smallest prime gap is 2, so the answer collapses to `ceil(n/2)`. |
+| [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | `LeetCode` | `Medium` | `longestSubsequenceWithPrimeDifferencesII.js` | n <= 1000 allows O(n^2) LIS-style DP; sieve only up to max-min (<= 1e7, a 10 MB Uint8Array) so every abs(a_i - a_j) primality test is O(1). |
 
 ---
 

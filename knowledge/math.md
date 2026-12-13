@@ -755,6 +755,7 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Bear and Prime Numbers](https://codeforces.com/problemset/problem/385/C) | `Codeforces` | `1700` | `bearAndPrimeNumbers.js` | Key algorithmic application from Day 2026-12-12. |
 | [Monoblock](https://codeforces.com/problemset/problem/1715/C) | `Codeforces` | `1700` | `monoblock.js` | Key algorithmic application from Day 2026-12-12. |
 | [Nezzar and Symmetric Array](https://codeforces.com/problemset/problem/1478/C) | `Codeforces` | `1700` | `nezzarAndSymmetricArray.js` | Key algorithmic application from Day 2026-12-12. |
+| [Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | `LeetCode` | `Medium` | `countPairsWithEqualDigitSumAndIndexGap.js` | Digit sum of values up to 1e9 is at most 81, so bucket by it. Sweep j and admit index j-d into the count table just before querying: this enforces the gap j-i >= d in O(n). Total pairs reach ~5e9, still a safe Number. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
