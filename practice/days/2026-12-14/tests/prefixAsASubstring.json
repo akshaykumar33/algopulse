@@ -1,0 +1,10 @@
+[
+  {
+    "input": "3\nab\nbc\nabc\naa\nbb\nab\naab\nacb\nbcaabacbc",
+    "output": "5\n3\n10"
+  },
+  {
+    "input": "3\na\nb\nc\naa\naa\naa\nab\nbc\nab\n",
+    "output": "0\n3\n3"
+  }
+]
