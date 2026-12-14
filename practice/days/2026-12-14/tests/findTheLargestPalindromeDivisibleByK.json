@@ -1,0 +1,9 @@
+[
+  { "args": [3, 5], "expected": "595" },
+  { "args": [1, 4], "expected": "8" },
+  { "args": [5, 6], "expected": "89898" },
+  { "args": [1, 7], "expected": "7" },
+  { "args": [2, 7], "expected": "77" },
+  { "args": [4, 8], "expected": "8888" },
+  { "args": [6, 9], "expected": "999999" }
+]

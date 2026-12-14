@@ -1,0 +1,7 @@
+[
+  { "args": [1, 2], "expected": "01" },
+  { "args": [2, 2], "expected": "00110" },
+  { "args": [1, 1], "expected": "0" },
+  { "args": [2, 1], "expected": "00" },
+  { "args": [1, 5], "expected": "01234" }
+]

@@ -1,0 +1,7 @@
+[
+  { "args": ["103301"], "expected": 2 },
+  { "args": ["0000000"], "expected": 21 },
+  { "args": ["9999900000"], "expected": 2 },
+  { "args": ["1234"], "expected": 0 },
+  { "args": ["12321"], "expected": 1 }
+]

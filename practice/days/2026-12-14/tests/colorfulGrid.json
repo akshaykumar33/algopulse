@@ -1,0 +1,10 @@
+[
+  {
+    "input": "5\n4 5 11\n3 3 2\n3 4 1000000000\n3 3 12588\n4 4 8",
+    "output": "YES\nR R B B\nR R R R\nB B B R\nR R B B\nR B B R B\nR B B B B\nB B R R R\nNO\nNO\nYES\nR B\nB B\nB R\nB B R\nR B B\nYES\nB B R\nR B R\nB R R\nR R B\nB R R B\nB B B B\nB R R R"
+  },
+  {
+    "input": "3\n3 3 4\n3 3 6\n3 3 5",
+    "output": "YES\nR B\nR R\nR B\nR R B\nR B R\nYES\nR B\nB R\nR B\nR R B\nR B R\nNO"
+  }
+]
