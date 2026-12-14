@@ -1,0 +1,26 @@
+[
+  {
+    "input": "a6 b4 c8 a8",
+    "output": "CHECKMATE"
+  },
+  {
+    "input": "a6 c4 b6 b8",
+    "output": "OTHER"
+  },
+  {
+    "input": "a2 b1 a3 a1",
+    "output": "OTHER"
+  },
+  {
+    "input": "a7 b7 c6 a8",
+    "output": "CHECKMATE"
+  },
+  {
+    "input": "a1 a2 c3 a3",
+    "output": "CHECKMATE"
+  },
+  {
+    "input": "b1 h3 c1 a3",
+    "output": "OTHER"
+  }
+]

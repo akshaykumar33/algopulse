@@ -1,0 +1,23 @@
+[
+  {
+    "args": [
+      ["MyCalendarThree","book","book","book","book","book","book"],
+      [[],[10,20],[50,60],[10,40],[5,15],[5,10],[25,55]]
+    ],
+    "expected": [null, 1, 1, 2, 3, 3, 3]
+  },
+  {
+    "args": [
+      ["MyCalendarThree","book","book","book"],
+      [[],[0,1000000000],[0,1],[999999999,1000000000]]
+    ],
+    "expected": [null, 1, 2, 2]
+  },
+  {
+    "args": [
+      ["MyCalendarThree","book","book","book"],
+      [[],[1,5],[5,10],[1,10]]
+    ],
+    "expected": [null, 1, 1, 2]
+  }
+]

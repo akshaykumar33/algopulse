@@ -1,0 +1,8 @@
+[
+  { "args": ["abcdefg", "bcdffg"], "expected": 1 },
+  { "args": ["ababbababa", "bacaba"], "expected": 4 },
+  { "args": ["abcd", "dba"], "expected": -1 },
+  { "args": ["dde", "d"], "expected": 0 },
+  { "args": ["abcde", "cde"], "expected": 2 },
+  { "args": ["xab", "ac"], "expected": 1 }
+]
