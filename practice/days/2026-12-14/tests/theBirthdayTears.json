@@ -1,0 +1,10 @@
+[
+  {
+    "input": "2\naacabbaa\naab",
+    "output": "2\n-1"
+  },
+  {
+    "input": "6\na\nab\nabc\naabb\nabaa\naaaa",
+    "output": "0\n1\n-1\n1\n1\n0"
+  }
+]

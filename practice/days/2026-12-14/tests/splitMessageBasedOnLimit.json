@@ -1,0 +1,22 @@
+[
+  {
+    "args": ["this is really a very awesome message", 9],
+    "expected": ["thi<1/14>","s i<2/14>","s r<3/14>","eal<4/14>","ly <5/14>","a v<6/14>","ery<7/14>"," aw<8/14>","eso<9/14>","me<10/14>"," m<11/14>","es<12/14>","sa<13/14>","ge<14/14>"]
+  },
+  {
+    "args": ["short message", 15],
+    "expected": ["short mess<1/2>","age<2/2>"]
+  },
+  {
+    "args": ["a", 5],
+    "expected": []
+  },
+  {
+    "args": ["a", 6],
+    "expected": ["a<1/1>"]
+  },
+  {
+    "args": ["abcdefghij", 7],
+    "expected": ["ab<1/5>","cd<2/5>","ef<3/5>","gh<4/5>","ij<5/5>"]
+  }
+]

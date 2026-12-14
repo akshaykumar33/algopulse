@@ -1,0 +1,10 @@
+[
+  {
+    "input": "1\n4\ngrace graceful disgraceful gracefully",
+    "output": "grace"
+  },
+  {
+    "input": "3\n2\nabcd dcba\n3\nzba baz azb\n2\naaa aaaaa",
+    "output": "a\na\naaa"
+  }
+]

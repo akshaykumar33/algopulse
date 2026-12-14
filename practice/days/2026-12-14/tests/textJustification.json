@@ -1,0 +1,7 @@
+[
+  { "args": [["This", "is", "an", "example", "of", "text", "justification."], 16], "expected": ["This    is    an", "example  of text", "justification.  "] },
+  { "args": [["What", "must", "be", "acknowledgment", "shall", "be"], 16], "expected": ["What   must   be", "acknowledgment  ", "shall be        "] },
+  { "args": [["Science", "is", "what", "we", "understand", "well", "enough", "to", "explain", "to", "a", "computer.", "Art", "is", "everything", "else", "we", "do"], 20], "expected": ["Science  is  what we", "understand      well", "enough to explain to", "a  computer.  Art is", "everything  else  we", "do                  "] },
+  { "args": [["a"], 1], "expected": ["a"] },
+  { "args": [["ab", "cd"], 5], "expected": ["ab cd"] }
+]

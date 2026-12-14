@@ -1,0 +1,22 @@
+[
+  {
+    "input": "5 6",
+    "output": "Possible\n2 5\n3 2\n5 1\n3 4\n4 1\n5 4"
+  },
+  {
+    "input": "6 12",
+    "output": "Impossible"
+  },
+  {
+    "input": "1 1",
+    "output": "Impossible"
+  },
+  {
+    "input": "2 1",
+    "output": "Possible\n1 2"
+  },
+  {
+    "input": "2 2",
+    "output": "Impossible"
+  }
+]
