@@ -486,6 +486,16 @@ function backtrack(index, currentSum, target, arr) {
 | [Average Superhero Gang Power ](https://codeforces.com/problemset/problem/1111/B) | `Codeforces` | `1700` | `averageSuperheroGangPower.js` | Key algorithmic application from Day 2026-12-13. |
 | [Very Suspicious](https://codeforces.com/problemset/problem/1670/D) | `Codeforces` | `1700` | `verySuspicious.js` | Key algorithmic application from Day 2026-12-13. |
 | [Problem with Random Tests](https://codeforces.com/problemset/problem/1743/D) | `Codeforces` | `1700` | `problemWithRandomTests.js` | Key algorithmic application from Day 2026-12-13. |
+| [Promising String (easy version)](https://codeforces.com/problemset/problem/1660/F1) | `Codeforces` | `1700` | `promisingStringEasyVersion.js` | Key algorithmic application from Day 2026-12-14. |
+| [Relatively Prime Graph](https://codeforces.com/problemset/problem/1009/D) | `Codeforces` | `1700` | `relativelyPrimeGraph.js` | Key algorithmic application from Day 2026-12-14. |
+| [Meta-set](https://codeforces.com/problemset/problem/1735/D) | `Codeforces` | `1700` | `metaSet.js` | Key algorithmic application from Day 2026-12-14. |
+| [Chopping Carrots (Easy Version)](https://codeforces.com/problemset/problem/1706/D1) | `Codeforces` | `1700` | `choppingCarrotsEasyVersion.js` | Key algorithmic application from Day 2026-12-14. |
+| [Five Dimensional Points](https://codeforces.com/problemset/problem/850/A) | `Codeforces` | `1700` | `fiveDimensionalPoints.js` | Key algorithmic application from Day 2026-12-14. |
+| [Gardening Friends](https://codeforces.com/problemset/problem/1822/F) | `Codeforces` | `1700` | `gardeningFriends.js` | Key algorithmic application from Day 2026-12-14. |
+| [Three Logos](https://codeforces.com/problemset/problem/581/D) | `Codeforces` | `1700` | `threeLogos.js` | Key algorithmic application from Day 2026-12-14. |
+| [Masha and geometric depression](https://codeforces.com/problemset/problem/789/B) | `Codeforces` | `1700` | `mashaAndGeometricDepression.js` | Key algorithmic application from Day 2026-12-14. |
+| [Marcin and Training Camp](https://codeforces.com/problemset/problem/1210/B) | `Codeforces` | `1700` | `marcinAndTrainingCamp.js` | Key algorithmic application from Day 2026-12-14. |
+| [Platforms](https://codeforces.com/problemset/problem/18/B) | `Codeforces` | `1700` | `platforms.js` | Key algorithmic application from Day 2026-12-14. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

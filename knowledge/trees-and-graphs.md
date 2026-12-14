@@ -308,6 +308,10 @@ function dfsIterative(start, adj, n) {
 | [Nephren gives a riddle](https://codeforces.com/problemset/problem/896/A) | `Codeforces` | `1700` | `nephrenGivesARiddle.js` | Key algorithmic application from Day 2026-12-13. |
 | [Iris and Game on the Tree](https://codeforces.com/problemset/problem/2006/A) | `Codeforces` | `1700` | `irisAndGameOnTheTree.js` | Key algorithmic application from Day 2026-12-13. |
 | [Mike and Stamps](https://www.codechef.com/problems/MIKE3) | `CodeChef` | `1903` | `mikeAndStamps.js` | Key algorithmic application from Day 2026-12-13. |
+| [Relatively Prime Graph](https://codeforces.com/problemset/problem/1009/D) | `Codeforces` | `1700` | `relativelyPrimeGraph.js` | Key algorithmic application from Day 2026-12-14. |
+| [Penchick and Desert Rabbit](https://codeforces.com/problemset/problem/2031/D) | `Codeforces` | `1700` | `penchickAndDesertRabbit.js` | Key algorithmic application from Day 2026-12-14. |
+| [Pavel and barbecue](https://codeforces.com/problemset/problem/756/A) | `Codeforces` | `1700` | `pavelAndBarbecue.js` | Key algorithmic application from Day 2026-12-14. |
+| [Gardening Friends](https://codeforces.com/problemset/problem/1822/F) | `Codeforces` | `1700` | `gardeningFriends.js` | Key algorithmic application from Day 2026-12-14. |
 
 ---
 

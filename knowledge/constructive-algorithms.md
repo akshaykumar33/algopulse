@@ -487,6 +487,15 @@ function constructMatrix(n, m) {
 | [Shohag Loves GCD](https://codeforces.com/problemset/problem/2039/D) | `Codeforces` | `1700` | `shohagLovesGCD.js` | Key algorithmic application from Day 2026-12-13. |
 | [Iris and Game on the Tree](https://codeforces.com/problemset/problem/2006/A) | `Codeforces` | `1700` | `irisAndGameOnTheTree.js` | Key algorithmic application from Day 2026-12-13. |
 | [Headquarters](https://codeforces.com/problemset/problem/183/A) | `Codeforces` | `1700` | `headquarters.js` | Key algorithmic application from Day 2026-12-13. |
+| [Relatively Prime Graph](https://codeforces.com/problemset/problem/1009/D) | `Codeforces` | `1700` | `relativelyPrimeGraph.js` | Key algorithmic application from Day 2026-12-14. |
+| [Parity Game](https://codeforces.com/problemset/problem/297/A) | `Codeforces` | `1700` | `parityGame.js` | Key algorithmic application from Day 2026-12-14. |
+| [Colorful Grid](https://codeforces.com/problemset/problem/1898/C) | `Codeforces` | `1700` | `colorfulGrid.js` | Key algorithmic application from Day 2026-12-14. |
+| [Lexicographically Largest](https://codeforces.com/problemset/problem/1930/C) | `Codeforces` | `1700` | `lexicographicallyLargest.js` | Key algorithmic application from Day 2026-12-14. |
+| [Chopping Carrots (Easy Version)](https://codeforces.com/problemset/problem/1706/D1) | `Codeforces` | `1700` | `choppingCarrotsEasyVersion.js` | Key algorithmic application from Day 2026-12-14. |
+| [Pavel and barbecue](https://codeforces.com/problemset/problem/756/A) | `Codeforces` | `1700` | `pavelAndBarbecue.js` | Key algorithmic application from Day 2026-12-14. |
+| [Simple Permutation](https://codeforces.com/problemset/problem/2089/A) | `Codeforces` | `1700` | `simplePermutation.js` | Key algorithmic application from Day 2026-12-14. |
+| [Balanced Removals (Easier)](https://codeforces.com/problemset/problem/1237/C1) | `Codeforces` | `1700` | `balancedRemovalsEasier.js` | Key algorithmic application from Day 2026-12-14. |
+| [Three Logos](https://codeforces.com/problemset/problem/581/D) | `Codeforces` | `1700` | `threeLogos.js` | Key algorithmic application from Day 2026-12-14. |
 
 ---
 

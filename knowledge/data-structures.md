@@ -336,6 +336,14 @@ class MinHeap {
 | [Correct Bracket Sequence Editor](https://codeforces.com/problemset/problem/670/E) | `Codeforces` | `1700` | `correctBracketSequenceEditor.js` | Key algorithmic application from Day 2026-12-13. |
 | [Refined Product Optimality](https://codeforces.com/problemset/problem/2053/D) | `Codeforces` | `1700` | `refinedProductOptimality.js` | Key algorithmic application from Day 2026-12-13. |
 | [Cross Coloring](https://codeforces.com/problemset/problem/1644/D) | `Codeforces` | `1700` | `crossColoring.js` | Key algorithmic application from Day 2026-12-13. |
+| [Yet Another Monster Killing Problem](https://codeforces.com/problemset/problem/1257/D) | `Codeforces` | `1700` | `yetAnotherMonsterKillingProblem.js` | Key algorithmic application from Day 2026-12-14. |
+| [Lexicographically Largest](https://codeforces.com/problemset/problem/1930/C) | `Codeforces` | `1700` | `lexicographicallyLargest.js` | Key algorithmic application from Day 2026-12-14. |
+| [Tokitsukaze and Meeting](https://codeforces.com/problemset/problem/1677/B) | `Codeforces` | `1700` | `tokitsukazeAndMeeting.js` | Key algorithmic application from Day 2026-12-14. |
+| [Penchick and Desert Rabbit](https://codeforces.com/problemset/problem/2031/D) | `Codeforces` | `1700` | `penchickAndDesertRabbit.js` | Key algorithmic application from Day 2026-12-14. |
+| [Meta-set](https://codeforces.com/problemset/problem/1735/D) | `Codeforces` | `1700` | `metaSet.js` | Key algorithmic application from Day 2026-12-14. |
+| [Ones and Twos](https://codeforces.com/problemset/problem/1896/D) | `Codeforces` | `1700` | `onesAndTwos.js` | Key algorithmic application from Day 2026-12-14. |
+| [Riverside Curio](https://codeforces.com/problemset/problem/924/C) | `Codeforces` | `1700` | `riversideCurio.js` | Key algorithmic application from Day 2026-12-14. |
+| [String Deletion](https://codeforces.com/problemset/problem/1430/D) | `Codeforces` | `1700` | `stringDeletion.js` | Key algorithmic application from Day 2026-12-14. |
 
 ---
 

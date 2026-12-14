@@ -377,6 +377,12 @@ dp.fill(-1); // Memoization sentinel
 | [Mike and Stamps](https://www.codechef.com/problems/MIKE3) | `CodeChef` | `1903` | `mikeAndStamps.js` | Key algorithmic application from Day 2026-12-13. |
 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | `LeetCode` | `Easy` | `longestSubsequenceWithPrimeDifferencesI.js` | `dp[i] = 1 + max dp[j]` over prime gaps `i-j` (sieve up to n); values are irrelevant and the smallest prime gap is 2, so the answer collapses to `ceil(n/2)`. |
 | [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | `LeetCode` | `Medium` | `longestSubsequenceWithPrimeDifferencesII.js` | n <= 1000 allows O(n^2) LIS-style DP; sieve only up to max-min (<= 1e7, a 10 MB Uint8Array) so every abs(a_i - a_j) primality test is O(1). |
+| [Yet Another Monster Killing Problem](https://codeforces.com/problemset/problem/1257/D) | `Codeforces` | `1700` | `yetAnotherMonsterKillingProblem.js` | Key algorithmic application from Day 2026-12-14. |
+| [Penchick and Desert Rabbit](https://codeforces.com/problemset/problem/2031/D) | `Codeforces` | `1700` | `penchickAndDesertRabbit.js` | Key algorithmic application from Day 2026-12-14. |
+| [Omkar and Bed Wars](https://codeforces.com/problemset/problem/1392/D) | `Codeforces` | `1700` | `omkarAndBedWars.js` | Key algorithmic application from Day 2026-12-14. |
+| [Animals](https://codeforces.com/problemset/problem/35/D) | `Codeforces` | `1700` | `animals.js` | Key algorithmic application from Day 2026-12-14. |
+| [Riverside Curio](https://codeforces.com/problemset/problem/924/C) | `Codeforces` | `1700` | `riversideCurio.js` | Key algorithmic application from Day 2026-12-14. |
+| [Gardening Friends](https://codeforces.com/problemset/problem/1822/F) | `Codeforces` | `1700` | `gardeningFriends.js` | Key algorithmic application from Day 2026-12-14. |
 
 ---
 
