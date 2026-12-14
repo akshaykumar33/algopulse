@@ -1,0 +1,10 @@
+[
+  {
+    "input": "2\n5 5\n2 1 2 1 2\n1 5\n1 6\n1 7\n2 4 2\n1 7\n3 2\n2 2 2\n1 6\n1 5",
+    "output": "YES\nYES\nNO\nYES\nYES\nNO"
+  },
+  {
+    "input": "1\n1 4\n1\n1 1\n1 2\n2 1 2\n1 1",
+    "output": "YES\nNO\nNO"
+  }
+]

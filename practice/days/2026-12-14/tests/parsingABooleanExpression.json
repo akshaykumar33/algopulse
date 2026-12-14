@@ -1,0 +1,8 @@
+[
+  { "args": ["&(|(f))"], "expected": false },
+  { "args": ["|(f,f,f,t)"], "expected": true },
+  { "args": ["!(&(f,t))"], "expected": true },
+  { "args": ["t"], "expected": true },
+  { "args": ["f"], "expected": false },
+  { "args": ["!(t)"], "expected": false }
+]

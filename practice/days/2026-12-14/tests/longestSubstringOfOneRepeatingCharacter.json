@@ -1,0 +1,6 @@
+[
+  { "args": ["babacc", "bcb", [1, 3, 3]], "expected": [3, 3, 4] },
+  { "args": ["abyzz", "aa", [2, 1]], "expected": [2, 3] },
+  { "args": ["a", "ba", [0, 0]], "expected": [1, 1] },
+  { "args": ["aaaaa", "ba", [2, 2]], "expected": [2, 5] }
+]

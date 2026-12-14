@@ -1,0 +1,7 @@
+[
+  { "args": [["a", "b", "ab", "cde"]], "expected": [2, 3] },
+  { "args": [["a", "ab", "abc"]], "expected": [1, 3] },
+  { "args": [["a"]], "expected": [1, 1] },
+  { "args": [["abc", "cba", "acb"]], "expected": [1, 3] },
+  { "args": [["ab", "ac", "ad"]], "expected": [1, 3] }
+]

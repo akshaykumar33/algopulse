@@ -1,0 +1,10 @@
+[
+  {
+    "input": "5\n4\nRLRL\n6\nLRRRRL\n8\nRLLRRRLL\n12\nLLLLRRLRRRLL\n5\nRRRRR",
+    "output": "0\n1\n1\n3\n2"
+  },
+  {
+    "input": "3\n3\nLLL\n4\nRRRR\n6\nLLLLLL",
+    "output": "1\n2\n2"
+  }
+]
