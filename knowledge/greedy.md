@@ -858,6 +858,22 @@ for (const x of arr) {
 | [Iris and Game on the Tree](https://codeforces.com/problemset/problem/2006/A) | `Codeforces` | `1700` | `irisAndGameOnTheTree.js` | Key algorithmic application from Day 2026-12-13. |
 | [Problem with Random Tests](https://codeforces.com/problemset/problem/1743/D) | `Codeforces` | `1700` | `problemWithRandomTests.js` | Key algorithmic application from Day 2026-12-13. |
 | [Yet Another Monster Fight](https://codeforces.com/problemset/problem/1901/D) | `Codeforces` | `1700` | `yetAnotherMonsterFight.js` | Key algorithmic application from Day 2026-12-13. |
+| [Game with Coins](https://codeforces.com/problemset/problem/245/C) | `Codeforces` | `1700` | `gameWithCoins.js` | Key algorithmic application from Day 2026-12-14. |
+| [Coffee and Coursework (Hard Version)](https://codeforces.com/problemset/problem/1118/D2) | `Codeforces` | `1700` | `coffeeAndCourseworkHardVersion.js` | Key algorithmic application from Day 2026-12-14. |
+| [Relatively Prime Graph](https://codeforces.com/problemset/problem/1009/D) | `Codeforces` | `1700` | `relativelyPrimeGraph.js` | Key algorithmic application from Day 2026-12-14. |
+| [Yet Another Monster Killing Problem](https://codeforces.com/problemset/problem/1257/D) | `Codeforces` | `1700` | `yetAnotherMonsterKillingProblem.js` | Key algorithmic application from Day 2026-12-14. |
+| [Levko and Array Recovery](https://codeforces.com/problemset/problem/360/A) | `Codeforces` | `1700` | `levkoAndArrayRecovery.js` | Key algorithmic application from Day 2026-12-14. |
+| [Lexicographically Largest](https://codeforces.com/problemset/problem/1930/C) | `Codeforces` | `1700` | `lexicographicallyLargest.js` | Key algorithmic application from Day 2026-12-14. |
+| [Penchick and Desert Rabbit](https://codeforces.com/problemset/problem/2031/D) | `Codeforces` | `1700` | `penchickAndDesertRabbit.js` | Key algorithmic application from Day 2026-12-14. |
+| [Omkar and Bed Wars](https://codeforces.com/problemset/problem/1392/D) | `Codeforces` | `1700` | `omkarAndBedWars.js` | Key algorithmic application from Day 2026-12-14. |
+| [Animals](https://codeforces.com/problemset/problem/35/D) | `Codeforces` | `1700` | `animals.js` | Key algorithmic application from Day 2026-12-14. |
+| [Toy Sum](https://codeforces.com/problemset/problem/405/D) | `Codeforces` | `1700` | `toySum.js` | Key algorithmic application from Day 2026-12-14. |
+| [Chopping Carrots (Easy Version)](https://codeforces.com/problemset/problem/1706/D1) | `Codeforces` | `1700` | `choppingCarrotsEasyVersion.js` | Key algorithmic application from Day 2026-12-14. |
+| [Riverside Curio](https://codeforces.com/problemset/problem/924/C) | `Codeforces` | `1700` | `riversideCurio.js` | Key algorithmic application from Day 2026-12-14. |
+| [Balanced Removals (Easier)](https://codeforces.com/problemset/problem/1237/C1) | `Codeforces` | `1700` | `balancedRemovalsEasier.js` | Key algorithmic application from Day 2026-12-14. |
+| [String Deletion](https://codeforces.com/problemset/problem/1430/D) | `Codeforces` | `1700` | `stringDeletion.js` | Key algorithmic application from Day 2026-12-14. |
+| [Triangles](https://codeforces.com/problemset/problem/1453/C) | `Codeforces` | `1700` | `triangles.js` | Key algorithmic application from Day 2026-12-14. |
+| [Marcin and Training Camp](https://codeforces.com/problemset/problem/1210/B) | `Codeforces` | `1700` | `marcinAndTrainingCamp.js` | Key algorithmic application from Day 2026-12-14. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

@@ -343,6 +343,14 @@ function lowerBound(arr, target) {
 | [The Tower is Going Home](https://codeforces.com/problemset/problem/1044/A) | `Codeforces` | `1700` | `theTowerIsGoingHome.js` | Key algorithmic application from Day 2026-12-13. |
 | [Very Suspicious](https://codeforces.com/problemset/problem/1670/D) | `Codeforces` | `1700` | `verySuspicious.js` | Key algorithmic application from Day 2026-12-13. |
 | [Yet Another Monster Fight](https://codeforces.com/problemset/problem/1901/D) | `Codeforces` | `1700` | `yetAnotherMonsterFight.js` | Key algorithmic application from Day 2026-12-13. |
+| [Coffee and Coursework (Hard Version)](https://codeforces.com/problemset/problem/1118/D2) | `Codeforces` | `1700` | `coffeeAndCourseworkHardVersion.js` | Key algorithmic application from Day 2026-12-14. |
+| [Yet Another Monster Killing Problem](https://codeforces.com/problemset/problem/1257/D) | `Codeforces` | `1700` | `yetAnotherMonsterKillingProblem.js` | Key algorithmic application from Day 2026-12-14. |
+| [Lexicographically Largest](https://codeforces.com/problemset/problem/1930/C) | `Codeforces` | `1700` | `lexicographicallyLargest.js` | Key algorithmic application from Day 2026-12-14. |
+| [Penchick and Desert Rabbit](https://codeforces.com/problemset/problem/2031/D) | `Codeforces` | `1700` | `penchickAndDesertRabbit.js` | Key algorithmic application from Day 2026-12-14. |
+| [Ones and Twos](https://codeforces.com/problemset/problem/1896/D) | `Codeforces` | `1700` | `onesAndTwos.js` | Key algorithmic application from Day 2026-12-14. |
+| [Chopping Carrots (Easy Version)](https://codeforces.com/problemset/problem/1706/D1) | `Codeforces` | `1700` | `choppingCarrotsEasyVersion.js` | Key algorithmic application from Day 2026-12-14. |
+| [String Deletion](https://codeforces.com/problemset/problem/1430/D) | `Codeforces` | `1700` | `stringDeletion.js` | Key algorithmic application from Day 2026-12-14. |
+| [Space Voyage](https://codeforces.com/problemset/problem/177/E1) | `Codeforces` | `1700` | `spaceVoyage.js` | Key algorithmic application from Day 2026-12-14. |
 
 ---
 

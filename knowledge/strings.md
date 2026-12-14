@@ -249,6 +249,7 @@ function isPalindrome(s) {
 | [Correct Bracket Sequence Editor](https://codeforces.com/problemset/problem/670/E) | `Codeforces` | `1700` | `correctBracketSequenceEditor.js` | Key algorithmic application from Day 2026-12-13. |
 | [Serval and Parenthesis Sequence](https://codeforces.com/problemset/problem/1153/C) | `Codeforces` | `1700` | `servalAndParenthesisSequence.js` | Key algorithmic application from Day 2026-12-13. |
 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) | `LeetCode` | `Hard` | `smallestBalancedSplitQueries.js` | Only 351 distinct letter ranges exist, so memoize per range. For a range, f(i) = leftDistinct - rightDistinct is nondecreasing and only jumps at first/last occurrences, so the smallest zero lies in {0, first[c], last[c]}: O(351 * 52 * 26) total, independent of q. |
+| [Promising String (easy version)](https://codeforces.com/problemset/problem/1660/F1) | `Codeforces` | `1700` | `promisingStringEasyVersion.js` | Key algorithmic application from Day 2026-12-14. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
