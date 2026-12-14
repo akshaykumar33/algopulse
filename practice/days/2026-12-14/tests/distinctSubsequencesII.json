@@ -1,0 +1,7 @@
+[
+  { "args": ["abc"], "expected": 7 },
+  { "args": ["aba"], "expected": 6 },
+  { "args": ["aaa"], "expected": 3 },
+  { "args": ["z"], "expected": 1 },
+  { "args": ["abacaba"], "expected": 77 }
+]
