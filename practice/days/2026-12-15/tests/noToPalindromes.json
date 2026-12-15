@@ -1,0 +1,14 @@
+[
+  {
+    "input": "3 3\ncba",
+    "output": "NO"
+  },
+  {
+    "input": "3 4\ncba",
+    "output": "cbd"
+  },
+  {
+    "input": "4 4\nabcd",
+    "output": "abda"
+  }
+]

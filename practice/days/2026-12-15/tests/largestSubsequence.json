@@ -1,0 +1,10 @@
+[
+  {
+    "input": "4\n4\nabba\n2\nab\n1\nb\n5\naaabb\n",
+    "output": "4\n1\n1\n3"
+  },
+  {
+    "input": "5\n1\na\n3\naba\n6\nabbbba\n6\naaaaaa\n4\nabab\n",
+    "output": "1\n3\n6\n6\n3"
+  }
+]
