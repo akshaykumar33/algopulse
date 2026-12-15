@@ -1,0 +1,14 @@
+[
+  {
+    "input": "YYYYYY",
+    "output": "1"
+  },
+  {
+    "input": "BOOOOB",
+    "output": "2"
+  },
+  {
+    "input": "ROYGBV",
+    "output": "30"
+  }
+]
