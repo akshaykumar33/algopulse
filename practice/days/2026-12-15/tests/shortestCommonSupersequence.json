@@ -1,0 +1,16 @@
+[
+  {
+    "args": [
+      "abac",
+      "cab"
+    ],
+    "expected": "cabac"
+  },
+  {
+    "args": [
+      "aaaaaaaa",
+      "aaaaaaaa"
+    ],
+    "expected": "aaaaaaaa"
+  }
+]

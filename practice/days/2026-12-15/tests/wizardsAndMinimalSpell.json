@@ -1,0 +1,10 @@
+[
+  {
+    "input": "#   include <cstdio>\n\nusing namespace std;\n\nint main     (   ){\nputs(\"Hello # World\"); #\n#\n}",
+    "output": "#   include <cstdio>\nusingnamespacestd;intmain(){puts(\"Hello#World\");#\n#\n}"
+  },
+  {
+    "input": "#\n\n#",
+    "output": "#\n\n#"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "args": [
+      "DID"
+    ],
+    "expected": 5
+  },
+  {
+    "args": [
+      "D"
+    ],
+    "expected": 1
+  }
+]

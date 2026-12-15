@@ -1,0 +1,5 @@
+[
+  { "args": ["hit", "cog", ["hot","dot","dog","lot","log","cog"]], "expected": [["hit","hot","dot","dog","cog"],["hit","hot","lot","log","cog"]] },
+  { "args": ["hit", "cog", ["hot","dot","dog","lot","log"]], "expected": [] },
+  { "args": ["a", "c", ["a","b","c"]], "expected": [["a","c"]] }
+]
