@@ -1,0 +1,14 @@
+[
+  {
+    "input": "MIKE:MAX.,ARTEM:MIKE..,DMITRY:DMITRY.,DMITRY...",
+    "output": "3"
+  },
+  {
+    "input": "A:A..",
+    "output": "1"
+  },
+  {
+    "input": "A:C:C:C:C.....",
+    "output": "6"
+  }
+]
