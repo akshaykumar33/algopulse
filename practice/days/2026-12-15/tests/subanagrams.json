@@ -1,0 +1,18 @@
+[
+  {
+    "input": "3\nhope\nelephant\npath",
+    "output": "hp"
+  },
+  {
+    "input": "2\nwall\nstep",
+    "output": "no such string"
+  },
+  {
+    "input": "1\nzba\n",
+    "output": "abz"
+  },
+  {
+    "input": "3\naaa\naa\naaaa\n",
+    "output": "aa"
+  }
+]

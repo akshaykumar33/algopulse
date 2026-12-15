@@ -1,0 +1,8 @@
+[
+  { "args": ["great", "rgeat"], "expected": true },
+  { "args": ["abcde", "caebd"], "expected": false },
+  { "args": ["a", "a"], "expected": true },
+  { "args": ["a", "b"], "expected": false },
+  { "args": ["ab", "ba"], "expected": true },
+  { "args": ["abcd", "bdac"], "expected": false }
+]

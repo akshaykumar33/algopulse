@@ -1,0 +1,10 @@
+[
+  {
+    "input": "3\n(a+(b*c))\n((a+b)*(z+x))\n((a+t)*((b+(a+c))^(c+d)))\n",
+    "output": "abc*+\nab+zx+*\nat+bac++cd+^*\n"
+  },
+  {
+    "input": "4\na\n(a-b)\n((a/b)^(c^d))\n((a+b)-(c*(d/e)))\n",
+    "output": "a\nab-\nab/cd^^\nab+cde/*-"
+  }
+]
