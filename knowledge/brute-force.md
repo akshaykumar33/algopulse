@@ -496,6 +496,10 @@ function backtrack(index, currentSum, target, arr) {
 | [Masha and geometric depression](https://codeforces.com/problemset/problem/789/B) | `Codeforces` | `1700` | `mashaAndGeometricDepression.js` | Key algorithmic application from Day 2026-12-14. |
 | [Marcin and Training Camp](https://codeforces.com/problemset/problem/1210/B) | `Codeforces` | `1700` | `marcinAndTrainingCamp.js` | Key algorithmic application from Day 2026-12-14. |
 | [Platforms](https://codeforces.com/problemset/problem/18/B) | `Codeforces` | `1700` | `platforms.js` | Key algorithmic application from Day 2026-12-14. |
+| [Beauty of the mountains](https://codeforces.com/problemset/problem/1982/D) | `Codeforces` | `1700` | `beautyOfTheMountains.js` | Key algorithmic application from Day 2026-12-15. |
+| [Help Victoria the Wise](https://codeforces.com/problemset/problem/98/A) | `Codeforces` | `1700` | `helpVictoriaTheWise.js` | Key algorithmic application from Day 2026-12-15. |
+| [You Are Given a Decimal String...](https://codeforces.com/problemset/problem/1202/B) | `Codeforces` | `1700` | `youAreGivenADecimalString.js` | Key algorithmic application from Day 2026-12-15. |
+| [Predict Outcome of the Game](https://codeforces.com/problemset/problem/451/C) | `Codeforces` | `1700` | `predictOutcomeOfTheGame.js` | Key algorithmic application from Day 2026-12-15. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

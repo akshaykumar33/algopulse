@@ -235,6 +235,9 @@ for (let right = 0; right < arr.length; right++) {
 | [Penchick and Desert Rabbit](https://codeforces.com/problemset/problem/2031/D) | `Codeforces` | `1700` | `penchickAndDesertRabbit.js` | Key algorithmic application from Day 2026-12-14. |
 | [Ones and Twos](https://codeforces.com/problemset/problem/1896/D) | `Codeforces` | `1700` | `onesAndTwos.js` | Key algorithmic application from Day 2026-12-14. |
 | [String Deletion](https://codeforces.com/problemset/problem/1430/D) | `Codeforces` | `1700` | `stringDeletion.js` | Key algorithmic application from Day 2026-12-14. |
+| [Square-Free Division (easy version)](https://codeforces.com/problemset/problem/1497/E1) | `Codeforces` | `1700` | `squareFreeDivisionEasyVersion.js` | Key algorithmic application from Day 2026-12-15. |
+| [Glider](https://codeforces.com/problemset/problem/1041/D) | `Codeforces` | `1700` | `glider.js` | Key algorithmic application from Day 2026-12-15. |
+| [Devu and his Brother](https://codeforces.com/problemset/problem/439/D) | `Codeforces` | `1700` | `devuAndHisBrother.js` | Key algorithmic application from Day 2026-12-15. |
 
 ---
 

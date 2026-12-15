@@ -496,6 +496,15 @@ function constructMatrix(n, m) {
 | [Simple Permutation](https://codeforces.com/problemset/problem/2089/A) | `Codeforces` | `1700` | `simplePermutation.js` | Key algorithmic application from Day 2026-12-14. |
 | [Balanced Removals (Easier)](https://codeforces.com/problemset/problem/1237/C1) | `Codeforces` | `1700` | `balancedRemovalsEasier.js` | Key algorithmic application from Day 2026-12-14. |
 | [Three Logos](https://codeforces.com/problemset/problem/581/D) | `Codeforces` | `1700` | `threeLogos.js` | Key algorithmic application from Day 2026-12-14. |
+| [Feeding Chicken](https://codeforces.com/problemset/problem/1254/A) | `Codeforces` | `1700` | `feedingChicken.js` | Key algorithmic application from Day 2026-12-15. |
+| [Trapmigiano Reggiano](https://codeforces.com/problemset/problem/2071/C) | `Codeforces` | `1700` | `trapmigianoReggiano.js` | Key algorithmic application from Day 2026-12-15. |
+| [Terse princess](https://codeforces.com/problemset/problem/148/C) | `Codeforces` | `1700` | `tersePrincess.js` | Key algorithmic application from Day 2026-12-15. |
+| [Array Product](https://codeforces.com/problemset/problem/1042/C) | `Codeforces` | `1700` | `arrayProduct.js` | Key algorithmic application from Day 2026-12-15. |
+| [Playing Piano](https://codeforces.com/problemset/problem/1032/C) | `Codeforces` | `1700` | `playingPiano.js` | Key algorithmic application from Day 2026-12-15. |
+| [Fix Flooded Floor](https://codeforces.com/problemset/problem/2052/F) | `Codeforces` | `1700` | `fixFloodedFloor.js` | Key algorithmic application from Day 2026-12-15. |
+| [Boris and His Amazing Haircut](https://codeforces.com/problemset/problem/1779/D) | `Codeforces` | `1700` | `borisAndHisAmazingHaircut.js` | Key algorithmic application from Day 2026-12-15. |
+| [Colored Rooks](https://codeforces.com/problemset/problem/1068/C) | `Codeforces` | `1700` | `coloredRooks.js` | Key algorithmic application from Day 2026-12-15. |
+| [Domino (easy version)](https://codeforces.com/problemset/problem/1551/D1) | `Codeforces` | `1700` | `dominoEasyVersion.js` | Key algorithmic application from Day 2026-12-15. |
 
 ---
 

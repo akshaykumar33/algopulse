@@ -874,6 +874,18 @@ for (const x of arr) {
 | [String Deletion](https://codeforces.com/problemset/problem/1430/D) | `Codeforces` | `1700` | `stringDeletion.js` | Key algorithmic application from Day 2026-12-14. |
 | [Triangles](https://codeforces.com/problemset/problem/1453/C) | `Codeforces` | `1700` | `triangles.js` | Key algorithmic application from Day 2026-12-14. |
 | [Marcin and Training Camp](https://codeforces.com/problemset/problem/1210/B) | `Codeforces` | `1700` | `marcinAndTrainingCamp.js` | Key algorithmic application from Day 2026-12-14. |
+| [Feeding Chicken](https://codeforces.com/problemset/problem/1254/A) | `Codeforces` | `1700` | `feedingChicken.js` | Key algorithmic application from Day 2026-12-15. |
+| [Trapmigiano Reggiano](https://codeforces.com/problemset/problem/2071/C) | `Codeforces` | `1700` | `trapmigianoReggiano.js` | Key algorithmic application from Day 2026-12-15. |
+| [Square-Free Division (easy version)](https://codeforces.com/problemset/problem/1497/E1) | `Codeforces` | `1700` | `squareFreeDivisionEasyVersion.js` | Key algorithmic application from Day 2026-12-15. |
+| [Terse princess](https://codeforces.com/problemset/problem/148/C) | `Codeforces` | `1700` | `tersePrincess.js` | Key algorithmic application from Day 2026-12-15. |
+| [Array Product](https://codeforces.com/problemset/problem/1042/C) | `Codeforces` | `1700` | `arrayProduct.js` | Key algorithmic application from Day 2026-12-15. |
+| [Plus and xor](https://codeforces.com/problemset/problem/76/D) | `Codeforces` | `1700` | `plusAndXor.js` | Key algorithmic application from Day 2026-12-15. |
+| [Average Score](https://codeforces.com/problemset/problem/81/C) | `Codeforces` | `1700` | `averageScore.js` | Key algorithmic application from Day 2026-12-15. |
+| [Berry Jam](https://codeforces.com/problemset/problem/1278/C) | `Codeforces` | `1700` | `berryJam.js` | Key algorithmic application from Day 2026-12-15. |
+| [No to Palindromes!](https://codeforces.com/problemset/problem/464/A) | `Codeforces` | `1700` | `noToPalindromes.js` | Key algorithmic application from Day 2026-12-15. |
+| [Boris and His Amazing Haircut](https://codeforces.com/problemset/problem/1779/D) | `Codeforces` | `1700` | `borisAndHisAmazingHaircut.js` | Key algorithmic application from Day 2026-12-15. |
+| [Look Back](https://codeforces.com/problemset/problem/1883/E) | `Codeforces` | `1700` | `lookBack.js` | Key algorithmic application from Day 2026-12-15. |
+| [Annoying Present](https://codeforces.com/problemset/problem/1009/C) | `Codeforces` | `1700` | `annoyingPresent.js` | Key algorithmic application from Day 2026-12-15. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
