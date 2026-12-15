@@ -351,6 +351,8 @@ function lowerBound(arr, target) {
 | [Chopping Carrots (Easy Version)](https://codeforces.com/problemset/problem/1706/D1) | `Codeforces` | `1700` | `choppingCarrotsEasyVersion.js` | Key algorithmic application from Day 2026-12-14. |
 | [String Deletion](https://codeforces.com/problemset/problem/1430/D) | `Codeforces` | `1700` | `stringDeletion.js` | Key algorithmic application from Day 2026-12-14. |
 | [Space Voyage](https://codeforces.com/problemset/problem/177/E1) | `Codeforces` | `1700` | `spaceVoyage.js` | Key algorithmic application from Day 2026-12-14. |
+| [Glider](https://codeforces.com/problemset/problem/1041/D) | `Codeforces` | `1700` | `glider.js` | Key algorithmic application from Day 2026-12-15. |
+| [Devu and his Brother](https://codeforces.com/problemset/problem/439/D) | `Codeforces` | `1700` | `devuAndHisBrother.js` | Key algorithmic application from Day 2026-12-15. |
 
 ---
 

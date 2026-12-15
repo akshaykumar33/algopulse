@@ -787,6 +787,16 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Masha and geometric depression](https://codeforces.com/problemset/problem/789/B) | `Codeforces` | `1700` | `mashaAndGeometricDepression.js` | Key algorithmic application from Day 2026-12-14. |
 | [White Sheet](https://codeforces.com/problemset/problem/1216/C) | `Codeforces` | `1700` | `whiteSheet.js` | Key algorithmic application from Day 2026-12-14. |
 | [Platforms](https://codeforces.com/problemset/problem/18/B) | `Codeforces` | `1700` | `platforms.js` | Key algorithmic application from Day 2026-12-14. |
+| [Binary Numbers AND Sum](https://codeforces.com/problemset/problem/1066/E) | `Codeforces` | `1700` | `binaryNumbersANDSum.js` | Key algorithmic application from Day 2026-12-15. |
+| [Santa's Bot](https://codeforces.com/problemset/problem/1279/D) | `Codeforces` | `1700` | `santaSBot.js` | Key algorithmic application from Day 2026-12-15. |
+| [Beauty of the mountains](https://codeforces.com/problemset/problem/1982/D) | `Codeforces` | `1700` | `beautyOfTheMountains.js` | Key algorithmic application from Day 2026-12-15. |
+| [Square-Free Division (easy version)](https://codeforces.com/problemset/problem/1497/E1) | `Codeforces` | `1700` | `squareFreeDivisionEasyVersion.js` | Key algorithmic application from Day 2026-12-15. |
+| [Array Product](https://codeforces.com/problemset/problem/1042/C) | `Codeforces` | `1700` | `arrayProduct.js` | Key algorithmic application from Day 2026-12-15. |
+| [Plus and xor](https://codeforces.com/problemset/problem/76/D) | `Codeforces` | `1700` | `plusAndXor.js` | Key algorithmic application from Day 2026-12-15. |
+| [Average Score](https://codeforces.com/problemset/problem/81/C) | `Codeforces` | `1700` | `averageScore.js` | Key algorithmic application from Day 2026-12-15. |
+| [Annoying Present](https://codeforces.com/problemset/problem/1009/C) | `Codeforces` | `1700` | `annoyingPresent.js` | Key algorithmic application from Day 2026-12-15. |
+| [Domino (easy version)](https://codeforces.com/problemset/problem/1551/D1) | `Codeforces` | `1700` | `dominoEasyVersion.js` | Key algorithmic application from Day 2026-12-15. |
+| [Predict Outcome of the Game](https://codeforces.com/problemset/problem/451/C) | `Codeforces` | `1700` | `predictOutcomeOfTheGame.js` | Key algorithmic application from Day 2026-12-15. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

@@ -358,6 +358,11 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [Refined Product Optimality](https://codeforces.com/problemset/problem/2053/D) | `Codeforces` | `1700` | `refinedProductOptimality.js` | Key algorithmic application from Day 2026-12-13. |
 | [Yet Another Monster Killing Problem](https://codeforces.com/problemset/problem/1257/D) | `Codeforces` | `1700` | `yetAnotherMonsterKillingProblem.js` | Key algorithmic application from Day 2026-12-14. |
 | [Lexicographically Largest](https://codeforces.com/problemset/problem/1930/C) | `Codeforces` | `1700` | `lexicographicallyLargest.js` | Key algorithmic application from Day 2026-12-14. |
+| [Trapmigiano Reggiano](https://codeforces.com/problemset/problem/2071/C) | `Codeforces` | `1700` | `trapmigianoReggiano.js` | Key algorithmic application from Day 2026-12-15. |
+| [Average Score](https://codeforces.com/problemset/problem/81/C) | `Codeforces` | `1700` | `averageScore.js` | Key algorithmic application from Day 2026-12-15. |
+| [Boris and His Amazing Haircut](https://codeforces.com/problemset/problem/1779/D) | `Codeforces` | `1700` | `borisAndHisAmazingHaircut.js` | Key algorithmic application from Day 2026-12-15. |
+| [Covered Points Count](https://codeforces.com/problemset/problem/1000/C) | `Codeforces` | `1700` | `coveredPointsCount.js` | Key algorithmic application from Day 2026-12-15. |
+| [Devu and his Brother](https://codeforces.com/problemset/problem/439/D) | `Codeforces` | `1700` | `devuAndHisBrother.js` | Key algorithmic application from Day 2026-12-15. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

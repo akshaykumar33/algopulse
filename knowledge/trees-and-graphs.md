@@ -312,6 +312,11 @@ function dfsIterative(start, adj, n) {
 | [Penchick and Desert Rabbit](https://codeforces.com/problemset/problem/2031/D) | `Codeforces` | `1700` | `penchickAndDesertRabbit.js` | Key algorithmic application from Day 2026-12-14. |
 | [Pavel and barbecue](https://codeforces.com/problemset/problem/756/A) | `Codeforces` | `1700` | `pavelAndBarbecue.js` | Key algorithmic application from Day 2026-12-14. |
 | [Gardening Friends](https://codeforces.com/problemset/problem/1822/F) | `Codeforces` | `1700` | `gardeningFriends.js` | Key algorithmic application from Day 2026-12-14. |
+| [Trapmigiano Reggiano](https://codeforces.com/problemset/problem/2071/C) | `Codeforces` | `1700` | `trapmigianoReggiano.js` | Key algorithmic application from Day 2026-12-15. |
+| [Medium Demon Problem (easy version)](https://codeforces.com/problemset/problem/2044/G1) | `Codeforces` | `1700` | `mediumDemonProblemEasyVersion.js` | Key algorithmic application from Day 2026-12-15. |
+| [Fix Flooded Floor](https://codeforces.com/problemset/problem/2052/F) | `Codeforces` | `1700` | `fixFloodedFloor.js` | Key algorithmic application from Day 2026-12-15. |
+| [Mouse Hunt](https://codeforces.com/problemset/problem/1027/D) | `Codeforces` | `1700` | `mouseHunt.js` | Key algorithmic application from Day 2026-12-15. |
+| [Colored Rooks](https://codeforces.com/problemset/problem/1068/C) | `Codeforces` | `1700` | `coloredRooks.js` | Key algorithmic application from Day 2026-12-15. |
 
 ---
 

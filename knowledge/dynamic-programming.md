@@ -383,6 +383,14 @@ dp.fill(-1); // Memoization sentinel
 | [Animals](https://codeforces.com/problemset/problem/35/D) | `Codeforces` | `1700` | `animals.js` | Key algorithmic application from Day 2026-12-14. |
 | [Riverside Curio](https://codeforces.com/problemset/problem/924/C) | `Codeforces` | `1700` | `riversideCurio.js` | Key algorithmic application from Day 2026-12-14. |
 | [Gardening Friends](https://codeforces.com/problemset/problem/1822/F) | `Codeforces` | `1700` | `gardeningFriends.js` | Key algorithmic application from Day 2026-12-14. |
+| [Trapmigiano Reggiano](https://codeforces.com/problemset/problem/2071/C) | `Codeforces` | `1700` | `trapmigianoReggiano.js` | Key algorithmic application from Day 2026-12-15. |
+| [Square-Free Division (easy version)](https://codeforces.com/problemset/problem/1497/E1) | `Codeforces` | `1700` | `squareFreeDivisionEasyVersion.js` | Key algorithmic application from Day 2026-12-15. |
+| [Plus and xor](https://codeforces.com/problemset/problem/76/D) | `Codeforces` | `1700` | `plusAndXor.js` | Key algorithmic application from Day 2026-12-15. |
+| [Playing Piano](https://codeforces.com/problemset/problem/1032/C) | `Codeforces` | `1700` | `playingPiano.js` | Key algorithmic application from Day 2026-12-15. |
+| [Fix Flooded Floor](https://codeforces.com/problemset/problem/2052/F) | `Codeforces` | `1700` | `fixFloodedFloor.js` | Key algorithmic application from Day 2026-12-15. |
+| [You Are Given a Decimal String...](https://codeforces.com/problemset/problem/1202/B) | `Codeforces` | `1700` | `youAreGivenADecimalString.js` | Key algorithmic application from Day 2026-12-15. |
+| [Berry Jam](https://codeforces.com/problemset/problem/1278/C) | `Codeforces` | `1700` | `berryJam.js` | Key algorithmic application from Day 2026-12-15. |
+| [Boris and His Amazing Haircut](https://codeforces.com/problemset/problem/1779/D) | `Codeforces` | `1700` | `borisAndHisAmazingHaircut.js` | Key algorithmic application from Day 2026-12-15. |
 
 ---
 

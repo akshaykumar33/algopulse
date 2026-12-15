@@ -1,0 +1,50 @@
+[
+  {
+    "platform": "CodeChef",
+    "id": "CC-ONP",
+    "name": "Transform the Expression",
+    "file": "transformTheExpression",
+    "tier": "medium",
+    "initialVerdict": "ERROR: page.waitForTimeout: Target page, context or browser has been closed",
+    "enqueuedAt": "2026-12-15T05:11:26.735Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "CodeChef",
+      "id": "CC-ONP",
+      "name": "Transform the Expression",
+      "rating": 1250,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/ONP",
+      "file": "transformTheExpression",
+      "template": "templates/codechef.js"
+    },
+    "finalVerdict": "Pending"
+  },
+  {
+    "platform": "LeetCode",
+    "id": "LC-336",
+    "name": "Palindrome Pairs",
+    "file": "palindromePairs",
+    "tier": "hard",
+    "initialVerdict": "Runtime Error",
+    "enqueuedAt": "2026-12-15T06:08:02.259Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "LeetCode",
+      "id": "LC-336",
+      "name": "Palindrome Pairs",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/palindrome-pairs/",
+      "file": "palindromePairs",
+      "template": "templates/leetcode.js"
+    },
+    "finalVerdict": "Runtime Error"
+  }
+]
