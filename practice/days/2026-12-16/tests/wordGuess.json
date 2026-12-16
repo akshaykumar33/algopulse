@@ -1,0 +1,6 @@
+[
+  {
+    "input": "3\nSTONE\nSHINE\nCRANE\nGRAPE\nLIGHT\nNIGHT",
+    "output": "GBBGG\nBGGBG\nBGGGG"
+  }
+]
