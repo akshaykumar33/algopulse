@@ -254,6 +254,10 @@ function isPalindrome(s) {
 | [Corporation Mail](https://codeforces.com/problemset/problem/56/C) | `Codeforces` | `1700` | `corporationMail.js` | Key algorithmic application from Day 2026-12-15. |
 | [Sequence Formatting](https://codeforces.com/problemset/problem/81/B) | `Codeforces` | `1700` | `sequenceFormatting.js` | Key algorithmic application from Day 2026-12-15. |
 | [No to Palindromes!](https://codeforces.com/problemset/problem/464/A) | `Codeforces` | `1700` | `noToPalindromes.js` | Key algorithmic application from Day 2026-12-15. |
+| [Hacking Cypher](https://codeforces.com/problemset/problem/490/C) | `Codeforces` | `1700` | `hackingCypher.js` | Key algorithmic application from Day 2026-12-16. |
+| [Message Transmission Error (hard version)](https://codeforces.com/problemset/problem/2010/C2) | `Codeforces` | `1700` | `messageTransmissionErrorHardVersion.js` | Key algorithmic application from Day 2026-12-16. |
+| [Minimal string](https://codeforces.com/problemset/problem/797/C) | `Codeforces` | `1700` | `minimalString.js` | Key algorithmic application from Day 2026-12-16. |
+| [Catching Cheaters](https://codeforces.com/problemset/problem/1446/B) | `Codeforces` | `1800` | `catchingCheaters.js` | Key algorithmic application from Day 2026-12-16. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
