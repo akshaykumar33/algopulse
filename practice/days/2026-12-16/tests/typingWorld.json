@@ -1,0 +1,6 @@
+[
+  {
+    "input": "3\n8 14\ncodechef\nqwertasdfgzxcv\n5 1\nabcde\na\n3 26\nxyz\nabcdefghijklmnopqrstuvwxyz\n",
+    "output": "3\n4\n3\n"
+  }
+]

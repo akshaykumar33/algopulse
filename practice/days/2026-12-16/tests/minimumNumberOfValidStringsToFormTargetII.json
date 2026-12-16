@@ -1,0 +1,32 @@
+[
+  {
+    "args": [
+      [
+        "abc",
+        "aaaaa",
+        "bcdef"
+      ],
+      "aabcdabc"
+    ],
+    "expected": 3
+  },
+  {
+    "args": [
+      [
+        "abababab",
+        "ab"
+      ],
+      "ababaababa"
+    ],
+    "expected": 2
+  },
+  {
+    "args": [
+      [
+        "abcdef"
+      ],
+      "xyz"
+    ],
+    "expected": -1
+  }
+]

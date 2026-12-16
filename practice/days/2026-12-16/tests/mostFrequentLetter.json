@@ -1,0 +1,10 @@
+[
+  {
+    "input": "Hello, World! 123",
+    "output": "l"
+  },
+  {
+    "input": "zzYYxx",
+    "output": "x"
+  }
+]

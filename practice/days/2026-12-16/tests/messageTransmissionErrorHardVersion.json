@@ -1,0 +1,22 @@
+[
+  {
+    "input": "abrakadabrabrakadabra",
+    "output": "YES\nabrakadabra"
+  },
+  {
+    "input": "acacacaca",
+    "output": "YES\nacacaca"
+  },
+  {
+    "input": "abcabc",
+    "output": "NO"
+  },
+  {
+    "input": "abababab",
+    "output": "YES\nababab"
+  },
+  {
+    "input": "tatbt",
+    "output": "NO"
+  }
+]

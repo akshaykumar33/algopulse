@@ -1,0 +1,10 @@
+[
+  {
+    "input": "cab",
+    "output": "abc"
+  },
+  {
+    "input": "acdb",
+    "output": "abdc"
+  }
+]

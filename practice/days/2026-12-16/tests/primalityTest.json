@@ -1,0 +1,6 @@
+[
+  {
+    "input": "5\r\n23\r\n13\r\n20\r\n1000\r\n99991",
+    "output": "yes\r\nyes\r\nno\r\nno\r\nyes"
+  }
+]

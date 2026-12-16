@@ -1,0 +1,14 @@
+[
+  {
+    "args": [
+      "abbca"
+    ],
+    "expected": 28
+  },
+  {
+    "args": [
+      "code"
+    ],
+    "expected": 20
+  }
+]
