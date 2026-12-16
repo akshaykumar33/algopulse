@@ -1,0 +1,6 @@
+[
+  {
+    "input": "4\n3\nAAA\nAJJ\n6\nJAJAJJ\nJJAJAJ\n6\nAJJJAJ\nAJJAAA\n9\nAJJJJAJAJ\nJAAJJJJJA",
+    "output": "2\n2\n3\n2"
+  }
+]

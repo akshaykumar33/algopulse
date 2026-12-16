@@ -1,0 +1,10 @@
+[
+  {
+    "input": "3\n2\n1 7 2\n8 3 6\n9 5 3\n1 2\n3 3",
+    "output": "TRUE"
+  },
+  {
+    "input": "3\n3\n1 2 3\n4 5 6\n7 8 9\n1 2 2\n4 5 5\n7 8 8",
+    "output": "FALSE"
+  }
+]
