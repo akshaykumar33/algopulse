@@ -1,0 +1,6 @@
+[
+  {
+    "input": "3\n10 8 2 3\n10 10 10 10\n40 21 2 0\n",
+    "output": "Chef\nDraw\nChefina"
+  }
+]
