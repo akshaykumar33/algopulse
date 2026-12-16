@@ -1,0 +1,14 @@
+[
+  {
+    "input": "4 5\nabba\nbabab",
+    "output": "5"
+  },
+  {
+    "input": "8 10\nbbbbabab\nbbbabaaaaa",
+    "output": "12"
+  },
+  {
+    "input": "7 7\nuiibwws\nqhtkxcn",
+    "output": "0"
+  }
+]
