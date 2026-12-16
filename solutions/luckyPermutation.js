@@ -1,29 +1,47 @@
+'use strict';
+
 const fs = require('fs');
 
 function solve() {
-  const s = fs.readFileSync(0, 'utf-8').trim();
-  if (!s) return;
-  const n = parseInt(s, 10);
-  if (n % 4 === 2 || n % 4 === 3) {
-    console.log(-1);
-    return;
+  const buf = fs.readFileSync(0);
+  let pos = 0;
+  const len = buf.length;
+  function nextInt() {
+    while (pos < len && buf[pos] <= 32) pos++;
+    let v = 0;
+    while (pos < len && buf[pos] > 32) v = v * 10 + (buf[pos++] - 48);
+    return v;
   }
-  const p = new Int32Array(n + 1);
-  if (n % 4 === 1) {
-    const mid = (n + 1) >> 1;
-    p[mid] = mid;
-  }
-  const pairs = Math.floor(n / 4);
-  for (let t = 0; t < pairs; t++) {
-    const i = 2 * t + 1;
-    p[i] = i + 1;
-    p[i + 1] = n + 1 - i;
-    p[n + 1 - i] = n - i;
-    p[n - i] = i;
-  }
+  while (pos < len && buf[pos] <= 32) pos++;
+  if (pos >= len) return;
+  const t = nextInt();
   const out = [];
-  for (let i = 1; i <= n; i++) out.push(p[i]);
-  console.log(out.join(' '));
+  for (let tc = 0; tc < t; tc++) {
+    const n = nextInt();
+    const p = new Int32Array(n + 1);
+    for (let i = 1; i <= n; i++) p[i] = nextInt();
+    const comp = new Int32Array(n + 1);
+    let cid = 0;
+    for (let i = 1; i <= n; i++) {
+      if (comp[i] !== 0) continue;
+      cid++;
+      let cur = i;
+      while (comp[cur] === 0) {
+        comp[cur] = cid;
+        cur = p[cur];
+      }
+    }
+    let hasAdj = false;
+    for (let i = 1; i < n; i++) {
+      if (comp[i] === comp[i + 1]) {
+        hasAdj = true;
+        break;
+      }
+    }
+    const base = n - cid;
+    out.push(hasAdj ? base - 1 : base + 1);
+  }
+  console.log(out.join('\n'));
 }
 
 solve();
