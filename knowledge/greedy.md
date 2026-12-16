@@ -886,6 +886,22 @@ for (const x of arr) {
 | [Boris and His Amazing Haircut](https://codeforces.com/problemset/problem/1779/D) | `Codeforces` | `1700` | `borisAndHisAmazingHaircut.js` | Key algorithmic application from Day 2026-12-15. |
 | [Look Back](https://codeforces.com/problemset/problem/1883/E) | `Codeforces` | `1700` | `lookBack.js` | Key algorithmic application from Day 2026-12-15. |
 | [Annoying Present](https://codeforces.com/problemset/problem/1009/C) | `Codeforces` | `1700` | `annoyingPresent.js` | Key algorithmic application from Day 2026-12-15. |
+| [Aroma's Search](https://codeforces.com/problemset/problem/1292/B) | `Codeforces` | `1700` | `aromaSSearch.js` | Key algorithmic application from Day 2026-12-16. |
+| [Array Optimization by Deque](https://codeforces.com/problemset/problem/1579/E2) | `Codeforces` | `1700` | `arrayOptimizationByDeque.js` | Key algorithmic application from Day 2026-12-16. |
+| [Tree Pruning](https://codeforces.com/problemset/problem/2018/C) | `Codeforces` | `1700` | `treePruning.js` | Key algorithmic application from Day 2026-12-16. |
+| [Paint the Tree](https://codeforces.com/problemset/problem/1975/D) | `Codeforces` | `1700` | `paintTheTree.js` | Key algorithmic application from Day 2026-12-16. |
+| [Skibidus and Slay](https://codeforces.com/problemset/problem/2065/F) | `Codeforces` | `1700` | `skibidusAndSlay.js` | Key algorithmic application from Day 2026-12-16. |
+| [Candy Store](https://codeforces.com/problemset/problem/1798/C) | `Codeforces` | `1700` | `candyStore.js` | Key algorithmic application from Day 2026-12-16. |
+| [Minimal string](https://codeforces.com/problemset/problem/797/C) | `Codeforces` | `1700` | `minimalString.js` | Key algorithmic application from Day 2026-12-16. |
+| [Berland Fair](https://codeforces.com/problemset/problem/1073/D) | `Codeforces` | `1700` | `berlandFair.js` | Key algorithmic application from Day 2026-12-16. |
+| [Bessie's Birthday Cake (Hard Version)](https://codeforces.com/problemset/problem/1942/C2) | `Codeforces` | `1700` | `bessieSBirthdayCakeHardVersion.js` | Key algorithmic application from Day 2026-12-16. |
+| [Toy Train (Simplified)](https://codeforces.com/problemset/problem/1129/A1) | `Codeforces` | `1700` | `toyTrainSimplified.js` | Key algorithmic application from Day 2026-12-16. |
+| [Orray](https://codeforces.com/problemset/problem/1742/G) | `Codeforces` | `1500` | `orray.js` | Key algorithmic application from Day 2026-12-16. |
+| [Ray Tracing](https://codeforces.com/problemset/problem/724/C) | `Codeforces` | `1800` | `rayTracing.js` | Key algorithmic application from Day 2026-12-16. |
+| [Robot Vacuum Cleaner](https://codeforces.com/problemset/problem/922/D) | `Codeforces` | `1800` | `robotVacuumCleaner.js` | Key algorithmic application from Day 2026-12-16. |
+| [Rating System](https://codeforces.com/problemset/problem/1845/D) | `Codeforces` | `1800` | `ratingSystem.js` | Key algorithmic application from Day 2026-12-16. |
+| [Prime Swaps](https://codeforces.com/problemset/problem/432/C) | `Codeforces` | `1800` | `primeSwaps.js` | Key algorithmic application from Day 2026-12-16. |
+| [Nauuo and Cards](https://codeforces.com/problemset/problem/1172/A) | `Codeforces` | `1800` | `nauuoAndCards.js` | Key algorithmic application from Day 2026-12-16. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

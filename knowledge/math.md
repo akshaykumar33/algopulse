@@ -797,6 +797,17 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Annoying Present](https://codeforces.com/problemset/problem/1009/C) | `Codeforces` | `1700` | `annoyingPresent.js` | Key algorithmic application from Day 2026-12-15. |
 | [Domino (easy version)](https://codeforces.com/problemset/problem/1551/D1) | `Codeforces` | `1700` | `dominoEasyVersion.js` | Key algorithmic application from Day 2026-12-15. |
 | [Predict Outcome of the Game](https://codeforces.com/problemset/problem/451/C) | `Codeforces` | `1700` | `predictOutcomeOfTheGame.js` | Key algorithmic application from Day 2026-12-15. |
+| [Aroma's Search](https://codeforces.com/problemset/problem/1292/B) | `Codeforces` | `1700` | `aromaSSearch.js` | Key algorithmic application from Day 2026-12-16. |
+| [Singers' Tour](https://codeforces.com/problemset/problem/1618/E) | `Codeforces` | `1700` | `singersTour.js` | Key algorithmic application from Day 2026-12-16. |
+| [Hacking Cypher](https://codeforces.com/problemset/problem/490/C) | `Codeforces` | `1700` | `hackingCypher.js` | Key algorithmic application from Day 2026-12-16. |
+| [Candy Store](https://codeforces.com/problemset/problem/1798/C) | `Codeforces` | `1700` | `candyStore.js` | Key algorithmic application from Day 2026-12-16. |
+| [Bessie's Birthday Cake (Hard Version)](https://codeforces.com/problemset/problem/1942/C2) | `Codeforces` | `1700` | `bessieSBirthdayCakeHardVersion.js` | Key algorithmic application from Day 2026-12-16. |
+| [Four Segments](https://codeforces.com/problemset/problem/14/C) | `Codeforces` | `1700` | `fourSegments.js` | Key algorithmic application from Day 2026-12-16. |
+| [Orray](https://codeforces.com/problemset/problem/1742/G) | `Codeforces` | `1500` | `orray.js` | Key algorithmic application from Day 2026-12-16. |
+| [Ray Tracing](https://codeforces.com/problemset/problem/724/C) | `Codeforces` | `1800` | `rayTracing.js` | Key algorithmic application from Day 2026-12-16. |
+| [Rating System](https://codeforces.com/problemset/problem/1845/D) | `Codeforces` | `1800` | `ratingSystem.js` | Key algorithmic application from Day 2026-12-16. |
+| [Ralph And His Magic Field](https://codeforces.com/problemset/problem/894/B) | `Codeforces` | `1800` | `ralphAndHisMagicField.js` | Key algorithmic application from Day 2026-12-16. |
+| [Almost Sorted](https://codeforces.com/problemset/problem/1508/B) | `Codeforces` | `1800` | `almostSorted.js` | Key algorithmic application from Day 2026-12-16. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

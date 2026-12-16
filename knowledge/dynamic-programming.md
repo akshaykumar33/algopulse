@@ -391,6 +391,11 @@ dp.fill(-1); // Memoization sentinel
 | [You Are Given a Decimal String...](https://codeforces.com/problemset/problem/1202/B) | `Codeforces` | `1700` | `youAreGivenADecimalString.js` | Key algorithmic application from Day 2026-12-15. |
 | [Berry Jam](https://codeforces.com/problemset/problem/1278/C) | `Codeforces` | `1700` | `berryJam.js` | Key algorithmic application from Day 2026-12-15. |
 | [Boris and His Amazing Haircut](https://codeforces.com/problemset/problem/1779/D) | `Codeforces` | `1700` | `borisAndHisAmazingHaircut.js` | Key algorithmic application from Day 2026-12-15. |
+| [Paint the Tree](https://codeforces.com/problemset/problem/1975/D) | `Codeforces` | `1700` | `paintTheTree.js` | Key algorithmic application from Day 2026-12-16. |
+| [Rating System](https://codeforces.com/problemset/problem/1845/D) | `Codeforces` | `1800` | `ratingSystem.js` | Key algorithmic application from Day 2026-12-16. |
+| [Gerrymandering](https://codeforces.com/problemset/problem/2022/C) | `Codeforces` | `1800` | `gerrymandering.js` | Key algorithmic application from Day 2026-12-16. |
+| [Catching Cheaters](https://codeforces.com/problemset/problem/1446/B) | `Codeforces` | `1800` | `catchingCheaters.js` | Key algorithmic application from Day 2026-12-16. |
+| [Maximum White Subtree](https://codeforces.com/problemset/problem/1324/F) | `Codeforces` | `1800` | `maximumWhiteSubtree.js` | Key algorithmic application from Day 2026-12-16. |
 
 ---
 

@@ -505,6 +505,12 @@ function constructMatrix(n, m) {
 | [Boris and His Amazing Haircut](https://codeforces.com/problemset/problem/1779/D) | `Codeforces` | `1700` | `borisAndHisAmazingHaircut.js` | Key algorithmic application from Day 2026-12-15. |
 | [Colored Rooks](https://codeforces.com/problemset/problem/1068/C) | `Codeforces` | `1700` | `coloredRooks.js` | Key algorithmic application from Day 2026-12-15. |
 | [Domino (easy version)](https://codeforces.com/problemset/problem/1551/D1) | `Codeforces` | `1700` | `dominoEasyVersion.js` | Key algorithmic application from Day 2026-12-15. |
+| [Aroma's Search](https://codeforces.com/problemset/problem/1292/B) | `Codeforces` | `1700` | `aromaSSearch.js` | Key algorithmic application from Day 2026-12-16. |
+| [Singers' Tour](https://codeforces.com/problemset/problem/1618/E) | `Codeforces` | `1700` | `singersTour.js` | Key algorithmic application from Day 2026-12-16. |
+| [Four Segments](https://codeforces.com/problemset/problem/14/C) | `Codeforces` | `1700` | `fourSegments.js` | Key algorithmic application from Day 2026-12-16. |
+| [Palindromic Matrix](https://codeforces.com/problemset/problem/1118/C) | `Codeforces` | `1700` | `palindromicMatrix.js` | Key algorithmic application from Day 2026-12-16. |
+| [Ralph And His Magic Field](https://codeforces.com/problemset/problem/894/B) | `Codeforces` | `1800` | `ralphAndHisMagicField.js` | Key algorithmic application from Day 2026-12-16. |
+| [Almost Sorted](https://codeforces.com/problemset/problem/1508/B) | `Codeforces` | `1800` | `almostSorted.js` | Key algorithmic application from Day 2026-12-16. |
 
 ---
 

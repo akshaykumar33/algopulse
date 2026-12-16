@@ -206,6 +206,7 @@ function missingNumber(nums) {
 | [Mike and Stamps](https://www.codechef.com/problems/MIKE3) | `CodeChef` | `1903` | `mikeAndStamps.js` | Key algorithmic application from Day 2026-12-13. |
 | [Three Logos](https://codeforces.com/problemset/problem/581/D) | `Codeforces` | `1700` | `threeLogos.js` | Key algorithmic application from Day 2026-12-14. |
 | [Look Back](https://codeforces.com/problemset/problem/1883/E) | `Codeforces` | `1700` | `lookBack.js` | Key algorithmic application from Day 2026-12-15. |
+| [Orray](https://codeforces.com/problemset/problem/1742/G) | `Codeforces` | `1500` | `orray.js` | Key algorithmic application from Day 2026-12-16. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

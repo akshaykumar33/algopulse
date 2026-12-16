@@ -317,6 +317,13 @@ function dfsIterative(start, adj, n) {
 | [Fix Flooded Floor](https://codeforces.com/problemset/problem/2052/F) | `Codeforces` | `1700` | `fixFloodedFloor.js` | Key algorithmic application from Day 2026-12-15. |
 | [Mouse Hunt](https://codeforces.com/problemset/problem/1027/D) | `Codeforces` | `1700` | `mouseHunt.js` | Key algorithmic application from Day 2026-12-15. |
 | [Colored Rooks](https://codeforces.com/problemset/problem/1068/C) | `Codeforces` | `1700` | `coloredRooks.js` | Key algorithmic application from Day 2026-12-15. |
+| [Forming Teams](https://codeforces.com/problemset/problem/216/B) | `Codeforces` | `1700` | `formingTeams.js` | Key algorithmic application from Day 2026-12-16. |
+| [Drunken Maze](https://codeforces.com/problemset/problem/2041/D) | `Codeforces` | `1700` | `drunkenMaze.js` | Key algorithmic application from Day 2026-12-16. |
+| [Tree Pruning](https://codeforces.com/problemset/problem/2018/C) | `Codeforces` | `1700` | `treePruning.js` | Key algorithmic application from Day 2026-12-16. |
+| [Paint the Tree](https://codeforces.com/problemset/problem/1975/D) | `Codeforces` | `1700` | `paintTheTree.js` | Key algorithmic application from Day 2026-12-16. |
+| [Skibidus and Slay](https://codeforces.com/problemset/problem/2065/F) | `Codeforces` | `1700` | `skibidusAndSlay.js` | Key algorithmic application from Day 2026-12-16. |
+| [Restore Graph](https://codeforces.com/problemset/problem/404/C) | `Codeforces` | `1800` | `restoreGraph.js` | Key algorithmic application from Day 2026-12-16. |
+| [Maximum White Subtree](https://codeforces.com/problemset/problem/1324/F) | `Codeforces` | `1800` | `maximumWhiteSubtree.js` | Key algorithmic application from Day 2026-12-16. |
 
 ---
 
