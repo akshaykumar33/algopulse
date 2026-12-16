@@ -1,32 +1,57 @@
+'use strict';
+
 const fs = require('fs');
-const toks = fs.readFileSync(0, 'utf-8').trim().split(/\s+/);
-let ptr = 0;
 
 function solve() {
-  if (!toks[0]) return;
-  const n = parseInt(toks[ptr++], 10);
-  const a = new Int32Array(n);
-  const b = new Int32Array(n);
-  for (let i = 0; i < n; i++) a[i] = parseInt(toks[ptr++], 10);
-  for (let i = 0; i < n; i++) b[i] = parseInt(toks[ptr++], 10);
-  a.sort();
-  b.sort();
-  let ia = n - 1;
-  let ib = n - 1;
-  let sa = 0;
-  let sb = 0;
-  for (let turn = 0; turn < 2 * n; turn++) {
-    const va = ia >= 0 ? a[ia] : -1;
-    const vb = ib >= 0 ? b[ib] : -1;
-    if ((turn & 1) === 0) {
-      if (va >= vb) { sa += va; ia--; }
-      else ib--;
-    } else {
-      if (vb >= va) { sb += vb; ib--; }
-      else ia--;
-    }
+  const buf = fs.readFileSync(0);
+  let pos = 0;
+  const len = buf.length;
+  function nextInt() {
+    while (pos < len && buf[pos] <= 32) pos++;
+    let v = 0;
+    while (pos < len && buf[pos] > 32) v = v * 10 + (buf[pos++] - 48);
+    return v;
   }
-  console.log(sa - sb);
+  while (pos < len && buf[pos] <= 32) pos++;
+  if (pos >= len) return;
+  const t = nextInt();
+  const out = [];
+  for (let tc = 0; tc < t; tc++) {
+    const n = nextInt();
+    const posMap = new Map();
+    for (let i = 1; i <= n; i++) {
+      const x = nextInt();
+      let arr = posMap.get(x);
+      if (!arr) {
+        arr = [];
+        posMap.set(x, arr);
+      }
+      arr.push(i);
+    }
+    let bestScore = 0, bestA = 0, bestL = 1, bestR = 1;
+    for (const [val, idxs] of posMap) {
+      let cur = 1;
+      let start = idxs[0];
+      if (cur > bestScore) {
+        bestScore = cur; bestA = val; bestL = start; bestR = start;
+      }
+      for (let i = 1; i < idxs.length; i++) {
+        cur = cur - (idxs[i] - idxs[i - 1] - 1) + 1;
+        if (cur < 1) {
+          cur = 1;
+          start = idxs[i];
+        }
+        if (cur > bestScore) {
+          bestScore = cur;
+          bestA = val;
+          bestL = start;
+          bestR = idxs[i];
+        }
+      }
+    }
+    out.push(bestA + ' ' + bestL + ' ' + bestR);
+  }
+  console.log(out.join('\n'));
 }
 
 solve();
