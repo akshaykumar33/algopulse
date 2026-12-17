@@ -1,0 +1,10 @@
+[
+  {
+    "input": "3 2\nabc\nxyc",
+    "output": "ayd"
+  },
+  {
+    "input": "1 0\nc\nb",
+    "output": "-1"
+  }
+]

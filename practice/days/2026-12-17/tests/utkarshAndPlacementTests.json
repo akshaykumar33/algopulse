@@ -1,0 +1,6 @@
+[
+  {
+    "input": "2\nA B C\nA B\nB C A\nA C",
+    "output": "A\nC"
+  }
+]

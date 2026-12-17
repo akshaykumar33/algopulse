@@ -1,5 +1,7 @@
 # Day 84 — 2026-12-17
 
+> **Day Status:** ⏳ **IN PROGRESS** (0/99 Verified, 99/99 Submitted)
+
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 99
 

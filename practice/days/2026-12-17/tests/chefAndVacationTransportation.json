@@ -1,0 +1,6 @@
+[
+  {
+    "input": "3\n10 12 11\n3 5 15\n9 4 13\n",
+    "output": "TRAIN\nPLANEBUS\nEQUAL\n"
+  }
+]
