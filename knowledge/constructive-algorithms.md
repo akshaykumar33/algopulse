@@ -511,6 +511,16 @@ function constructMatrix(n, m) {
 | [Palindromic Matrix](https://codeforces.com/problemset/problem/1118/C) | `Codeforces` | `1700` | `palindromicMatrix.js` | Key algorithmic application from Day 2026-12-16. |
 | [Ralph And His Magic Field](https://codeforces.com/problemset/problem/894/B) | `Codeforces` | `1800` | `ralphAndHisMagicField.js` | Key algorithmic application from Day 2026-12-16. |
 | [Almost Sorted](https://codeforces.com/problemset/problem/1508/B) | `Codeforces` | `1800` | `almostSorted.js` | Key algorithmic application from Day 2026-12-16. |
+| [Devu and Partitioning of the Array](https://codeforces.com/problemset/problem/439/C) | `Codeforces` | `1700` | `devuAndPartitioningOfTheArray.js` | Key algorithmic application from Day 2026-12-17. |
+| [Marina and Vasya](https://codeforces.com/problemset/problem/584/C) | `Codeforces` | `1700` | `marinaAndVasya.js` | Key algorithmic application from Day 2026-12-17. |
+| [Fix a Tree](https://codeforces.com/problemset/problem/698/B) | `Codeforces` | `1700` | `fixATree.js` | Key algorithmic application from Day 2026-12-17. |
+| [Bakry and Partitioning](https://codeforces.com/problemset/problem/1592/C) | `Codeforces` | `1700` | `bakryAndPartitioning.js` | Key algorithmic application from Day 2026-12-17. |
+| [Different Rules](https://codeforces.com/problemset/problem/1313/B) | `Codeforces` | `1700` | `differentRules.js` | Key algorithmic application from Day 2026-12-17. |
+| [Manipulating History](https://codeforces.com/problemset/problem/1688/C) | `Codeforces` | `1700` | `manipulatingHistory.js` | Key algorithmic application from Day 2026-12-17. |
+| [Matrix Cascade](https://codeforces.com/problemset/problem/1864/D) | `Codeforces` | `1700` | `matrixCascade.js` | Key algorithmic application from Day 2026-12-17. |
+| [Action Figures](https://codeforces.com/problemset/problem/2026/C) | `Codeforces` | `1500` | `actionFigures.js` | Key algorithmic application from Day 2026-12-17. |
+| [High Load](https://codeforces.com/problemset/problem/827/B) | `Codeforces` | `1800` | `highLoad.js` | Key algorithmic application from Day 2026-12-17. |
+| [Little Elephant and Array](https://codeforces.com/problemset/problem/220/B) | `Codeforces` | `1800` | `littleElephantAndArray.js` | Key algorithmic application from Day 2026-12-17. |
 
 ---
 
