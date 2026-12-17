@@ -1,0 +1,18 @@
+[
+  {
+    "input": "3\n#book\n#bigtown\n#big",
+    "output": "#b\n#big\n#big"
+  },
+  {
+    "input": "3\n#book\n#cool\n#cold",
+    "output": "#book\n#co\n#cold"
+  },
+  {
+    "input": "4\n#car\n#cart\n#art\n#at",
+    "output": "#\n#\n#art\n#at"
+  },
+  {
+    "input": "3\n#apple\n#apple\n#fruit",
+    "output": "#apple\n#apple\n#fruit"
+  }
+]

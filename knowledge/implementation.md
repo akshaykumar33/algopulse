@@ -4750,6 +4750,21 @@ function solve() {
 | [Highest Divisor](https://www.codechef.com/problems/HDIVISR) | `CodeChef` | `860` | `highestDivisor.js` | Key algorithmic application from Day 2026-12-17. |
 | [Alternate Additions](https://www.codechef.com/problems/ALTERADD) | `CodeChef` | `863` | `alternateAdditions.js` | Key algorithmic application from Day 2026-12-17. |
 | [Yoga Class](https://www.codechef.com/problems/YOGACLASS) | `CodeChef` | `879` | `yogaClass.js` | Key algorithmic application from Day 2026-12-17. |
+| [Reselling Items](https://www.codechef.com/problems/RESELL) | `CodeChef` | `903` | `resellingItems.js` | Key algorithmic application from Day 2026-12-17. |
+| [Utkarsh and Placement tests](https://www.codechef.com/problems/UTKPLC) | `CodeChef` | `886` | `utkarshAndPlacementTests.js` | Key algorithmic application from Day 2026-12-17. |
+| [Secret Recipe](https://www.codechef.com/problems/CHEFRUN) | `CodeChef` | `888` | `secretRecipe.js` | Key algorithmic application from Day 2026-12-17. |
+| [Dice Game 3](https://www.codechef.com/problems/DICEGAME3) | `CodeChef` | `889` | `diceGame3.js` | Key algorithmic application from Day 2026-12-17. |
+| [More Cookies](https://www.codechef.com/problems/MORECOOK) | `CodeChef` | `890` | `moreCookies.js` | Key algorithmic application from Day 2026-12-17. |
+| [Chef on Vacation](https://www.codechef.com/problems/CHEFVACATION) | `CodeChef` | `891` | `chefOnVacation.js` | Key algorithmic application from Day 2026-12-17. |
+| [Chess Pairing](https://www.codechef.com/problems/CHESS_PAIR) | `CodeChef` | `892` | `chessPairing.js` | Key algorithmic application from Day 2026-12-17. |
+| [Olympics Ranking](https://www.codechef.com/problems/OLYRANK) | `CodeChef` | `893` | `olympicsRanking.js` | Key algorithmic application from Day 2026-12-17. |
+| [Stop The Count](https://www.codechef.com/problems/STOPCOUNT) | `CodeChef` | `893` | `stopTheCount.js` | Key algorithmic application from Day 2026-12-17. |
+| [Chef and SnackDown](https://www.codechef.com/problems/SNCKYEAR) | `CodeChef` | `895` | `chefAndSnackdown.js` | Key algorithmic application from Day 2026-12-17. |
+| [Chef and the Hair Salon](https://www.codechef.com/problems/CHEFBARBER) | `CodeChef` | `895` | `chefAndTheHairSalon.js` | Key algorithmic application from Day 2026-12-17. |
+| [Inside The Stadium](https://www.codechef.com/problems/INSTDUM) | `CodeChef` | `895` | `insideTheStadium.js` | Key algorithmic application from Day 2026-12-17. |
+| [Peaceful Party](https://www.codechef.com/problems/MAYOR_PARTY) | `CodeChef` | `898` | `peacefulParty.js` | Key algorithmic application from Day 2026-12-17. |
+| [Running Comparison](https://www.codechef.com/problems/RUNCOMPARE) | `CodeChef` | `899` | `runningComparison.js` | Key algorithmic application from Day 2026-12-17. |
+| [Chocolate Eating](https://www.codechef.com/problems/CHOCEAT) | `CodeChef` | `903` | `chocolateEating.js` | Key algorithmic application from Day 2026-12-17. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

@@ -1,0 +1,14 @@
+[
+  {
+    "input": "abc#d##",
+    "output": "a"
+  },
+  {
+    "input": "abc##de#",
+    "output": "ad"
+  },
+  {
+    "input": "#a##b#",
+    "output": " "
+  }
+]
