@@ -358,6 +358,13 @@ class MinHeap {
 | [Minimal string](https://codeforces.com/problemset/problem/797/C) | `Codeforces` | `1700` | `minimalString.js` | Key algorithmic application from Day 2026-12-16. |
 | [Berland Fair](https://codeforces.com/problemset/problem/1073/D) | `Codeforces` | `1700` | `berlandFair.js` | Key algorithmic application from Day 2026-12-16. |
 | [Rating System](https://codeforces.com/problemset/problem/1845/D) | `Codeforces` | `1800` | `ratingSystem.js` | Key algorithmic application from Day 2026-12-16. |
+| [Two Hundred Twenty One (easy version)](https://codeforces.com/problemset/problem/1562/D1) | `Codeforces` | `1700` | `twoHundredTwentyOneEasyVersion.js` | Key algorithmic application from Day 2026-12-17. |
+| [Minimum Array](https://codeforces.com/problemset/problem/1157/E) | `Codeforces` | `1700` | `minimumArray.js` | Key algorithmic application from Day 2026-12-17. |
+| [Recommendations](https://codeforces.com/problemset/problem/1310/A) | `Codeforces` | `1700` | `recommendations.js` | Key algorithmic application from Day 2026-12-17. |
+| [Matrix Cascade](https://codeforces.com/problemset/problem/1864/D) | `Codeforces` | `1700` | `matrixCascade.js` | Key algorithmic application from Day 2026-12-17. |
+| [Action Figures](https://codeforces.com/problemset/problem/2026/C) | `Codeforces` | `1500` | `actionFigures.js` | Key algorithmic application from Day 2026-12-17. |
+| [Two Teams](https://codeforces.com/problemset/problem/1154/E) | `Codeforces` | `1800` | `twoTeams.js` | Key algorithmic application from Day 2026-12-17. |
+| [Little Elephant and Array](https://codeforces.com/problemset/problem/220/B) | `Codeforces` | `1800` | `littleElephantAndArray.js` | Key algorithmic application from Day 2026-12-17. |
 
 ---
 

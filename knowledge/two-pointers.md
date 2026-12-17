@@ -240,6 +240,7 @@ for (let right = 0; right < arr.length; right++) {
 | [Devu and his Brother](https://codeforces.com/problemset/problem/439/D) | `Codeforces` | `1700` | `devuAndHisBrother.js` | Key algorithmic application from Day 2026-12-15. |
 | [Message Transmission Error (hard version)](https://codeforces.com/problemset/problem/2010/C2) | `Codeforces` | `1700` | `messageTransmissionErrorHardVersion.js` | Key algorithmic application from Day 2026-12-16. |
 | [Rating System](https://codeforces.com/problemset/problem/1845/D) | `Codeforces` | `1800` | `ratingSystem.js` | Key algorithmic application from Day 2026-12-16. |
+| [Ladder](https://codeforces.com/problemset/problem/279/C) | `Codeforces` | `1700` | `ladder.js` | Key algorithmic application from Day 2026-12-17. |
 
 ---
 

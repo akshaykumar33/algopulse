@@ -324,6 +324,10 @@ function dfsIterative(start, adj, n) {
 | [Skibidus and Slay](https://codeforces.com/problemset/problem/2065/F) | `Codeforces` | `1700` | `skibidusAndSlay.js` | Key algorithmic application from Day 2026-12-16. |
 | [Restore Graph](https://codeforces.com/problemset/problem/404/C) | `Codeforces` | `1800` | `restoreGraph.js` | Key algorithmic application from Day 2026-12-16. |
 | [Maximum White Subtree](https://codeforces.com/problemset/problem/1324/F) | `Codeforces` | `1800` | `maximumWhiteSubtree.js` | Key algorithmic application from Day 2026-12-16. |
+| [Fix a Tree](https://codeforces.com/problemset/problem/698/B) | `Codeforces` | `1700` | `fixATree.js` | Key algorithmic application from Day 2026-12-17. |
+| [Bakry and Partitioning](https://codeforces.com/problemset/problem/1592/C) | `Codeforces` | `1700` | `bakryAndPartitioning.js` | Key algorithmic application from Day 2026-12-17. |
+| [System Administrator](https://codeforces.com/problemset/problem/22/C) | `Codeforces` | `1700` | `systemAdministrator.js` | Key algorithmic application from Day 2026-12-17. |
+| [High Load](https://codeforces.com/problemset/problem/827/B) | `Codeforces` | `1800` | `highLoad.js` | Key algorithmic application from Day 2026-12-17. |
 
 ---
 

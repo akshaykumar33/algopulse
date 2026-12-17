@@ -207,6 +207,8 @@ function missingNumber(nums) {
 | [Three Logos](https://codeforces.com/problemset/problem/581/D) | `Codeforces` | `1700` | `threeLogos.js` | Key algorithmic application from Day 2026-12-14. |
 | [Look Back](https://codeforces.com/problemset/problem/1883/E) | `Codeforces` | `1700` | `lookBack.js` | Key algorithmic application from Day 2026-12-15. |
 | [Orray](https://codeforces.com/problemset/problem/1742/G) | `Codeforces` | `1500` | `orray.js` | Key algorithmic application from Day 2026-12-16. |
+| [Bakry and Partitioning](https://codeforces.com/problemset/problem/1592/C) | `Codeforces` | `1700` | `bakryAndPartitioning.js` | Key algorithmic application from Day 2026-12-17. |
+| [The Number Of Good Substrings](https://codeforces.com/problemset/problem/1217/C) | `Codeforces` | `1700` | `theNumberOfGoodSubstrings.js` | Key algorithmic application from Day 2026-12-17. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

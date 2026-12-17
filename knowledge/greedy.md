@@ -902,6 +902,19 @@ for (const x of arr) {
 | [Rating System](https://codeforces.com/problemset/problem/1845/D) | `Codeforces` | `1800` | `ratingSystem.js` | Key algorithmic application from Day 2026-12-16. |
 | [Prime Swaps](https://codeforces.com/problemset/problem/432/C) | `Codeforces` | `1800` | `primeSwaps.js` | Key algorithmic application from Day 2026-12-16. |
 | [Nauuo and Cards](https://codeforces.com/problemset/problem/1172/A) | `Codeforces` | `1800` | `nauuoAndCards.js` | Key algorithmic application from Day 2026-12-16. |
+| [Minimum Array](https://codeforces.com/problemset/problem/1157/E) | `Codeforces` | `1700` | `minimumArray.js` | Key algorithmic application from Day 2026-12-17. |
+| [Marina and Vasya](https://codeforces.com/problemset/problem/584/C) | `Codeforces` | `1700` | `marinaAndVasya.js` | Key algorithmic application from Day 2026-12-17. |
+| [Different Rules](https://codeforces.com/problemset/problem/1313/B) | `Codeforces` | `1700` | `differentRules.js` | Key algorithmic application from Day 2026-12-17. |
+| [Recommendations](https://codeforces.com/problemset/problem/1310/A) | `Codeforces` | `1700` | `recommendations.js` | Key algorithmic application from Day 2026-12-17. |
+| [Manipulating History](https://codeforces.com/problemset/problem/1688/C) | `Codeforces` | `1700` | `manipulatingHistory.js` | Key algorithmic application from Day 2026-12-17. |
+| [Matrix Cascade](https://codeforces.com/problemset/problem/1864/D) | `Codeforces` | `1700` | `matrixCascade.js` | Key algorithmic application from Day 2026-12-17. |
+| [Shaass and Bookshelf](https://codeforces.com/problemset/problem/294/B) | `Codeforces` | `1700` | `shaassAndBookshelf.js` | Key algorithmic application from Day 2026-12-17. |
+| [Balanced Ternary String](https://codeforces.com/problemset/problem/1102/D) | `Codeforces` | `1500` | `balancedTernaryString.js` | Key algorithmic application from Day 2026-12-17. |
+| [Duff and Weight Lifting](https://codeforces.com/problemset/problem/587/A) | `Codeforces` | `1500` | `duffAndWeightLifting.js` | Key algorithmic application from Day 2026-12-17. |
+| [Action Figures](https://codeforces.com/problemset/problem/2026/C) | `Codeforces` | `1500` | `actionFigures.js` | Key algorithmic application from Day 2026-12-17. |
+| [Armchairs](https://codeforces.com/problemset/problem/1525/D) | `Codeforces` | `1800` | `armchairs.js` | Key algorithmic application from Day 2026-12-17. |
+| [Cloud of Hashtags](https://codeforces.com/problemset/problem/777/D) | `Codeforces` | `1800` | `cloudOfHashtags.js` | Key algorithmic application from Day 2026-12-17. |
+| [High Load](https://codeforces.com/problemset/problem/827/B) | `Codeforces` | `1800` | `highLoad.js` | Key algorithmic application from Day 2026-12-17. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

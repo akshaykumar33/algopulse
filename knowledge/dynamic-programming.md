@@ -396,6 +396,13 @@ dp.fill(-1); // Memoization sentinel
 | [Gerrymandering](https://codeforces.com/problemset/problem/2022/C) | `Codeforces` | `1800` | `gerrymandering.js` | Key algorithmic application from Day 2026-12-16. |
 | [Catching Cheaters](https://codeforces.com/problemset/problem/1446/B) | `Codeforces` | `1800` | `catchingCheaters.js` | Key algorithmic application from Day 2026-12-16. |
 | [Maximum White Subtree](https://codeforces.com/problemset/problem/1324/F) | `Codeforces` | `1800` | `maximumWhiteSubtree.js` | Key algorithmic application from Day 2026-12-16. |
+| [Two Hundred Twenty One (easy version)](https://codeforces.com/problemset/problem/1562/D1) | `Codeforces` | `1700` | `twoHundredTwentyOneEasyVersion.js` | Key algorithmic application from Day 2026-12-17. |
+| [Bakry and Partitioning](https://codeforces.com/problemset/problem/1592/C) | `Codeforces` | `1700` | `bakryAndPartitioning.js` | Key algorithmic application from Day 2026-12-17. |
+| [Matrix Cascade](https://codeforces.com/problemset/problem/1864/D) | `Codeforces` | `1700` | `matrixCascade.js` | Key algorithmic application from Day 2026-12-17. |
+| [Shaass and Bookshelf](https://codeforces.com/problemset/problem/294/B) | `Codeforces` | `1700` | `shaassAndBookshelf.js` | Key algorithmic application from Day 2026-12-17. |
+| [Ladder](https://codeforces.com/problemset/problem/279/C) | `Codeforces` | `1700` | `ladder.js` | Key algorithmic application from Day 2026-12-17. |
+| [Armchairs](https://codeforces.com/problemset/problem/1525/D) | `Codeforces` | `1800` | `armchairs.js` | Key algorithmic application from Day 2026-12-17. |
+| [Timetable](https://codeforces.com/problemset/problem/946/D) | `Codeforces` | `1800` | `timetable.js` | Key algorithmic application from Day 2026-12-17. |
 
 ---
 
