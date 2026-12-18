@@ -4834,6 +4834,7 @@ function solve() {
 | [Sums in a Triangle](https://www.codechef.com/problems/SUMTRIAN) | `CodeChef` | `1150` | `sumsInATriangle.js` | Key algorithmic application from Day 2026-12-18. |
 | [Alice, Bob and Candies](https://codeforces.com/problemset/problem/1352/D) | `Codeforces` | `1300` | `aliceBobAndCandies.js` | Key algorithmic application from Day 2026-12-18. |
 | [Finding Team Member](https://codeforces.com/problemset/problem/579/B) | `Codeforces` | `1300` | `findingTeamMember.js` | Key algorithmic application from Day 2026-12-18. |
+| [Play Piano](https://www.codechef.com/problems/PLAYPIAN) | `CodeChef` | `1180` | `playPiano.js` | Key algorithmic application from Day 2026-12-18. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
