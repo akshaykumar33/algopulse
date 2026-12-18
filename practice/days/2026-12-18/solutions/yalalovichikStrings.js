@@ -1,50 +1,45 @@
-'use strict';
 const fs = require('fs');
+const input = fs.readFileSync(0, 'utf-8').trim().split(/\s+/);
+let idx = 0;
+
 function solve() {
-  const tokens = fs.readFileSync(0, 'utf8').trim().split(/\s+/);
-  let ptr = 0;
-  if (ptr >= tokens.length || tokens[0] === '') return;
-  const T = parseInt(tokens[ptr++], 10);
+  const t = +input[idx++];
   const out = [];
-  for (let tc = 0; tc < T; tc++) {
-    const n = parseInt(tokens[ptr++], 10);
-    const s = tokens[ptr++];
-    const maxSingle = new Int32Array(26);
-    const pairs = Array.from({ length: 26 }, () => Array.from({ length: 26 }, () => []));
-    let i = 0;
-    let prevC = -1, prevLen = 0;
-    while (i < n) {
-      const c = s.charCodeAt(i) - 97;
+  for (let tc = 0; tc < t; tc++) {
+    idx++;
+    const s = input[idx++];
+    const n = s.length;
+    const runC = [], runL = [];
+    for (let i = 0; i < n; ) {
       let j = i;
-      while (j < n && s.charCodeAt(j) - 97 === c) j++;
-      const len = j - i;
-      if (len > maxSingle[c]) maxSingle[c] = len;
-      if (prevC !== -1) pairs[prevC][c].push([prevLen, len]);
-      prevC = c;
-      prevLen = len;
+      while (j < n && s[j] === s[i]) j++;
+      runC.push(s.charCodeAt(i) - 97); runL.push(j - i);
       i = j;
     }
+    const best = new Array(26).fill(0);
+    const pairs = new Map();
+    for (let i = 0; i < runC.length; i++) {
+      if (runL[i] > best[runC[i]]) best[runC[i]] = runL[i];
+      if (i + 1 < runC.length) {
+        const key = runC[i] * 26 + runC[i + 1];
+        if (!pairs.has(key)) pairs.set(key, []);
+        pairs.get(key).push([runL[i], runL[i + 1]]);
+      }
+    }
     let ans = 0;
-    for (let c = 0; c < 26; c++) ans += maxSingle[c];
-    for (let c1 = 0; c1 < 26; c1++) {
-      for (let c2 = 0; c2 < 26; c2++) {
-        const list = pairs[c1][c2];
-        if (list.length === 0) continue;
-        list.sort((a, b) => b[0] - a[0] || b[1] - a[1]);
-        let maxY = 0;
-        for (let k = 0; k < list.length; k++) {
-          const [x, y] = list[k];
-          if (y > maxY) {
-            const nextX = k + 1 < list.length ? list[k + 1][0] : 0;
-            ans += (x - nextX) * y;
-            maxY = y;
-          }
-        }
+    for (const b of best) ans += b;
+    for (const list of pairs.values()) {
+      list.sort((x, y) => y[0] - x[0]);
+      let mx = 0;
+      for (let i = 0; i < list.length; i++) {
+        if (list[i][1] > mx) mx = list[i][1];
+        const nextA = i + 1 < list.length ? list[i + 1][0] : 0;
+        ans += (list[i][0] - nextA) * mx;
       }
     }
     out.push(ans);
   }
   console.log(out.join('\n'));
 }
-solve();
 
+solve();
