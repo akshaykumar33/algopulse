@@ -9,12 +9,17 @@
   "problems": [
     {
       "platform": "Codeforces",
-      "id": "207D7",
-      "name": "The Beaver's Problem - 3",
-      "rating": 1600,
-      "tags": [],
-      "url": "https://codeforces.com/problemset/problem/207/D7",
-      "file": "theBeaverSProblem3",
+      "id": "2279C",
+      "name": "Anti-Productive",
+      "rating": 1800,
+      "tags": [
+        "brute force",
+        "greedy",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2279/C",
+      "file": "antiProductive",
       "template": "templates/codeforces.js"
     },
     {
@@ -317,14 +322,12 @@
     },
     {
       "platform": "LeetCode",
-      "id": "LC-2742",
-      "name": "Painting the Walls",
+      "id": "LC-10",
+      "name": "Regular Expression Matching",
       "rating": "Hard",
-      "tags": [
-        "algorithms"
-      ],
-      "url": "https://leetcode.com/problems/painting-the-walls/",
-      "file": "paintingTheWalls",
+      "tags": [],
+      "url": "https://leetcode.com/problems/regular-expression-matching/",
+      "file": "regularExpressionMatching",
       "template": "templates/leetcode.js"
     },
     {
@@ -645,17 +648,16 @@
     },
     {
       "platform": "Codeforces",
-      "id": "2279C",
-      "name": "Anti-Productive",
-      "rating": 1800,
+      "id": "2278F",
+      "name": "Modulo and Counting",
+      "rating": 1900,
       "tags": [
-        "brute force",
-        "greedy",
+        "dp",
         "math",
-        "sortings"
+        "number theory"
       ],
-      "url": "https://codeforces.com/problemset/problem/2279/C",
-      "file": "antiProductive",
+      "url": "https://codeforces.com/problemset/problem/2278/F",
+      "file": "moduloAndCounting",
       "template": "templates/codeforces.js"
     },
     {
