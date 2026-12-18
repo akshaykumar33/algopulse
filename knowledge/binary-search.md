@@ -361,6 +361,16 @@ function lowerBound(arr, target) {
 | [Action Figures](https://codeforces.com/problemset/problem/2026/C) | `Codeforces` | `1500` | `actionFigures.js` | Key algorithmic application from Day 2026-12-17. |
 | [Boxes Packing](https://codeforces.com/problemset/problem/1066/D) | `Codeforces` | `1800` | `boxesPacking.js` | Key algorithmic application from Day 2026-12-17. |
 | [Cloud of Hashtags](https://codeforces.com/problemset/problem/777/D) | `Codeforces` | `1800` | `cloudOfHashtags.js` | Key algorithmic application from Day 2026-12-17. |
+| [Target Infection](https://codeforces.com/problemset/problem/2271/D) | `Codeforces` | `1700` | `targetInfection.js` | Key algorithmic application from Day 2026-12-18. |
+| [Reverse Partition](https://codeforces.com/problemset/problem/2285/D) | `Codeforces` | `1800` | `reversePartition.js` | Key algorithmic application from Day 2026-12-18. |
+| [What Does the Cow Say?](https://codeforces.com/problemset/problem/2261/E) | `Codeforces` | `1800` | `whatDoesTheCowSay.js` | Key algorithmic application from Day 2026-12-18. |
+| [Number Operating (Easy Version)](https://codeforces.com/problemset/problem/2277/D1) | `Codeforces` | `1700` | `numberOperatingEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [Copper Squander](https://codeforces.com/problemset/problem/2275/G) | `Codeforces` | `1900` | `copperSquander.js` | Key algorithmic application from Day 2026-12-18. |
+| [Memory Cell Interception](https://codeforces.com/problemset/problem/2272/E) | `Codeforces` | `2100` | `memoryCellInterception.js` | Key algorithmic application from Day 2026-12-18. |
+| [Array Emptying](https://codeforces.com/problemset/problem/2271/E) | `Codeforces` | `2100` | `arrayEmptying.js` | Key algorithmic application from Day 2026-12-18. |
+| [MEX Replacement](https://codeforces.com/problemset/problem/2266/F) | `Codeforces` | `2000` | `mEXReplacement.js` | Key algorithmic application from Day 2026-12-18. |
+| [Culling Game](https://codeforces.com/problemset/problem/2262/B) | `Codeforces` | `2000` | `cullingGame.js` | Key algorithmic application from Day 2026-12-18. |
+| [Cyclic Balance](https://codeforces.com/problemset/problem/2260/E) | `Codeforces` | `2000` | `cyclicBalance.js` | Key algorithmic application from Day 2026-12-18. |
 
 ---
 

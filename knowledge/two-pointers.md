@@ -241,6 +241,9 @@ for (let right = 0; right < arr.length; right++) {
 | [Message Transmission Error (hard version)](https://codeforces.com/problemset/problem/2010/C2) | `Codeforces` | `1700` | `messageTransmissionErrorHardVersion.js` | Key algorithmic application from Day 2026-12-16. |
 | [Rating System](https://codeforces.com/problemset/problem/1845/D) | `Codeforces` | `1800` | `ratingSystem.js` | Key algorithmic application from Day 2026-12-16. |
 | [Ladder](https://codeforces.com/problemset/problem/279/C) | `Codeforces` | `1700` | `ladder.js` | Key algorithmic application from Day 2026-12-17. |
+| [Target Infection](https://codeforces.com/problemset/problem/2271/D) | `Codeforces` | `1700` | `targetInfection.js` | Key algorithmic application from Day 2026-12-18. |
+| [Memory Cell Interception](https://codeforces.com/problemset/problem/2272/E) | `Codeforces` | `2100` | `memoryCellInterception.js` | Key algorithmic application from Day 2026-12-18. |
+| [Culling Game](https://codeforces.com/problemset/problem/2262/B) | `Codeforces` | `2000` | `cullingGame.js` | Key algorithmic application from Day 2026-12-18. |
 
 ---
 

@@ -514,6 +514,16 @@ function backtrack(index, currentSum, target, arr) {
 | [Matrix Cascade](https://codeforces.com/problemset/problem/1864/D) | `Codeforces` | `1700` | `matrixCascade.js` | Key algorithmic application from Day 2026-12-17. |
 | [The Number Of Good Substrings](https://codeforces.com/problemset/problem/1217/C) | `Codeforces` | `1700` | `theNumberOfGoodSubstrings.js` | Key algorithmic application from Day 2026-12-17. |
 | [Action Figures](https://codeforces.com/problemset/problem/2026/C) | `Codeforces` | `1500` | `actionFigures.js` | Key algorithmic application from Day 2026-12-17. |
+| [Target Infection](https://codeforces.com/problemset/problem/2271/D) | `Codeforces` | `1700` | `targetInfection.js` | Key algorithmic application from Day 2026-12-18. |
+| [Disgusting + GCD (Checker Version)](https://codeforces.com/problemset/problem/2284/C2) | `Codeforces` | `1700` | `disgustingGCDCheckerVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [Connecting the Conflicts](https://codeforces.com/problemset/problem/2272/D) | `Codeforces` | `1700` | `connectingTheConflicts.js` | Key algorithmic application from Day 2026-12-18. |
+| [Dr. Agos's Dark Mode](https://codeforces.com/problemset/problem/2264/D) | `Codeforces` | `1900` | `drAgosSDarkMode.js` | Key algorithmic application from Day 2026-12-18. |
+| [Anti-Productive](https://codeforces.com/problemset/problem/2279/C) | `Codeforces` | `1800` | `antiProductive.js` | Key algorithmic application from Day 2026-12-18. |
+| [Number Operating (Easy Version)](https://codeforces.com/problemset/problem/2277/D1) | `Codeforces` | `1700` | `numberOperatingEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [Matrix Puzzle](https://codeforces.com/problemset/problem/2273/C) | `Codeforces` | `2100` | `matrixPuzzle.js` | Key algorithmic application from Day 2026-12-18. |
+| [XOR Transformations (Easy Version)](https://codeforces.com/problemset/problem/2267/F1) | `Codeforces` | `1700` | `xORTransformationsEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [MEX Replacement](https://codeforces.com/problemset/problem/2266/F) | `Codeforces` | `2000` | `mEXReplacement.js` | Key algorithmic application from Day 2026-12-18. |
+| [Signs of Prefix Sums](https://codeforces.com/problemset/problem/2260/D) | `Codeforces` | `1700` | `signsOfPrefixSums.js` | Key algorithmic application from Day 2026-12-18. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

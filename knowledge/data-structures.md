@@ -365,6 +365,14 @@ class MinHeap {
 | [Action Figures](https://codeforces.com/problemset/problem/2026/C) | `Codeforces` | `1500` | `actionFigures.js` | Key algorithmic application from Day 2026-12-17. |
 | [Two Teams](https://codeforces.com/problemset/problem/1154/E) | `Codeforces` | `1800` | `twoTeams.js` | Key algorithmic application from Day 2026-12-17. |
 | [Little Elephant and Array](https://codeforces.com/problemset/problem/220/B) | `Codeforces` | `1800` | `littleElephantAndArray.js` | Key algorithmic application from Day 2026-12-17. |
+| [Good Substrings](https://codeforces.com/problemset/problem/2276/E) | `Codeforces` | `1800` | `goodSubstrings.js` | Key algorithmic application from Day 2026-12-18. |
+| [Reverse Partition](https://codeforces.com/problemset/problem/2285/D) | `Codeforces` | `1800` | `reversePartition.js` | Key algorithmic application from Day 2026-12-18. |
+| [What Does the Cow Say?](https://codeforces.com/problemset/problem/2261/E) | `Codeforces` | `1800` | `whatDoesTheCowSay.js` | Key algorithmic application from Day 2026-12-18. |
+| [Copper Squander](https://codeforces.com/problemset/problem/2275/G) | `Codeforces` | `1900` | `copperSquander.js` | Key algorithmic application from Day 2026-12-18. |
+| [Matrix Puzzle](https://codeforces.com/problemset/problem/2273/C) | `Codeforces` | `2100` | `matrixPuzzle.js` | Key algorithmic application from Day 2026-12-18. |
+| [Array Emptying](https://codeforces.com/problemset/problem/2271/E) | `Codeforces` | `2100` | `arrayEmptying.js` | Key algorithmic application from Day 2026-12-18. |
+| [Clean Substrings](https://codeforces.com/problemset/problem/2267/E) | `Codeforces` | `2000` | `cleanSubstrings.js` | Key algorithmic application from Day 2026-12-18. |
+| [Culling Game](https://codeforces.com/problemset/problem/2262/B) | `Codeforces` | `2000` | `cullingGame.js` | Key algorithmic application from Day 2026-12-18. |
 
 ---
 

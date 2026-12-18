@@ -813,6 +813,27 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Different Rules](https://codeforces.com/problemset/problem/1313/B) | `Codeforces` | `1700` | `differentRules.js` | Key algorithmic application from Day 2026-12-17. |
 | [Matrix Cascade](https://codeforces.com/problemset/problem/1864/D) | `Codeforces` | `1700` | `matrixCascade.js` | Key algorithmic application from Day 2026-12-17. |
 | [The Big Race](https://codeforces.com/problemset/problem/592/C) | `Codeforces` | `1800` | `theBigRace.js` | Key algorithmic application from Day 2026-12-17. |
+| [Robot Championship](https://codeforces.com/problemset/problem/2273/B) | `Codeforces` | `1900` | `robotChampionship.js` | Key algorithmic application from Day 2026-12-18. |
+| [Balanced Subsets](https://codeforces.com/problemset/problem/2279/B) | `Codeforces` | `1700` | `balancedSubsets.js` | Key algorithmic application from Day 2026-12-18. |
+| [Disgusting + GCD (Checker Version)](https://codeforces.com/problemset/problem/2284/C2) | `Codeforces` | `1700` | `disgustingGCDCheckerVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [Good Substrings](https://codeforces.com/problemset/problem/2276/E) | `Codeforces` | `1800` | `goodSubstrings.js` | Key algorithmic application from Day 2026-12-18. |
+| [Reverse Partition](https://codeforces.com/problemset/problem/2285/D) | `Codeforces` | `1800` | `reversePartition.js` | Key algorithmic application from Day 2026-12-18. |
+| [Partition of a Binary String](https://codeforces.com/problemset/problem/2283/E) | `Codeforces` | `1900` | `partitionOfABinaryString.js` | Key algorithmic application from Day 2026-12-18. |
+| [Floor of MEX (Hard Version)](https://codeforces.com/problemset/problem/2262/A2) | `Codeforces` | `1800` | `floorOfMEXHardVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [Dr. Agos's Dark Mode](https://codeforces.com/problemset/problem/2264/D) | `Codeforces` | `1900` | `drAgosSDarkMode.js` | Key algorithmic application from Day 2026-12-18. |
+| [The Theorem of Two Cans](https://codeforces.com/problemset/problem/2284/D) | `Codeforces` | `2000` | `theTheoremOfTwoCans.js` | Key algorithmic application from Day 2026-12-18. |
+| [Anti-Productive](https://codeforces.com/problemset/problem/2279/C) | `Codeforces` | `1800` | `antiProductive.js` | Key algorithmic application from Day 2026-12-18. |
+| [Modulo and Counting](https://codeforces.com/problemset/problem/2278/F) | `Codeforces` | `1900` | `moduloAndCounting.js` | Key algorithmic application from Day 2026-12-18. |
+| [Elimination of Players](https://codeforces.com/problemset/problem/2276/G) | `Codeforces` | `2100` | `eliminationOfPlayers.js` | Key algorithmic application from Day 2026-12-18. |
+| [Copper Squander](https://codeforces.com/problemset/problem/2275/G) | `Codeforces` | `1900` | `copperSquander.js` | Key algorithmic application from Day 2026-12-18. |
+| [Tea Blend](https://codeforces.com/problemset/problem/2275/F) | `Codeforces` | `1800` | `teaBlend.js` | Key algorithmic application from Day 2026-12-18. |
+| [Matrix Puzzle](https://codeforces.com/problemset/problem/2273/C) | `Codeforces` | `2100` | `matrixPuzzle.js` | Key algorithmic application from Day 2026-12-18. |
+| [Clean Substrings](https://codeforces.com/problemset/problem/2267/E) | `Codeforces` | `2000` | `cleanSubstrings.js` | Key algorithmic application from Day 2026-12-18. |
+| [Modular Tree](https://codeforces.com/problemset/problem/2266/G) | `Codeforces` | `2200` | `modularTree.js` | Key algorithmic application from Day 2026-12-18. |
+| [MEX Replacement](https://codeforces.com/problemset/problem/2266/F) | `Codeforces` | `2000` | `mEXReplacement.js` | Key algorithmic application from Day 2026-12-18. |
+| [A Prime Flood (Easy Version)](https://codeforces.com/problemset/problem/2264/E1) | `Codeforces` | `2200` | `aPrimeFloodEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [Cyclic Balance](https://codeforces.com/problemset/problem/2260/E) | `Codeforces` | `2000` | `cyclicBalance.js` | Key algorithmic application from Day 2026-12-18. |
+| [Treasure Map Destruction (Counting Version)](https://codeforces.com/problemset/problem/2259/H) | `Codeforces` | `2200` | `treasureMapDestructionCountingVersion.js` | Key algorithmic application from Day 2026-12-18. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

@@ -403,6 +403,20 @@ dp.fill(-1); // Memoization sentinel
 | [Ladder](https://codeforces.com/problemset/problem/279/C) | `Codeforces` | `1700` | `ladder.js` | Key algorithmic application from Day 2026-12-17. |
 | [Armchairs](https://codeforces.com/problemset/problem/1525/D) | `Codeforces` | `1800` | `armchairs.js` | Key algorithmic application from Day 2026-12-17. |
 | [Timetable](https://codeforces.com/problemset/problem/946/D) | `Codeforces` | `1800` | `timetable.js` | Key algorithmic application from Day 2026-12-17. |
+| [Balanced Subsets](https://codeforces.com/problemset/problem/2279/B) | `Codeforces` | `1700` | `balancedSubsets.js` | Key algorithmic application from Day 2026-12-18. |
+| [Disgusting + GCD (Checker Version)](https://codeforces.com/problemset/problem/2284/C2) | `Codeforces` | `1700` | `disgustingGCDCheckerVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [Connecting the Conflicts](https://codeforces.com/problemset/problem/2272/D) | `Codeforces` | `1700` | `connectingTheConflicts.js` | Key algorithmic application from Day 2026-12-18. |
+| [Good Substrings](https://codeforces.com/problemset/problem/2276/E) | `Codeforces` | `1800` | `goodSubstrings.js` | Key algorithmic application from Day 2026-12-18. |
+| [Partition of a Binary String](https://codeforces.com/problemset/problem/2283/E) | `Codeforces` | `1900` | `partitionOfABinaryString.js` | Key algorithmic application from Day 2026-12-18. |
+| [Floor of MEX (Hard Version)](https://codeforces.com/problemset/problem/2262/A2) | `Codeforces` | `1800` | `floorOfMEXHardVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [0s and 1s](https://codeforces.com/problemset/problem/2278/G) | `Codeforces` | `2200` | `p0sAnd1s.js` | Key algorithmic application from Day 2026-12-18. |
+| [Modulo and Counting](https://codeforces.com/problemset/problem/2278/F) | `Codeforces` | `1900` | `moduloAndCounting.js` | Key algorithmic application from Day 2026-12-18. |
+| [Elimination of Players](https://codeforces.com/problemset/problem/2276/G) | `Codeforces` | `2100` | `eliminationOfPlayers.js` | Key algorithmic application from Day 2026-12-18. |
+| [Modular Tree](https://codeforces.com/problemset/problem/2266/G) | `Codeforces` | `2200` | `modularTree.js` | Key algorithmic application from Day 2026-12-18. |
+| [A Prime Flood (Easy Version)](https://codeforces.com/problemset/problem/2264/E1) | `Codeforces` | `2200` | `aPrimeFloodEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [Cyclic Balance](https://codeforces.com/problemset/problem/2260/E) | `Codeforces` | `2000` | `cyclicBalance.js` | Key algorithmic application from Day 2026-12-18. |
+| [Signs of Prefix Sums](https://codeforces.com/problemset/problem/2260/D) | `Codeforces` | `1700` | `signsOfPrefixSums.js` | Key algorithmic application from Day 2026-12-18. |
+| [Treasure Map Destruction (Counting Version)](https://codeforces.com/problemset/problem/2259/H) | `Codeforces` | `2200` | `treasureMapDestructionCountingVersion.js` | Key algorithmic application from Day 2026-12-18. |
 
 ---
 

@@ -521,6 +521,13 @@ function constructMatrix(n, m) {
 | [Action Figures](https://codeforces.com/problemset/problem/2026/C) | `Codeforces` | `1500` | `actionFigures.js` | Key algorithmic application from Day 2026-12-17. |
 | [High Load](https://codeforces.com/problemset/problem/827/B) | `Codeforces` | `1800` | `highLoad.js` | Key algorithmic application from Day 2026-12-17. |
 | [Little Elephant and Array](https://codeforces.com/problemset/problem/220/B) | `Codeforces` | `1800` | `littleElephantAndArray.js` | Key algorithmic application from Day 2026-12-17. |
+| [Robot Championship](https://codeforces.com/problemset/problem/2273/B) | `Codeforces` | `1900` | `robotChampionship.js` | Key algorithmic application from Day 2026-12-18. |
+| [Connecting the Conflicts](https://codeforces.com/problemset/problem/2272/D) | `Codeforces` | `1700` | `connectingTheConflicts.js` | Key algorithmic application from Day 2026-12-18. |
+| [Dr. Agos's Dark Mode](https://codeforces.com/problemset/problem/2264/D) | `Codeforces` | `1900` | `drAgosSDarkMode.js` | Key algorithmic application from Day 2026-12-18. |
+| [The Theorem of Two Cans](https://codeforces.com/problemset/problem/2284/D) | `Codeforces` | `2000` | `theTheoremOfTwoCans.js` | Key algorithmic application from Day 2026-12-18. |
+| [Matrix Puzzle](https://codeforces.com/problemset/problem/2273/C) | `Codeforces` | `2100` | `matrixPuzzle.js` | Key algorithmic application from Day 2026-12-18. |
+| [Cyclic Balance](https://codeforces.com/problemset/problem/2260/E) | `Codeforces` | `2000` | `cyclicBalance.js` | Key algorithmic application from Day 2026-12-18. |
+| [Signs of Prefix Sums](https://codeforces.com/problemset/problem/2260/D) | `Codeforces` | `1700` | `signsOfPrefixSums.js` | Key algorithmic application from Day 2026-12-18. |
 
 ---
 
