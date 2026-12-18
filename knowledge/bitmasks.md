@@ -209,6 +209,10 @@ function missingNumber(nums) {
 | [Orray](https://codeforces.com/problemset/problem/1742/G) | `Codeforces` | `1500` | `orray.js` | Key algorithmic application from Day 2026-12-16. |
 | [Bakry and Partitioning](https://codeforces.com/problemset/problem/1592/C) | `Codeforces` | `1700` | `bakryAndPartitioning.js` | Key algorithmic application from Day 2026-12-17. |
 | [The Number Of Good Substrings](https://codeforces.com/problemset/problem/1217/C) | `Codeforces` | `1700` | `theNumberOfGoodSubstrings.js` | Key algorithmic application from Day 2026-12-17. |
+| [Balanced Subsets](https://codeforces.com/problemset/problem/2279/B) | `Codeforces` | `1700` | `balancedSubsets.js` | Key algorithmic application from Day 2026-12-18. |
+| [0s and 1s](https://codeforces.com/problemset/problem/2278/G) | `Codeforces` | `2200` | `p0sAnd1s.js` | Key algorithmic application from Day 2026-12-18. |
+| [Number Operating (Easy Version)](https://codeforces.com/problemset/problem/2277/D1) | `Codeforces` | `1700` | `numberOperatingEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [XOR Transformations (Easy Version)](https://codeforces.com/problemset/problem/2267/F1) | `Codeforces` | `1700` | `xORTransformationsEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

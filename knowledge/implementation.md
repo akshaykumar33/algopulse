@@ -4802,6 +4802,30 @@ function solve() {
 | [Find XOR](https://www.codechef.com/problems/FINXOR) | `CodeChef` | `1902` | `findXOR.js` | Key algorithmic application from Day 2026-12-18. |
 | [Matrix Median](https://www.codechef.com/problems/MATRIXMEDIAN) | `CodeChef` | `1850` | `matrixMedian.js` | Key algorithmic application from Day 2026-12-18. |
 | [Manhattan Rectangle](https://www.codechef.com/problems/MANRECT) | `CodeChef` | `1895` | `manhattanRectangle.js` | Key algorithmic application from Day 2026-12-18. |
+| [Traversing Trees](https://www.codechef.com/problems/CENS20F) | `CodeChef` | `2498` | `traversingTrees.js` | Key algorithmic application from Day 2026-12-18. |
+| [Compressed String](https://www.codechef.com/problems/TACHEMIS) | `CodeChef` | `2497` | `compressedString.js` | Key algorithmic application from Day 2026-12-18. |
+| [Another Deli-ceilous problem!](https://www.codechef.com/problems/DELICEIL) | `CodeChef` | `2495` | `anotherDeliCeilousProblem.js` | Key algorithmic application from Day 2026-12-18. |
+| [World War 2](https://www.codechef.com/problems/WW2) | `CodeChef` | `2499` | `worldWar2.js` | Key algorithmic application from Day 2026-12-18. |
+| [Time of collisions](https://www.codechef.com/problems/COLLTIME) | `CodeChef` | `2499` | `timeOfCollisions.js` | Key algorithmic application from Day 2026-12-18. |
+| [Target Infection](https://codeforces.com/problemset/problem/2271/D) | `Codeforces` | `1700` | `targetInfection.js` | Key algorithmic application from Day 2026-12-18. |
+| [Floor of MEX (Hard Version)](https://codeforces.com/problemset/problem/2262/A2) | `Codeforces` | `1800` | `floorOfMEXHardVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [Matrix Puzzle](https://codeforces.com/problemset/problem/2273/C) | `Codeforces` | `2100` | `matrixPuzzle.js` | Key algorithmic application from Day 2026-12-18. |
+| [XOR Transformations (Easy Version)](https://codeforces.com/problemset/problem/2267/F1) | `Codeforces` | `1700` | `xORTransformationsEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [MEX Replacement](https://codeforces.com/problemset/problem/2266/F) | `Codeforces` | `2000` | `mEXReplacement.js` | Key algorithmic application from Day 2026-12-18. |
+| [Culling Game](https://codeforces.com/problemset/problem/2262/B) | `Codeforces` | `2000` | `cullingGame.js` | Key algorithmic application from Day 2026-12-18. |
+| [Signs of Prefix Sums](https://codeforces.com/problemset/problem/2260/D) | `Codeforces` | `1700` | `signsOfPrefixSums.js` | Key algorithmic application from Day 2026-12-18. |
+| [Yalalovichik Strings](https://www.codechef.com/problems/YVSTR) | `CodeChef` | `2499` | `yalalovichikStrings.js` | Key algorithmic application from Day 2026-12-18. |
+| [Difficult Choice](https://www.codechef.com/problems/CHEFTRVL) | `CodeChef` | `2497` | `difficultChoice.js` | Key algorithmic application from Day 2026-12-18. |
+| [Maximum Possible Sweetness](https://www.codechef.com/problems/MAXSWT) | `CodeChef` | `2497` | `maximumPossibleSweetness.js` | Key algorithmic application from Day 2026-12-18. |
+| [Maximum Xor Sum](https://www.codechef.com/problems/MAXXORSUM) | `CodeChef` | `2497` | `maximumXorSum.js` | Key algorithmic application from Day 2026-12-18. |
+| [College Admissions](https://www.codechef.com/problems/ADMIT) | `CodeChef` | `2496` | `collegeAdmissions.js` | Key algorithmic application from Day 2026-12-18. |
+| [Destructive Nim](https://www.codechef.com/problems/DESTRUCT) | `CodeChef` | `2496` | `destructiveNim.js` | Key algorithmic application from Day 2026-12-18. |
+| [Prime Graph](https://www.codechef.com/problems/PRIMEGRAPH) | `CodeChef` | `2496` | `primeGraph.js` | Key algorithmic application from Day 2026-12-18. |
+| [Do Not Touch the MEX!!!](https://www.codechef.com/problems/CONSTMEX) | `CodeChef` | `2495` | `doNotTouchTheMEX.js` | Key algorithmic application from Day 2026-12-18. |
+| [Expected Sum](https://www.codechef.com/problems/EXPECTEDSUM) | `CodeChef` | `2495` | `expectedSum.js` | Key algorithmic application from Day 2026-12-18. |
+| [Magic Palindrome](https://www.codechef.com/problems/MAGIC_PALI) | `CodeChef` | `2495` | `magicPalindrome.js` | Key algorithmic application from Day 2026-12-18. |
+| [Find The Point](https://www.codechef.com/problems/TAPOINT) | `CodeChef` | `2494` | `findThePoint.js` | Key algorithmic application from Day 2026-12-18. |
+| [Mex Subsequence](https://www.codechef.com/problems/MEXSUB) | `CodeChef` | `2494` | `mexSubsequence.js` | Key algorithmic application from Day 2026-12-18. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
