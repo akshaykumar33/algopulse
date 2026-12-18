@@ -497,18 +497,6 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-EMA04",
-      "name": "Military coding System",
-      "rating": 1850,
-      "tags": [
-        "codechef"
-      ],
-      "url": "https://www.codechef.com/problems/EMA04",
-      "file": "militaryCodingSystem",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
       "id": "CC-FINXOR",
       "name": "Find XOR",
       "rating": 1902,
@@ -685,66 +673,6 @@
     },
     {
       "platform": "Codeforces",
-      "id": "2278G",
-      "name": "0s and 1s",
-      "rating": 2200,
-      "tags": [
-        "bitmasks",
-        "dfs and similar",
-        "dp",
-        "hashing",
-        "number theory",
-        "trees"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2278/G",
-      "file": "p0sAnd1s",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2278F",
-      "name": "Modulo and Counting",
-      "rating": 1900,
-      "tags": [
-        "dp",
-        "math",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2278/F",
-      "file": "moduloAndCounting",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2277D1",
-      "name": "Number Operating (Easy Version)",
-      "rating": 1700,
-      "tags": [
-        "binary search",
-        "bitmasks",
-        "brute force",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2277/D1",
-      "file": "numberOperatingEasyVersion",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2276G",
-      "name": "Elimination of Players",
-      "rating": 2100,
-      "tags": [
-        "combinatorics",
-        "dp",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2276/G",
-      "file": "eliminationOfPlayers",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
       "id": "2276E",
       "name": "Good Substrings",
       "rating": 1800,
@@ -757,25 +685,6 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2276/E",
       "file": "goodSubstrings",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2275G",
-      "name": "Copper Squander",
-      "rating": 1900,
-      "tags": [
-        "binary search",
-        "data structures",
-        "dsu",
-        "graphs",
-        "greedy",
-        "math",
-        "sortings",
-        "ternary search"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2275/G",
-      "file": "copperSquander",
       "template": "templates/codeforces.js"
     },
     {
@@ -794,22 +703,6 @@
     },
     {
       "platform": "Codeforces",
-      "id": "2273C",
-      "name": "Matrix Puzzle",
-      "rating": 2100,
-      "tags": [
-        "brute force",
-        "data structures",
-        "implementation",
-        "math",
-        "matrices"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2273/C",
-      "file": "matrixPuzzle",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
       "id": "2273B",
       "name": "Robot Championship",
       "rating": 1900,
@@ -819,20 +712,6 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2273/B",
       "file": "robotChampionship",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2272E",
-      "name": "Memory Cell Interception",
-      "rating": 2100,
-      "tags": [
-        "binary search",
-        "greedy",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2272/E",
-      "file": "memoryCellInterception",
       "template": "templates/codeforces.js"
     },
     {
@@ -852,20 +731,6 @@
     },
     {
       "platform": "Codeforces",
-      "id": "2271E",
-      "name": "Array Emptying",
-      "rating": 2100,
-      "tags": [
-        "binary search",
-        "data structures",
-        "greedy"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2271/E",
-      "file": "arrayEmptying",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
       "id": "2271D",
       "name": "Target Infection",
       "rating": 1700,
@@ -878,21 +743,6 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2271/D",
       "file": "targetInfection",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2267F1",
-      "name": "XOR Transformations (Easy Version)",
-      "rating": 1700,
-      "tags": [
-        "bitmasks",
-        "brute force",
-        "implementation",
-        "sortings"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2267/F1",
-      "file": "xORTransformationsEasyVersion",
       "template": "templates/codeforces.js"
     },
     {
@@ -945,20 +795,6 @@
     },
     {
       "platform": "Codeforces",
-      "id": "2264E1",
-      "name": "A Prime Flood (Easy Version)",
-      "rating": 2200,
-      "tags": [
-        "combinatorics",
-        "dp",
-        "number theory"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2264/E1",
-      "file": "aPrimeFloodEasyVersion",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
       "id": "2264D",
       "name": "Dr. Agos's Dark Mode",
       "rating": 1900,
@@ -971,21 +807,6 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2264/D",
       "file": "drAgosSDarkMode",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2262B",
-      "name": "Culling Game",
-      "rating": 2000,
-      "tags": [
-        "binary search",
-        "data structures",
-        "implementation",
-        "two pointers"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2262/B",
-      "file": "cullingGame",
       "template": "templates/codeforces.js"
     },
     {
@@ -1020,21 +841,6 @@
     },
     {
       "platform": "Codeforces",
-      "id": "2260E",
-      "name": "Cyclic Balance",
-      "rating": 2000,
-      "tags": [
-        "binary search",
-        "constructive algorithms",
-        "dp",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2260/E",
-      "file": "cyclicBalance",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
       "id": "2260D",
       "name": "Signs of Prefix Sums",
       "rating": 1700,
@@ -1047,22 +853,6 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2260/D",
       "file": "signsOfPrefixSums",
-      "template": "templates/codeforces.js"
-    },
-    {
-      "platform": "Codeforces",
-      "id": "2259H",
-      "name": "Treasure Map Destruction (Counting Version)",
-      "rating": 2200,
-      "tags": [
-        "dfs and similar",
-        "dp",
-        "dsu",
-        "graphs",
-        "math"
-      ],
-      "url": "https://codeforces.com/problemset/problem/2259/H",
-      "file": "treasureMapDestructionCountingVersion",
       "template": "templates/codeforces.js"
     },
     {
@@ -1137,32 +927,12 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-MAXXORSUM",
-      "name": "Maximum Xor Sum",
-      "rating": 2497,
-      "tags": [],
-      "url": "https://www.codechef.com/problems/MAXXORSUM",
-      "file": "maximumXorSum",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
       "id": "CC-ADMIT",
       "name": "College Admissions",
       "rating": 2496,
       "tags": [],
       "url": "https://www.codechef.com/problems/ADMIT",
       "file": "collegeAdmissions",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
-      "id": "CC-DESTRUCT",
-      "name": "Destructive Nim",
-      "rating": 2496,
-      "tags": [],
-      "url": "https://www.codechef.com/problems/DESTRUCT",
-      "file": "destructiveNim",
       "template": "templates/codechef.js"
     },
     {
@@ -1197,42 +967,12 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-CONSTMEX",
-      "name": "Do Not Touch the MEX!!!",
-      "rating": 2495,
-      "tags": [],
-      "url": "https://www.codechef.com/problems/CONSTMEX",
-      "file": "doNotTouchTheMEX",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
       "id": "CC-EXPECTEDSUM",
       "name": "Expected Sum",
       "rating": 2495,
       "tags": [],
       "url": "https://www.codechef.com/problems/EXPECTEDSUM",
       "file": "expectedSum",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
-      "id": "CC-MAGIC_PALI",
-      "name": "Magic Palindrome",
-      "rating": 2495,
-      "tags": [],
-      "url": "https://www.codechef.com/problems/MAGIC_PALI",
-      "file": "magicPalindrome",
-      "template": "templates/codechef.js"
-    },
-    {
-      "platform": "CodeChef",
-      "id": "CC-BALSUBCON",
-      "name": "Balanced Subarrays",
-      "rating": 2495,
-      "tags": [],
-      "url": "https://www.codechef.com/problems/BALSUBCON",
-      "file": "balancedSubarrays",
       "template": "templates/codechef.js"
     },
     {
@@ -1254,6 +994,278 @@
       "url": "https://www.codechef.com/problems/MEXSUB",
       "file": "mexSubsequence",
       "template": "templates/codechef.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1352D",
+      "name": "Alice, Bob and Candies",
+      "rating": 1300,
+      "tags": [
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1352/D",
+      "file": "aliceBobAndCandies",
+      "template": "templates/codeforces.js",
+      "replacement": true
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2026B",
+      "name": "Black Cells",
+      "rating": 1300,
+      "tags": [
+        "binary search",
+        "brute force",
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2026/B",
+      "file": "blackCells",
+      "template": "templates/codeforces.js",
+      "replacement": true
+    },
+    {
+      "platform": "Codeforces",
+      "id": "462B",
+      "name": "Appleman and Card Game",
+      "rating": 1300,
+      "tags": [
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/462/B",
+      "file": "applemanAndCardGame",
+      "template": "templates/codeforces.js",
+      "replacement": true
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1733C",
+      "name": "Parity Shuffle Sorting",
+      "rating": 1300,
+      "tags": [
+        "constructive algorithms",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1733/C",
+      "file": "parityShuffleSorting",
+      "template": "templates/codeforces.js",
+      "replacement": true
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1220C",
+      "name": "Substring Game in the Lesson",
+      "rating": 1300,
+      "tags": [
+        "games",
+        "greedy",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1220/C",
+      "file": "substringGameInTheLesson",
+      "template": "templates/codeforces.js",
+      "replacement": true
+    },
+    {
+      "platform": "Codeforces",
+      "id": "579B",
+      "name": "Finding Team Member",
+      "rating": 1300,
+      "tags": [
+        "brute force",
+        "implementation",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/579/B",
+      "file": "findingTeamMember",
+      "template": "templates/codeforces.js",
+      "replacement": true
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2031C",
+      "name": "Penchick and BBQ Buns",
+      "rating": 1300,
+      "tags": [
+        "constructive algorithms",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2031/C",
+      "file": "penchickAndBBQBuns",
+      "template": "templates/codeforces.js",
+      "replacement": true
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1981B",
+      "name": "Turtle and an Infinite Sequence",
+      "rating": 1300,
+      "tags": [
+        "bitmasks",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1981/B",
+      "file": "turtleAndAnInfiniteSequence",
+      "template": "templates/codeforces.js",
+      "replacement": true
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2025C",
+      "name": "New Game",
+      "rating": 1300,
+      "tags": [
+        "binary search",
+        "brute force",
+        "greedy",
+        "implementation",
+        "sortings",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2025/C",
+      "file": "newGame",
+      "template": "templates/codeforces.js",
+      "replacement": true
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1360E",
+      "name": "Polygon",
+      "rating": 1300,
+      "tags": [
+        "dp",
+        "graphs",
+        "implementation",
+        "shortest paths"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1360/E",
+      "file": "polygon",
+      "template": "templates/codeforces.js",
+      "replacement": true
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1096B",
+      "name": "Substring Removal",
+      "rating": 1300,
+      "tags": [
+        "combinatorics",
+        "math",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1096/B",
+      "file": "substringRemoval",
+      "template": "templates/codeforces.js",
+      "replacement": true
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2021C1",
+      "name": "Adjust The Presentation (Easy Version)",
+      "rating": 1300,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2021/C1",
+      "file": "adjustThePresentationEasyVersion",
+      "template": "templates/codeforces.js",
+      "replacement": true
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1315B",
+      "name": "Homecoming",
+      "rating": 1300,
+      "tags": [
+        "binary search",
+        "dp",
+        "greedy",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1315/B",
+      "file": "homecoming",
+      "template": "templates/codeforces.js",
+      "replacement": true
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-LAPIN",
+      "name": "Lapindromes",
+      "rating": 1159,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/LAPIN",
+      "file": "lapindromes",
+      "template": "templates/codechef.js",
+      "replacement": true
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHEFSOCK",
+      "name": "Chef and Socks",
+      "rating": 1122,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CHEFSOCK",
+      "file": "chefAndSocks",
+      "template": "templates/codechef.js",
+      "replacement": true
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-DIVIDING",
+      "name": "Dividing Stamps",
+      "rating": 1109,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/DIVIDING",
+      "file": "dividingStamps",
+      "template": "templates/codechef.js",
+      "replacement": true
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-TTENIS",
+      "name": "Chef and Table Tennis",
+      "rating": 1085,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/TTENIS",
+      "file": "chefAndTableTennis",
+      "template": "templates/codechef.js",
+      "replacement": true
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-MAXCOUNT",
+      "name": "Count of Maximum",
+      "rating": 1180,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/MAXCOUNT",
+      "file": "countOfMaximum",
+      "template": "templates/codechef.js",
+      "replacement": true
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-SUMTRIAN",
+      "name": "Sums in a Triangle",
+      "rating": 1150,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/SUMTRIAN",
+      "file": "sumsInATriangle",
+      "template": "templates/codechef.js",
+      "replacement": true
     }
   ]
 }
