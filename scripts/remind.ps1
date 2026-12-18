@@ -45,8 +45,8 @@ Invoke-NodeTask "Solving daily practice set" "$srcCli\solve.js" @('--date', $dat
 # 3. Ensure all explanation docs, intuitions, and Mermaid diagrams are generated
 Invoke-NodeTask "Generating explanations" "$srcCli\explain.js" @('--date', $date) | Out-Null
 
-# 4. Verify solutions, create branch, push, open PR, and auto-merge if green
-Invoke-NodeTask "Running automated ship and PR pipeline" "$srcCli\ship.js" @('--date', $date) | Out-Null
+# 4. Verify solutions, create branch, push and open PR (merging is left to the owner)
+Invoke-NodeTask "Running automated ship and PR pipeline" "$srcCli\ship.js" @('--date', $date, '--no-merge') | Out-Null
 
 $dayDir = Join-Path $practiceDir "days\$date"
 $readme = Join-Path $dayDir 'README.md'
