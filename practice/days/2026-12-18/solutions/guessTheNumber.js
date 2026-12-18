@@ -1,24 +1,38 @@
-'use strict';
 const fs = require('fs');
-function readIntSync() {
-  const b = Buffer.alloc(1);
-  let s = '';
-  while (true) {
-    let n = 0;
-    try { n = fs.readSync(0, b, 0, 1, null); } catch (e) { if (e.code === 'EAGAIN') continue; break; }
-    if (n === 0) break;
-    const ch = String.fromCharCode(b[0]);
-    if (ch <= ' ') { if (s.length > 0) break; }
-    else s += ch;
+const rb = Buffer.alloc(1 << 16);
+let len = 0, ptr = 0;
+const byte = () => {
+  if (ptr === len) {
+    len = 0;
+    while (len === 0) {
+      try {
+        len = fs.readSync(0, rb, 0, rb.length, null);
+      } catch (e) {
+        if (e.code === 'EAGAIN') continue;
+        if (e.code === 'EOF') process.exit(0);
+        throw e;
+      }
+      if (len === 0) process.exit(0);
+    }
+    ptr = 0;
   }
-  return s.length ? parseInt(s, 10) : 0;
-}
-const T = readIntSync();
-for (let tc = 0; tc < T; tc++) {
+  return rb[ptr++];
+};
+const nextInt = () => {
+  let c = byte();
+  while (c <= 32) c = byte();
+  if (c === 45) process.exit(0);
+  let x = 0;
+  while (c > 32) {
+    x = x * 10 + c - 48;
+    c = byte();
+  }
+  return x;
+};
+const t = nextInt();
+for (let tc = 0; tc < t; tc++) {
   for (let i = 1; i <= 1000; i++) {
-    fs.writeSync(1, (i * i) + '\n');
-    const res = readIntSync();
-    if (res === 1 || res === -1) break;
+    fs.writeSync(1, i * i + '\n');
+    if (nextInt() === 1) break;
   }
 }
-
