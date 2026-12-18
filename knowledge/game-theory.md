@@ -115,6 +115,7 @@ function determineWinner(a, b, c) {
 | [Deleting Divisors](https://codeforces.com/problemset/problem/1537/D) | `Codeforces` | `1700` | `deletingDivisors.js` | Key algorithmic application from Day 2026-12-11. |
 | [Iris and Game on the Tree](https://codeforces.com/problemset/problem/2006/A) | `Codeforces` | `1700` | `irisAndGameOnTheTree.js` | Key algorithmic application from Day 2026-12-13. |
 | [1-2-K Game](https://codeforces.com/problemset/problem/1194/D) | `Codeforces` | `1700` | `p12KGame.js` | Key algorithmic application from Day 2026-12-17. |
+| [Substring Game in the Lesson](https://codeforces.com/problemset/problem/1220/C) | `Codeforces` | `1300` | `substringGameInTheLesson.js` | Key algorithmic application from Day 2026-12-18. |
 
 ---
 

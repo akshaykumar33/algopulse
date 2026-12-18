@@ -4826,6 +4826,14 @@ function solve() {
 | [Magic Palindrome](https://www.codechef.com/problems/MAGIC_PALI) | `CodeChef` | `2495` | `magicPalindrome.js` | Key algorithmic application from Day 2026-12-18. |
 | [Find The Point](https://www.codechef.com/problems/TAPOINT) | `CodeChef` | `2494` | `findThePoint.js` | Key algorithmic application from Day 2026-12-18. |
 | [Mex Subsequence](https://www.codechef.com/problems/MEXSUB) | `CodeChef` | `2494` | `mexSubsequence.js` | Key algorithmic application from Day 2026-12-18. |
+| [Lapindromes](https://www.codechef.com/problems/LAPIN) | `CodeChef` | `1159` | `lapindromes.js` | Key algorithmic application from Day 2026-12-18. |
+| [Chef and Socks](https://www.codechef.com/problems/CHEFSOCK) | `CodeChef` | `1122` | `chefAndSocks.js` | Key algorithmic application from Day 2026-12-18. |
+| [Dividing Stamps](https://www.codechef.com/problems/DIVIDING) | `CodeChef` | `1109` | `dividingStamps.js` | Key algorithmic application from Day 2026-12-18. |
+| [Chef and Table Tennis](https://www.codechef.com/problems/TTENIS) | `CodeChef` | `1085` | `chefAndTableTennis.js` | Key algorithmic application from Day 2026-12-18. |
+| [Count of Maximum](https://www.codechef.com/problems/MAXCOUNT) | `CodeChef` | `1180` | `countOfMaximum.js` | Key algorithmic application from Day 2026-12-18. |
+| [Sums in a Triangle](https://www.codechef.com/problems/SUMTRIAN) | `CodeChef` | `1150` | `sumsInATriangle.js` | Key algorithmic application from Day 2026-12-18. |
+| [Alice, Bob and Candies](https://codeforces.com/problemset/problem/1352/D) | `Codeforces` | `1300` | `aliceBobAndCandies.js` | Key algorithmic application from Day 2026-12-18. |
+| [Finding Team Member](https://codeforces.com/problemset/problem/579/B) | `Codeforces` | `1300` | `findingTeamMember.js` | Key algorithmic application from Day 2026-12-18. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

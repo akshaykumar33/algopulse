@@ -337,6 +337,7 @@ function dfsIterative(start, adj, n) {
 | [Modular Tree](https://codeforces.com/problemset/problem/2266/G) | `Codeforces` | `2200` | `modularTree.js` | Key algorithmic application from Day 2026-12-18. |
 | [Signs of Prefix Sums](https://codeforces.com/problemset/problem/2260/D) | `Codeforces` | `1700` | `signsOfPrefixSums.js` | Key algorithmic application from Day 2026-12-18. |
 | [Treasure Map Destruction (Counting Version)](https://codeforces.com/problemset/problem/2259/H) | `Codeforces` | `2200` | `treasureMapDestructionCountingVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [Polygon](https://codeforces.com/problemset/problem/1360/E) | `Codeforces` | `1300` | `polygon.js` | Key algorithmic application from Day 2026-12-18. |
 
 ---
 

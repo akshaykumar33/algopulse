@@ -528,6 +528,10 @@ function constructMatrix(n, m) {
 | [Matrix Puzzle](https://codeforces.com/problemset/problem/2273/C) | `Codeforces` | `2100` | `matrixPuzzle.js` | Key algorithmic application from Day 2026-12-18. |
 | [Cyclic Balance](https://codeforces.com/problemset/problem/2260/E) | `Codeforces` | `2000` | `cyclicBalance.js` | Key algorithmic application from Day 2026-12-18. |
 | [Signs of Prefix Sums](https://codeforces.com/problemset/problem/2260/D) | `Codeforces` | `1700` | `signsOfPrefixSums.js` | Key algorithmic application from Day 2026-12-18. |
+| [Black Cells](https://codeforces.com/problemset/problem/2026/B) | `Codeforces` | `1300` | `blackCells.js` | Key algorithmic application from Day 2026-12-18. |
+| [Parity Shuffle Sorting](https://codeforces.com/problemset/problem/1733/C) | `Codeforces` | `1300` | `parityShuffleSorting.js` | Key algorithmic application from Day 2026-12-18. |
+| [Penchick and BBQ Buns](https://codeforces.com/problemset/problem/2031/C) | `Codeforces` | `1300` | `penchickAndBBQBuns.js` | Key algorithmic application from Day 2026-12-18. |
+| [Adjust The Presentation (Easy Version)](https://codeforces.com/problemset/problem/2021/C1) | `Codeforces` | `1300` | `adjustThePresentationEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
 
 ---
 
