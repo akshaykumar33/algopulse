@@ -1,0 +1,595 @@
+{
+  "date": "2026-12-18",
+  "day": 85,
+  "platforms": [
+    "Codeforces",
+    "LeetCode",
+    "CodeChef"
+  ],
+  "problems": [
+    {
+      "platform": "Codeforces",
+      "id": "207D7",
+      "name": "The Beaver's Problem - 3",
+      "rating": 1600,
+      "tags": [],
+      "url": "https://codeforces.com/problemset/problem/207/D7",
+      "file": "theBeaverSProblem3",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "926D",
+      "name": "Choose Place",
+      "rating": 1600,
+      "tags": [],
+      "url": "https://codeforces.com/problemset/problem/926/D",
+      "file": "choosePlace",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3276",
+      "name": "Select Cells in Grid With Maximum Score",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/select-cells-in-grid-with-maximum-score/",
+      "file": "selectCellsInGridWithMaximumScore",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1326",
+      "name": "Minimum Number of Taps to Open to Water a Garden",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden/",
+      "file": "minimumNumberOfTapsToOpenToWaterAGarden",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1671",
+      "name": "Minimum Number of Removals to Make Mountain Array",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-number-of-removals-to-make-mountain-array/",
+      "file": "minimumNumberOfRemovalsToMakeMountainArray",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-335",
+      "name": "Self Crossing",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/self-crossing/",
+      "file": "selfCrossing",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1467",
+      "name": "Probability of a Two Boxes Having The Same Number of Distinct Balls",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/probability-of-a-two-boxes-having-the-same-number-of-distinct-balls/",
+      "file": "probabilityOfATwoBoxesHavingTheSameNumberOfDistinctBalls",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3277",
+      "name": "Maximum XOR Score Subarray Queries",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximum-xor-score-subarray-queries/",
+      "file": "maximumXORScoreSubarrayQueries",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-76",
+      "name": "Minimum Window Substring",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-window-substring/",
+      "file": "minimumWindowSubstring",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3003",
+      "name": "Maximize the Number of Partitions After Operations",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximize-the-number-of-partitions-after-operations/",
+      "file": "maximizeTheNumberOfPartitionsAfterOperations",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3563",
+      "name": "Lexicographically Smallest String After Adjacent Removals",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/lexicographically-smallest-string-after-adjacent-removals/",
+      "file": "lexicographicallySmallestStringAfterAdjacentRemovals",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1434",
+      "name": "Number of Ways to Wear Different Hats to Each Other",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/number-of-ways-to-wear-different-hats-to-each-other/",
+      "file": "numberOfWaysToWearDifferentHatsToEachOther",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1505",
+      "name": "Minimum Possible Integer After at Most K Adjacent Swaps On Digits",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits/",
+      "file": "minimumPossibleIntegerAfterAtMostKAdjacentSwapsOnDigits",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3336",
+      "name": "Find the Number of Subsequences With Equal GCD",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/find-the-number-of-subsequences-with-equal-gcd/",
+      "file": "findTheNumberOfSubsequencesWithEqualGCD",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1301",
+      "name": "Number of Paths with Max Score",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/number-of-paths-with-max-score/",
+      "file": "numberOfPathsWithMaxScore",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3068",
+      "name": "Find the Maximum Sum of Node Values",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/find-the-maximum-sum-of-node-values/",
+      "file": "findTheMaximumSumOfNodeValues",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2972",
+      "name": "Count the Number of Incremovable Subarrays II",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/count-the-number-of-incremovable-subarrays-ii/",
+      "file": "countTheNumberOfIncremovableSubarraysII",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3445",
+      "name": "Maximum Difference Between Even and Odd Frequency II",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximum-difference-between-even-and-odd-frequency-ii/",
+      "file": "maximumDifferenceBetweenEvenAndOddFrequencyII",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3410",
+      "name": "Maximize Subarray Sum After Removing All Occurrences of One Element",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximize-subarray-sum-after-removing-all-occurrences-of-one-element/",
+      "file": "maximizeSubarraySumAfterRemovingAllOccurrencesOfOneElement",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-42",
+      "name": "Trapping Rain Water",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/trapping-rain-water/",
+      "file": "trappingRainWater",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1643",
+      "name": "Kth Smallest Instructions",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/kth-smallest-instructions/",
+      "file": "kthSmallestInstructions",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1499",
+      "name": "Max Value of Equation",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/max-value-of-equation/",
+      "file": "maxValueOfEquation",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2935",
+      "name": "Maximum Strong Pair XOR II",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximum-strong-pair-xor-ii/",
+      "file": "maximumStrongPairXORII",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3343",
+      "name": "Count Number of Balanced Permutations",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/count-number-of-balanced-permutations/",
+      "file": "countNumberOfBalancedPermutations",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-726",
+      "name": "Number of Atoms",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/number-of-atoms/",
+      "file": "numberOfAtoms",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2818",
+      "name": "Apply Operations to Maximize Score",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/apply-operations-to-maximize-score/",
+      "file": "applyOperationsToMaximizeScore",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2742",
+      "name": "Painting the Walls",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/painting-the-walls/",
+      "file": "paintingTheWalls",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2493",
+      "name": "Divide Nodes Into the Maximum Number of Groups",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/divide-nodes-into-the-maximum-number-of-groups/",
+      "file": "divideNodesIntoTheMaximumNumberOfGroups",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3585",
+      "name": "Find Weighted Median Node in Tree",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/find-weighted-median-node-in-tree/",
+      "file": "findWeightedMedianNodeInTree",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2463",
+      "name": "Minimum Total Distance Traveled",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-total-distance-traveled/",
+      "file": "minimumTotalDistanceTraveled",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1847",
+      "name": "Closest Room",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/closest-room/",
+      "file": "closestRoom",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3245",
+      "name": "Alternating Groups III",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/alternating-groups-iii/",
+      "file": "alternatingGroupsIII",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1916",
+      "name": "Count Ways to Build Rooms in an Ant Colony",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/count-ways-to-build-rooms-in-an-ant-colony/",
+      "file": "countWaysToBuildRoomsInAnAntColony",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-25",
+      "name": "Reverse Nodes in k-Group",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+      "file": "reverseNodesInKGroup",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3405",
+      "name": "Count the Number of Arrays with K Matching Adjacent Elements",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/count-the-number-of-arrays-with-k-matching-adjacent-elements/",
+      "file": "countTheNumberOfArraysWithKMatchingAdjacentElements",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHBLLS",
+      "name": "Chef and Balls",
+      "rating": 1641,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CHBLLS",
+      "file": "chefAndBalls",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-MAXREC1",
+      "name": "Maximum Area",
+      "rating": 1830,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/MAXREC1",
+      "file": "maximumArea",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-KOSARAJUS",
+      "name": "Articulation Points in an Undirected Graph",
+      "rating": 1750,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/KOSARAJUS",
+      "file": "articulationPointsInAnUndirectedGraph",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CIELNUM1",
+      "name": "Ciel Numbers I",
+      "rating": 1874,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/CIELNUM1",
+      "file": "cielNumbersI",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-SPLITARRAY",
+      "name": "Split Array with Minimum Largest Sum",
+      "rating": 1850,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/SPLITARRAY",
+      "file": "splitArrayWithMinimumLargestSum",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-FYBGY01",
+      "name": "Chef Removes Stones",
+      "rating": 1850,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/FYBGY01",
+      "file": "chefRemovesStones",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-EMA04",
+      "name": "Military coding System",
+      "rating": 1850,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/EMA04",
+      "file": "militaryCodingSystem",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-FINXOR",
+      "name": "Find XOR",
+      "rating": 1902,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/FINXOR",
+      "file": "findXOR",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-GUESSIT",
+      "name": "Guess the Number",
+      "rating": 1660,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/GUESSIT",
+      "file": "guessTheNumber",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-T24",
+      "name": "MCQ Game",
+      "rating": 1720,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/T24",
+      "file": "mCQGame",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-MATRIXMEDIAN",
+      "name": "Matrix Median",
+      "rating": 1850,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/MATRIXMEDIAN",
+      "file": "matrixMedian",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-MANRECT",
+      "name": "Manhattan Rectangle",
+      "rating": 1895,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/MANRECT",
+      "file": "manhattanRectangle",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-TRIPLETMIN",
+      "name": "Triplets Min",
+      "rating": 1868,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/TRIPLETMIN",
+      "file": "tripletsMin",
+      "template": "templates/codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-MAXEP",
+      "name": "Max and Electrical Panel",
+      "rating": 1783,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/MAXEP",
+      "file": "maxAndElectricalPanel",
+      "template": "templates/codechef.js"
+    }
+  ]
+}
