@@ -1,53 +1,48 @@
 'use strict';
 const fs = require('fs');
 function solve() {
-  const buf = fs.readFileSync(0);
-  let pos = 0;
-  const len = buf.length;
-  function nextInt() {
-    while (pos < len && buf[pos] <= 32) pos++;
-    let sign = 1;
-    if (pos < len && buf[pos] === 45) { sign = -1; pos++; }
-    let v = 0;
-    while (pos < len && buf[pos] > 32) v = v * 10 + (buf[pos++] - 48);
-    return v * sign;
-  }
-  while (pos < len && buf[pos] <= 32) pos++;
-  if (pos >= len) return;
-  const t = nextInt();
+  const tokens = fs.readFileSync(0, 'utf8').trim().split(/\s+/);
+  let ptr = 0;
+  if (ptr >= tokens.length || tokens[0] === '') return;
+  const t = parseInt(tokens[ptr++], 10);
   const out = [];
   for (let tc = 0; tc < t; tc++) {
-    const n = nextInt();
-    const L = nextInt();
-    const a = new Float64Array(n);
-    for (let i = 0; i < n; i++) a[i] = nextInt();
-    a.sort((x, y) => y - x);
-    const pref = new Float64Array(n + 1);
+    const n = parseInt(tokens[ptr++], 10);
+    const L = BigInt(tokens[ptr++]);
+    const a = new Array(n);
+    for (let i = 0; i < n; i++) a[i] = BigInt(tokens[ptr++]);
+    a.sort((x, y) => (x > y ? -1 : x < y ? 1 : 0));
+    const pref = new Array(n + 1).fill(0n);
     for (let i = 0; i < n; i++) pref[i + 1] = pref[i] + a[i];
-    const sq = Math.floor(Math.sqrt(L - 1));
-    const cands = [0, sq];
-    for (let i = 1; i < n; i++) {
-      if (a[i] >= 0 && a[i] <= sq) cands.push(a[i]);
+    const Lm1 = L - 1n;
+    let sq = 0n;
+    if (Lm1 > 0n) {
+      let x = Lm1, y = (x + 1n) >> 1n;
+      while (y < x) { x = y; y = (x + Lm1 / x) >> 1n; }
+      sq = x;
     }
+    const cands = [0n, sq];
     const maxA = a[0];
-    if (maxA > 0) cands.push(Math.floor((L - 1) / maxA));
-    let ans = 1e30;
+    if (maxA > 0n && Lm1 >= 0n) cands.push(Lm1 / maxA);
+    for (let i = 1; i < n; i++) {
+      if (a[i] >= 0n && a[i] <= sq) cands.push(a[i]);
+    }
+    let ans = null;
     for (const Y of cands) {
-      if (Y < 0 || Y > sq) continue;
-      const X = Y === 0 ? maxA : Math.min(maxA, Math.floor((L - 1) / Y));
-      let cost = maxA > X ? maxA - X : 0;
+      if (Y < 0n || Y > sq) continue;
+      const X = Y === 0n ? maxA : (Lm1 / Y < maxA ? Lm1 / Y : maxA);
+      let cost = maxA > X ? maxA - X : 0n;
       let l = 1, r = n;
       while (l < r) {
         const m = (l + r) >> 1;
         if (a[m] > Y) l = m + 1;
         else r = m;
       }
-      cost += (pref[l] - pref[1]) - (l - 1) * Y;
-      if (cost < ans) ans = cost;
+      cost += (pref[l] - pref[1]) - BigInt(l - 1) * Y;
+      if (ans === null || cost < ans) ans = cost;
     }
-    out.push(ans);
+    out.push(ans.toString());
   }
   console.log(out.join('\n'));
 }
 solve();
-
