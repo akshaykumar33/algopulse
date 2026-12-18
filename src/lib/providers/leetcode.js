@@ -101,7 +101,7 @@ async function fetchLeetCodeProblems({ usedIds, rootFiles, count = 10, difficult
         const id = `LC-${q.frontendQuestionId}`;
         const title = q.title;
         const file = toFileName(title);
-        if (exclude.has(id) || rootSet.has(file)) continue;
+        if (exclude.has(id) || rootSet.has(file.toLowerCase())) continue;
 
         pool.push({
           platform: 'LeetCode',

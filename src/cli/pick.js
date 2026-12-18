@@ -37,6 +37,18 @@ const usedIds = (skip) => {
   return used;
 };
 
+const solvedFiles = (skip) => {
+  const files = new Set();
+  const add = (dir) => {
+    if (!fs.existsSync(dir)) return;
+    for (const f of fs.readdirSync(dir)) if (f.endsWith('.js')) files.add(f.replace(/.js$/, '').toLowerCase());
+  };
+  add(REPO);
+  add(path.join(REPO, 'solutions'));
+  for (const d of existingDays().filter((x) => x !== skip)) add(path.join(DAYS, d, 'solutions'));
+  return files;
+};
+
 const targetsFor = (dayNumber, cfConfig) => {
   const week = Math.floor((dayNumber - 1) / 7);
   const base = Math.min(cfConfig.startRating + cfConfig.ratingStepPerWeek * week, cfConfig.maxRating);

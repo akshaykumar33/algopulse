@@ -39,7 +39,7 @@ async function fetchCodeChefProblems({ usedIds, rootFiles, count = 10, startRati
           if (rating <= 0) continue;
           const id = `CC-${p.code}`;
           const file = toFileName(p.name);
-          if (exclude.has(id) || rootSet.has(file)) continue;
+          if (exclude.has(id) || rootSet.has(file.toLowerCase())) continue;
           exclude.add(id);
 
           pool.push({
@@ -78,11 +78,8 @@ async function fetchCodeChefProblems({ usedIds, rootFiles, count = 10, startRati
     try {
       const details = await fetchJson(`https://www.codechef.com/api/contests/PRACTICE/problems/${pCode}`);
       if (details.body) {
-        const stripped = details.body
-          .replace(/This is an example statement in markdown[\s\S]*?help@codechef\.com\./i, '')
-          .replace(/example problem statement/gi, '')
-          .trim();
-        if (stripped.length < 50) {
+        const placeholder = /This is an example (problem )?statement|Please make sure to remove|mini guide on writing statements/i;
+        if (placeholder.test(details.body) || details.body.trim().length < 50) {
           console.warn(`[codechef-provider] Skipping ${cand.id} (${cand.name}) - placeholder template statement.`);
           continue;
         }
