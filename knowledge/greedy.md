@@ -926,6 +926,12 @@ for (const x of arr) {
 | [Array Emptying](https://codeforces.com/problemset/problem/2271/E) | `Codeforces` | `2100` | `arrayEmptying.js` | Key algorithmic application from Day 2026-12-18. |
 | [Modular Tree](https://codeforces.com/problemset/problem/2266/G) | `Codeforces` | `2200` | `modularTree.js` | Key algorithmic application from Day 2026-12-18. |
 | [MEX Replacement](https://codeforces.com/problemset/problem/2266/F) | `Codeforces` | `2000` | `mEXReplacement.js` | Key algorithmic application from Day 2026-12-18. |
+| [Black Cells](https://codeforces.com/problemset/problem/2026/B) | `Codeforces` | `1300` | `blackCells.js` | Key algorithmic application from Day 2026-12-18. |
+| [Appleman and Card Game](https://codeforces.com/problemset/problem/462/B) | `Codeforces` | `1300` | `applemanAndCardGame.js` | Key algorithmic application from Day 2026-12-18. |
+| [Substring Game in the Lesson](https://codeforces.com/problemset/problem/1220/C) | `Codeforces` | `1300` | `substringGameInTheLesson.js` | Key algorithmic application from Day 2026-12-18. |
+| [New Game](https://codeforces.com/problemset/problem/2025/C) | `Codeforces` | `1300` | `newGame.js` | Key algorithmic application from Day 2026-12-18. |
+| [Adjust The Presentation (Easy Version)](https://codeforces.com/problemset/problem/2021/C1) | `Codeforces` | `1300` | `adjustThePresentationEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [Homecoming](https://codeforces.com/problemset/problem/1315/B) | `Codeforces` | `1300` | `homecoming.js` | Key algorithmic application from Day 2026-12-18. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
