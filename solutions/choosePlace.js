@@ -1,31 +1,29 @@
 'use strict';
-
 const fs = require('fs');
-
 function solve() {
   const lines = fs.readFileSync(0, 'utf8').trim().split(/\r?\n/);
   if (lines.length < 6) return;
-  let best = -1, br = 0, bc = 0;
+  const w = [
+    [3, 3, 0, 4, 4, 0, 3, 3],
+    [3, 3, 0, 4, 4, 0, 3, 3],
+    [2, 2, 0, 3, 3, 0, 2, 2],
+    [2, 2, 0, 3, 3, 0, 2, 2],
+    [1, 1, 0, 2, 2, 0, 1, 1],
+    [1, 1, 0, 2, 2, 0, 1, 1]
+  ];
+  let bestR = -1, bestC = -1, bestW = -1;
   for (let r = 0; r < 6; r++) {
-    const s = lines[r].trim();
-    const rowScore = 3 - Math.floor(r / 2);
     for (let c = 0; c < 8; c++) {
-      if (s[c] === '.') {
-        const sc = rowScore + (c >= 3 && c <= 4 ? 1 : 0);
-        if (sc > best) {
-          best = sc;
-          br = r;
-          bc = c;
-        }
+      if (lines[r][c] === '.' && w[r][c] > bestW) {
+        bestW = w[r][c];
+        bestR = r;
+        bestC = c;
       }
     }
   }
-  const out = lines.slice(0, 6).map((l, r) => {
-    const s = l.trim();
-    if (r !== br) return s;
-    return s.slice(0, bc) + 'P' + s.slice(bc + 1);
-  });
-  console.log(out.join('\n'));
+  const grid = lines.slice(0, 6).map(l => l.split(''));
+  if (bestR !== -1) grid[bestR][bestC] = 'P';
+  console.log(grid.map(r => r.join('')).join('\n'));
 }
-
 solve();
+
