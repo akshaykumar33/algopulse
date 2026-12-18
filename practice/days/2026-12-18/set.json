@@ -521,15 +521,16 @@
     },
     {
       "platform": "CodeChef",
-      "id": "CC-T24",
-      "name": "MCQ Game",
-      "rating": 1720,
+      "id": "CC-PLAYPIAN",
+      "name": "Play Piano",
+      "rating": 1180,
       "tags": [
         "codechef"
       ],
-      "url": "https://www.codechef.com/problems/T24",
-      "file": "mCQGame",
-      "template": "templates/codechef.js"
+      "url": "https://www.codechef.com/problems/PLAYPIAN",
+      "file": "playPiano",
+      "template": "templates/codechef.js",
+      "replacement": true
     },
     {
       "platform": "CodeChef",
