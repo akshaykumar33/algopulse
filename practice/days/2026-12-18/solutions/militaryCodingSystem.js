@@ -21,19 +21,34 @@ function solve() {
     for (let i = 0; i < m; i++) b[i] = parseInt(tokens[ptr++], 10);
   }
   const dp = new Int32Array(m);
+  const parent = new Int32Array(m).fill(-1);
   for (let i = 0; i < n; i++) {
     let curMax = 0;
+    let curIdx = -1;
     for (let j = 0; j < m; j++) {
       if (a[i] === b[j]) {
-        if (curMax + 1 > dp[j]) dp[j] = curMax + 1;
+        if (curMax + 1 > dp[j]) {
+          dp[j] = curMax + 1;
+          parent[j] = curIdx;
+        }
       } else if (b[j] < a[i]) {
-        if (dp[j] > curMax) curMax = dp[j];
+        if (dp[j] > curMax) {
+          curMax = dp[j];
+          curIdx = j;
+        }
       }
     }
   }
-  let ans = 0;
-  for (let j = 0; j < m; j++) if (dp[j] > ans) ans = dp[j];
-  console.log(ans);
+  let ans = 0, bestJ = -1;
+  for (let j = 0; j < m; j++) {
+    if (dp[j] > ans) {
+      ans = dp[j];
+      bestJ = j;
+    }
+  }
+  const seq = [];
+  for (let j = bestJ; j !== -1; j = parent[j]) seq.push(b[j]);
+  seq.reverse();
+  console.log(ans + '\n' + seq.join(''));
 }
 solve();
-

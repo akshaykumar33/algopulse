@@ -20,7 +20,7 @@ function solve() {
   for (let tc = 0; tc < T; tc++) {
     const n = BigInt(tokens[ptr++]);
     const k = BigInt(tokens[ptr++]);
-    if (k === 1n) {
+    if (k % MOD === 1n) {
       out.push((n % MOD).toString());
     } else {
       const num = (k * ((modPow(k, n) - 1n + MOD) % MOD)) % MOD;

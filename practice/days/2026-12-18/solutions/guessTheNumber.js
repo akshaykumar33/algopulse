@@ -5,7 +5,7 @@ function readIntSync() {
   let s = '';
   while (true) {
     let n = 0;
-    try { n = fs.readSync(0, b, 0, 1, null); } catch (e) { break; }
+    try { n = fs.readSync(0, b, 0, 1, null); } catch (e) { if (e.code === 'EAGAIN') continue; break; }
     if (n === 0) break;
     const ch = String.fromCharCode(b[0]);
     if (ch <= ' ') { if (s.length > 0) break; }
