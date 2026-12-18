@@ -290,7 +290,6 @@ function sieve(maxN) {
 | [Tea Blend](https://codeforces.com/problemset/problem/2275/F) | `Codeforces` | `1800` | `teaBlend.js` | Key algorithmic application from Day 2026-12-18. |
 | [Modular Tree](https://codeforces.com/problemset/problem/2266/G) | `Codeforces` | `2200` | `modularTree.js` | Key algorithmic application from Day 2026-12-18. |
 | [A Prime Flood (Easy Version)](https://codeforces.com/problemset/problem/2264/E1) | `Codeforces` | `2200` | `aPrimeFloodEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
-| [Penchick and BBQ Buns](https://codeforces.com/problemset/problem/2031/C) | `Codeforces` | `1300` | `penchickAndBBQBuns.js` | Key algorithmic application from Day 2026-12-18. |
 
 ---
 

@@ -834,9 +834,6 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [A Prime Flood (Easy Version)](https://codeforces.com/problemset/problem/2264/E1) | `Codeforces` | `2200` | `aPrimeFloodEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
 | [Cyclic Balance](https://codeforces.com/problemset/problem/2260/E) | `Codeforces` | `2000` | `cyclicBalance.js` | Key algorithmic application from Day 2026-12-18. |
 | [Treasure Map Destruction (Counting Version)](https://codeforces.com/problemset/problem/2259/H) | `Codeforces` | `2200` | `treasureMapDestructionCountingVersion.js` | Key algorithmic application from Day 2026-12-18. |
-| [Penchick and BBQ Buns](https://codeforces.com/problemset/problem/2031/C) | `Codeforces` | `1300` | `penchickAndBBQBuns.js` | Key algorithmic application from Day 2026-12-18. |
-| [Turtle and an Infinite Sequence](https://codeforces.com/problemset/problem/1981/B) | `Codeforces` | `1300` | `turtleAndAnInfiniteSequence.js` | Key algorithmic application from Day 2026-12-18. |
-| [Substring Removal](https://codeforces.com/problemset/problem/1096/B) | `Codeforces` | `1300` | `substringRemoval.js` | Key algorithmic application from Day 2026-12-18. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
