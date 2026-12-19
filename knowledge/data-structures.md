@@ -373,6 +373,9 @@ class MinHeap {
 | [Array Emptying](https://codeforces.com/problemset/problem/2271/E) | `Codeforces` | `2100` | `arrayEmptying.js` | Key algorithmic application from Day 2026-12-18. |
 | [Clean Substrings](https://codeforces.com/problemset/problem/2267/E) | `Codeforces` | `2000` | `cleanSubstrings.js` | Key algorithmic application from Day 2026-12-18. |
 | [Culling Game](https://codeforces.com/problemset/problem/2262/B) | `Codeforces` | `2000` | `cullingGame.js` | Key algorithmic application from Day 2026-12-18. |
+| [Palindromex](https://codeforces.com/problemset/problem/2227/D) | `Codeforces` | `1200` | `palindromex.js` | Key algorithmic application from Day 2026-12-19. |
+| [This Is the Last Time](https://codeforces.com/problemset/problem/2126/D) | `Codeforces` | `1200` | `thisIsTheLastTime.js` | Key algorithmic application from Day 2026-12-19. |
+| [Outstanding Impressionist](https://codeforces.com/problemset/problem/2053/B) | `Codeforces` | `1200` | `outstandingImpressionist.js` | Key algorithmic application from Day 2026-12-19. |
 
 ---
 

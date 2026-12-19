@@ -526,6 +526,15 @@ function backtrack(index, currentSum, target, arr) {
 | [Signs of Prefix Sums](https://codeforces.com/problemset/problem/2260/D) | `Codeforces` | `1700` | `signsOfPrefixSums.js` | Key algorithmic application from Day 2026-12-18. |
 | [Black Cells](https://codeforces.com/problemset/problem/2026/B) | `Codeforces` | `1300` | `blackCells.js` | Key algorithmic application from Day 2026-12-18. |
 | [Finding Team Member](https://codeforces.com/problemset/problem/579/B) | `Codeforces` | `1300` | `findingTeamMember.js` | Key algorithmic application from Day 2026-12-18. |
+| [Palindromex](https://codeforces.com/problemset/problem/2227/D) | `Codeforces` | `1200` | `palindromex.js` | Key algorithmic application from Day 2026-12-19. |
+| [The 67th XOR Problem](https://codeforces.com/problemset/problem/2218/E) | `Codeforces` | `1200` | `the67thXORProblem.js` | Key algorithmic application from Day 2026-12-19. |
+| [Even Larger](https://codeforces.com/problemset/problem/2134/C) | `Codeforces` | `1200` | `evenLarger.js` | Key algorithmic application from Day 2026-12-19. |
+| [Two Large Bags](https://codeforces.com/problemset/problem/2067/B) | `Codeforces` | `1200` | `twoLargeBags.js` | Key algorithmic application from Day 2026-12-19. |
+| [Cirno and Operations](https://codeforces.com/problemset/problem/2062/C) | `Codeforces` | `1200` | `cirnoAndOperations.js` | Key algorithmic application from Day 2026-12-19. |
+| [Outstanding Impressionist](https://codeforces.com/problemset/problem/2053/B) | `Codeforces` | `1200` | `outstandingImpressionist.js` | Key algorithmic application from Day 2026-12-19. |
+| [Kevin and Binary Strings](https://codeforces.com/problemset/problem/2048/C) | `Codeforces` | `1200` | `kevinAndBinaryStrings.js` | Key algorithmic application from Day 2026-12-19. |
+| [Bowling Frame](https://codeforces.com/problemset/problem/2041/B) | `Codeforces` | `1200` | `bowlingFrame.js` | Key algorithmic application from Day 2026-12-19. |
+| [Shohag Loves XOR (Easy Version)](https://codeforces.com/problemset/problem/2039/C1) | `Codeforces` | `1200` | `shohagLovesXOREasyVersion.js` | Key algorithmic application from Day 2026-12-19. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

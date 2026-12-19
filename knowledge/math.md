@@ -837,6 +837,18 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Penchick and BBQ Buns](https://codeforces.com/problemset/problem/2031/C) | `Codeforces` | `1300` | `penchickAndBBQBuns.js` | Key algorithmic application from Day 2026-12-18. |
 | [Turtle and an Infinite Sequence](https://codeforces.com/problemset/problem/1981/B) | `Codeforces` | `1300` | `turtleAndAnInfiniteSequence.js` | Key algorithmic application from Day 2026-12-18. |
 | [Substring Removal](https://codeforces.com/problemset/problem/1096/B) | `Codeforces` | `1300` | `substringRemoval.js` | Key algorithmic application from Day 2026-12-18. |
+| [GCD Treasury](https://codeforces.com/problemset/problem/2267/C) | `Codeforces` | `1200` | `gCDTreasury.js` | Key algorithmic application from Day 2026-12-19. |
+| [Yaroslav and Productivity](https://codeforces.com/problemset/problem/2244/D) | `Codeforces` | `1200` | `yaroslavAndProductivity.js` | Key algorithmic application from Day 2026-12-19. |
+| [Zhily and Mex and Max](https://codeforces.com/problemset/problem/2224/B) | `Codeforces` | `1200` | `zhilyAndMexAndMax.js` | Key algorithmic application from Day 2026-12-19. |
+| [The Curse of the Frog](https://codeforces.com/problemset/problem/2189/B) | `Codeforces` | `1200` | `theCurseOfTheFrog.js` | Key algorithmic application from Day 2026-12-19. |
+| [Addition on a Segment](https://codeforces.com/problemset/problem/2170/B) | `Codeforces` | `1200` | `additionOnASegment.js` | Key algorithmic application from Day 2026-12-19. |
+| [Line Segments](https://codeforces.com/problemset/problem/2119/B) | `Codeforces` | `1200` | `lineSegments.js` | Key algorithmic application from Day 2026-12-19. |
+| [Retaliation](https://codeforces.com/problemset/problem/2117/D) | `Codeforces` | `1200` | `retaliation.js` | Key algorithmic application from Day 2026-12-19. |
+| [Good Start](https://codeforces.com/problemset/problem/2113/B) | `Codeforces` | `1200` | `goodStart.js` | Key algorithmic application from Day 2026-12-19. |
+| [Place of the Olympiad](https://codeforces.com/problemset/problem/2091/D) | `Codeforces` | `1200` | `placeOfTheOlympiad.js` | Key algorithmic application from Day 2026-12-19. |
+| [Cirno and Operations](https://codeforces.com/problemset/problem/2062/C) | `Codeforces` | `1200` | `cirnoAndOperations.js` | Key algorithmic application from Day 2026-12-19. |
+| [Bowling Frame](https://codeforces.com/problemset/problem/2041/B) | `Codeforces` | `1200` | `bowlingFrame.js` | Key algorithmic application from Day 2026-12-19. |
+| [Shohag Loves XOR (Easy Version)](https://codeforces.com/problemset/problem/2039/C1) | `Codeforces` | `1200` | `shohagLovesXOREasyVersion.js` | Key algorithmic application from Day 2026-12-19. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

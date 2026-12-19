@@ -374,6 +374,13 @@ function lowerBound(arr, target) {
 | [Black Cells](https://codeforces.com/problemset/problem/2026/B) | `Codeforces` | `1300` | `blackCells.js` | Key algorithmic application from Day 2026-12-18. |
 | [New Game](https://codeforces.com/problemset/problem/2025/C) | `Codeforces` | `1300` | `newGame.js` | Key algorithmic application from Day 2026-12-18. |
 | [Homecoming](https://codeforces.com/problemset/problem/1315/B) | `Codeforces` | `1300` | `homecoming.js` | Key algorithmic application from Day 2026-12-18. |
+| [Palindromex](https://codeforces.com/problemset/problem/2227/D) | `Codeforces` | `1200` | `palindromex.js` | Key algorithmic application from Day 2026-12-19. |
+| [The 67th XOR Problem](https://codeforces.com/problemset/problem/2218/E) | `Codeforces` | `1200` | `the67thXORProblem.js` | Key algorithmic application from Day 2026-12-19. |
+| [Retaliation](https://codeforces.com/problemset/problem/2117/D) | `Codeforces` | `1200` | `retaliation.js` | Key algorithmic application from Day 2026-12-19. |
+| [Place of the Olympiad](https://codeforces.com/problemset/problem/2091/D) | `Codeforces` | `1200` | `placeOfTheOlympiad.js` | Key algorithmic application from Day 2026-12-19. |
+| [Outstanding Impressionist](https://codeforces.com/problemset/problem/2053/B) | `Codeforces` | `1200` | `outstandingImpressionist.js` | Key algorithmic application from Day 2026-12-19. |
+| [Counting Pairs](https://codeforces.com/problemset/problem/2051/D) | `Codeforces` | `1200` | `countingPairs.js` | Key algorithmic application from Day 2026-12-19. |
+| [Bowling Frame](https://codeforces.com/problemset/problem/2041/B) | `Codeforces` | `1200` | `bowlingFrame.js` | Key algorithmic application from Day 2026-12-19. |
 
 ---
 

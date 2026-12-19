@@ -4836,6 +4836,74 @@ function solve() {
 | [Finding Team Member](https://codeforces.com/problemset/problem/579/B) | `Codeforces` | `1300` | `findingTeamMember.js` | Key algorithmic application from Day 2026-12-18. |
 | [Play Piano](https://www.codechef.com/problems/PLAYPIAN) | `CodeChef` | `1180` | `playPiano.js` | Key algorithmic application from Day 2026-12-18. |
 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | `LeetCode` | `Hard` | `regularExpressionMatching.js` | Key algorithmic application from Day 2026-12-18. |
+| [Power of Heroes](https://leetcode.com/problems/power-of-heroes/) | `LeetCode` | `Hard` | `powerOfHeroes.js` | Key algorithmic application from Day 2026-12-19. |
+| [Longest Palindromic Path in Graph](https://leetcode.com/problems/longest-palindromic-path-in-graph/) | `LeetCode` | `Hard` | `longestPalindromicPathInGraph.js` | Key algorithmic application from Day 2026-12-19. |
+| [Count Number of Special Subsequences](https://leetcode.com/problems/count-number-of-special-subsequences/) | `LeetCode` | `Hard` | `countNumberOfSpecialSubsequences.js` | Key algorithmic application from Day 2026-12-19. |
+| [Minimum Time to Transport All Individuals](https://leetcode.com/problems/minimum-time-to-transport-all-individuals/) | `LeetCode` | `Hard` | `minimumTimeToTransportAllIndividuals.js` | Key algorithmic application from Day 2026-12-19. |
+| [Find Sum of Array Product of Magical Sequences](https://leetcode.com/problems/find-sum-of-array-product-of-magical-sequences/) | `LeetCode` | `Hard` | `findSumOfArrayProductOfMagicalSequences.js` | Key algorithmic application from Day 2026-12-19. |
+| [Maximize Subarray GCD Score](https://leetcode.com/problems/maximize-subarray-gcd-score/) | `LeetCode` | `Hard` | `maximizeSubarrayGCDScore.js` | Key algorithmic application from Day 2026-12-19. |
+| [Count Increasing Quadruplets](https://leetcode.com/problems/count-increasing-quadruplets/) | `LeetCode` | `Hard` | `countIncreasingQuadruplets.js` | Key algorithmic application from Day 2026-12-19. |
+| [Minimum Number of Increments on Subarrays to Form a Target Array](https://leetcode.com/problems/minimum-number-of-increments-on-subarrays-to-form-a-target-array/) | `LeetCode` | `Hard` | `minimumNumberOfIncrementsOnSubarraysToFormATargetArray.js` | Key algorithmic application from Day 2026-12-19. |
+| [Cat and Mouse II](https://leetcode.com/problems/cat-and-mouse-ii/) | `LeetCode` | `Hard` | `catAndMouseII.js` | Key algorithmic application from Day 2026-12-19. |
+| [Find the Shortest Superstring](https://leetcode.com/problems/find-the-shortest-superstring/) | `LeetCode` | `Hard` | `findTheShortestSuperstring.js` | Key algorithmic application from Day 2026-12-19. |
+| [Minimum Time to Remove All Cars Containing Illegal Goods](https://leetcode.com/problems/minimum-time-to-remove-all-cars-containing-illegal-goods/) | `LeetCode` | `Hard` | `minimumTimeToRemoveAllCarsContainingIllegalGoods.js` | Key algorithmic application from Day 2026-12-19. |
+| [Threshold Majority Queries](https://leetcode.com/problems/threshold-majority-queries/) | `LeetCode` | `Hard` | `thresholdMajorityQueries.js` | Key algorithmic application from Day 2026-12-19. |
+| [Minimum Time to Complete All Tasks](https://leetcode.com/problems/minimum-time-to-complete-all-tasks/) | `LeetCode` | `Hard` | `minimumTimeToCompleteAllTasks.js` | Key algorithmic application from Day 2026-12-19. |
+| [Build a Matrix With Conditions](https://leetcode.com/problems/build-a-matrix-with-conditions/) | `LeetCode` | `Hard` | `buildAMatrixWithConditions.js` | Key algorithmic application from Day 2026-12-19. |
+| [Find the Original Typed String II](https://leetcode.com/problems/find-the-original-typed-string-ii/) | `LeetCode` | `Hard` | `findTheOriginalTypedStringII.js` | Key algorithmic application from Day 2026-12-19. |
+| [Number of Stable Subsequences](https://leetcode.com/problems/number-of-stable-subsequences/) | `LeetCode` | `Hard` | `numberOfStableSubsequences.js` | Key algorithmic application from Day 2026-12-19. |
+| [Numbers With Repeated Digits](https://leetcode.com/problems/numbers-with-repeated-digits/) | `LeetCode` | `Hard` | `numbersWithRepeatedDigits.js` | Key algorithmic application from Day 2026-12-19. |
+| [Frog Position After T Seconds](https://leetcode.com/problems/frog-position-after-t-seconds/) | `LeetCode` | `Hard` | `frogPositionAfterTSeconds.js` | Key algorithmic application from Day 2026-12-19. |
+| [Difference Between Maximum and Minimum Price Sum](https://leetcode.com/problems/difference-between-maximum-and-minimum-price-sum/) | `LeetCode` | `Hard` | `differenceBetweenMaximumAndMinimumPriceSum.js` | Key algorithmic application from Day 2026-12-19. |
+| [Find Products of Elements of Big Array](https://leetcode.com/problems/find-products-of-elements-of-big-array/) | `LeetCode` | `Hard` | `findProductsOfElementsOfBigArray.js` | Key algorithmic application from Day 2026-12-19. |
+| [Minimize the Total Price of the Trips](https://leetcode.com/problems/minimize-the-total-price-of-the-trips/) | `LeetCode` | `Hard` | `minimizeTheTotalPriceOfTheTrips.js` | Key algorithmic application from Day 2026-12-19. |
+| [Longest Special Path](https://leetcode.com/problems/longest-special-path/) | `LeetCode` | `Hard` | `longestSpecialPath.js` | Key algorithmic application from Day 2026-12-19. |
+| [Smallest Palindromic Rearrangement II](https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/) | `LeetCode` | `Hard` | `smallestPalindromicRearrangementII.js` | Key algorithmic application from Day 2026-12-19. |
+| [Minimum Reverse Operations](https://leetcode.com/problems/minimum-reverse-operations/) | `LeetCode` | `Hard` | `minimumReverseOperations.js` | Key algorithmic application from Day 2026-12-19. |
+| [Basic Calculator IV](https://leetcode.com/problems/basic-calculator-iv/) | `LeetCode` | `Hard` | `basicCalculatorIV.js` | Key algorithmic application from Day 2026-12-19. |
+| [Minimum Moves to Pick K Ones](https://leetcode.com/problems/minimum-moves-to-pick-k-ones/) | `LeetCode` | `Hard` | `minimumMovesToPickKOnes.js` | Key algorithmic application from Day 2026-12-19. |
+| [Maximum Number of Events That Can Be Attended II](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended-ii/) | `LeetCode` | `Hard` | `maximumNumberOfEventsThatCanBeAttendedII.js` | Key algorithmic application from Day 2026-12-19. |
+| [Count Numbers with Non-Decreasing Digits ](https://leetcode.com/problems/count-numbers-with-non-decreasing-digits/) | `LeetCode` | `Hard` | `countNumbersWithNonDecreasingDigits.js` | Key algorithmic application from Day 2026-12-19. |
+| [Max Dot Product of Two Subsequences](https://leetcode.com/problems/max-dot-product-of-two-subsequences/) | `LeetCode` | `Hard` | `maxDotProductOfTwoSubsequences.js` | Key algorithmic application from Day 2026-12-19. |
+| [Subtree Inversion Sum](https://leetcode.com/problems/subtree-inversion-sum/) | `LeetCode` | `Hard` | `subtreeInversionSum.js` | Key algorithmic application from Day 2026-12-19. |
+| [Maximum Area Rectangle With Point Constraints II](https://leetcode.com/problems/maximum-area-rectangle-with-point-constraints-ii/) | `LeetCode` | `Hard` | `maximumAreaRectangleWithPointConstraintsII.js` | Key algorithmic application from Day 2026-12-19. |
+| [Minimum Weighted Subgraph With the Required Paths II](https://leetcode.com/problems/minimum-weighted-subgraph-with-the-required-paths-ii/) | `LeetCode` | `Hard` | `minimumWeightedSubgraphWithTheRequiredPathsII.js` | Key algorithmic application from Day 2026-12-19. |
+| [Minimum Swaps To Make Sequences Increasing](https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/) | `LeetCode` | `Hard` | `minimumSwapsToMakeSequencesIncreasing.js` | Key algorithmic application from Day 2026-12-19. |
+| [Palindromex](https://codeforces.com/problemset/problem/2227/D) | `Codeforces` | `1200` | `palindromex.js` | Key algorithmic application from Day 2026-12-19. |
+| [ABAB Construction](https://codeforces.com/problemset/problem/2202/B) | `Codeforces` | `1200` | `aBABConstruction.js` | Key algorithmic application from Day 2026-12-19. |
+| [First or Second](https://codeforces.com/problemset/problem/2178/C) | `Codeforces` | `1200` | `firstOrSecond.js` | Key algorithmic application from Day 2026-12-19. |
+| [Number Maze](https://codeforces.com/problemset/problem/2172/E) | `Codeforces` | `1200` | `numberMaze.js` | Key algorithmic application from Day 2026-12-19. |
+| [Even Larger](https://codeforces.com/problemset/problem/2134/C) | `Codeforces` | `1200` | `evenLarger.js` | Key algorithmic application from Day 2026-12-19. |
+| [Those Who Are With Us](https://codeforces.com/problemset/problem/2121/C) | `Codeforces` | `1200` | `thoseWhoAreWithUs.js` | Key algorithmic application from Day 2026-12-19. |
+| [Serval and Final MEX](https://codeforces.com/problemset/problem/2085/B) | `Codeforces` | `1200` | `servalAndFinalMEX.js` | Key algorithmic application from Day 2026-12-19. |
+| [Kevin and Binary Strings](https://codeforces.com/problemset/problem/2048/C) | `Codeforces` | `1200` | `kevinAndBinaryStrings.js` | Key algorithmic application from Day 2026-12-19. |
+| [Chef and Gift](https://www.codechef.com/problems/PRGIFT) | `CodeChef` | `1420` | `chefAndGift.js` | Key algorithmic application from Day 2026-12-19. |
+| [Row and Column Operations](https://www.codechef.com/problems/ROWCOLOP) | `CodeChef` | `1467` | `rowAndColumnOperations.js` | Key algorithmic application from Day 2026-12-19. |
+| [Prefix-Suffix Reconstruction](https://www.codechef.com/problems/PREFSUFREC) | `CodeChef` | `1927` | `prefixSuffixReconstruction.js` | Key algorithmic application from Day 2026-12-19. |
+| [Counting MEX Is Fun](https://www.codechef.com/problems/P6BAR) | `CodeChef` | `1929` | `countingMEXIsFun.js` | Key algorithmic application from Day 2026-12-19. |
+| [A Coin Game](https://www.codechef.com/problems/G3) | `CodeChef` | `1930` | `aCoinGame.js` | Key algorithmic application from Day 2026-12-19. |
+| [Chef and Interactive XOR](https://www.codechef.com/problems/INTXOR) | `CodeChef` | `1930` | `chefAndInteractiveXOR.js` | Key algorithmic application from Day 2026-12-19. |
+| [Xor Quadruples](https://www.codechef.com/problems/XORQUADS) | `CodeChef` | `1932` | `xorQuadruples.js` | Key algorithmic application from Day 2026-12-19. |
+| [Blocked websites](https://www.codechef.com/problems/WSITES01) | `CodeChef` | `1934` | `blockedWebsites.js` | Key algorithmic application from Day 2026-12-19. |
+| [Xometry (Easy Version)](https://www.codechef.com/problems/XSQR) | `CodeChef` | `1934` | `xometryEasyVersion.js` | Key algorithmic application from Day 2026-12-19. |
+| [Replace With First](https://www.codechef.com/problems/STRFIRSTCHAR) | `CodeChef` | `1934` | `replaceWithFirst.js` | Key algorithmic application from Day 2026-12-19. |
+| [Bank robbery](https://www.codechef.com/problems/BANROB) | `CodeChef` | `1936` | `bankRobbery.js` | Key algorithmic application from Day 2026-12-19. |
+| [Red Blue Flowers](https://www.codechef.com/problems/RBFLOWERS) | `CodeChef` | `1936` | `redBlueFlowers.js` | Key algorithmic application from Day 2026-12-19. |
+| [Gap Filler Game](https://www.codechef.com/problems/GAPFILL) | `CodeChef` | `1937` | `gapFillerGame.js` | Key algorithmic application from Day 2026-12-19. |
+| [MAX MIN MEX](https://www.codechef.com/problems/MAXMINMEX) | `CodeChef` | `1937` | `mAXMINMEX.js` | Key algorithmic application from Day 2026-12-19. |
+| [Devu and a light discussion](https://www.codechef.com/problems/DEVLDISC) | `CodeChef` | `1938` | `devuAndALightDiscussion.js` | Key algorithmic application from Day 2026-12-19. |
+| [Devu and decorating birthday cake](https://www.codechef.com/problems/REARRSTR) | `CodeChef` | `1938` | `devuAndDecoratingBirthdayCake.js` | Key algorithmic application from Day 2026-12-19. |
+| [Rearrange the String](https://www.codechef.com/problems/RSTRR) | `CodeChef` | `1938` | `rearrangeTheString.js` | Key algorithmic application from Day 2026-12-19. |
+| [Little Elephant and Balance](https://www.codechef.com/problems/LUCKYBAL) | `CodeChef` | `1940` | `littleElephantAndBalance.js` | Key algorithmic application from Day 2026-12-19. |
+| [XOR And Multiply](https://www.codechef.com/problems/MAXX) | `CodeChef` | `1941` | `xORAndMultiply.js` | Key algorithmic application from Day 2026-12-19. |
+| [Cascading Style Sheets](https://www.codechef.com/problems/CSS2) | `CodeChef` | `1942` | `cascadingStyleSheets.js` | Key algorithmic application from Day 2026-12-19. |
+| [Chef and Tetris](https://www.codechef.com/problems/CHEFTET) | `CodeChef` | `1943` | `chefAndTetris.js` | Key algorithmic application from Day 2026-12-19. |
+| [Chef and Tic-Tac-Toe](https://www.codechef.com/problems/CHEFTIC) | `CodeChef` | `1943` | `chefAndTicTacToe.js` | Key algorithmic application from Day 2026-12-19. |
+| [Inversions of subsequences](https://www.codechef.com/problems/SUBSEQINV) | `CodeChef` | `1943` | `inversionsOfSubsequences.js` | Key algorithmic application from Day 2026-12-19. |
+| [Draughts](https://www.codechef.com/problems/DRGHTS) | `CodeChef` | `1944` | `draughts.js` | Key algorithmic application from Day 2026-12-19. |
+| [Clan Expansion](https://www.codechef.com/problems/CLANEXPNSN) | `CodeChef` | `1944` | `clanExpansion.js` | Key algorithmic application from Day 2026-12-19. |
+| [Queen Blocks](https://www.codechef.com/problems/QUEENBL) | `CodeChef` | `1946` | `queenBlocks.js` | Key algorithmic application from Day 2026-12-19. |
+| [Empty the String](https://www.codechef.com/problems/EMPTYSTR) | `CodeChef` | `1946` | `emptyTheString.js` | Key algorithmic application from Day 2026-12-19. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
