@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-19",
+  "day": 86,
+  "status": "FINISHED",
+  "finished": true,
+  "totalProblems": 99,
+  "solutionsCount": 95,
+  "testsCount": 0,
+  "explanationsCount": 36,
+  "verifiedCount": 0,
+  "submittedCount": 95,
+  "acceptedCount": 95,
+  "dlqCount": 11,
+  "percentVerified": 0,
+  "percentSubmitted": 96,
+  "percentAccepted": 96,
+  "byPlatform": {
+    "codeforces": {
+      "name": "Codeforces",
+      "total": 33,
+      "solutions": 31,
+      "verified": 0,
+      "submitted": 32,
+      "accepted": 32
+    },
+    "leetcode": {
+      "name": "LeetCode",
+      "total": 33,
+      "solutions": 33,
+      "verified": 0,
+      "submitted": 33,
+      "accepted": 33
+    },
+    "codechef": {
+      "name": "CodeChef",
+      "total": 33,
+      "solutions": 31,
+      "verified": 0,
+      "submitted": 30,
+      "accepted": 30
+    }
+  },
+  "updatedAt": "2026-12-19T15:18:00.310Z"
+}
