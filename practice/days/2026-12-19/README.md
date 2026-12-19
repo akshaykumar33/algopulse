@@ -1,5 +1,7 @@
 # Day 86 — 2026-12-19
 
+> **Day Status:** ✅ **FINISHED** (0/99 Verified, 95/99 Submissions Processed, 95 Accepted)
+
 **Curriculum Platforms:** Codeforces, LeetCode, CodeChef
 **Total Problems:** 36
 
