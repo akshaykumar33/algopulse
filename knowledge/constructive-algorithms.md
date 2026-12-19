@@ -532,6 +532,13 @@ function constructMatrix(n, m) {
 | [Parity Shuffle Sorting](https://codeforces.com/problemset/problem/1733/C) | `Codeforces` | `1300` | `parityShuffleSorting.js` | Key algorithmic application from Day 2026-12-18. |
 | [Penchick and BBQ Buns](https://codeforces.com/problemset/problem/2031/C) | `Codeforces` | `1300` | `penchickAndBBQBuns.js` | Key algorithmic application from Day 2026-12-18. |
 | [Adjust The Presentation (Easy Version)](https://codeforces.com/problemset/problem/2021/C1) | `Codeforces` | `1300` | `adjustThePresentationEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
+| [Yaroslav and Productivity](https://codeforces.com/problemset/problem/2244/D) | `Codeforces` | `1200` | `yaroslavAndProductivity.js` | Key algorithmic application from Day 2026-12-19. |
+| [Palindromex](https://codeforces.com/problemset/problem/2227/D) | `Codeforces` | `1200` | `palindromex.js` | Key algorithmic application from Day 2026-12-19. |
+| [Zhily and Mex and Max](https://codeforces.com/problemset/problem/2224/B) | `Codeforces` | `1200` | `zhilyAndMexAndMax.js` | Key algorithmic application from Day 2026-12-19. |
+| [Sorting Game](https://codeforces.com/problemset/problem/2190/A) | `Codeforces` | `1200` | `sortingGame.js` | Key algorithmic application from Day 2026-12-19. |
+| [The Curse of the Frog](https://codeforces.com/problemset/problem/2189/B) | `Codeforces` | `1200` | `theCurseOfTheFrog.js` | Key algorithmic application from Day 2026-12-19. |
+| [Good Start](https://codeforces.com/problemset/problem/2113/B) | `Codeforces` | `1200` | `goodStart.js` | Key algorithmic application from Day 2026-12-19. |
+| [Serval and Final MEX](https://codeforces.com/problemset/problem/2085/B) | `Codeforces` | `1200` | `servalAndFinalMEX.js` | Key algorithmic application from Day 2026-12-19. |
 
 ---
 

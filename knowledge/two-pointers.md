@@ -245,6 +245,8 @@ for (let right = 0; right < arr.length; right++) {
 | [Memory Cell Interception](https://codeforces.com/problemset/problem/2272/E) | `Codeforces` | `2100` | `memoryCellInterception.js` | Key algorithmic application from Day 2026-12-18. |
 | [Culling Game](https://codeforces.com/problemset/problem/2262/B) | `Codeforces` | `2000` | `cullingGame.js` | Key algorithmic application from Day 2026-12-18. |
 | [New Game](https://codeforces.com/problemset/problem/2025/C) | `Codeforces` | `1300` | `newGame.js` | Key algorithmic application from Day 2026-12-18. |
+| [Palindromex](https://codeforces.com/problemset/problem/2227/D) | `Codeforces` | `1200` | `palindromex.js` | Key algorithmic application from Day 2026-12-19. |
+| [Counting Pairs](https://codeforces.com/problemset/problem/2051/D) | `Codeforces` | `1200` | `countingPairs.js` | Key algorithmic application from Day 2026-12-19. |
 
 ---
 

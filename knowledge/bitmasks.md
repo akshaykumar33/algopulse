@@ -214,6 +214,10 @@ function missingNumber(nums) {
 | [Number Operating (Easy Version)](https://codeforces.com/problemset/problem/2277/D1) | `Codeforces` | `1700` | `numberOperatingEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
 | [XOR Transformations (Easy Version)](https://codeforces.com/problemset/problem/2267/F1) | `Codeforces` | `1700` | `xORTransformationsEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
 | [Turtle and an Infinite Sequence](https://codeforces.com/problemset/problem/1981/B) | `Codeforces` | `1300` | `turtleAndAnInfiniteSequence.js` | Key algorithmic application from Day 2026-12-18. |
+| [The 67th XOR Problem](https://codeforces.com/problemset/problem/2218/E) | `Codeforces` | `1200` | `the67thXORProblem.js` | Key algorithmic application from Day 2026-12-19. |
+| [Boneca Ambalabu](https://codeforces.com/problemset/problem/2094/E) | `Codeforces` | `1200` | `bonecaAmbalabu.js` | Key algorithmic application from Day 2026-12-19. |
+| [Kevin and Binary Strings](https://codeforces.com/problemset/problem/2048/C) | `Codeforces` | `1200` | `kevinAndBinaryStrings.js` | Key algorithmic application from Day 2026-12-19. |
+| [Shohag Loves XOR (Easy Version)](https://codeforces.com/problemset/problem/2039/C1) | `Codeforces` | `1200` | `shohagLovesXOREasyVersion.js` | Key algorithmic application from Day 2026-12-19. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

@@ -378,6 +378,11 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [Parity Shuffle Sorting](https://codeforces.com/problemset/problem/1733/C) | `Codeforces` | `1300` | `parityShuffleSorting.js` | Key algorithmic application from Day 2026-12-18. |
 | [Finding Team Member](https://codeforces.com/problemset/problem/579/B) | `Codeforces` | `1300` | `findingTeamMember.js` | Key algorithmic application from Day 2026-12-18. |
 | [New Game](https://codeforces.com/problemset/problem/2025/C) | `Codeforces` | `1300` | `newGame.js` | Key algorithmic application from Day 2026-12-18. |
+| [Zhily and Mex and Max](https://codeforces.com/problemset/problem/2224/B) | `Codeforces` | `1200` | `zhilyAndMexAndMax.js` | Key algorithmic application from Day 2026-12-19. |
+| [This Is the Last Time](https://codeforces.com/problemset/problem/2126/D) | `Codeforces` | `1200` | `thisIsTheLastTime.js` | Key algorithmic application from Day 2026-12-19. |
+| [Two Large Bags](https://codeforces.com/problemset/problem/2067/B) | `Codeforces` | `1200` | `twoLargeBags.js` | Key algorithmic application from Day 2026-12-19. |
+| [Counting Pairs](https://codeforces.com/problemset/problem/2051/D) | `Codeforces` | `1200` | `countingPairs.js` | Key algorithmic application from Day 2026-12-19. |
+| [Swap Columns and Find a Path](https://codeforces.com/problemset/problem/2046/A) | `Codeforces` | `1200` | `swapColumnsAndFindAPath.js` | Key algorithmic application from Day 2026-12-19. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

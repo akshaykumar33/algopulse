@@ -291,6 +291,10 @@ function sieve(maxN) {
 | [Modular Tree](https://codeforces.com/problemset/problem/2266/G) | `Codeforces` | `2200` | `modularTree.js` | Key algorithmic application from Day 2026-12-18. |
 | [A Prime Flood (Easy Version)](https://codeforces.com/problemset/problem/2264/E1) | `Codeforces` | `2200` | `aPrimeFloodEasyVersion.js` | Key algorithmic application from Day 2026-12-18. |
 | [Penchick and BBQ Buns](https://codeforces.com/problemset/problem/2031/C) | `Codeforces` | `1300` | `penchickAndBBQBuns.js` | Key algorithmic application from Day 2026-12-18. |
+| [GCD Treasury](https://codeforces.com/problemset/problem/2267/C) | `Codeforces` | `1200` | `gCDTreasury.js` | Key algorithmic application from Day 2026-12-19. |
+| [Yaroslav and Productivity](https://codeforces.com/problemset/problem/2244/D) | `Codeforces` | `1200` | `yaroslavAndProductivity.js` | Key algorithmic application from Day 2026-12-19. |
+| [Retaliation](https://codeforces.com/problemset/problem/2117/D) | `Codeforces` | `1200` | `retaliation.js` | Key algorithmic application from Day 2026-12-19. |
+| [Shohag Loves XOR (Easy Version)](https://codeforces.com/problemset/problem/2039/C1) | `Codeforces` | `1200` | `shohagLovesXOREasyVersion.js` | Key algorithmic application from Day 2026-12-19. |
 
 ---
 

@@ -419,6 +419,10 @@ dp.fill(-1); // Memoization sentinel
 | [Treasure Map Destruction (Counting Version)](https://codeforces.com/problemset/problem/2259/H) | `Codeforces` | `2200` | `treasureMapDestructionCountingVersion.js` | Key algorithmic application from Day 2026-12-18. |
 | [Polygon](https://codeforces.com/problemset/problem/1360/E) | `Codeforces` | `1300` | `polygon.js` | Key algorithmic application from Day 2026-12-18. |
 | [Homecoming](https://codeforces.com/problemset/problem/1315/B) | `Codeforces` | `1300` | `homecoming.js` | Key algorithmic application from Day 2026-12-18. |
+| [Yaroslav and Productivity](https://codeforces.com/problemset/problem/2244/D) | `Codeforces` | `1200` | `yaroslavAndProductivity.js` | Key algorithmic application from Day 2026-12-19. |
+| [ABAB Construction](https://codeforces.com/problemset/problem/2202/B) | `Codeforces` | `1200` | `aBABConstruction.js` | Key algorithmic application from Day 2026-12-19. |
+| [First or Second](https://codeforces.com/problemset/problem/2178/C) | `Codeforces` | `1200` | `firstOrSecond.js` | Key algorithmic application from Day 2026-12-19. |
+| [Two Large Bags](https://codeforces.com/problemset/problem/2067/B) | `Codeforces` | `1200` | `twoLargeBags.js` | Key algorithmic application from Day 2026-12-19. |
 
 ---
 
