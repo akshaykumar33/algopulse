@@ -5,6 +5,7 @@ function solve() {
   let ptr = 0;
   if (ptr >= tokens.length || tokens[0] === '') return;
   const MOD = 1000000007n;
+  const PHIM = MOD - 1n;
   function modPow(a, b) {
     let res = 1n;
     a %= MOD;
@@ -22,13 +23,10 @@ function solve() {
     const m = BigInt(tokens[ptr++]);
     const en = n & 1n;
     const em = m & 1n;
-    let exp = 0n;
-    if (en === 0n && em === 0n) exp = (n * m) % (MOD - 1n);
-    else if (en === 1n && em === 1n) exp = (((n - 1n) % (MOD - 1n)) * ((m - 1n) % (MOD - 1n)) + 1n) % (MOD - 1n);
-    else exp = (((n * m) - 2n) % (MOD - 1n) + (MOD - 1n)) % (MOD - 1n);
+    const r = ((n - en) % PHIM) * ((m - em) % PHIM) % PHIM;
+    const exp = (r + (en === 1n || em === 1n ? 1n : 0n)) % PHIM;
     out.push(modPow(2n, exp).toString());
   }
   console.log(out.join('\n'));
 }
 solve();
-
