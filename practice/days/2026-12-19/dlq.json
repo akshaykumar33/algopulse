@@ -1,0 +1,220 @@
+[
+  {
+    "platform": "LeetCode",
+    "id": "LC-3636",
+    "name": "Threshold Majority Queries",
+    "file": "thresholdMajorityQueries",
+    "tier": "hard",
+    "initialVerdict": "Time Limit Exceeded",
+    "enqueuedAt": "2026-12-19T05:57:18.347Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "LeetCode",
+      "id": "LC-3636",
+      "name": "Threshold Majority Queries",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/threshold-majority-queries/",
+      "file": "thresholdMajorityQueries",
+      "template": "templates/leetcode.js"
+    },
+    "finalVerdict": "Time Limit Exceeded"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "207D7",
+    "name": "The Beaver's Problem - 3",
+    "file": "theBeaverSProblem3",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-19T05:58:02.851Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "207D7",
+      "name": "The Beaver's Problem - 3",
+      "rating": 1600,
+      "tags": [],
+      "url": "https://codeforces.com/problemset/problem/207/D7",
+      "file": "theBeaverSProblem3",
+      "template": "templates/codeforces.js"
+    },
+    "finalVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first."
+  },
+  {
+    "platform": "LeetCode",
+    "id": "LC-3145",
+    "name": "Find Products of Elements of Big Array",
+    "file": "findProductsOfElementsOfBigArray",
+    "tier": "hard",
+    "initialVerdict": "Wrong Answer",
+    "enqueuedAt": "2026-12-19T05:58:40.241Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "LeetCode",
+      "id": "LC-3145",
+      "name": "Find Products of Elements of Big Array",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/find-products-of-elements-of-big-array/",
+      "file": "findProductsOfElementsOfBigArray",
+      "template": "templates/leetcode.js"
+    },
+    "finalVerdict": "Wrong Answer"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "2267C",
+    "name": "GCD Treasury",
+    "file": "gCDTreasury",
+    "tier": "medium",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-19T06:01:01.919Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "2267C",
+      "name": "GCD Treasury",
+      "rating": 1200,
+      "tags": [
+        "greedy",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2267/C",
+      "file": "gCDTreasury",
+      "template": "templates/codeforces.js"
+    },
+    "finalVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first."
+  },
+  {
+    "platform": "Codeforces",
+    "id": "2190A",
+    "name": "Sorting Game",
+    "file": "sortingGame",
+    "tier": "medium",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-19T06:04:01.013Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "2190A",
+      "name": "Sorting Game",
+      "rating": 1200,
+      "tags": [
+        "constructive algorithms",
+        "games",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2190/A",
+      "file": "sortingGame",
+      "template": "templates/codeforces.js"
+    },
+    "finalVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first."
+  },
+  {
+    "platform": "Codeforces",
+    "id": "2158B",
+    "name": "Split",
+    "file": "split",
+    "tier": "medium",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-19T06:07:00.136Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "2158B",
+      "name": "Split",
+      "rating": 1200,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2158/B",
+      "file": "split",
+      "template": "templates/codeforces.js"
+    },
+    "finalVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first."
+  },
+  {
+    "platform": "CodeChef",
+    "id": "CC-EMA04",
+    "name": "Military coding System",
+    "file": "militaryCodingSystem",
+    "tier": "hard",
+    "initialVerdict": "Wrong Answer",
+    "enqueuedAt": "2026-12-19T06:24:15.007Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "CodeChef",
+      "id": "CC-EMA04",
+      "name": "Military coding System",
+      "rating": 1850,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/EMA04",
+      "file": "militaryCodingSystem",
+      "template": "templates/codechef.js"
+    },
+    "finalVerdict": "Wrong Answer"
+  },
+  {
+    "platform": "CodeChef",
+    "id": "CC-T24",
+    "name": "MCQ Game",
+    "file": "mCQGame",
+    "tier": "hard",
+    "initialVerdict": "wrong answer",
+    "enqueuedAt": "2026-12-19T06:24:29.531Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "CodeChef",
+      "id": "CC-T24",
+      "name": "MCQ Game",
+      "rating": 1720,
+      "tags": [
+        "codechef"
+      ],
+      "url": "https://www.codechef.com/problems/T24",
+      "file": "mCQGame",
+      "template": "templates/codechef.js"
+    },
+    "finalVerdict": "wrong answer"
+  },
+  {
+    "platform": "CodeChef",
+    "id": "CC-MAXX",
+    "name": "XOR And Multiply",
+    "file": "xORAndMultiply",
+    "tier": "hard",
+    "initialVerdict": "Wrong Answer",
+    "enqueuedAt": "2026-12-19T06:24:44.145Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "CodeChef",
+      "id": "CC-MAXX",
+      "name": "XOR And Multiply",
+      "rating": 1941,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MAXX",
+      "file": "xORAndMultiply",
+      "template": "templates/codechef.js"
+    },
+    "finalVerdict": "Wrong Answer"
+  }
+]
