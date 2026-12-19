@@ -1,48 +1,36 @@
 'use strict';
 const fs = require('fs');
-
 function solve() {
-  const s = fs.readFileSync(0, 'utf8').trim().split(/\s+/);
-  if (!s[0]) return;
-  let ptr = 0;
-  const t = +s[ptr++];
+  const buf = fs.readFileSync(0);
+  let pos = 0;
+  const len = buf.length;
+  function nextInt() {
+    while (pos < len && buf[pos] <= 32) pos++;
+    let v = 0;
+    while (pos < len && buf[pos] > 32) v = v * 10 + (buf[pos++] - 48);
+    return v;
+  }
+  while (pos < len && buf[pos] <= 32) pos++;
+  if (pos >= len) return;
+  const t = nextInt();
   const out = [];
   for (let tc = 0; tc < t; tc++) {
-    const n = +s[ptr++];
-    const k = +s[ptr++];
-    const str = s[ptr++];
-    let lo = 1;
-    let hi = Math.floor(n / k);
-    let ans = 1;
-    while (lo <= hi) {
-      const mid = (lo + hi) >> 1;
-      let parts = 0;
-      let z = 0;
-      let b = 0;
-      for (let i = 0; i < n; i++) {
-        if (str.charCodeAt(i) === 48) {
-          z++;
-          if (z > b) b = z;
-        } else {
-          b++;
-        }
-        if (b >= mid) {
-          parts++;
-          z = 0;
-          b = 0;
-          if (parts === k) break;
-        }
-      }
-      if (parts >= k) {
-        ans = mid;
-        lo = mid + 1;
-      } else {
-        hi = mid - 1;
-      }
+    const n = nextInt();
+    const freq = new Map();
+    for (let i = 0; i < 2 * n; i++) {
+      const v = nextInt();
+      freq.set(v, (freq.get(v) || 0) + 1);
     }
+    let odd = 0, even = 0;
+    for (const c of freq.values()) {
+      if (c & 1) odd++;
+      else even++;
+    }
+    let ans = odd + 2 * even;
+    if (odd === 0 && (even & 1) !== (n & 1)) ans -= 2;
     out.push(ans);
   }
-  process.stdout.write(out.join('\n') + '\n');
+  console.log(out.join('\n'));
 }
-
 solve();
+
