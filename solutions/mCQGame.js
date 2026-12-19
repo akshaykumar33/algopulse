@@ -20,11 +20,14 @@ function solve() {
   for (let tc = 0; tc < T; tc++) {
     const n = BigInt(tokens[ptr++]);
     const k = BigInt(tokens[ptr++]);
-    if (k % MOD === 1n) {
+    const kMod = ((k % MOD) + MOD) % MOD;
+    if (n === 0n || kMod === 0n) {
+      out.push('0');
+    } else if (kMod === 1n) {
       out.push((n % MOD).toString());
     } else {
-      const num = (k * ((modPow(k, n) - 1n + MOD) % MOD)) % MOD;
-      const den = modPow(k - 1n, MOD - 2n);
+      const num = (kMod * ((modPow(kMod, n) - 1n + MOD) % MOD)) % MOD;
+      const den = modPow((kMod - 1n + MOD) % MOD, MOD - 2n);
       out.push(((num * den) % MOD).toString());
     }
   }

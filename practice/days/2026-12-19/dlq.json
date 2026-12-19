@@ -149,12 +149,84 @@
   },
   {
     "platform": "CodeChef",
+    "id": "CC-MAXX",
+    "name": "XOR And Multiply",
+    "file": "xORAndMultiply",
+    "tier": "hard",
+    "initialVerdict": "Wrong Answer",
+    "enqueuedAt": "2026-12-19T06:24:44.145Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "CodeChef",
+      "id": "CC-MAXX",
+      "name": "XOR And Multiply",
+      "rating": 1941,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MAXX",
+      "file": "xORAndMultiply",
+      "template": "templates/codechef.js"
+    },
+    "finalVerdict": "Wrong Answer"
+  },
+  {
+    "platform": "CodeChef",
+    "id": "CC-XORQUADS",
+    "name": "Xor Quadruples",
+    "file": "xorQuadruples",
+    "tier": "hard",
+    "initialVerdict": "Wrong Answer",
+    "enqueuedAt": "2026-12-19T08:59:00.098Z",
+    "attempts": 1,
+    "status": "RESOLVED",
+    "problem": {
+      "platform": "CodeChef",
+      "id": "CC-XORQUADS",
+      "name": "Xor Quadruples",
+      "rating": 1932,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/XORQUADS",
+      "file": "xorQuadruples",
+      "template": "templates/codechef.js"
+    },
+    "resolvedAt": "2026-12-19T09:08:59.762Z",
+    "finalVerdict": "Correct Answer"
+  },
+  {
+    "platform": "Codeforces",
+    "id": "2224B",
+    "name": "Zhily and Mex and Max",
+    "file": "zhilyAndMexAndMax",
+    "tier": "medium",
+    "initialVerdict": "Wrong answer on test 2",
+    "enqueuedAt": "2026-12-19T09:01:56.446Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "2224B",
+      "name": "Zhily and Mex and Max",
+      "rating": 1200,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2224/B",
+      "file": "zhilyAndMexAndMax",
+      "template": "templates/codeforces.js"
+    },
+    "finalVerdict": "Pending"
+  },
+  {
+    "platform": "CodeChef",
     "id": "CC-EMA04",
     "name": "Military coding System",
     "file": "militaryCodingSystem",
     "tier": "hard",
     "initialVerdict": "Wrong Answer",
-    "enqueuedAt": "2026-12-19T06:24:15.007Z",
+    "enqueuedAt": "2026-12-19T09:09:22.939Z",
     "attempts": 1,
     "status": "HALTED_UNRESOLVED",
     "problem": {
@@ -178,7 +250,7 @@
     "file": "mCQGame",
     "tier": "hard",
     "initialVerdict": "wrong answer",
-    "enqueuedAt": "2026-12-19T06:24:29.531Z",
+    "enqueuedAt": "2026-12-19T09:09:37.719Z",
     "attempts": 1,
     "status": "HALTED_UNRESOLVED",
     "problem": {
@@ -194,27 +266,5 @@
       "template": "templates/codechef.js"
     },
     "finalVerdict": "wrong answer"
-  },
-  {
-    "platform": "CodeChef",
-    "id": "CC-MAXX",
-    "name": "XOR And Multiply",
-    "file": "xORAndMultiply",
-    "tier": "hard",
-    "initialVerdict": "Wrong Answer",
-    "enqueuedAt": "2026-12-19T06:24:44.145Z",
-    "attempts": 1,
-    "status": "HALTED_UNRESOLVED",
-    "problem": {
-      "platform": "CodeChef",
-      "id": "CC-MAXX",
-      "name": "XOR And Multiply",
-      "rating": 1941,
-      "tags": [],
-      "url": "https://www.codechef.com/problems/MAXX",
-      "file": "xORAndMultiply",
-      "template": "templates/codechef.js"
-    },
-    "finalVerdict": "Wrong Answer"
   }
 ]
