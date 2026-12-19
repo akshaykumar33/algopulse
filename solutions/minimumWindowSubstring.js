@@ -12,22 +12,22 @@ function solve() {
     const s = tokens[ptr++];
     const t = tokens[ptr++];
     if (m > n) { out.push('-1'); continue; }
-    const need = new Int32Array(26);
+    const need = new Int32Array(128);
     let req = 0;
     for (let i = 0; i < m; i++) {
-      const c = t.charCodeAt(i) - 97;
+      const c = t.charCodeAt(i);
       if (need[c] === 0) req++;
       need[c]++;
     }
-    const win = new Int32Array(26);
+    const win = new Int32Array(128);
     let formed = 0, l = 0, bestLen = 1e9, bestL = 0;
     for (let r = 0; r < n; r++) {
-      const c = s.charCodeAt(r) - 97;
+      const c = s.charCodeAt(r);
       win[c]++;
       if (need[c] > 0 && win[c] === need[c]) formed++;
       while (formed === req) {
         if (r - l + 1 < bestLen) { bestLen = r - l + 1; bestL = l; }
-        const lc = s.charCodeAt(l++) - 97;
+        const lc = s.charCodeAt(l++);
         win[lc]--;
         if (need[lc] > 0 && win[lc] < need[lc]) formed--;
       }
