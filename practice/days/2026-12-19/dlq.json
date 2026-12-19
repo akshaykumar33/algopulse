@@ -226,9 +226,9 @@
     "file": "militaryCodingSystem",
     "tier": "hard",
     "initialVerdict": "Wrong Answer",
-    "enqueuedAt": "2026-12-19T09:09:22.939Z",
+    "enqueuedAt": "2026-12-19T09:52:14.622Z",
     "attempts": 1,
-    "status": "HALTED_UNRESOLVED",
+    "status": "PENDING_RETRY",
     "problem": {
       "platform": "CodeChef",
       "id": "CC-EMA04",
@@ -240,8 +240,7 @@
       "url": "https://www.codechef.com/problems/EMA04",
       "file": "militaryCodingSystem",
       "template": "templates/codechef.js"
-    },
-    "finalVerdict": "Wrong Answer"
+    }
   },
   {
     "platform": "CodeChef",
@@ -250,9 +249,9 @@
     "file": "mCQGame",
     "tier": "hard",
     "initialVerdict": "wrong answer",
-    "enqueuedAt": "2026-12-19T09:09:37.719Z",
+    "enqueuedAt": "2026-12-19T09:52:28.002Z",
     "attempts": 1,
-    "status": "HALTED_UNRESOLVED",
+    "status": "PENDING_RETRY",
     "problem": {
       "platform": "CodeChef",
       "id": "CC-T24",
@@ -264,7 +263,6 @@
       "url": "https://www.codechef.com/problems/T24",
       "file": "mCQGame",
       "template": "templates/codechef.js"
-    },
-    "finalVerdict": "wrong answer"
+    }
   }
 ]
