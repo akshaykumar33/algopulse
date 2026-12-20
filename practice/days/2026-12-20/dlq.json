@@ -1,0 +1,78 @@
+[
+  {
+    "platform": "Codeforces",
+    "id": "2283D",
+    "name": "Black, Gray and White",
+    "file": "blackGrayAndWhite",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-20T07:19:31.977Z",
+    "attempts": 1,
+    "status": "PENDING_RETRY",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "2283D",
+      "name": "Black, Gray and White",
+      "rating": 1500,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "dfs and similar",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2283/D",
+      "file": "blackGrayAndWhite",
+      "template": "templates/codeforces.js"
+    }
+  },
+  {
+    "platform": "Codeforces",
+    "id": "2275E",
+    "name": "Repentance Is Already on the Way",
+    "file": "repentanceIsAlreadyOnTheWay",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-20T07:22:31.001Z",
+    "attempts": 1,
+    "status": "PENDING_RETRY",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "2275E",
+      "name": "Repentance Is Already on the Way",
+      "rating": 1500,
+      "tags": [
+        "dp",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2275/E",
+      "file": "repentanceIsAlreadyOnTheWay",
+      "template": "templates/codeforces.js"
+    }
+  },
+  {
+    "platform": "Codeforces",
+    "id": "2268B",
+    "name": "What a SauSaGe! It's All Meat",
+    "file": "whatASausageItSAllMeat",
+    "tier": "hard",
+    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
+    "enqueuedAt": "2026-12-20T07:25:30.042Z",
+    "attempts": 1,
+    "status": "PENDING_RETRY",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "2268B",
+      "name": "What a SauSaGe! It's All Meat",
+      "rating": 1500,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "data structures",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2268/B",
+      "file": "whatASausageItSAllMeat",
+      "template": "templates/codeforces.js"
+    }
+  }
+]

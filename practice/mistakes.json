@@ -2810,5 +2810,17 @@
       "codechef"
     ],
     "timestamp": "2026-12-01T12:11:32.341Z"
+  },
+  {
+    "id": "CC-EMA04",
+    "problem": "Military coding System",
+    "platform": "CodeChef",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The previous implementation of the Longest Common Increasing Subsequence (LCIS) was incorrectly updating the 'curMax' and 'curIdx' on the fly during the inner loop over 'b'. When considering elements where b[j] < a[i], the code was updating curMax using any seen dp[j] less than a[i], even if those dp[j] values could not be valid predecessors for the current a[i] due to index ordering or independent updates in the same row. A proper LCIS DP maintains the running maximum of dp[j] for b[j] < a[i] sequentially as 'j' increases.",
+    "rule": "For Longest Common Increasing Subsequence (LCIS), maintain a running maximum of the DP states strictly less than the current element of the first array while iterating through the second array, updating only when a match occurs.",
+    "tags": [
+      "codechef"
+    ],
+    "timestamp": "2026-12-19T15:19:37.829Z"
   }
 ]

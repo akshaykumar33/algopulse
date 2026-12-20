@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
   "day": 86,
-  "status": "FINISHED",
-  "finished": true,
+  "status": "IN_PROGRESS",
+  "finished": false,
   "totalProblems": 99,
   "solutionsCount": 95,
   "testsCount": 0,
@@ -40,5 +40,5 @@
       "accepted": 30
     }
   },
-  "updatedAt": "2026-12-19T15:18:00.310Z"
+  "updatedAt": "2026-12-19T15:19:09.110Z"
 }
