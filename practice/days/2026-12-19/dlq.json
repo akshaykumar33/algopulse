@@ -24,28 +24,6 @@
     "finalVerdict": "Time Limit Exceeded"
   },
   {
-    "platform": "Codeforces",
-    "id": "207D7",
-    "name": "The Beaver's Problem - 3",
-    "file": "theBeaverSProblem3",
-    "tier": "hard",
-    "initialVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first.",
-    "enqueuedAt": "2026-12-19T05:58:02.851Z",
-    "attempts": 1,
-    "status": "HALTED_UNRESOLVED",
-    "problem": {
-      "platform": "Codeforces",
-      "id": "207D7",
-      "name": "The Beaver's Problem - 3",
-      "rating": 1600,
-      "tags": [],
-      "url": "https://codeforces.com/problemset/problem/207/D7",
-      "file": "theBeaverSProblem3",
-      "template": "templates/codeforces.js"
-    },
-    "finalVerdict": "ERROR: Not authenticated on Codeforces. Please run \"npm run submit:auth -- --platform codeforces\" to log in first."
-  },
-  {
     "platform": "LeetCode",
     "id": "LC-3145",
     "name": "Find Products of Elements of Big Array",
@@ -263,6 +241,27 @@
       "url": "https://www.codechef.com/problems/T24",
       "file": "mCQGame",
       "template": "templates/codechef.js"
+    }
+  },
+  {
+    "platform": "Codeforces",
+    "id": "207D7",
+    "name": "The Beaver's Problem - 3",
+    "file": "theBeaverSProblem3",
+    "tier": "hard",
+    "initialVerdict": "ERROR: page.waitForTimeout: Target page, context or browser has been closed",
+    "enqueuedAt": "2026-12-19T15:19:37.377Z",
+    "attempts": 1,
+    "status": "PENDING_RETRY",
+    "problem": {
+      "platform": "Codeforces",
+      "id": "207D7",
+      "name": "The Beaver's Problem - 3",
+      "rating": 1600,
+      "tags": [],
+      "url": "https://codeforces.com/problemset/problem/207/D7",
+      "file": "theBeaverSProblem3",
+      "template": "templates/codeforces.js"
     }
   }
 ]
