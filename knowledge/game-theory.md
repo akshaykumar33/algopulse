@@ -117,6 +117,11 @@ function determineWinner(a, b, c) {
 | [1-2-K Game](https://codeforces.com/problemset/problem/1194/D) | `Codeforces` | `1700` | `p12KGame.js` | Key algorithmic application from Day 2026-12-17. |
 | [Substring Game in the Lesson](https://codeforces.com/problemset/problem/1220/C) | `Codeforces` | `1300` | `substringGameInTheLesson.js` | Key algorithmic application from Day 2026-12-18. |
 | [Sorting Game](https://codeforces.com/problemset/problem/2190/A) | `Codeforces` | `1200` | `sortingGame.js` | Key algorithmic application from Day 2026-12-19. |
+| [One Night At Freddy's](https://codeforces.com/problemset/problem/2207/B) | `Codeforces` | `1600` | `oneNightAtFreddyS.js` | Key algorithmic application from Day 2026-12-20. |
+| [Divisive Battle](https://codeforces.com/problemset/problem/2200/E) | `Codeforces` | `1500` | `divisiveBattle.js` | Key algorithmic application from Day 2026-12-20. |
+| [Fragmented Nim](https://codeforces.com/problemset/problem/2181/F) | `Codeforces` | `1600` | `fragmentedNim.js` | Key algorithmic application from Day 2026-12-21. |
+| [Renako Amaori and XOR Game (hard version)](https://codeforces.com/problemset/problem/2171/C2) | `Codeforces` | `1400` | `renakoAmaoriAndXorGameHardVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [Annoying Game](https://codeforces.com/problemset/problem/2158/C) | `Codeforces` | `1400` | `annoyingGame.js` | Key algorithmic application from Day 2026-12-21. |
 
 ---
 

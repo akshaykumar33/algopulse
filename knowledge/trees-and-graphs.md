@@ -338,6 +338,19 @@ function dfsIterative(start, adj, n) {
 | [Signs of Prefix Sums](https://codeforces.com/problemset/problem/2260/D) | `Codeforces` | `1700` | `signsOfPrefixSums.js` | Key algorithmic application from Day 2026-12-18. |
 | [Treasure Map Destruction (Counting Version)](https://codeforces.com/problemset/problem/2259/H) | `Codeforces` | `2200` | `treasureMapDestructionCountingVersion.js` | Key algorithmic application from Day 2026-12-18. |
 | [Polygon](https://codeforces.com/problemset/problem/1360/E) | `Codeforces` | `1300` | `polygon.js` | Key algorithmic application from Day 2026-12-18. |
+| [Black, Gray and White](https://codeforces.com/problemset/problem/2283/D) | `Codeforces` | `1500` | `blackGrayAndWhite.js` | Key algorithmic application from Day 2026-12-20. |
+| [Fair and Square](https://codeforces.com/problemset/problem/2241/E) | `Codeforces` | `1600` | `fairAndSquare.js` | Key algorithmic application from Day 2026-12-20. |
+| [Cirno and Number (Hard Version)](https://codeforces.com/problemset/problem/2228/C2) | `Codeforces` | `1600` | `cirnoAndNumberHardVersion.js` | Key algorithmic application from Day 2026-12-20. |
+| [The 67th Tree Problem](https://codeforces.com/problemset/problem/2218/F) | `Codeforces` | `1500` | `the67thTreeProblem.js` | Key algorithmic application from Day 2026-12-20. |
+| [Idiot First Search](https://codeforces.com/problemset/problem/2195/E) | `Codeforces` | `1500` | `idiotFirstSearch.js` | Key algorithmic application from Day 2026-12-20. |
+| [Tree Coloring (Easy Version)](https://codeforces.com/problemset/problem/2183/D1) | `Codeforces` | `1500` | `treeColoringEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [Maximum Distance To Port](https://codeforces.com/problemset/problem/2172/M) | `Codeforces` | `1400` | `maximumDistanceToPort.js` | Key algorithmic application from Day 2026-12-21. |
+| [Cluster Computing System](https://codeforces.com/problemset/problem/2172/F) | `Codeforces` | `1600` | `clusterComputingSystem.js` | Key algorithmic application from Day 2026-12-21. |
+| [Rae Taylor and Trees (hard version)](https://codeforces.com/problemset/problem/2171/F) | `Codeforces` | `1600` | `raeTaylorAndTreesHardVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [Rae Taylor and Trees (easy version)](https://codeforces.com/problemset/problem/2171/D) | `Codeforces` | `1400` | `raeTaylorAndTreesEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [Tree, TREE!!!](https://codeforces.com/problemset/problem/2167/F) | `Codeforces` | `1600` | `treeTree.js` | Key algorithmic application from Day 2026-12-21. |
+| [Max Sum OR (Easy Version)](https://codeforces.com/problemset/problem/2146/D1) | `Codeforces` | `1500` | `maxSumOrEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [Max Tree](https://codeforces.com/problemset/problem/2143/C) | `Codeforces` | `1300` | `maxTree.js` | Key algorithmic application from Day 2026-12-21. |
 
 ---
 
