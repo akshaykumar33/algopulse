@@ -34,46 +34,23 @@ function solve() {
         }
         b.sort();
         const m = (n * (n - 1)) >> 1;
-        const bNum = new Float64Array(m);
-        const bDen = new Float64Array(m);
-        const bOrder = new Int32Array(m);
+        const bRatios = new Float64Array(m);
         let idx = 0;
         let bStrict = 0;
         for (let v = 0; v < n; v++) {
             const bv = b[v];
             for (let u = v + 1; u < n; u++) {
                 const bu = b[u];
-                bNum[idx] = bu;
-                bDen[idx] = bv;
-                bOrder[idx] = idx;
-                idx++;
+                bRatios[idx++] = (bu - bv) / bv;
                 if (bu > bv) bStrict++;
             }
         }
-        const cmpFrac = (n1, d1, n2, d2) => {
-            const p1 = n1 * d2;
-            const p2 = n2 * d1;
-            const diff = p1 - p2;
-            if (diff < -10000) return -1;
-            if (diff > 10000) return 1;
-            const bp1 = BigInt(n1) * BigInt(d2);
-            const bp2 = BigInt(n2) * BigInt(d1);
-            return bp1 < bp2 ? -1 : bp1 > bp2 ? 1 : 0;
-        };
-        bOrder.sort((p, q) => cmpFrac(bNum[p], bDen[p], bNum[q], bDen[q]));
-        const sBN = new Float64Array(m);
-        const sBD = new Float64Array(m);
-        for (let i = 0; i < m; i++) {
-            sBN[i] = bNum[bOrder[i]];
-            sBD[i] = bDen[bOrder[i]];
-        }
-        const gtN = new Float64Array(m);
-        const gtD = new Float64Array(m);
-        const ltN = new Float64Array(m);
-        const ltD = new Float64Array(m);
+        bRatios.sort();
+        const qGt = new Float64Array(m);
+        const qLt = new Float64Array(m);
         let gtLen = 0;
         let ltLen = 0;
-        let wins = 0n;
+        let totalWins = 0n;
         const basePairs = BigInt(m);
         const eqPairs = BigInt(bStrict);
         for (let i = 0; i < n; i++) {
@@ -81,61 +58,33 @@ function solve() {
             for (let j = i + 1; j < n; j++) {
                 const aj = a[j];
                 if (ai === aj) {
-                    wins += eqPairs;
+                    totalWins += eqPairs;
                 } else if (ai < aj) {
-                    gtN[gtLen] = aj;
-                    gtD[gtLen] = ai;
-                    gtLen++;
+                    qGt[gtLen++] = (aj - ai) / ai;
                 } else {
-                    wins += basePairs;
-                    ltN[ltLen] = ai;
-                    ltD[ltLen] = aj;
-                    ltLen++;
+                    totalWins += basePairs;
+                    qLt[ltLen++] = (ai - aj) / aj;
                 }
             }
         }
-        const gtOrd = new Int32Array(gtLen);
-        for (let i = 0; i < gtLen; i++) gtOrd[i] = i;
-        gtOrd.sort((p, q) => cmpFrac(gtN[p], gtD[p], gtN[q], gtD[q]));
-        const ltOrd = new Int32Array(ltLen);
-        for (let i = 0; i < ltLen; i++) ltOrd[i] = i;
-        ltOrd.sort((p, q) => cmpFrac(ltN[p], ltD[p], ltN[q], ltD[q]));
+        const gtView = qGt.subarray(0, gtLen);
+        const ltView = qLt.subarray(0, ltLen);
+        gtView.sort();
+        ltView.sort();
         let pLe = 0;
         for (let i = 0; i < gtLen; i++) {
-            const q = gtOrd[i];
-            const qn = gtN[q];
-            const qd = gtD[q];
-            while (pLe < m) {
-                const diff = sBN[pLe] * qd - qn * sBD[pLe];
-                if (diff <= 0) {
-                    if (diff === 0 && BigInt(sBN[pLe]) * BigInt(qd) > BigInt(qn) * BigInt(sBD[pLe])) break;
-                    pLe++;
-                } else {
-                    if (BigInt(sBN[pLe]) * BigInt(qd) <= BigInt(qn) * BigInt(sBD[pLe])) pLe++;
-                    else break;
-                }
-            }
-            wins += BigInt(m - pLe);
+            const val = gtView[i];
+            while (pLe < m && bRatios[pLe] <= val) pLe++;
+            totalWins += BigInt(m - pLe);
         }
         let pLt = 0;
         for (let i = 0; i < ltLen; i++) {
-            const q = ltOrd[i];
-            const qn = ltN[q];
-            const qd = ltD[q];
-            while (pLt < m) {
-                const diff = sBN[pLt] * qd - qn * sBD[pLt];
-                if (diff < 0) {
-                    if (BigInt(sBN[pLt]) * BigInt(qd) >= BigInt(qn) * BigInt(sBD[pLt])) break;
-                    pLt++;
-                } else {
-                    if (BigInt(sBN[pLt]) * BigInt(qd) < BigInt(qn) * BigInt(sBD[pLt])) pLt++;
-                    else break;
-                }
-            }
-            wins += BigInt(pLt);
+            const val = ltView[i];
+            while (pLt < m && bRatios[pLt] < val) pLt++;
+            totalWins += BigInt(pLt);
         }
         const denom = BigInt(n) * BigInt(n - 1);
-        const ans = ((wins % MOD) * modPow(denom, MOD - 2n)) % MOD;
+        const ans = ((totalWins % MOD) * modPow(denom, MOD - 2n)) % MOD;
         out.push(ans.toString());
     }
     process.stdout.write(out.join('\n') + '\n');
