@@ -383,6 +383,14 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [Two Large Bags](https://codeforces.com/problemset/problem/2067/B) | `Codeforces` | `1200` | `twoLargeBags.js` | Key algorithmic application from Day 2026-12-19. |
 | [Counting Pairs](https://codeforces.com/problemset/problem/2051/D) | `Codeforces` | `1200` | `countingPairs.js` | Key algorithmic application from Day 2026-12-19. |
 | [Swap Columns and Find a Path](https://codeforces.com/problemset/problem/2046/A) | `Codeforces` | `1200` | `swapColumnsAndFindAPath.js` | Key algorithmic application from Day 2026-12-19. |
+| [Sum of Distinct Values in a Matrix](https://codeforces.com/problemset/problem/2253/C) | `Codeforces` | `1500` | `sumOfDistinctValuesInAMatrix.js` | Key algorithmic application from Day 2026-12-20. |
+| [Decidophobia](https://codeforces.com/problemset/problem/2239/B) | `Codeforces` | `1600` | `decidophobia.js` | Key algorithmic application from Day 2026-12-20. |
+| [Zhily and Barknights](https://codeforces.com/problemset/problem/2223/B) | `Codeforces` | `1600` | `zhilyAndBarknights.js` | Key algorithmic application from Day 2026-12-20. |
+| [One Night At Freddy's](https://codeforces.com/problemset/problem/2207/B) | `Codeforces` | `1600` | `oneNightAtFreddyS.js` | Key algorithmic application from Day 2026-12-20. |
+| [Simons and Posting Blogs](https://codeforces.com/problemset/problem/2205/C) | `Codeforces` | `1500` | `simonsAndPostingBlogs.js` | Key algorithmic application from Day 2026-12-20. |
+| [Dungeon](https://codeforces.com/problemset/problem/2164/C) | `Codeforces` | `1400` | `dungeon.js` | Key algorithmic application from Day 2026-12-21. |
+| [Billion Players Game](https://codeforces.com/problemset/problem/2157/D) | `Codeforces` | `1600` | `billionPlayersGame.js` | Key algorithmic application from Day 2026-12-21. |
+| [Symmetrical Polygons](https://codeforces.com/problemset/problem/2153/C) | `Codeforces` | `1500` | `symmetricalPolygons.js` | Key algorithmic application from Day 2026-12-21. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

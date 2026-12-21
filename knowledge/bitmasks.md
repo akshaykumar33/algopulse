@@ -218,6 +218,14 @@ function missingNumber(nums) {
 | [Boneca Ambalabu](https://codeforces.com/problemset/problem/2094/E) | `Codeforces` | `1200` | `bonecaAmbalabu.js` | Key algorithmic application from Day 2026-12-19. |
 | [Kevin and Binary Strings](https://codeforces.com/problemset/problem/2048/C) | `Codeforces` | `1200` | `kevinAndBinaryStrings.js` | Key algorithmic application from Day 2026-12-19. |
 | [Shohag Loves XOR (Easy Version)](https://codeforces.com/problemset/problem/2039/C1) | `Codeforces` | `1200` | `shohagLovesXOREasyVersion.js` | Key algorithmic application from Day 2026-12-19. |
+| [What a SauSaGe! It's All Meat](https://codeforces.com/problemset/problem/2268/B) | `Codeforces` | `1500` | `whatASausageItSAllMeat.js` | Key algorithmic application from Day 2026-12-20. |
+| [XOR Sorting (Easy Version)](https://codeforces.com/problemset/problem/2247/D1) | `Codeforces` | `1500` | `xorSortingEasyVersion.js` | Key algorithmic application from Day 2026-12-20. |
+| [XOR, Expression and Two Binary Numbers](https://codeforces.com/problemset/problem/2234/D) | `Codeforces` | `1500` | `xorExpressionAndTwoBinaryNumbers.js` | Key algorithmic application from Day 2026-12-20. |
+| [Exceptional Segments](https://codeforces.com/problemset/problem/2225/D) | `Codeforces` | `1500` | `exceptionalSegments.js` | Key algorithmic application from Day 2026-12-20. |
+| [Test Generator](https://codeforces.com/problemset/problem/2203/C) | `Codeforces` | `1500` | `testGenerator.js` | Key algorithmic application from Day 2026-12-20. |
+| [Renako Amaori and XOR Game (hard version)](https://codeforces.com/problemset/problem/2171/C2) | `Codeforces` | `1400` | `renakoAmaoriAndXorGameHardVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [Reverse XOR](https://codeforces.com/problemset/problem/2160/C) | `Codeforces` | `1300` | `reverseXor.js` | Key algorithmic application from Day 2026-12-21. |
+| [Max Sum OR (Easy Version)](https://codeforces.com/problemset/problem/2146/D1) | `Codeforces` | `1500` | `maxSumOrEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

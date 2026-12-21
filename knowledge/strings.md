@@ -268,6 +268,7 @@ function isPalindrome(s) {
 | [Substring Removal](https://codeforces.com/problemset/problem/1096/B) | `Codeforces` | `1300` | `substringRemoval.js` | Key algorithmic application from Day 2026-12-18. |
 | [Homecoming](https://codeforces.com/problemset/problem/1315/B) | `Codeforces` | `1300` | `homecoming.js` | Key algorithmic application from Day 2026-12-18. |
 | [Kevin and Binary Strings](https://codeforces.com/problemset/problem/2048/C) | `Codeforces` | `1200` | `kevinAndBinaryStrings.js` | Key algorithmic application from Day 2026-12-19. |
+| [Two Digit Strings](https://codeforces.com/problemset/problem/2242/D) | `Codeforces` | `1600` | `twoDigitStrings.js` | Key algorithmic application from Day 2026-12-20. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

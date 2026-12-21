@@ -539,6 +539,22 @@ function constructMatrix(n, m) {
 | [The Curse of the Frog](https://codeforces.com/problemset/problem/2189/B) | `Codeforces` | `1200` | `theCurseOfTheFrog.js` | Key algorithmic application from Day 2026-12-19. |
 | [Good Start](https://codeforces.com/problemset/problem/2113/B) | `Codeforces` | `1200` | `goodStart.js` | Key algorithmic application from Day 2026-12-19. |
 | [Serval and Final MEX](https://codeforces.com/problemset/problem/2085/B) | `Codeforces` | `1200` | `servalAndFinalMEX.js` | Key algorithmic application from Day 2026-12-19. |
+| [Black, Gray and White](https://codeforces.com/problemset/problem/2283/D) | `Codeforces` | `1500` | `blackGrayAndWhite.js` | Key algorithmic application from Day 2026-12-20. |
+| [Treasure Map Destruction (Constructive Version)](https://codeforces.com/problemset/problem/2259/E) | `Codeforces` | `1500` | `treasureMapDestructionConstructiveVersion.js` | Key algorithmic application from Day 2026-12-20. |
+| [Fullmetal Bitchemist](https://codeforces.com/problemset/problem/2237/D) | `Codeforces` | `1600` | `fullmetalBitchemist.js` | Key algorithmic application from Day 2026-12-20. |
+| [The 67th Tree Problem](https://codeforces.com/problemset/problem/2218/F) | `Codeforces` | `1500` | `the67thTreeProblem.js` | Key algorithmic application from Day 2026-12-20. |
+| [Table Cut](https://codeforces.com/problemset/problem/2194/D) | `Codeforces` | `1600` | `tableCut.js` | Key algorithmic application from Day 2026-12-20. |
+| [Tree Coloring (Easy Version)](https://codeforces.com/problemset/problem/2183/D1) | `Codeforces` | `1500` | `treeColoringEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [XOR Array](https://codeforces.com/problemset/problem/2175/B) | `Codeforces` | `1300` | `xorArray.js` | Key algorithmic application from Day 2026-12-21. |
+| [Kanade's Perfect Multiples](https://codeforces.com/problemset/problem/2173/C) | `Codeforces` | `1400` | `kanadeSPerfectMultiples.js` | Key algorithmic application from Day 2026-12-21. |
+| [Rae Taylor and Trees (hard version)](https://codeforces.com/problemset/problem/2171/F) | `Codeforces` | `1600` | `raeTaylorAndTreesHardVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [Cyclic Merging](https://codeforces.com/problemset/problem/2165/A) | `Codeforces` | `1300` | `cyclicMerging.js` | Key algorithmic application from Day 2026-12-21. |
+| [Beautiful Palindromes](https://codeforces.com/problemset/problem/2162/E) | `Codeforces` | `1600` | `beautifulPalindromes.js` | Key algorithmic application from Day 2026-12-21. |
+| [Meximum Array 2](https://codeforces.com/problemset/problem/2157/C) | `Codeforces` | `1400` | `meximumArray2.js` | Key algorithmic application from Day 2026-12-21. |
+| [Symmetrical Polygons](https://codeforces.com/problemset/problem/2153/C) | `Codeforces` | `1500` | `symmetricalPolygons.js` | Key algorithmic application from Day 2026-12-21. |
+| [Rabbits](https://codeforces.com/problemset/problem/2147/C) | `Codeforces` | `1500` | `rabbits.js` | Key algorithmic application from Day 2026-12-21. |
+| [Max Sum OR (Easy Version)](https://codeforces.com/problemset/problem/2146/D1) | `Codeforces` | `1500` | `maxSumOrEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [Max Tree](https://codeforces.com/problemset/problem/2143/C) | `Codeforces` | `1300` | `maxTree.js` | Key algorithmic application from Day 2026-12-21. |
 
 ---
 
