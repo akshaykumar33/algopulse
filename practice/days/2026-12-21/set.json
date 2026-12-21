@@ -1,0 +1,1551 @@
+{
+  "date": "2026-12-21",
+  "day": 88,
+  "platforms": [
+    "Codeforces",
+    "LeetCode",
+    "CodeChef"
+  ],
+  "problems": [
+    {
+      "platform": "LeetCode",
+      "id": "LC-3655",
+      "name": "XOR After Range Multiplication Queries II",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/xor-after-range-multiplication-queries-ii/",
+      "file": "xORAfterRangeMultiplicationQueriesII",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-224",
+      "name": "Basic Calculator",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/basic-calculator/",
+      "file": "basicCalculator",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-878",
+      "name": "Nth Magical Number",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/nth-magical-number/",
+      "file": "nthMagicalNumber",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1392",
+      "name": "Longest Happy Prefix",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/longest-happy-prefix/",
+      "file": "longestHappyPrefix",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-980",
+      "name": "Unique Paths III",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/unique-paths-iii/",
+      "file": "uniquePathsIII",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2412",
+      "name": "Minimum Money Required Before Transactions",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-money-required-before-transactions/",
+      "file": "minimumMoneyRequiredBeforeTransactions",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1510",
+      "name": "Stone Game IV",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/stone-game-iv/",
+      "file": "stoneGameIV",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3962",
+      "name": "Maximum Subarray Sum After at Most K Swaps",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximum-subarray-sum-after-at-most-k-swaps/",
+      "file": "maximumSubarraySumAfterAtMostKSwaps",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1735",
+      "name": "Count Ways to Make Array With Product",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/count-ways-to-make-array-with-product/",
+      "file": "countWaysToMakeArrayWithProduct",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2949",
+      "name": "Count Beautiful Substrings II",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/count-beautiful-substrings-ii/",
+      "file": "countBeautifulSubstringsII",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-381",
+      "name": "Insert Delete GetRandom O(1) - Duplicates allowed",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/",
+      "file": "insertDeleteGetRandomO1DuplicatesAllowed",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3957",
+      "name": "Maximum Sum of M Non-Overlapping Subarrays II",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximum-sum-of-m-non-overlapping-subarrays-ii/",
+      "file": "maximumSumOfMNonOverlappingSubarraysII",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3768",
+      "name": "Minimum Inversion Count in Subarrays of Fixed Length",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-inversion-count-in-subarrays-of-fixed-length/",
+      "file": "minimumInversionCountInSubarraysOfFixedLength",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3985",
+      "name": "Palindromic Subarray Sum",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/palindromic-subarray-sum/",
+      "file": "palindromicSubarraySum",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-4046",
+      "name": "Minimum Cost Path With At Most K Turns",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-cost-path-with-at-most-k-turns/",
+      "file": "minimumCostPathWithAtMostKTurns",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3225",
+      "name": "Maximum Score From Grid Operations",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximum-score-from-grid-operations/",
+      "file": "maximumScoreFromGridOperations",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2407",
+      "name": "Longest Increasing Subsequence II",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/longest-increasing-subsequence-ii/",
+      "file": "longestIncreasingSubsequenceII",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3357",
+      "name": "Minimize the Maximum Adjacent Element Difference",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimize-the-maximum-adjacent-element-difference/",
+      "file": "minimizeTheMaximumAdjacentElementDifference",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-218",
+      "name": "The Skyline Problem",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/the-skyline-problem/",
+      "file": "theSkylineProblem",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2296",
+      "name": "Design a Text Editor",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/design-a-text-editor/",
+      "file": "designATextEditor",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1187",
+      "name": "Make Array Strictly Increasing",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/make-array-strictly-increasing/",
+      "file": "makeArrayStrictlyIncreasing",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1001",
+      "name": "Grid Illumination",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/grid-illumination/",
+      "file": "gridIllumination",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3999",
+      "name": "Minimum Number of String Groups Through Transformations",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-number-of-string-groups-through-transformations/",
+      "file": "minimumNumberOfStringGroupsThroughTransformations",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3501",
+      "name": "Maximize Active Section with Trade II",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/maximize-active-section-with-trade-ii/",
+      "file": "maximizeActiveSectionWithTradeII",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-899",
+      "name": "Orderly Queue",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/orderly-queue/",
+      "file": "orderlyQueue",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2136",
+      "name": "Earliest Possible Day of Full Bloom",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/earliest-possible-day-of-full-bloom/",
+      "file": "earliestPossibleDayOfFullBloom",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1250",
+      "name": "Check If It Is a Good Array",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/check-if-it-is-a-good-array/",
+      "file": "checkIfItIsAGoodArray",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-312",
+      "name": "Burst Balloons",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/burst-balloons/",
+      "file": "burstBalloons",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-882",
+      "name": "Reachable Nodes In Subdivided Graph",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/reachable-nodes-in-subdivided-graph/",
+      "file": "reachableNodesInSubdividedGraph",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-3389",
+      "name": "Minimum Operations to Make Character Frequencies Equal",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/minimum-operations-to-make-character-frequencies-equal/",
+      "file": "minimumOperationsToMakeCharacterFrequenciesEqual",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1359",
+      "name": "Count All Valid Pickup and Delivery Options",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/count-all-valid-pickup-and-delivery-options/",
+      "file": "countAllValidPickupAndDeliveryOptions",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2286",
+      "name": "Booking Concert Tickets in Groups",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/booking-concert-tickets-in-groups/",
+      "file": "bookingConcertTicketsInGroups",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-2267",
+      "name": " Check if There Is a Valid Parentheses String Path",
+      "rating": "Hard",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/",
+      "file": "checkIfThereIsAValidParenthesesStringPath",
+      "template": "templates/leetcode.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CBARS",
+      "name": "A Wonderful Chocolate",
+      "rating": 2100,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/CBARS",
+      "file": "aWonderfulChocolate",
+      "template": "templates/codechef.js",
+      "statement": "A few days ago Chef decided to cook a new dish – chocolate. This must be something amazing. The idea is that chocolate bar will be divided into cells. It must be long, but narrow. To interest customers every bar must be unique. Bar will consist of cells of black or white chocolate. In addition every bar must be good looking. It means that the bar must not contain any totally white or totally black rectangle, whose width and length are more than 1 (Note that a bar is good if (width > 1 and length = 1) or (length > 1 and width = 1) ). Now, Chef wants to know how many bars can he cook? He’s not good in computer programming, so this task is for you. By the way, it's not permitted to rorate bars. It means that WBB and BBW are different bars. Input Input contains two integers: width a (1 ≤ a ≤ 6) and length b (1 ≤ b 63 ) . Output Print in output a single integer which is the answer. Answer can be a very big number, so print it modulo 10 9 +7 (1000000007) .",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "2 2",
+          "output": "14"
+        },
+        {
+          "input": "3 3",
+          "output": "322"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-FRIEMEET",
+      "name": "Friends Meeting",
+      "rating": 2100,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/FRIEMEET",
+      "file": "friendsMeeting",
+      "template": "templates/codechef.js",
+      "statement": "Chef and his friend John have not see each other for years. They are both are looking forward to meeting again in the city they both grew up in. The city has N public squares that they can meet in. The squares are numbered from 1 to N and are connected with N-1 roads. Each road has its own length It is known that between two squares there is exactly one path that goes through the roads and squares such that no square appears in the path more than once. Roads do not intersect each other and it takes 0 time to pass through a square. Chef and John have previously met in squares A 1 , A 2 , ..., A M so they will meet in one of these squares again. To make this meeting more adventurous they do not agree on the square beforehand. Rather, Chef will pick a random square C from this list of squares and John will independently pick a random square J from this list of squares. Both random choices will be taken uniformly over the list of squares. In the day before the meeting, Chef spoke with his roomate about their plan and asked him to calculate the expected distance between squares that Chef and John randomly pick. Please remember that Chef's roommate knows neither C nor J . Help him calculate this expected distance. Input The first line of the input contains an integer T denoting the number of test cases. The description of T test cases follows. The first line of each test case contains two space-separated integers N and M . The next N-1 lines contain three space-separated integers V , U , and L describing a road with length L between squares V and U . The final line of each case contains M space-separated integers A 1 , A 2 , ..., A M . Output For each test case, output a single line containing two integers numer and denom separated by a space. These indicate the fraction numer/denom giving expected distance between the squares randomly chosen by Chef and John. This fraction should be reduced so that gcd( numer , denom ) = 1 and denom ≥ 1. Constraints 1 ≤ T ≤ 5 1 ≤ N ≤ 50000 1 ≤ M ≤ N 1 ≤ V ≤ N 1 ≤ U ≤ N 1 ≤ L ≤ 10000 1 ≤ A i ≤ N The squares A i are distinct. Subtask #1 [40 points]: N ≤ 1000 Subtask #2 [60 points]: No additional constraints",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "2\n6 2\n1 3 1\n2 3 2\n3 4 3\n4 5 4\n4 6 5\n1 5\n6 6\n1 3 1\n2 3 2\n3 4 3\n4 5 4\n4 6 5\n1 2 3 4 5 6",
+          "output": "4 1\n29 6"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHAIRS",
+      "name": "Chairs",
+      "rating": 2100,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/CHAIRS",
+      "file": "chairs",
+      "template": "templates/codechef.js",
+      "statement": "There are N chairs placed in circular order. Some of the chairs are empty while others have a child sitting in it. You are required to change the places of the children so that all the children sit next to each other (i.e. they form a connected segment). You can do that by doing the following operation a number of times: Choose a child and tell him to walk around the circle in clockwise order or anti-clockwise order until he finds the first empty chair, and tell him to sit there. What is the minimum number of operations required to make all children sit next to each other? Input The first line contains T , the number of test-cases. The first line of each test-case contains N , the number of chairs. The second line of each test-case contains a binary string of length N . If the i -th character is 1 then the i -th chair has a child initially. Otherwise (i.e. the i -th character is 0) it's empty. Output For each test case, output a single line containing a single integer donating minimum number of operations needed. Constraints 1 ≤ T ≤ 5,000 1 ≤ sum of N in all test-cases ≤ 10 6 at least one chair will be occupied",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "1\n8\n10001010",
+          "output": "2"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-PARALLEL",
+      "name": "Parallel Computing",
+      "rating": 2099,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/PARALLEL",
+      "file": "parallelComputing",
+      "template": "templates/codechef.js",
+      "statement": "Chef needs a program to solve a simple task. The program will start with an array of integers X. After the execution it should hold values X[1] + X[2] + ... + X[i] at all positions 1 A program consists of a series of synchronized steps. Instructions within one step are executed in parallel on multiple (at most N) machines which all have access to the shared memory where the array is located. You should not make any assumptions about the order in which these parallel instructions will be completed, but you can be sure that all instructions in the current step will be completed before any other instruction from the next step. There is only one type of instruction and it has the form \"a+b=c\". It reads the values X[a], X[b] and writes their sum in X[c]. The program should contain at most 20 steps and the total number of instructions should not exceed 2000. Input Input contains a single positive integer N. Output Output the number of steps in your program. In the following lines describe these steps. First output the number of instructions which should be executed in parallel on this step followed by a list of instructions. All items should be separated by a single space.",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "6",
+          "output": "3\n2 1+2=2 4+5=5\n2 2+3=3 5+6=6\n3 3+4=4 3+5=5 3+6=6"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-KMHAMHA",
+      "name": "Kamehameha",
+      "rating": 2099,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/KMHAMHA",
+      "file": "kamehameha",
+      "template": "templates/codechef.js",
+      "statement": "Read problems statements in Mandarin Chinese here City of Byteland can be described as a $2D$ grid of cells. Each cell may or may not contain a demon. You are given the list of cells that contain demons. In a single Kamehameha attack, Goku can kill all the demons standing in a row or in a column. But using Kamehameha drains Goku's power. You are to tell the minimum number of Kamehameha attacks that will be required by Goku to destroy all the demons. ### Input - The first line contains a single integer $T$, the number of test cases. The description of the test cases follows. - The first line of each test case contains a single integer $N$, the number of cells where enemies are present. The description of the enemies follows. - The next $N$ lines contain two space separated integers $X$ and $Y$, the row and column of the cell in which a demon is present. ### Output For each test case, on a new line, print the minimum number of attacks that are required to kill all of the demons. ### Constraints - $1 \\leq T \\leq 10$ - $1 \\leq N \\leq 1000$ - $1 \\leq X, Y \\leq 10^9$",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "1\n3\n0 0\n1 0\n0 1",
+          "output": "2"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-MAXPR",
+      "name": "Maxim and Progressions",
+      "rating": 2098,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MAXPR",
+      "file": "maximAndProgressions",
+      "template": "templates/codechef.js",
+      "statement": "Maxim likes arithmetic progressions and does not like sequences which are not arithmetic progressions. Now he is interested in the question: how many subsequences of his sequence a , consisting of n elements, are not arithmetic progressions. Sequence s[1], s[2], ..., s[k] is called a subsequence of sequence a[1], a[2], ..., a[n] , if there will be such increasing sequence of indices i[1], i[2], ..., i[k] (1 ≤ i[1] , that a[i[j]] = s[j] . In other words, sequence s can be obtained from the a by deleting some elements. Sequence s[1], s[2], ..., s[k] is called an arithmetic progression, if it can be represented as : s[1] = p , where p — some integer; s[i] = p + (i - 1)·q (i > 1) , where q — some integer. In particular, the empty sequence or a sequence of one element is an arithmetic progression. Input The first line of the input contains an integer T denoting the number of test cases. The description of T test cases follows. The first line of each test case contains an integer n — the number of elements in the sequence. The next line of the test case contains n integer, a[1], a[2], ..., a[n] — elements of the sequence. Output For each test case print the remainder of the division the answer on 1000000007 (10^9 + 7) . All answers print on different lines. Constraints 1 ≤ T ≤ 10 1 ≤ n ≤ 200000 1 ≤ a[i] ≤ 100",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "2\n1\n1\n3\n1 2 1",
+          "output": "0\n1"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-LCMMANIA",
+      "name": "LCM Mania",
+      "rating": 2098,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/LCMMANIA",
+      "file": "lcmMania",
+      "template": "templates/codechef.js",
+      "statement": "hErd gives you an integer $N$. Find any three **positive** integers $A, B, C$ such that: - $N = lcm(A,B) + lcm(B,C) + lcm(C,A)$; where $lcm$ denotes the [least common multiple](https://en.wikipedia.org/wiki/Least_common_multiple). If there is no solution, print $-1$. If there are multiple solutions, you may print any of them.",
+      "inputFormat": "- The first line of input will contain a single integer $T$, denoting the number of test cases. - The first and only line of each test case contains an integer $N$.",
+      "outputFormat": "For each test case, output on a new line, three space-separated integers $A, B, C$ satisfying the condition. If there is no solution, print $-1$. If there are multiple solutions, you may print any of them.",
+      "constraints": "- $1 \\leq T \\leq 10^5$ - $1 \\leq N \\leq 10^{9}$",
+      "samples": [
+        {
+          "input": "3\n1\n6\n15\n",
+          "output": "-1\n2 2 2\n5 5 1"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-PARCOS",
+      "name": "Cosine Partition Function",
+      "rating": 2097,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/PARCOS",
+      "file": "cosinePartitionFunction",
+      "template": "templates/codechef.js",
+      "statement": "Chef Ciel is participating an arithmetic contest now. Why? Because of the top prize for the contest, limited edition chopsticks. She must calculate the values f ( M , N , X ) of function named cosine partition function to be the first place. The cosine partition function f ( M , N , X ) is defined by Examples are following: f (1, 3, X ) = cos(3 X /3) = cos( X ) f (2, 3, X ) = cos(0/3) cos(3 X /3) + cos( X /3) cos(2 X /3) + cos(2 X /3) cos( X /3) + cos(3 X /3) cos(0/3) = 2 cos( X /3) cos(2 X /3) + 2 cos( X ) f (3, 1, X ) = cos(0) cos(0) cos( X ) + cos(0) cos( X ) cos(0) + cos( X ) cos(0) cos(0) = 3 cos( X ) Ciel is a great chef, however she is not good at arithmetic. For given M , N and X , your work is calculating the value of f ( M , N , X ). Input The first line contains an integer T , the number of test cases. Then T test cases follow. Each test case has 2 integers M , N and a real number X . X has at most two digits after the decimal point. Output For each test case, print the value of f ( M , N , X ). This value must have an absolute or relative error no more than 10 -6 . You can safely assume the magnitude of the answer is at most 10 300 . Constraints 1 T 1 M 1 N 0 X",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "4\n1 3 1.0\n2 3 0\n30 1 0.1\n1 1 0.5",
+          "output": "0.5403023059\n4.0000000000\n29.8501249583\n0.8775825619"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-BPS",
+      "name": "Beats and Pieces",
+      "rating": 2097,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/BPS",
+      "file": "beatsAndPieces",
+      "template": "templates/codechef.js",
+      "statement": "Chef has an array of $N$ integers $[A_1, A_2, \\dots, A_N]$. He wants to perform $M$ operations; for each $i$ ($1 \\le i \\le M$), the $i$-th operation consists of reversing the subarray $[A_{l_i}, \\dots, A_{r_i}]$. Each operation should be applied exactly once. However, Chef does not remember the order in which they should be applied, so he wants to choose a uniformly random permutation of the $M$ operations and apply them in that order. Let's denote by $B$ the resulting array if the operations are unpermuted, i.e. applied in the order $1$ through $M$. Find the probability that the resulting array (after Chef applies all operations in a random order) is equal to $B$. Specifically, this probability can be expressed as a fraction $P/Q$, where $P$ and $Q$ are coprime positive integers; compute $P$ and $Q$. ### Input - The first line of the input contains a single integer $T$ denoting the number of test cases. The description of $T$ test cases follows. - The first line of each test case contains two space-separated integers $N$ and $M$. - The second line contains $N$ space-separated integers $A_1, A_2, \\dots, A_N$. - $M$ lines follow. For each valid $i$, the $i$-th of these lines contains two space-separated integers $l_i$ and $r_i$. ### Output Print a single line containing two integers $P$ and $Q$, separated by a slash (the character '/'). ### Constraints - $1 \\le T \\le 10$ - $1 \\le N \\le 10$ - $1 \\le M \\le 9$ - $1 \\le A_i \\le 10^9$ for each valid $i$ - $1 \\le l_i \\le r_i \\le N$ for each valid $i$ ### Subtasks **Subtask #1 (100 points):** original constraints",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "1\n3 3\n1 2 1\n1 3\n1 1\n3 3",
+          "output": "1/1"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-D2",
+      "name": "The Lucky Draw",
+      "rating": 2096,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/D2",
+      "file": "theLuckyDraw",
+      "template": "templates/codechef.js",
+      "statement": "The Chef is planning a buffet for the DirectiPlex inauguration party , and everyone is invited. On their way in, each guest picks up a sheet of paper containing a random number (this number may be repeated). The guests then sit down on a round table with their friends. The Chef now decides that he would like to play a game. He asks you to pick a random person from your table and have them read their number out loud. Then, moving clockwise around the table, each person will read out their number. The goal is to find that set of numbers which forms an increasing subsequence. All people owning these numbers will be eligible for a lucky draw! One of the software developers is very excited about this prospect, and wants to maximize the number of people who are eligible for the lucky draw. So, he decides to write a program that decides who should read their number first so as to maximize the number of people that are eligible for the lucky draw. Can you beat him to it? Input The first line contains t, the number of test cases (about 15). Then t test cases follow. Each test case consists of two lines: The first line contains a number N, the number of guests invited to the party. The second line contains N numbers a 1 , a 2 , ..., a n separated by spaces, which are the numbers written on the sheets of paper in clockwise order. Output For each test case, print a line containing a single number which is the maximum number of guests that can be eligible for participating the the lucky draw. Constraints 1 ≤ N ≤ 10000 You may assume that each number number on the sheet of paper; a i is randomly generated , i.e. can be with equal probability any number from an interval [0,U], where U is some upper bound (1 ≤ U ≤ 10 6 ).",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "3\n2\n0 0\n3\n3 2 1\n6\n4 8 6 1 5 2",
+          "output": "1\n2\n4"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-RECHEND",
+      "name": "Can You Reach The End",
+      "rating": 2095,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/RECHEND",
+      "file": "canYouReachTheEnd",
+      "template": "templates/codechef.js",
+      "statement": "You are given a positive integer $N$. Consider a square grid of size $N \\times N$, with rows numbered $1$ to $N$ from top to bottom and columns numbered $1$ to $N$ from left to right. Initially you are at $(1,1)$ and you have to reach $(N,N)$. From a cell you can either move one cell to the right or one cell down (if possible). Formally, if you are at $(i,j)$, then you can either move to $(i+1,j)$ if $i \\lt N$, or to $(i,j+1)$ if $j \\lt N$. There are exactly $N$ blocks in the grid, such that each row contains exactly one block and each column contains exactly one block. You can't move to a cell which contains a block. It is guaranteed that blocks will not placed in $(1,1)$ and $(N,N)$. You have to find out whether you can reach $(N,N)$.",
+      "inputFormat": "- The first line contains $T$ - the number of test cases. Then the test cases follow. - The first line of each test case contains $N$ - the size of the square grid. - The $i$-th line of the next $N$ lines contains two integers $X_i$ and $Y_i$ indicating that $(X_i, Y_i)$ is the position of a block in the grid.",
+      "outputFormat": "For each test case, if there exists a path from $(1,1)$ to $(N,N)$, output `YES`, otherwise output `NO`. You may print each character of the string in uppercase or lowercase (for example, the strings `yEs`, `yes`, `Yes` and `YES` will all be treated as identical).",
+      "constraints": "- $1 \\le T \\le 1000$ - $2 \\le N \\le 10^6$ - $1 \\le X_i,Y_i \\le N$ - $(X_i, Y_i) \\ne (1, 1)$ and $(X_i, Y_i) \\ne (N, N)$ for all $1 \\le i \\le N$ - $X_i \\ne X_j$ and $Y_i \\ne Y_j$ for all $1 \\le i \\lt j \\le N$ - Sum of $N$ over all test cases does not exceed $10^6$",
+      "samples": [
+        {
+          "input": "2\n3\n1 2\n2 3\n3 1\n2\n1 2\n2 1",
+          "output": "YES\nNO"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-TRPTSTIC",
+      "name": "TripTastic",
+      "rating": 2095,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/TRPTSTIC",
+      "file": "triptastic",
+      "template": "templates/codechef.js",
+      "statement": "A school wants to plan a trip for a group of $K$ students and **one** mentor. A hotel is booked for their stay, where the rooms are formatted in form of a matrix $A$ with $N$ rows and $M$ columns. There are a total of $N\\times M$ rooms where the room $(i, j)$ has a capacity of $A_{(i,j)}$ people. The *distance* between the rooms $(i_1, j_1)$ and $(i_2, j_2)$ is given by $\\max( |i_1-i_2| , |j_1-j_2| )$, where $|X|$ denotes the absolute value of $X$. To ensure that the trip goes smoothly, the rooms should be booked in a way such that the *distance* between the mentor's room and the farthest room of a student is **minimal**. Note that the mentor and students can stay in the **same** room. Your task is to find the **minimal distance** between the mentor's room and the farthest room of a student. In case the total capacity of the hotel is less than $K+1$, print $-1$ instead.",
+      "inputFormat": "- The first line of input will contain a single integer $T$, denoting the number of test cases. - The first line of each test case contains three space-separated integers $N, M,$ and $K$ — the number of rows, columns, and students, respectively. - The next $N$ lines contain $M$ space-separated integers each, denoting the capacity of each room.",
+      "outputFormat": "For each test case, output on a new line, the **minimal** distance between the mentor's room and the farthest room of a student. In case the total capacity of the hotel is less than $K+1$, print $-1$ instead.",
+      "constraints": "- $1 \\leq T \\leq 500$ - $1 \\leq N, M \\leq 10^{6}$ - $1 \\leq K \\leq 10^{9}$ - $0 \\leq A_{(i,j)} \\leq 10^{5}$ - The sum of $N\\cdot M$ over all test cases won't exceed $10^{6}$.",
+      "samples": [
+        {
+          "input": "4\n1 7 5\n2 1 0 1 3 0 1\n2 4 3\n1 0 4 0\n0 2 0 3\n2 2 7\n1 0\n4 1\n3 2 3\n0 2\n1 0\n1 0\n\n",
+          "output": "3\n0\n-1\n1"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-H3",
+      "name": "Congruent triangles",
+      "rating": 2094,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/H3",
+      "file": "congruentTriangles",
+      "template": "templates/codechef.js",
+      "statement": "After learning about congruent triangles in his recent mathematics lesson, Johnny has become very excited. He has even invented an interesting counting problem involving congruent triangles! Recall that two triangles are congruent if their corresponding sides are equal in length and their corresponding angles are equal in size. A lattice triangle is a triangle such that the coordinates of all its vertices are integers. Johnny's problem can now be described as follows: You are given an integer M and a lattice triangle ABC all of whose vertices (A, B, and C) are inside rectangle R M . R M is the rectangle having (0,0) as its bottom-left corner and (M,M) as its top-right corner. In other words, 0 ≤ x A , y A , x B , y B , x C , y C ≤ M. The problem is to count the number of lattice triangles congruent to ABC also having all their vertices inside the rectangle R M . Could you help Johnny write a program to solve this problem? Input The first line contains t, the number of test cases (about 10). Then t test cases follow. Each test case has the following form: The first line contains two numbers M and K (1 ≤ M ≤ 1000, 1 ≤ K ≤ 1000). K is the number of given triangles. Each line in the next K lines contains 6 integers x A , y A , x B , y B , x C , y C (0 ≤ x A , y A , x B , y B , x C , y C ≤ M) describing a triangle ABC. It is guaranteed that ABC is always a triangle (i.e., non-degenerate). The input for successive test cases is separated by a blank line. Output For each test case, output a line containing the string \"Case #T:\" where T should be replaced by the corresponding test case number. Then, K lines should follow, each line containing the number of triangles having vertices inside the rectangle R M , congruent to the corresponding triangle given in the input. Print a blank line after each test case.",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "2\n\n2 2\n0 0 0 2 2 0\n0 0 1 1 2 0\n\n3 2\n0 0 0 2 2 0\n0 0 1 1 2 0",
+          "output": "Case #1:\n4\n8\n\nCase #2:\n16\n24"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-ALLSUB",
+      "name": "All Substrings",
+      "rating": 2094,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/ALLSUB",
+      "file": "allSubstrings",
+      "template": "templates/codechef.js",
+      "statement": "You are given two strings $S$ and $R$. You may reorder the characters in the string $R$ in any way; let's denote the resulting string by $R_r$. This reordered string is *valid* if it contains all substrings of $S$, i.e. for each substring $s$ of $S$ (including $S$ itself), $R_r$ contains $s$ as a substring. Find the lexicographically smallest valid reordered string or determine that there is no such valid string. ### Input - The first line of the input contains a single integer $T$ denoting the number of test cases. The description of $T$ test cases follows. - The first line of each test case contains a single string $S$. - The second line contains a single string $R$. ### Output For each test case, print a single line containing one string — the lexicographically smallest valid reordered string, or `\"Impossible\"` if there is no such string. ### Constraints - $1 \\le T \\le 1,000$ - $1 \\le |S|, |R| \\le 10^5$ - $S$ and $R$ contain only lowercase English letters - the sum of $|S|$ over all test cases does not exceed $10^6$ - the sum of $|R|$ over all test cases does not exceed $10^6$ ### Subtasks **Subtask #1 (50 points):** - $1 \\le |S|, |R| \\le 1,000$ - $S$ and $R$ contain only the characters 'a' and 'b' - the sum of $|S|$ in all test cases does not exceed $10^4$ - the sum of $|R|$ in all test cases does not exceed $10^4$ **Subtask #2 (50 points):** original constraints",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "4\naa\nababab\naaa\nramialsadaka\nsaid\nsryhieni\ncode\ncodeisfun",
+          "output": "aaabbb\naaaaadiklmrs\nImpossible\ncodefinsu"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-FPE",
+      "name": "Full Path Eraser",
+      "rating": 2094,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/FPE",
+      "file": "fullPathEraser",
+      "template": "templates/codechef.js",
+      "statement": "There is a rooted tree of $N$ vertices rooted at vertex $1$. Each vertex $v$ has a value $A_v$ associated with it. You choose a vertex $v$ (possibly the root) from the tree and remove all vertices on the path from the root to the vertex $v$, also including $v$. This will result in a forest of zero or more connected components. The beauty of a connected component is the $\\mathrm{GCD}$ of the values of all vertices in the component. Find the maximum value of the sum of beauties of the obtained connected components for any choice of $v$. Here, $\\mathrm{GCD}$ stands for [Greatest Common Divisor](https://en.wikipedia.org/wiki/Greatest_common_divisor).",
+      "inputFormat": "- The first line contains a single integer $T$ — the number of test cases. Then the test cases follow. - The first line of each test case contains an integer $N$ — the size of the tree. - The second line of each test case contains $N$ space-separated integers $A_1, A_2, \\dots, A_N$ denoting the values associated with each vertex. - The next $N-1$ lines contain two space-separated integers $u$ and $v$ — denoting an undirected edge between nodes $u$ and $v$. It is guaranteed that the edges given in the input form a tree.",
+      "outputFormat": "For each test case output the maximum value of the sum of beauties of the obtained connected components for any choice of $v$.",
+      "constraints": "- $1 \\leq T \\leq 2\\cdot10^4$ - $1 \\leq N \\leq 3\\cdot10^5$ - $1 \\leq A_i \\leq 10^9$ - $1 \\leq u,v \\leq N$ and $u \\neq v$ - It is guaranteed that the edges given in the input form a tree. - The sum of $N$ over all test cases does not exceed $3\\cdot10^5$",
+      "samples": [
+        {
+          "input": "1\n10\n15 30 15 5 3 15 3 3 5 5\n1 2\n1 5\n2 3\n2 4\n5 6\n5 7\n5 8\n7 9\n7 10",
+          "output": "33"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-SUMSUBARR",
+      "name": "Sum of Subarrays Again",
+      "rating": 2094,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/SUMSUBARR",
+      "file": "sumOfSubarraysAgain",
+      "template": "templates/codechef.js",
+      "statement": "For an array $A$ where $A_i \\ne 0$, we define $f(A)$ as $\\max(f_i(A))$ for $0 \\le i \\le N$, where $f_i(A)$ is computed as follows: - $f_0(A) = \\sum_{j = 1}^{N} A_j$ - If $A_i > 0$, $f_i(A) = (\\sum_{j = 1}^{i - 1} |A_j|) - A_i + (\\sum_{j = i + 1}^{N} A_j)$ - If $A_i < 0$, $f_i(A) = -10^{18}$ If you think these functions are strange, you can note $f(A)$ as the answer (as in the maximal possible sum) to the problem [Codeforces 2229 C2](https://codeforces.com/contest/2229/problem/C2) --- You are given an array $A$ of $N$ integers. Find the following sum: $$\\sum_{L = 1}^{N} \\sum_{R = 1}^{N} f([A_L, A_{L + 1}, \\ldots, A_R])$$",
+      "inputFormat": "- The first line of input will contain a single integer $T$, denoting the number of test cases. - Each test case consists of multiple lines of input. - The first line contains $1$ integer $N$. - The second line contains $N$ integers - $A_1, A_2, \\ldots, A_N$.",
+      "outputFormat": "For each test case, output on a new line the sum of $f$ over all subarrays of $A$.",
+      "constraints": "- $1 \\le T \\le 10^4$ - $2 \\le N \\le 2 \\cdot 10^5$ - $1 \\le |A_i| \\le 5000$ - The sum of $N$ over all test cases does not exceed $2 \\cdot 10^5$",
+      "samples": [
+        {
+          "input": "4\n2\n-3 2\n4\n3 -4 2 -5\n5\n1 -3 2 -1 10\n11\n2 -10 -11 3 -10 15 7 18 16 17 -9\n",
+          "output": "0\n-4\n53\n2249"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-LUCKY8",
+      "name": "Little Elephant and Product",
+      "rating": 2093,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/LUCKY8",
+      "file": "littleElephantAndProduct",
+      "template": "templates/codechef.js",
+      "statement": "A Little Elephant from the Zoo of Lviv likes lucky numbers very much. Everybody knows that the lucky numbers are positive integers whose decimal representation contains only the lucky digits 4 and 7 . For example, numbers 47 , 744 , 4 are lucky and 5 , 17 , 467 are not. Let F 4 ( X ) be the number of digits 4 in the decimal representation of X , and F 7 ( X ) be the number of digits 7 in the decimal representation of X . For example, F 4 ( 456 ) = 1 , F 4 ( 444 ) = 3 , F 7 ( 1 ) = 0 , F 7 ( 747 ) = 2 . The Little Elephant wants to know the largest product F 4 ( X ) ∙ F 7 ( X ), where L ≤ X ≤ R . In other words he wants to know the value max { F 4 ( X ) ∙ F 7 ( X ) : L ≤ X ≤ R }. Input The first line of the input file contains an integer T , the number of test cases. T test cases follow. The only line of each test case contains two integers L and R separated by exactly one space. Output For each test case output a single line containing the answer for the corresponding test case. Constraints 1 ≤ T ≤ 1000 1 ≤ L ≤ R ≤ 10 18",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "3\n1 10\n1 100\n47 74",
+          "output": "0\n1\n1"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-GRAPHCOST",
+      "name": "Graph Cost",
+      "rating": 2093,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/GRAPHCOST",
+      "file": "graphCost",
+      "template": "templates/codechef.js",
+      "statement": "You have an array $A$ of size $N$, and a [complete](https://en.wikipedia.org/wiki/Complete_graph) [weighted](https://en.wiktionary.org/wiki/weighted_graph) graph with $N$ nodes and $\\frac{N \\cdot (N-1)}{2}$ undirected weighted edges connecting each pair of nodes. The weight of the edge between node $i$ and node $j$ is $|j - i| \\cdot \\max(A_i, A_j)$. The distance between $2$ nodes is defined as the **minimum sum** of weights on a path connecting the $2$ nodes. Find the distance between nodes $1$ and $N$. Note that $|x|$ denotes the absolute value of $x$. For example, $|-7| = 7$ and $|4| = 4$.",
+      "inputFormat": "- The first line of input will contain a single integer $T$, denoting the number of test cases. - Each test case consists of multiple lines of input. - The first line of each test case contains a single integer $N$, the number of nodes in the graph and the size of array $A$. - The second line of each test case contains $N$ integers, $A_1, A_2, \\ldots, A_N$.",
+      "outputFormat": "For each test case, output on a new line, the distance between nodes $1$ and $N$.",
+      "constraints": "- $1 \\le T \\le 2 \\cdot 10^4$ - $1 \\le N \\le 2 \\cdot 10^5$ - $1 \\le A_i \\le N$ - The sum of $N$ over all test cases does not exceed $2 \\cdot 10^5$.",
+      "samples": [
+        {
+          "input": "3\n4\n2 1 1 1\n3\n3 2 1\n5\n2 4 5 2 3\n",
+          "output": "4\n5\n9\n"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-PPERM",
+      "name": "Prime Permutations",
+      "rating": 2092,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/PPERM",
+      "file": "primePermutations",
+      "template": "templates/codechef.js",
+      "statement": "A permutation of N distinct integers between 1 and N, both inclusive, is called a prime permutation of size N iff - for all i between 1 and N, the following condition holds: The i th integer is the X th smallest integer in the first i integers, where X is either 1 or a prime number. Your task is to find out how many prime permutations are there of size N. Input The first line contains a single integer T, denoting the number of test cases. Then T lines follow, each containing a single integer N. Output For each test case, output a single line containing the number of prime permutations of size N. Since the answers can be very large, output each answer modulo 1,000,000,007. Constraints: 1 ≤ T ≤ 500,000 1 ≤ N ≤ 5,000,000 Each input file will not be larger than 4 MB (4,000,000,000 bytes) in size. WARNING! Large I/O files. Use fast I/O methods.",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "4\n1\n2\n3\n4",
+          "output": "1\n2\n6\n18"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-TWOZERO",
+      "name": "Twos and Zeros",
+      "rating": 2092,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/TWOZERO",
+      "file": "twosAndZeros",
+      "template": "templates/codechef.js",
+      "statement": "Kulyash has given you a bag with $(N + M)$ balls having **distinct** colours. Among these, $N$ balls have the number $2$ printed on them and $M$ balls have the number $0$ printed on them. He defines the *score* of a **non-empty** subset $S$ of these $(N + M)$ balls as: $($sum of the balls in $S)$ $-$ $($size of $S)$. Find the count of non-empty subsets of these $(N + M)$ balls having their *scores* **divisible** by $3$. Since the answer can be huge, output it modulo $10^9 + 7$.",
+      "inputFormat": "- The first line of input will contain a single integer $T$, denoting the number of test cases. - The first and only line of each test case contains two space-separated integers $N$ and $M$ — the number balls having $2$ and the number of balls having $0$ respectively.",
+      "outputFormat": "For each test case, output on a new line, the number of non-empty subsets having scores divisible by $3$, modulo $10^9 + 7$.",
+      "constraints": "- $1 \\leq T \\leq 10^3$ - $0 \\leq N, M \\leq 10^9$",
+      "samples": [
+        {
+          "input": "2\n1 1\n2 2\n",
+          "output": "1\n5\n"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-LENTMO",
+      "name": "Lent Money",
+      "rating": 2091,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/LENTMO",
+      "file": "lentMoney",
+      "template": "templates/codechef.js",
+      "statement": "Chef lent some money to Chefexim. He has been asking for his money back for a long time, but Chefexim always comes up with an excuse. This time, Chef got really angry, since he needed the money to buy some ingredients for his ladoos, and Chefexim decided to return the money he borrowed. Knowing Chef's love of challenges, Chefexim gave Chef a challenge along with the money in order to keep him calm and happy. Chefexim divided the money he borrowed from Chef into $N$ bags (numbered $1$ through $N$); for each valid $i$, the $i$-th bag contains $A_i$ units of money. Then, he gave all $N$ bags to Chef along with two integers $K$ and $X$. Now, Chef may perform the following operation any number of times (including zero): - Pick exactly $K$ different bags with numbers $i_1, i_2, \\ldots, i_K$ ($1 \\le i_j \\le N$ for each valid $j$). - Change the amounts of money inside the selected bags. For each $j$ ($1 \\le j \\le K$), the amount of money inside the $i_j$-th bag is changed from $A_{i_j}$ to $A_{i_j} \\oplus X$. Here, $\\oplus$ denotes the bitwise XOR operation. Each bag may be picked any number of times in different operations. Find the maximum total amount of money (sum of amounts of money in all the bags) Chef can have at the end if he performs the operations optimally. ### Input - The first line of the input contains a single integer $T$ denoting the number of test cases. The description of $T$ test cases follows. - The first line of each test case contains a single integer $N$. - The second line contains $N$ space-separated integers $A_1, A_2, \\ldots, A_N$ denoting the initial amounts of money inside the bags. - The third line contains a single integer $K$. - The fourth line contains a single integer $X$. ### Output For each test case, print a single line containing one integer — the maximum amount of money Chef can have. ### Constraints - $1 \\le T \\le 100$ - $1 \\le N \\le 10^4$ - $1 \\le K \\le N$ - $0 \\le A_i \\le 10^9$ for each valid $i$ - $0 \\le X \\le 10^9$ ### Subtasks **Subtask #1 (10 points):** $1 \\le N \\le 10$ **Subtask #2 (10 points):** - $1 \\le N \\le 100$ - $0 \\le A_i \\le 1$ for each valid $i$ - $0 \\le X \\le 1$ **Subtask #3 (80 points):** original constraints",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "2\r\n5\r\n1 2 3 4 5\r\n2\r\n4\r\n7\r\n10 15 20 13 2 1 44\r\n4\r\n14",
+          "output": "23\r\n129"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-GOTHAM",
+      "name": "C - Mission Gotham",
+      "rating": 2090,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/GOTHAM",
+      "file": "cMissionGotham",
+      "template": "templates/codechef.js",
+      "statement": "Gotham city is in danger. All the people from Gotham were airlifted and they are going to be dropped at different districts of a new safe city. There are $N$ districts located at position $(1, 2, \\ldots, N)$ in a straight line in this newly built safe city. An **array(P)** is given which tells us about the maximum capacity of people that can be accommodated in the districts. There is a condition that people can move only in the forward direction(i.e from city $i$ to $i+1$ for $1 \\leq i \\lt N$) to get shelter. People want to travel as little as possible to get shelter. The sad part is that in case any person who does not get shelter is going to die. Initially, all the districts in the new city are empty. You are asked $Q$ queries. - Each query consists of two Integers $X$ and $K$, where $K$ denotes the number of people who are going to be dropped at district $X$. - You are required to print the total sum of distance traveled by the people in the current query(that got shelter or did not die) in a new line. **Note:- Queries are not independent(they depend on the previous queries).** ###Input - First Line consists of one Integer $N$, where $N$ is the number of districts. - Second line consists of $N$ integers of **(array P)** separated by a space. - Third Line contains an integer $Q$, which denotes the number of queries. - Next, $Q$ lines consist of two integers $X$ and $K$ separated by space. ###Output - For each query, you have to print the total sum of distance traveled by the people in the current query(that got shelter or did not die ) in a new line. ### Constraints - $1 \\leq N \\leq 10^5$ - $1 \\leq Q \\leq 10^5$ - $1 \\leq X \\leq N$ - $1 \\leq P[i] \\leq 10^9$ - $1 \\leq K \\leq 10^9$ ### Example Input ``` 4 5 5 6 1 2 2 11 2 3 ``` ### Example Output ``` 6 2 ``` ### Explanation - **Query $1$**: $5$ people will get shelter in city $2$ and the remaining $6$ will get shelter in city $3$. So, the total distance covered in this query is $6$. - **Query $2$**: Only $1$ person can get shelter in city $4$ and the rest will die. So, the total distance traveled is $2$.",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": []
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-PARTPAL",
+      "name": "Palindrome Partition",
+      "rating": 2090,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/PARTPAL",
+      "file": "palindromePartition",
+      "template": "templates/codechef.js",
+      "statement": "JJ has a binary string $S$ of length $2 \\cdot N$. He wants to partition it into $M$ substrings such that: - $1 \\le M \\le 2 \\cdot N$ - Each $S_i$ belongs to exactly one partition - None of the partitioned substrings is a palindrome For example: One of the valid partitions of $10010011$ is $\\underline{100}\\ \\underline{10}\\ \\underline{011}$. Can you find any partition satisfying the above conditions? If no such partition exists, output $-1$. A string is called palindrome if it reads the same backwards and forwards, for e.g. $1001$ and $00100$ are palindromic strings.",
+      "inputFormat": "- The first line contains a single integer $T$ — the number of test cases. Then the test cases follow. - The first line of each test case contains an integer $N$ — half the length of the binary string $S$. - The second line of each test case contains a binary string $S$ of length $2 \\cdot N$ containing $0$s and $1$s only.",
+      "outputFormat": "For each test case, - In the first line, output: $M$ $(1 \\le M \\le 2 \\cdot N)$ - the number of partitions - In the second line, output $M$ integers: $L_1, L_2, \\dots, L_M$ - where $L_i$ denotes the length of the $i^{th}$ partitioned substring. (Note that $L_1 + L_2 + \\dots + L_M = 2 \\cdot N$ and $L_i \\ge 1$ for all $i$)",
+      "constraints": "- $1 \\leq T \\leq 10^5$ - $1 \\leq N \\leq 10^5$ - The sum of $N$ over all test cases won't exceed $2 \\cdot 10^5$.",
+      "samples": [
+        {
+          "input": "3\n4\n10010011\n1\n00\n3\n101101\n",
+          "output": "3\n3 2 3\n-1\n2\n2 4\n"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-INTROVERTS",
+      "name": "Introverts",
+      "rating": 2090,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/INTROVERTS",
+      "file": "introverts",
+      "template": "templates/codechef.js",
+      "statement": "There are $N$ empty seats in a row, numbered $1$ to $N$. $N$ introverts arrive one by one in order from $1$ to $N$ and choose a seat for themselves. Being introverts, they have some rules to minimize contact with other people: - **Primary goal:** The person will aim to maximize their chosen seat's distance from the closest occupied seat. - **Secondary goal:** In case there are multiple seats satisfying the primary goal, the person will aim to choose a seat such that the next person to arrive will have a higher distance from the closest occupied seat (i.e., the person aims to help the next person meet their primary goal better). - In case multiple seats satisfy both the goals, ties are broken arbitrarily. Formally, if the set of occupied seat numbers is $S$, and the set of all seat numbers is $U = \\{1, 2, \\ldots, N\\}$, then: - **Primary goal:** Choose $x \\in U \\setminus S$ to maximize $\\min_{\\text{ } i \\text{ } \\in \\text{ } S \\text{ }}\\{|x - i|\\}$. - **Secondary goal:** Let $C$ denote the set of all $x$ maximizing $\\min_{\\text{ } i \\text{ } \\in \\text{ } S \\text{ }}\\{|x - i|\\}$. Choose any $y \\in C$ such that $\\min_{\\text{ } i \\text{ } \\in \\text{ } S \\text{ } \\cup \\text{ } \\{y\\} \\text{ } }\\{|x - i|\\}$ over all $x \\in U \\setminus (S \\cup \\{y\\})$ is maximized. --- If we denote $P_i$ to be the number of the person sitting in seat number $i$, then $P = [P_1, P_2, \\ldots, P_N]$ forms a permutation of the integers $1$ to $N$. Given a permutation $P$ of the integers $1$ to $N$, determine if it is possible for $N$ introverts to seat themselves according to the above rules such that their final arrangement forms the permutation $P$.",
+      "inputFormat": "- The first line of input will contain a single integer $T$, denoting the number of test cases. - Each test case consists of two lines of input. - The first line of each test case contains a single integer $N$ — the number of introverts. - The second line contains $N$ space-separated integers $P_1, P_2, \\ldots, P_N$ — the permutation.",
+      "outputFormat": "For each test case, output on a new line the answer: `\"YES\"` (without quotes) if it is possible for the introverts to sit in the given arrangement while following their rules, and `\"NO\"` (without quotes) otherwise. Each letter of the output may be printed in either uppercase or lowercase, i.e., the strings `NO`, `nO`, `No`, and `no` will all be treated as equivalent.",
+      "constraints": "- $1 \\leq T \\leq 2\\cdot 10^5$ - $1 \\leq N \\leq 2\\cdot 10^5$ - $1 \\leq P_i \\leq N$ - $P_i \\neq P_j$ for $i \\neq j$ - The sum of $N$ over all test cases won't exceed $2\\cdot 10^5$.",
+      "samples": [
+        {
+          "input": "3\n2\n2 1\n6\n1 4 3 6 5 2\n7\n1 7 3 5 4 6 2\n",
+          "output": "YES\nYES\nNO\n"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-MONOCMNEZ",
+      "name": "Monochrome Minimization (Easy)",
+      "rating": 2090,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/MONOCMNEZ",
+      "file": "monochromeMinimizationEasy",
+      "template": "templates/codechef.js",
+      "statement": "*This is the easy version of the problem. The only difference between this version and the hard version is the constraints: here, the sum of $N$ and the sum of $M$ across all tests both won't exceed $2000$.* There are $N+M$ points lying on the 2D coordinate plane. $N$ of these points lie on the positive $x$-axis (i.e. are of the form $(x, 0)$ for $x \\gt 0$), and the other $M$ lie on the positive $y$-axis (i.e. are of the form $(0, y)$ for $y \\gt 0$). It is guaranteed that $N \\ge 3$ and $M \\ge 3$. Further, all $N+M$ points are at distinct positions. You must give each of these $N+M$ points a color: either red or blue. The only constraint is that each axis must have at least one point colored red and at least one point colored blue — aside from that, the coloring can be freely decided. Define the *monochromatic number* of a coloring to be the **maximum area** of a **triangle** formed by some triple of points that all have the same color (either all three are red or all three are blue). Your task is find the minimum possible *monochromatic number* across all possible valid colorings of the points. If the answer is $A$, you must output $2A$. It can be proved that under the constraints of this problem, $2A$ is always an integer.",
+      "inputFormat": "- The first line of input will contain a single integer $T$, denoting the number of test cases. - Each test case consists of three lines of input. - The first line of each test case contains two space-separated integers $N$ and $M$ — the number of points on the $x$-axis and $y$-axis, respectively. - The second line contains $N$ space-separated integers $x_1, x_2, \\ldots, x_N$, meaning that the points on the $x$-axis are $(x_1, 0), \\ldots, (x_N, 0)$. - The third line contains $M$ space-separated integers $y_1, y_2, \\ldots, y_M$, meaning that the points on the $y$-axis are $(0, y_1), \\ldots, (0, y_M)$.",
+      "outputFormat": "For each test case, output on a new line the answer: the value $2A$, where $A$ is the minimum possible monochromatic area across all valid colorings.",
+      "constraints": "- $1 \\leq T \\leq 500$ - $3 \\leq N, M \\leq 2000$ - $1 \\le x_i, y_i \\le 10^9$ - $x_i \\ne x_j$ for $i \\ne j$ - $y_i \\ne y_j$ for $i \\ne j$ - The sum of $N$ and the sum of $M$ over all test cases each won't exceed $2000$.",
+      "samples": [
+        {
+          "input": "3\n3 3\n1 2 3\n2 1 3\n3 4\n7 3 9\n2 6 13 4\n4 4\n1 10 100 1000\n8 12 29 5\n",
+          "output": "1\n21\n1188"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-SMPLSUM",
+      "name": "Simple Sum",
+      "rating": 2089,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/SMPLSUM",
+      "file": "simpleSum",
+      "template": "templates/codechef.js",
+      "statement": "Given a positive integer n , Chef has asked you to calculate the following sum in the most efficient way: Here gcd(a,b) means greatest common divisor of two integers a and b . Input The first line of input contains an integer T denoting the number of test cases. The description of T test cases follows. The only line describing each test case contains a single integer n , given to you by Chef. Please note that input can be very large. So it's recommended to use fast IO methods. Output For each test case, output a single line containing one integer: answer to Chef's query. Constraints and Subtasks 1 ≤ T ≤ 10 6 1 ≤ n ≤ 10 7 Subtask1 (10 points): 1 ≤ sum of n over all testcases ≤ 10 7 , TL = 1.5s Subtask2 (20 points): 1 ≤ n ≤ 10 4 , TL = 1s Subtask3 (70 points): No additional constraints , TL = 1s",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "5\r\n1\r\n2\r\n3\r\n4\r\n5",
+          "output": "1\r\n3\r\n7\r\n11\r\n21"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-SEGTHREE",
+      "name": "Segment Three",
+      "rating": 2089,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/SEGTHREE",
+      "file": "segmentThree",
+      "template": "templates/codechef.js",
+      "statement": "Today is an important day for Chef Hammoda as a lot of customers will be visiting his restaurant. The restaurant contains $N$ tables, and each customer will sit at one table. Initially, Chef Hammoda plans for the dish served to the $i$-th table to contain $A_i$ ingredients. However, he thinks that a group of three dishes is *delicious* if the sum of the number of ingredients of the three dishes is divisible by $3$. Hammoda wants every consecutive group of $3$ tables to have delicious dishes. To achieve this, he can add as many ingredients as he wants to each dish. Help him determine the **minimum** number of additional ingredients needed to make every group of three consecutive tables *delicious*. More formally, solve the following problem: You are given an array $A = [A_1, A_2, \\ldots, A_N]$ of length $N$. You're allowed to increment each element however much you like. Find the **minimum** number of increments needed so that in the resulting array, the sum of every three consecutive elements is divisible by $3$",
+      "inputFormat": "- The first line of input will contain a single integer $T$, denoting the number of test cases. - Each test case consists of two lines of input. - The first line of each test case contains one integer $N$ — the number of tables. - The next line contains $N$ space-separated integers $A_1, A_2, \\ldots, A_N$ — number of ingredients initially present in the $i^{th}$ dish.",
+      "outputFormat": "For each test case, print on a new line a single integer: the minimum number of increments needed to make every length-$3$ subarray of $A$ have a sum that's divisible by $3$.",
+      "constraints": "- $1 \\leq T \\leq 10^5$ - $3 \\leq N \\leq 10^5$ - $1 \\leq a_i \\leq 10^9$ - The sum of $N$ over all test cases won't exceed $10^5$.",
+      "samples": [
+        {
+          "input": "3\n3\n1 2 3 \n10\n2 3 10 25 12 7 10 12 1 46\n7\n10 12 15 16 17 200 132",
+          "output": "0\n3\n4\n"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-RESTOCK",
+      "name": "Restock",
+      "rating": 2088,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/RESTOCK",
+      "file": "restock",
+      "template": "templates/codechef.js",
+      "statement": "The chef has to replenish supplies in the kitchen. He divided the kitchen floor into a rectangular grid of cell with N rows and M columns. All coordinates in this problem are 0-indexed and in the form (row, column). The supplies will be delivered to the cell (R,C) and have to be moved to the storage, which is located in the cell (0,0). The chef will organize his employees so that they can pass individual items between them from the point of delivery to the storage. However, he has one additional request. The chef wants to see progress with every pass, which means that the Euclidean distance between the item and the storage has to decrease with every pass. An employee assigned to the cell (Y1,X1) can pass an item to another empoyee in cell (Y2,X2) if |Y1-Y2| Input The first line contains a single integer T, the number of test cases. The first line of each testcase contains the number of rows N and the number of columns M. Second line contains integers D, R and C. Following N lines with M integers describe the wages. j-th number in i-th line represents the wage w i-1,j-1 for the cell (i-1,j-1). Output Output a line with a single integer, the cost of the cheapest assignment of workers to cells such that they can pass the items from the point of delivery to the storage. Constraints 1 1 1 0 i,j The sum of N*M over all test cases in a single test file will not exceed 250000.",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "2\n1 5\n2 0 4\n0 1 5 1 4\n5 6\n2 4 3\n0 7 8 5 9 1\n1 6 8 4 6 2\n5 4 2 5 0 3\n5 2 0 6 8 8\n3 5 3 3 8 4",
+          "output": "6\n4"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-SJ1",
+      "name": "Playing with Numbers",
+      "rating": 2087,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/SJ1",
+      "file": "playingWithNumbers",
+      "template": "templates/codechef.js",
+      "statement": "You are given a rooted tree with $N$ nodes (numbered $1$ through $N$); node $1$ is the root. For each valid $i$, the $i$-th node has a value $v_i$ and another parameter $m_i$. A leaf is a node without sons. Let's denote the number of leaf nodes in the tree by $L$ and their numbers by $l_1, l_2, \\ldots, l_L$, in increasing order. Then, for each valid $i$, let's define the *answer* for the leaf $l_i$ in the following way: - Consider the path from the root to $l_i$. For each node on this path (including the root and this leaf), choose a non-negative integer and multiply the value of this node by it. - Sum up the resulting values of all nodes on this path. - The answer $a_i$ for this leaf is defined as the maximum possible remainder of this sum modulo $m_{l_i}$. Find the answers for all leaves. ### Input - The first line of the input contains a single integer $T$ denoting the number of test cases. The description of $T$ test cases follows. - The first line of each test case contains a single integer $N$. - Each of the following $N-1$ lines contains two space-separated integers $x$ and $y$ denoting that nodes $x$ and $y$ are connected by an edge. - The next line contains $N$ space-separated integers $v_1, v_2, \\ldots, v_N$. - The last line contains $N$ space-separated integers $m_1, m_2, \\ldots, m_N$. ### Output For each test case, print a single line containing $L$ space-separated integers $a_1, a_2, \\ldots, a_L$. ### Constraints - $1 \\le T \\le 8$ - $2 \\le N \\le 10^5$ - $1 \\le x, y \\le N$ - $1 \\le v_i \\le 10^{18}$ for each valid $i$ - $1 \\le m_i \\le 10^{18}$ for each valid $i$ - the graph described on the input is a tree ### Subtasks **Subtask #1 (100 points):** original constraints",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "1\n5\n1 2\n2 5\n1 3\n3 4\n2 3 4 6 7\n1 2 3 2 10",
+          "output": "0 9"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-THREEPTS",
+      "name": "Three Points",
+      "rating": 2087,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/THREEPTS",
+      "file": "threePoints",
+      "template": "templates/codechef.js",
+      "statement": "There are three **distinct** points - $A, B, C$ in the $X-Y$ plane. Initially, you are located at point $A$. You want to reach the point $C$ satisfying the following conditions: - You have to go through point B. - You can move in any of the four axis-parallel directions ($+X$, $-X$, $+Y$, $-Y$ direction). However, you can make **at most** one turn in the path from $A$ to $C$. Determine if it is possible to reach the destination $C$ satisfying the above conditions. **NOTE**: - One turn means $90 ^ \\circ$ clockwise or anticlockwise rotation along the direction of movement. For example, if you are moving towards the $+X$ direction, after one turn you can move either in the $+Y$ direction or in the $-Y$ direction. **Changing the direction by $180 ^ \\circ$ is not allowed**.",
+      "inputFormat": "- The first line of input contains a single integer $T$ denoting the number of test cases. The description of $T$ test cases follows. - The first line of each test case contains two space-separated integers $X_A, Y_A$, denoting the coordinates of the starting point $A$. - The second line of each test case contains two space-separated integers $X_B, Y_B$, denoting the coordinates of the point $B$. - The third line of each test case contains two space-separated integers $X_C, Y_C$, denoting the coordinates of the finishing point $C$.",
+      "outputFormat": "For each test case, print a single line containing one string - `\"YES\"`(without quotes) if it is possible to reach the finishing point satisfying the above conditions, otherwise print `\"NO\"`(without quotes).",
+      "constraints": "- $1 \\leq T \\leq 2 \\cdot 10^5$ - $-10^9 \\leq X_A, Y_A, X_B, Y_B, X_C, Y_C \\leq 10^9$ - Three points are pairwise distinct",
+      "samples": [
+        {
+          "input": "4\n1 1\n1 3\n3 3\n0 0\n2 2\n3 4\n5 2\n3 2\n1 2\n1 1\n-1 1\n10000 10000\n",
+          "output": "YES\nNO\nYES\nNO"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-EQUIVALENT",
+      "name": "Equivalent Numbers",
+      "rating": 2087,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/EQUIVALENT",
+      "file": "equivalentNumbers",
+      "template": "templates/codechef.js",
+      "statement": "Chef calls a pair of integers $(A, B)$ *equivalent* if there exist some **positive** integers $X$ and $Y$ such that $A^X = B^Y$. Given $A$ and $B$, determine whether the pair is *equivalent* or not.",
+      "inputFormat": "- The first line of input will contain a single integer $T$, denoting the number of test cases. - Each test case consists of two space-separated integers $A$ and $B$, as mentioned in statement.",
+      "outputFormat": "For each test case, output `YES` if $(A, B)$ is an *equivalent* pair, `NO` otherwise. The output is case-insensitive. Thus, the strings `Yes`, `YES`, `yes`, and `yeS` are all considered identical.",
+      "constraints": "- $1 \\leq T \\leq 10^5$ - $2 \\leq A, B \\leq 10^6$",
+      "samples": [
+        {
+          "input": "3\n2 3\n8 4\n12 24\n",
+          "output": "NO\nYES\nNO\n"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-XORGAME1",
+      "name": "XOR Game",
+      "rating": 2087,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/XORGAME1",
+      "file": "xorGame",
+      "template": "templates/codechef.js",
+      "statement": "Alice and Bob are playing a game that involves an array $A$ of length $N$ containing non-negative integers. The following sequence of events occurs **exactly once**: - Alice chooses two (not necessarily distinct) indices $i$ and $j$. Then, Alice sets $A_i := A_i \\oplus A_j$ where $\\oplus$ denotes the bitwise XOR operation. - Then, Bob chooses two (not necessarily distinct) indices $i$ and $j$ and sets $A_i := A_i \\oplus A_j$. - The *score* of the board is calculated as $A_1 \\oplus A_2 \\oplus \\dots \\oplus A_n$. Alice wants to maximize the score while Bob wants to minimize the score. Assuming both players use optimal strategies, determine the final score.",
+      "inputFormat": "- The first line of input will contain a single integer $T$, denoting the number of test cases. - Each test case consists of multiple lines of input. - The first line of each test case contains $N$ - the size of the array $A$. - The second line contains $N$ integers - $A_1, A_2, \\ldots, A_N$.",
+      "outputFormat": "For each test case, output on a new line the optimal score.",
+      "constraints": "- $1 \\le T \\le 10^4$ - $2 \\le N \\le 2 \\cdot 10^5$ - $0 \\le A_i < 2^{30}$ - The sum of $N$ over all test cases does not exceed $2 \\cdot 10^5$.",
+      "samples": [
+        {
+          "input": "5\n2\n1 1\n2\n1 2\n4\n1 0 3 4\n4\n16 17 18 19\n9\n15 27 18 23 99 64 16 0 37\n",
+          "output": "0\n2\n3\n1\n36\n"
+        }
+      ]
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-TSPAGAIN",
+      "name": "Travelling Salesman Again !",
+      "rating": 2085,
+      "tags": [],
+      "url": "https://www.codechef.com/problems/TSPAGAIN",
+      "file": "travellingSalesmanAgain",
+      "template": "templates/codechef.js",
+      "statement": "There are N cities numbered from 0..N-1. A salesman is located at city 0. He wishes to visit all cities exactly once and return back to city 0. There are K toll booths. Each toll booth has a certain range of functioning. The parameters for toll k are given as x_k and y_k. If the salesman travels from city i to j, he has to pay 1 dollar toll fee to each toll p having x_p >= i and y_p Input : The first line contains T the number of test cases. T test cases follow. The first line of each test case contains two space seperated integers N and K. Each of the next K lines contains 2 integers, the ith line containing x_i and y_i (0 Output : Output T lines, one for each test case, containing the required answer. Constraints : 1",
+      "inputFormat": "",
+      "outputFormat": "",
+      "constraints": "",
+      "samples": [
+        {
+          "input": "2\n3 2\n2 0\n0 2\n\n3 4\n1 0\n2 1\n0 1\n1 2",
+          "output": "3\n6"
+        }
+      ]
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2183D1",
+      "name": "Tree Coloring (Easy Version)",
+      "rating": 1500,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "greedy",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2183/D1",
+      "file": "treeColoringEasyVersion",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2183C",
+      "name": "War Strategy",
+      "rating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2183/C",
+      "file": "warStrategy",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2182D",
+      "name": "Christmas Tree Decoration",
+      "rating": 1600,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2182/D",
+      "file": "christmasTreeDecoration",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2181F",
+      "name": "Fragmented Nim",
+      "rating": 1600,
+      "tags": [
+        "games"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2181/F",
+      "file": "fragmentedNim",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2175B",
+      "name": "XOR Array",
+      "rating": 1300,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2175/B",
+      "file": "xorArray",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2173C",
+      "name": "Kanade's Perfect Multiples",
+      "rating": 1400,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "greedy",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2173/C",
+      "file": "kanadeSPerfectMultiples",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2172M",
+      "name": "Maximum Distance To Port",
+      "rating": 1400,
+      "tags": [
+        "graphs",
+        "shortest paths"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2172/M",
+      "file": "maximumDistanceToPort",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2172F",
+      "name": "Cluster Computing System",
+      "rating": 1600,
+      "tags": [
+        "graphs",
+        "greedy",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2172/F",
+      "file": "clusterComputingSystem",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2171F",
+      "name": "Rae Taylor and Trees (hard version)",
+      "rating": 1600,
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "data structures",
+        "dp",
+        "dsu",
+        "greedy",
+        "implementation",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2171/F",
+      "file": "raeTaylorAndTreesHardVersion",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2171D",
+      "name": "Rae Taylor and Trees (easy version)",
+      "rating": 1400,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dp",
+        "dsu",
+        "greedy",
+        "implementation",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2171/D",
+      "file": "raeTaylorAndTreesEasyVersion",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2171C2",
+      "name": "Renako Amaori and XOR Game (hard version)",
+      "rating": 1400,
+      "tags": [
+        "bitmasks",
+        "games",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2171/C2",
+      "file": "renakoAmaoriAndXorGameHardVersion",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2170C",
+      "name": "Quotient and Remainder",
+      "rating": 1300,
+      "tags": [
+        "binary search",
+        "greedy",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2170/C",
+      "file": "quotientAndRemainder",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2169D1",
+      "name": "Removal of a Sequence (Easy Version)",
+      "rating": 1500,
+      "tags": [
+        "binary search",
+        "implementation",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2169/D1",
+      "file": "removalOfASequenceEasyVersion",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2167G",
+      "name": "Mukhammadali and the Smooth Array",
+      "rating": 1600,
+      "tags": [
+        "data structures",
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2167/G",
+      "file": "mukhammadaliAndTheSmoothArray",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2167F",
+      "name": "Tree, TREE!!!",
+      "rating": 1600,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "math",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2167/F",
+      "file": "treeTree",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2167E",
+      "name": "khba Loves to Sleep!",
+      "rating": 1600,
+      "tags": [
+        "binary search",
+        "data structures",
+        "geometry",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2167/E",
+      "file": "khbaLovesToSleep",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2165A",
+      "name": "Cyclic Merging",
+      "rating": 1300,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2165/A",
+      "file": "cyclicMerging",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2164C",
+      "name": "Dungeon",
+      "rating": 1400,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2164/C",
+      "file": "dungeon",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2163C",
+      "name": "Monopati",
+      "rating": 1500,
+      "tags": [
+        "brute force",
+        "combinatorics",
+        "dp",
+        "math",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2163/C",
+      "file": "monopati",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2162E",
+      "name": "Beautiful Palindromes",
+      "rating": 1600,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "schedules"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2162/E",
+      "file": "beautifulPalindromes",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2160C",
+      "name": "Reverse XOR",
+      "rating": 1300,
+      "tags": [
+        "bitmasks"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2160/C",
+      "file": "reverseXor",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2158C",
+      "name": "Annoying Game",
+      "rating": 1400,
+      "tags": [
+        "dp",
+        "games",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2158/C",
+      "file": "annoyingGame",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2157D",
+      "name": "Billion Players Game",
+      "rating": 1600,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math",
+        "sortings",
+        "ternary search",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2157/D",
+      "file": "billionPlayersGame",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2157C",
+      "name": "Meximum Array 2",
+      "rating": 1400,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2157/C",
+      "file": "meximumArray2",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2156C",
+      "name": "Maximum GCD on Whiteboard",
+      "rating": 1400,
+      "tags": [
+        "greedy",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2156/C",
+      "file": "maximumGcdOnWhiteboard",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2155C",
+      "name": "The Ancient Wizards' Capes",
+      "rating": 1600,
+      "tags": [
+        "brute force",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2155/C",
+      "file": "theAncientWizardsCapes",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2154C1",
+      "name": "No Cost Too Great (Easy Version)",
+      "rating": 1400,
+      "tags": [
+        "greedy",
+        "implementation",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2154/C1",
+      "file": "noCostTooGreatEasyVersion",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2153C",
+      "name": "Symmetrical Polygons",
+      "rating": 1500,
+      "tags": [
+        "constructive algorithms",
+        "geometry",
+        "greedy",
+        "implementation",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2153/C",
+      "file": "symmetricalPolygons",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2150A",
+      "name": "Incremental Path",
+      "rating": 1300,
+      "tags": [
+        "data structures",
+        "hashing",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2150/A",
+      "file": "incrementalPath",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2149E",
+      "name": "Hidden Knowledge of the Ancients",
+      "rating": 1500,
+      "tags": [
+        "data structures",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2149/E",
+      "file": "hiddenKnowledgeOfTheAncients",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2147C",
+      "name": "Rabbits",
+      "rating": 1500,
+      "tags": [
+        "constructive algorithms",
+        "dp",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2147/C",
+      "file": "rabbits",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2146D1",
+      "name": "Max Sum OR (Easy Version)",
+      "rating": 1500,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms",
+        "divide and conquer",
+        "greedy",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2146/D1",
+      "file": "maxSumOrEasyVersion",
+      "template": "templates/codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2143C",
+      "name": "Max Tree",
+      "rating": 1300,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "graphs",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2143/C",
+      "file": "maxTree",
+      "template": "templates/codeforces.js"
+    }
+  ]
+}
