@@ -535,6 +535,16 @@ function backtrack(index, currentSum, target, arr) {
 | [Kevin and Binary Strings](https://codeforces.com/problemset/problem/2048/C) | `Codeforces` | `1200` | `kevinAndBinaryStrings.js` | Key algorithmic application from Day 2026-12-19. |
 | [Bowling Frame](https://codeforces.com/problemset/problem/2041/B) | `Codeforces` | `1200` | `bowlingFrame.js` | Key algorithmic application from Day 2026-12-19. |
 | [Shohag Loves XOR (Easy Version)](https://codeforces.com/problemset/problem/2039/C1) | `Codeforces` | `1200` | `shohagLovesXOREasyVersion.js` | Key algorithmic application from Day 2026-12-19. |
+| [Sum of Subarray Extremum Ratios I](https://leetcode.com/contest/biweekly-contest-198/) | `LeetCode` | `Easy (BW198 Q1)` | `sumOfSubarrayExtremumRatiosI.js` | $n \le 100$ allows direct $O(n^2)$ subarray scan maintaining running `mn` and `mx` to accumulate `mx / mn` (exact floating-point). |
+| [Black, Gray and White](https://codeforces.com/problemset/problem/2283/D) | `Codeforces` | `1500` | `blackGrayAndWhite.js` | Key algorithmic application from Day 2026-12-20. |
+| [What a SauSaGe! It's All Meat](https://codeforces.com/problemset/problem/2268/B) | `Codeforces` | `1500` | `whatASausageItSAllMeat.js` | Key algorithmic application from Day 2026-12-20. |
+| [Cirno and Number (Easy Version)](https://codeforces.com/problemset/problem/2228/C1) | `Codeforces` | `1500` | `cirnoAndNumberEasyVersion.js` | Key algorithmic application from Day 2026-12-20. |
+| [Exceptional Segments](https://codeforces.com/problemset/problem/2225/D) | `Codeforces` | `1500` | `exceptionalSegments.js` | Key algorithmic application from Day 2026-12-20. |
+| [Another Problem about Beautiful Pairs](https://codeforces.com/problemset/problem/2196/B) | `Codeforces` | `1600` | `anotherProblemAboutBeautifulPairs.js` | Key algorithmic application from Day 2026-12-20. |
+| [Kanade's Perfect Multiples](https://codeforces.com/problemset/problem/2173/C) | `Codeforces` | `1400` | `kanadeSPerfectMultiples.js` | Key algorithmic application from Day 2026-12-21. |
+| [Dungeon](https://codeforces.com/problemset/problem/2164/C) | `Codeforces` | `1400` | `dungeon.js` | Key algorithmic application from Day 2026-12-21. |
+| [Monopati](https://codeforces.com/problemset/problem/2163/C) | `Codeforces` | `1500` | `monopati.js` | Key algorithmic application from Day 2026-12-21. |
+| [The Ancient Wizards' Capes](https://codeforces.com/problemset/problem/2155/C) | `Codeforces` | `1600` | `theAncientWizardsCapes.js` | Key algorithmic application from Day 2026-12-21. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

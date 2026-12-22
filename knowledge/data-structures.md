@@ -376,6 +376,20 @@ class MinHeap {
 | [Palindromex](https://codeforces.com/problemset/problem/2227/D) | `Codeforces` | `1200` | `palindromex.js` | Key algorithmic application from Day 2026-12-19. |
 | [This Is the Last Time](https://codeforces.com/problemset/problem/2126/D) | `Codeforces` | `1200` | `thisIsTheLastTime.js` | Key algorithmic application from Day 2026-12-19. |
 | [Outstanding Impressionist](https://codeforces.com/problemset/problem/2053/B) | `Codeforces` | `1200` | `outstandingImpressionist.js` | Key algorithmic application from Day 2026-12-19. |
+| [Count Subarrays With Exactly Two Equal Endpoints](https://leetcode.com/contest/biweekly-contest-198/) | `LeetCode` | `Medium (BW198 Q2)` | `countSubarraysWithExactlyTwoEqualEndpoints.js` | A subarray with equal endpoints containing that value exactly twice corresponds bijectively to consecutive occurrences of the same value; answer is `n - uniqueCount` via a `Set` in $O(n)$. |
+| [Sum of Subarray Extremum Ratios II](https://leetcode.com/contest/biweekly-contest-198/) | `LeetCode` | `Hard (BW198 Q4)` | `sumOfSubarrayExtremumRatiosII.js` | Sweep right endpoint `r` with decreasing max-stack and increasing min-stack plus two range-add/range-sum Fenwick trees (`curMax` and `1 / curMin`); popping interval `[pL, pR]` updates `curSum` in $O(\log n)$ via `(newMx - oldMx) * sumInvMin(pL, pR)` and `(1/newMn - 1/oldMn) * sumMax(pL, pR)`. |
+| [What a SauSaGe! It's All Meat](https://codeforces.com/problemset/problem/2268/B) | `Codeforces` | `1500` | `whatASausageItSAllMeat.js` | Key algorithmic application from Day 2026-12-20. |
+| [Chronostasis](https://codeforces.com/problemset/problem/2254/E) | `Codeforces` | `1500` | `chronostasis.js` | Key algorithmic application from Day 2026-12-20. |
+| [Mental Monumental (Easy Version)](https://codeforces.com/problemset/problem/2226/C) | `Codeforces` | `1500` | `mentalMonumentalEasyVersion.js` | Key algorithmic application from Day 2026-12-20. |
+| [Zhily and Barknights](https://codeforces.com/problemset/problem/2223/B) | `Codeforces` | `1600` | `zhilyAndBarknights.js` | Key algorithmic application from Day 2026-12-20. |
+| [Where's My Water?](https://codeforces.com/problemset/problem/2207/C) | `Codeforces` | `1600` | `whereSMyWater.js` | Key algorithmic application from Day 2026-12-20. |
+| [Rae Taylor and Trees (hard version)](https://codeforces.com/problemset/problem/2171/F) | `Codeforces` | `1600` | `raeTaylorAndTreesHardVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [Rae Taylor and Trees (easy version)](https://codeforces.com/problemset/problem/2171/D) | `Codeforces` | `1400` | `raeTaylorAndTreesEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [Mukhammadali and the Smooth Array](https://codeforces.com/problemset/problem/2167/G) | `Codeforces` | `1600` | `mukhammadaliAndTheSmoothArray.js` | Key algorithmic application from Day 2026-12-21. |
+| [khba Loves to Sleep!](https://codeforces.com/problemset/problem/2167/E) | `Codeforces` | `1600` | `khbaLovesToSleep.js` | Key algorithmic application from Day 2026-12-21. |
+| [Dungeon](https://codeforces.com/problemset/problem/2164/C) | `Codeforces` | `1400` | `dungeon.js` | Key algorithmic application from Day 2026-12-21. |
+| [Incremental Path](https://codeforces.com/problemset/problem/2150/A) | `Codeforces` | `1300` | `incrementalPath.js` | Key algorithmic application from Day 2026-12-21. |
+| [Hidden Knowledge of the Ancients](https://codeforces.com/problemset/problem/2149/E) | `Codeforces` | `1500` | `hiddenKnowledgeOfTheAncients.js` | Key algorithmic application from Day 2026-12-21. |
 
 ---
 

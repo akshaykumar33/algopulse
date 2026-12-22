@@ -423,6 +423,26 @@ dp.fill(-1); // Memoization sentinel
 | [ABAB Construction](https://codeforces.com/problemset/problem/2202/B) | `Codeforces` | `1200` | `aBABConstruction.js` | Key algorithmic application from Day 2026-12-19. |
 | [First or Second](https://codeforces.com/problemset/problem/2178/C) | `Codeforces` | `1200` | `firstOrSecond.js` | Key algorithmic application from Day 2026-12-19. |
 | [Two Large Bags](https://codeforces.com/problemset/problem/2067/B) | `Codeforces` | `1200` | `twoLargeBags.js` | Key algorithmic application from Day 2026-12-19. |
+| [Maximum Score With Switching and Decay Penalties I](https://leetcode.com/contest/biweekly-contest-198/) | `LeetCode` | `Medium (BW198 Q3)` | `maximumScoreWithSwitchingAndDecayPenaltiesI.js` | Rolling 2D `Float64Array` DP over `(state in {0,1,2}, streak k)`: precompute `best[s] = max_k dp[s][k]` for $O(1)$ switch transitions (`k=1`), and stay transitions `ndp[s][k+1] = dp[s][k] + events[i][s] - decay[s] * k` in $O(n^2)$ time and $O(n)$ space. |
+| [Repentance Is Already on the Way](https://codeforces.com/problemset/problem/2275/E) | `Codeforces` | `1500` | `repentanceIsAlreadyOnTheWay.js` | Key algorithmic application from Day 2026-12-20. |
+| [Two Digit Strings](https://codeforces.com/problemset/problem/2242/D) | `Codeforces` | `1600` | `twoDigitStrings.js` | Key algorithmic application from Day 2026-12-20. |
+| [Fair and Square](https://codeforces.com/problemset/problem/2241/E) | `Codeforces` | `1600` | `fairAndSquare.js` | Key algorithmic application from Day 2026-12-20. |
+| [XOR, Expression and Two Binary Numbers](https://codeforces.com/problemset/problem/2234/D) | `Codeforces` | `1500` | `xorExpressionAndTwoBinaryNumbers.js` | Key algorithmic application from Day 2026-12-20. |
+| [Cirno and Number (Hard Version)](https://codeforces.com/problemset/problem/2228/C2) | `Codeforces` | `1600` | `cirnoAndNumberHardVersion.js` | Key algorithmic application from Day 2026-12-20. |
+| [Cirno and Number (Easy Version)](https://codeforces.com/problemset/problem/2228/C1) | `Codeforces` | `1500` | `cirnoAndNumberEasyVersion.js` | Key algorithmic application from Day 2026-12-20. |
+| [Zhily and Barknights](https://codeforces.com/problemset/problem/2223/B) | `Codeforces` | `1600` | `zhilyAndBarknights.js` | Key algorithmic application from Day 2026-12-20. |
+| [Median Partition](https://codeforces.com/problemset/problem/2222/C) | `Codeforces` | `1500` | `medianPartition.js` | Key algorithmic application from Day 2026-12-20. |
+| [Where's My Water?](https://codeforces.com/problemset/problem/2207/C) | `Codeforces` | `1600` | `whereSMyWater.js` | Key algorithmic application from Day 2026-12-20. |
+| [Idiot First Search](https://codeforces.com/problemset/problem/2195/E) | `Codeforces` | `1500` | `idiotFirstSearch.js` | Key algorithmic application from Day 2026-12-20. |
+| [Pizza Delivery](https://codeforces.com/problemset/problem/2193/F) | `Codeforces` | `1600` | `pizzaDelivery.js` | Key algorithmic application from Day 2026-12-20. |
+| [Christmas Tree Decoration](https://codeforces.com/problemset/problem/2182/D) | `Codeforces` | `1600` | `christmasTreeDecoration.js` | Key algorithmic application from Day 2026-12-21. |
+| [Rae Taylor and Trees (hard version)](https://codeforces.com/problemset/problem/2171/F) | `Codeforces` | `1600` | `raeTaylorAndTreesHardVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [Rae Taylor and Trees (easy version)](https://codeforces.com/problemset/problem/2171/D) | `Codeforces` | `1400` | `raeTaylorAndTreesEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [Mukhammadali and the Smooth Array](https://codeforces.com/problemset/problem/2167/G) | `Codeforces` | `1600` | `mukhammadaliAndTheSmoothArray.js` | Key algorithmic application from Day 2026-12-21. |
+| [Tree, TREE!!!](https://codeforces.com/problemset/problem/2167/F) | `Codeforces` | `1600` | `treeTree.js` | Key algorithmic application from Day 2026-12-21. |
+| [Monopati](https://codeforces.com/problemset/problem/2163/C) | `Codeforces` | `1500` | `monopati.js` | Key algorithmic application from Day 2026-12-21. |
+| [Annoying Game](https://codeforces.com/problemset/problem/2158/C) | `Codeforces` | `1400` | `annoyingGame.js` | Key algorithmic application from Day 2026-12-21. |
+| [Rabbits](https://codeforces.com/problemset/problem/2147/C) | `Codeforces` | `1500` | `rabbits.js` | Key algorithmic application from Day 2026-12-21. |
 
 ---
 
