@@ -1017,6 +1017,8 @@ for (const x of arr) {
 | [Do You Love Your Hero and His Two-Hit Multi-Target Attacks?](https://codeforces.com/problemset/problem/2072/E) | `Codeforces` | `1500` | `doYouLoveYourHeroAndHisTwoHitMultiTargetAttacks.js` | Key algorithmic application from Day 2026-12-22. |
 | [Devyatkino](https://codeforces.com/problemset/problem/2067/C) | `Codeforces` | `1500` | `devyatkino.js` | Key algorithmic application from Day 2026-12-22. |
 | [Trip to the Olympiad](https://codeforces.com/problemset/problem/2057/C) | `Codeforces` | `1500` | `tripToTheOlympiad.js` | Key algorithmic application from Day 2026-12-22. |
+| [Catch the Bus](https://www.codechef.com/problems/DISRUN) | `CodeChef` | `1500 (DSAMONDAY034)` | `catchTheBus.js` | Bucket trainers by arrival day and sweep days `1..D` with a max-heap ordered by sadness `Si`; each day schedule one lecture from the highest-sadness available trainer, yielding `totalSad - saved` in $O((N+D)\log N)$. |
+| [Max Median](https://www.codechef.com/problems/MIDMATCH) | `CodeChef` | `1647 (DSAMONDAY034)` | `maxMedian.js` | To maximize the median of `N` (odd) pair sums `A_i + B_j`, sort both arrays and pair the largest `h+1` of `A` oppositely with the largest `h+1` of `B`: `min_{j=0..h} (A[h+j] + B[N-1-j])`. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
