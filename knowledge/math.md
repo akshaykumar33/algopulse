@@ -879,6 +879,22 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Maximum GCD on Whiteboard](https://codeforces.com/problemset/problem/2156/C) | `Codeforces` | `1400` | `maximumGcdOnWhiteboard.js` | Key algorithmic application from Day 2026-12-21. |
 | [No Cost Too Great (Easy Version)](https://codeforces.com/problemset/problem/2154/C1) | `Codeforces` | `1400` | `noCostTooGreatEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
 | [Symmetrical Polygons](https://codeforces.com/problemset/problem/2153/C) | `Codeforces` | `1500` | `symmetricalPolygons.js` | Key algorithmic application from Day 2026-12-21. |
+| [Mexification](https://codeforces.com/problemset/problem/2137/E) | `Codeforces` | `1500` | `mexification.js` | Key algorithmic application from Day 2026-12-22. |
+| [From 1 to Infinity](https://codeforces.com/problemset/problem/2132/D) | `Codeforces` | `1600` | `from1ToInfinity.js` | Key algorithmic application from Day 2026-12-22. |
+| [Sum of LDS](https://codeforces.com/problemset/problem/2128/D) | `Codeforces` | `1600` | `sumOfLds.js` | Key algorithmic application from Day 2026-12-22. |
+| [G-C-D, Unlucky!](https://codeforces.com/problemset/problem/2126/E) | `Codeforces` | `1400` | `gCDUnlucky.js` | Key algorithmic application from Day 2026-12-22. |
+| [Segments Covering](https://codeforces.com/problemset/problem/2125/D) | `Codeforces` | `1600` | `segmentsCovering.js` | Key algorithmic application from Day 2026-12-22. |
+| [Divine Tree](https://codeforces.com/problemset/problem/2120/C) | `Codeforces` | `1400` | `divineTree.js` | Key algorithmic application from Day 2026-12-22. |
+| [Make It Beautiful](https://codeforces.com/problemset/problem/2118/C) | `Codeforces` | `1300` | `makeItBeautiful.js` | Key algorithmic application from Day 2026-12-22. |
+| [Gellyfish and Baby's Breath](https://codeforces.com/problemset/problem/2116/B) | `Codeforces` | `1300` | `gellyfishAndBabySBreath.js` | Key algorithmic application from Day 2026-12-22. |
+| [Gellyfish and Flaming Peony](https://codeforces.com/problemset/problem/2115/A) | `Codeforces` | `1500` | `gellyfishAndFlamingPeony.js` | Key algorithmic application from Day 2026-12-22. |
+| [Come a Little Closer](https://codeforces.com/problemset/problem/2114/D) | `Codeforces` | `1400` | `comeALittleCloser.js` | Key algorithmic application from Day 2026-12-22. |
+| [Maximum Subarray Sum](https://codeforces.com/problemset/problem/2107/C) | `Codeforces` | `1500` | `maximumSubarraySum.js` | Key algorithmic application from Day 2026-12-22. |
+| [Sasha and the Apartment Purchase](https://codeforces.com/problemset/problem/2098/B) | `Codeforces` | `1400` | `sashaAndTheApartmentPurchase.js` | Key algorithmic application from Day 2026-12-22. |
+| [Counting Points](https://codeforces.com/problemset/problem/2074/D) | `Codeforces` | `1400` | `countingPoints.js` | Key algorithmic application from Day 2026-12-22. |
+| [Do You Love Your Hero and His Two-Hit Multi-Target Attacks?](https://codeforces.com/problemset/problem/2072/E) | `Codeforces` | `1500` | `doYouLoveYourHeroAndHisTwoHitMultiTargetAttacks.js` | Key algorithmic application from Day 2026-12-22. |
+| [Devyatkino](https://codeforces.com/problemset/problem/2067/C) | `Codeforces` | `1500` | `devyatkino.js` | Key algorithmic application from Day 2026-12-22. |
+| [Trip to the Olympiad](https://codeforces.com/problemset/problem/2057/C) | `Codeforces` | `1500` | `tripToTheOlympiad.js` | Key algorithmic application from Day 2026-12-22. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

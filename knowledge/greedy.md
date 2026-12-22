@@ -993,6 +993,30 @@ for (const x of arr) {
 | [Rabbits](https://codeforces.com/problemset/problem/2147/C) | `Codeforces` | `1500` | `rabbits.js` | Key algorithmic application from Day 2026-12-21. |
 | [Max Sum OR (Easy Version)](https://codeforces.com/problemset/problem/2146/D1) | `Codeforces` | `1500` | `maxSumOrEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
 | [Max Tree](https://codeforces.com/problemset/problem/2143/C) | `Codeforces` | `1300` | `maxTree.js` | Key algorithmic application from Day 2026-12-21. |
+| [Ultimate Value](https://codeforces.com/problemset/problem/2140/C) | `Codeforces` | `1500` | `ultimateValue.js` | Key algorithmic application from Day 2026-12-22. |
+| [Adjacent XOR](https://codeforces.com/problemset/problem/2131/E) | `Codeforces` | `1400` | `adjacentXor.js` | Key algorithmic application from Day 2026-12-22. |
+| [Arboris Contractio](https://codeforces.com/problemset/problem/2131/D) | `Codeforces` | `1400` | `arborisContractio.js` | Key algorithmic application from Day 2026-12-22. |
+| [Stay or Mirror](https://codeforces.com/problemset/problem/2129/B) | `Codeforces` | `1600` | `stayOrMirror.js` | Key algorithmic application from Day 2026-12-22. |
+| [Double Perspective](https://codeforces.com/problemset/problem/2129/A) | `Codeforces` | `1300` | `doublePerspective.js` | Key algorithmic application from Day 2026-12-22. |
+| [Sum of LDS](https://codeforces.com/problemset/problem/2128/D) | `Codeforces` | `1600` | `sumOfLds.js` | Key algorithmic application from Day 2026-12-22. |
+| [Trip Shopping](https://codeforces.com/problemset/problem/2127/C) | `Codeforces` | `1400` | `tripShopping.js` | Key algorithmic application from Day 2026-12-22. |
+| [Hamiiid, Haaamid... Hamid?](https://codeforces.com/problemset/problem/2127/B) | `Codeforces` | `1300` | `hamiiidHaaamidHamid.js` | Key algorithmic application from Day 2026-12-22. |
+| [Sponsor of Your Problems](https://codeforces.com/problemset/problem/2121/E) | `Codeforces` | `1500` | `sponsorOfYourProblems.js` | Key algorithmic application from Day 2026-12-22. |
+| [Divine Tree](https://codeforces.com/problemset/problem/2120/C) | `Codeforces` | `1400` | `divineTree.js` | Key algorithmic application from Day 2026-12-22. |
+| [Make It Beautiful](https://codeforces.com/problemset/problem/2118/C) | `Codeforces` | `1300` | `makeItBeautiful.js` | Key algorithmic application from Day 2026-12-22. |
+| [Lost Soul](https://codeforces.com/problemset/problem/2117/E) | `Codeforces` | `1600` | `lostSoul.js` | Key algorithmic application from Day 2026-12-22. |
+| [Gellyfish and Baby's Breath](https://codeforces.com/problemset/problem/2116/B) | `Codeforces` | `1300` | `gellyfishAndBabySBreath.js` | Key algorithmic application from Day 2026-12-22. |
+| [Kirei Attacks the Estate](https://codeforces.com/problemset/problem/2114/E) | `Codeforces` | `1400` | `kireiAttacksTheEstate.js` | Key algorithmic application from Day 2026-12-22. |
+| [Come a Little Closer](https://codeforces.com/problemset/problem/2114/D) | `Codeforces` | `1400` | `comeALittleCloser.js` | Key algorithmic application from Day 2026-12-22. |
+| [Creating a Schedule](https://codeforces.com/problemset/problem/2111/D) | `Codeforces` | `1400` | `creatingASchedule.js` | Key algorithmic application from Day 2026-12-22. |
+| [Neo's Escape](https://codeforces.com/problemset/problem/2108/C) | `Codeforces` | `1500` | `neoSEscape.js` | Key algorithmic application from Day 2026-12-22. |
+| [Flower Boy](https://codeforces.com/problemset/problem/2106/D) | `Codeforces` | `1500` | `flowerBoy.js` | Key algorithmic application from Day 2026-12-22. |
+| [Median Splits](https://codeforces.com/problemset/problem/2103/C) | `Codeforces` | `1600` | `medianSplits.js` | Key algorithmic application from Day 2026-12-22. |
+| [Min Max MEX](https://codeforces.com/problemset/problem/2093/E) | `Codeforces` | `1500` | `minMaxMex.js` | Key algorithmic application from Day 2026-12-22. |
+| [Disappearing Permutation](https://codeforces.com/problemset/problem/2086/C) | `Codeforces` | `1300` | `disappearingPermutation.js` | Key algorithmic application from Day 2026-12-22. |
+| [Do You Love Your Hero and His Two-Hit Multi-Target Attacks?](https://codeforces.com/problemset/problem/2072/E) | `Codeforces` | `1500` | `doYouLoveYourHeroAndHisTwoHitMultiTargetAttacks.js` | Key algorithmic application from Day 2026-12-22. |
+| [Devyatkino](https://codeforces.com/problemset/problem/2067/C) | `Codeforces` | `1500` | `devyatkino.js` | Key algorithmic application from Day 2026-12-22. |
+| [Trip to the Olympiad](https://codeforces.com/problemset/problem/2057/C) | `Codeforces` | `1500` | `tripToTheOlympiad.js` | Key algorithmic application from Day 2026-12-22. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

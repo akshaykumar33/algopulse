@@ -304,6 +304,8 @@ function sieve(maxN) {
 | [Removal of a Sequence (Easy Version)](https://codeforces.com/problemset/problem/2169/D1) | `Codeforces` | `1500` | `removalOfASequenceEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
 | [Maximum GCD on Whiteboard](https://codeforces.com/problemset/problem/2156/C) | `Codeforces` | `1400` | `maximumGcdOnWhiteboard.js` | Key algorithmic application from Day 2026-12-21. |
 | [No Cost Too Great (Easy Version)](https://codeforces.com/problemset/problem/2154/C1) | `Codeforces` | `1400` | `noCostTooGreatEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
+| [G-C-D, Unlucky!](https://codeforces.com/problemset/problem/2126/E) | `Codeforces` | `1400` | `gCDUnlucky.js` | Key algorithmic application from Day 2026-12-22. |
+| [Gellyfish and Flaming Peony](https://codeforces.com/problemset/problem/2115/A) | `Codeforces` | `1500` | `gellyfishAndFlamingPeony.js` | Key algorithmic application from Day 2026-12-22. |
 
 ---
 
