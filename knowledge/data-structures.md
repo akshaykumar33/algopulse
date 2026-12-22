@@ -390,6 +390,13 @@ class MinHeap {
 | [Dungeon](https://codeforces.com/problemset/problem/2164/C) | `Codeforces` | `1400` | `dungeon.js` | Key algorithmic application from Day 2026-12-21. |
 | [Incremental Path](https://codeforces.com/problemset/problem/2150/A) | `Codeforces` | `1300` | `incrementalPath.js` | Key algorithmic application from Day 2026-12-21. |
 | [Hidden Knowledge of the Ancients](https://codeforces.com/problemset/problem/2149/E) | `Codeforces` | `1500` | `hiddenKnowledgeOfTheAncients.js` | Key algorithmic application from Day 2026-12-21. |
+| [Ultimate Value](https://codeforces.com/problemset/problem/2140/C) | `Codeforces` | `1500` | `ultimateValue.js` | Key algorithmic application from Day 2026-12-22. |
+| [Arboris Contractio](https://codeforces.com/problemset/problem/2131/D) | `Codeforces` | `1400` | `arborisContractio.js` | Key algorithmic application from Day 2026-12-22. |
+| [Stay or Mirror](https://codeforces.com/problemset/problem/2129/B) | `Codeforces` | `1600` | `stayOrMirror.js` | Key algorithmic application from Day 2026-12-22. |
+| [Make It Beautiful](https://codeforces.com/problemset/problem/2118/C) | `Codeforces` | `1300` | `makeItBeautiful.js` | Key algorithmic application from Day 2026-12-22. |
+| [Creating a Schedule](https://codeforces.com/problemset/problem/2111/D) | `Codeforces` | `1400` | `creatingASchedule.js` | Key algorithmic application from Day 2026-12-22. |
+| [Neo's Escape](https://codeforces.com/problemset/problem/2108/C) | `Codeforces` | `1500` | `neoSEscape.js` | Key algorithmic application from Day 2026-12-22. |
+| [Counting Points](https://codeforces.com/problemset/problem/2074/D) | `Codeforces` | `1400` | `countingPoints.js` | Key algorithmic application from Day 2026-12-22. |
 
 ---
 

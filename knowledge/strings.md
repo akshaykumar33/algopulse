@@ -269,6 +269,7 @@ function isPalindrome(s) {
 | [Homecoming](https://codeforces.com/problemset/problem/1315/B) | `Codeforces` | `1300` | `homecoming.js` | Key algorithmic application from Day 2026-12-18. |
 | [Kevin and Binary Strings](https://codeforces.com/problemset/problem/2048/C) | `Codeforces` | `1200` | `kevinAndBinaryStrings.js` | Key algorithmic application from Day 2026-12-19. |
 | [Two Digit Strings](https://codeforces.com/problemset/problem/2242/D) | `Codeforces` | `1600` | `twoDigitStrings.js` | Key algorithmic application from Day 2026-12-20. |
+| [Sponsor of Your Problems](https://codeforces.com/problemset/problem/2121/E) | `Codeforces` | `1500` | `sponsorOfYourProblems.js` | Key algorithmic application from Day 2026-12-22. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

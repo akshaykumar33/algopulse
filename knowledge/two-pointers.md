@@ -260,6 +260,8 @@ for (let right = 0; right < arr.length; right++) {
 | [Monopati](https://codeforces.com/problemset/problem/2163/C) | `Codeforces` | `1500` | `monopati.js` | Key algorithmic application from Day 2026-12-21. |
 | [Billion Players Game](https://codeforces.com/problemset/problem/2157/D) | `Codeforces` | `1600` | `billionPlayersGame.js` | Key algorithmic application from Day 2026-12-21. |
 | [Hidden Knowledge of the Ancients](https://codeforces.com/problemset/problem/2149/E) | `Codeforces` | `1500` | `hiddenKnowledgeOfTheAncients.js` | Key algorithmic application from Day 2026-12-21. |
+| [Flower Boy](https://codeforces.com/problemset/problem/2106/D) | `Codeforces` | `1500` | `flowerBoy.js` | Key algorithmic application from Day 2026-12-22. |
+| [Counting Points](https://codeforces.com/problemset/problem/2074/D) | `Codeforces` | `1400` | `countingPoints.js` | Key algorithmic application from Day 2026-12-22. |
 
 ---
 

@@ -122,6 +122,9 @@ function determineWinner(a, b, c) {
 | [Fragmented Nim](https://codeforces.com/problemset/problem/2181/F) | `Codeforces` | `1600` | `fragmentedNim.js` | Key algorithmic application from Day 2026-12-21. |
 | [Renako Amaori and XOR Game (hard version)](https://codeforces.com/problemset/problem/2171/C2) | `Codeforces` | `1400` | `renakoAmaoriAndXorGameHardVersion.js` | Key algorithmic application from Day 2026-12-21. |
 | [Annoying Game](https://codeforces.com/problemset/problem/2158/C) | `Codeforces` | `1400` | `annoyingGame.js` | Key algorithmic application from Day 2026-12-21. |
+| [Ultimate Value](https://codeforces.com/problemset/problem/2140/C) | `Codeforces` | `1500` | `ultimateValue.js` | Key algorithmic application from Day 2026-12-22. |
+| [Trip Shopping](https://codeforces.com/problemset/problem/2127/C) | `Codeforces` | `1400` | `tripShopping.js` | Key algorithmic application from Day 2026-12-22. |
+| [Hamiiid, Haaamid... Hamid?](https://codeforces.com/problemset/problem/2127/B) | `Codeforces` | `1300` | `hamiiidHaaamidHamid.js` | Key algorithmic application from Day 2026-12-22. |
 
 ---
 
