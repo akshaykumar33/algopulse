@@ -1,0 +1,51 @@
+# Day 90 — 2026-12-23
+
+> **Day Status:** ⏳ **IN PROGRESS** (0/34 Verified, 0/34 Submitted)
+
+**Curriculum Platforms:** Codeforces, LeetCode, CodeChef
+**Total Problems:** 34
+
+Solve each problem at the repo root starting from the designated template, then run the verifier:
+
+```bash
+node src/cli/verify 2026-12-23
+```
+
+Reference solutions are in `solutions/`. Detailed intuitions and Mermaid diagrams are in `explanations/`.
+
+| # | Platform | Done | Problem | Rating / Difficulty | Solution File | Template | Explanations & Diagrams |
+|---|:---:|:---:|---|:---:|---|---|:---:|
+| 1 | `LeetCode` | [ ] | [LC-4104 — Count Valid Substrings II](https://leetcode.com/problems/count-valid-substrings-ii/) | Medium | `countValidSubstringsII.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/countValidSubstringsII.md) |
+| 2 | `LeetCode` | [ ] | [LC-2054 — Two Best Non-Overlapping Events](https://leetcode.com/problems/two-best-non-overlapping-events/) | Medium | `twoBestNonOverlappingEvents.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/twoBestNonOverlappingEvents.md) |
+| 3 | `LeetCode` | [ ] | [LC-2161 — Partition Array According to Given Pivot](https://leetcode.com/problems/partition-array-according-to-given-pivot/) | Medium | `partitionArrayAccordingToGivenPivot.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/partitionArrayAccordingToGivenPivot.md) |
+| 4 | `LeetCode` | [ ] | [LC-4140 — Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | Medium | `countPairsWithEqualDigitSumAndIndexGap.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/countPairsWithEqualDigitSumAndIndexGap.md) |
+| 5 | `LeetCode` | [ ] | [LC-3694 — Distinct Points Reachable After Substring Removal](https://leetcode.com/problems/distinct-points-reachable-after-substring-removal/) | Medium | `distinctPointsReachableAfterSubstringRemoval.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/distinctPointsReachableAfterSubstringRemoval.md) |
+| 6 | `LeetCode` | [ ] | [LC-4103 — Remove Elements by Type and Color](https://leetcode.com/problems/remove-elements-by-type-and-color/) | Medium | `removeElementsByTypeAndColor.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/removeElementsByTypeAndColor.md) |
+| 7 | `LeetCode` | [ ] | [LC-2043 — Simple Bank System](https://leetcode.com/problems/simple-bank-system/) | Medium | `simpleBankSystem.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/simpleBankSystem.md) |
+| 8 | `LeetCode` | [ ] | [LC-4057 — Number of Intersecting Interval Pairs II](https://leetcode.com/problems/number-of-intersecting-interval-pairs-ii/) | Medium | `numberOfIntersectingIntervalPairsII.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/numberOfIntersectingIntervalPairsII.md) |
+| 9 | `LeetCode` | [ ] | [LC-4085 — Find Root of a Colored Tree](https://leetcode.com/problems/find-root-of-a-colored-tree/) | Medium | `findRootOfAColoredTree.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/findRootOfAColoredTree.md) |
+| 10 | `LeetCode` | [ ] | [LC-4039 — Sum of Decoded Numbers](https://leetcode.com/problems/sum-of-decoded-numbers/) | Medium | `sumOfDecodedNumbers.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/sumOfDecodedNumbers.md) |
+| 11 | `LeetCode` | [ ] | [LC-3867 — Sum of GCD of Formed Pairs](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/) | Medium | `sumOfGCDOfFormedPairs.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/sumOfGCDOfFormedPairs.md) |
+| 12 | `LeetCode` | [ ] | [LC-3685 — Subsequence Sum After Capping Elements](https://leetcode.com/problems/subsequence-sum-after-capping-elements/) | Medium | `subsequenceSumAfterCappingElements.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/subsequenceSumAfterCappingElements.md) |
+| 13 | `LeetCode` | [ ] | [LC-763 — Partition Labels](https://leetcode.com/problems/partition-labels/) | Medium | `partitionLabels.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/partitionLabels.md) |
+| 14 | `LeetCode` | [ ] | [LC-4118 — Minimum Operations to Make Mountain Array I](https://leetcode.com/problems/minimum-operations-to-make-mountain-array-i/) | Medium | `minimumOperationsToMakeMountainArrayI.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumOperationsToMakeMountainArrayI.md) |
+| 15 | `LeetCode` | [ ] | [LC-3781 — Maximum Score After Binary Swaps](https://leetcode.com/problems/maximum-score-after-binary-swaps/) | Medium | `maximumScoreAfterBinarySwaps.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/maximumScoreAfterBinarySwaps.md) |
+| 16 | `LeetCode` | [ ] | [LC-3960 — Frequency Balance Subarray](https://leetcode.com/problems/frequency-balance-subarray/) | Medium | `frequencyBalanceSubarray.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/frequencyBalanceSubarray.md) |
+| 17 | `LeetCode` | [ ] | [LC-3952 — Maximum Total Value of Covered Indices](https://leetcode.com/problems/maximum-total-value-of-covered-indices/) | Medium | `maximumTotalValueOfCoveredIndices.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/maximumTotalValueOfCoveredIndices.md) |
+| 18 | `LeetCode` | [ ] | [LC-3566 — Partition Array into Two Equal Product Subsets](https://leetcode.com/problems/partition-array-into-two-equal-product-subsets/) | Medium | `partitionArrayIntoTwoEqualProductSubsets.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/partitionArrayIntoTwoEqualProductSubsets.md) |
+| 19 | `LeetCode` | [ ] | [LC-2947 — Count Beautiful Substrings I](https://leetcode.com/problems/count-beautiful-substrings-i/) | Medium | `countBeautifulSubstringsI.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/countBeautifulSubstringsI.md) |
+| 20 | `LeetCode` | [ ] | [LC-4149 — Sum of Subarray Extremum Ratios III](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/) | Medium | `sumOfSubarrayExtremumRatiosIII.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/sumOfSubarrayExtremumRatiosIII.md) |
+| 21 | `LeetCode` | [ ] | [LC-3112 — Minimum Time to Visit Disappearing Nodes](https://leetcode.com/problems/minimum-time-to-visit-disappearing-nodes/) | Medium | `minimumTimeToVisitDisappearingNodes.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumTimeToVisitDisappearingNodes.md) |
+| 22 | `LeetCode` | [ ] | [LC-4117 — Minimum Range After Sum Operations](https://leetcode.com/problems/minimum-range-after-sum-operations/) | Medium | `minimumRangeAfterSumOperations.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumRangeAfterSumOperations.md) |
+| 23 | `LeetCode` | [ ] | [LC-2424 — Longest Uploaded Prefix](https://leetcode.com/problems/longest-uploaded-prefix/) | Medium | `longestUploadedPrefix.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/longestUploadedPrefix.md) |
+| 24 | `LeetCode` | [ ] | [LC-4098 — Minimize the Maximum Value of GCD-Connected Array](https://leetcode.com/problems/minimize-the-maximum-value-of-gcd-connected-array/) | Medium | `minimizeTheMaximumValueOfGCDConnectedArray.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimizeTheMaximumValueOfGCDConnectedArray.md) |
+| 25 | `LeetCode` | [ ] | [LC-4032 — Longest Subarray With at Most K Distinct Prime Factors](https://leetcode.com/problems/longest-subarray-with-at-most-k-distinct-prime-factors/) | Medium | `longestSubarrayWithAtMostKDistinctPrimeFactors.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/longestSubarrayWithAtMostKDistinctPrimeFactors.md) |
+| 26 | `LeetCode` | [ ] | [LC-2462 — Total Cost to Hire K Workers](https://leetcode.com/problems/total-cost-to-hire-k-workers/) | Medium | `totalCostToHireKWorkers.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/totalCostToHireKWorkers.md) |
+| 27 | `LeetCode` | [ ] | [LC-2749 — Minimum Operations to Make the Integer Zero](https://leetcode.com/problems/minimum-operations-to-make-the-integer-zero/) | Medium | `minimumOperationsToMakeTheIntegerZero.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/minimumOperationsToMakeTheIntegerZero.md) |
+| 28 | `LeetCode` | [ ] | [LC-966 — Vowel Spellchecker](https://leetcode.com/problems/vowel-spellchecker/) | Medium | `vowelSpellchecker.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/vowelSpellchecker.md) |
+| 29 | `LeetCode` | [ ] | [LC-4146 — Maximum Score With Switching and Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | Medium | `maximumScoreWithSwitchingAndDecayPenaltiesI.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/maximumScoreWithSwitchingAndDecayPenaltiesI.md) |
+| 30 | `LeetCode` | [ ] | [LC-3034 — Number of Subarrays That Match a Pattern I](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i/) | Medium | `numberOfSubarraysThatMatchAPatternI.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/numberOfSubarraysThatMatchAPatternI.md) |
+| 31 | `LeetCode` | [ ] | [LC-4132 — Valid Prefix Sum Rearrangement](https://leetcode.com/problems/valid-prefix-sum-rearrangement/) | Medium | `validPrefixSumRearrangement.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/validPrefixSumRearrangement.md) |
+| 32 | `LeetCode` | [ ] | [LC-4141 — Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | Medium | `longestSubsequenceWithPrimeDifferencesII.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/longestSubsequenceWithPrimeDifferencesII.md) |
+| 33 | `LeetCode` | [ ] | [LC-3853 — Merge Close Characters](https://leetcode.com/problems/merge-close-characters/) | Medium | `mergeCloseCharacters.js` | `templates/leetcode.js` | [View Docs & Diagrams](explanations/mergeCloseCharacters.md) |
+| 34 | `CodeChef` | [ ] | [CC-CSTWLK — Distinct Edge Walk](https://www.codechef.com/problems/CSTWLK) | 1750 | `distinctEdgeWalk.js` | `templates/codechef.js` | [View Docs & Diagrams](explanations/distinctEdgeWalk.md) |

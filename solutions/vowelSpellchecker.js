@@ -1,50 +1,29 @@
 var spellchecker = function(wordlist, queries) {
-  const exact = new Set(wordlist);
-  const lowerMap = new Map();
-  const devowelMap = new Map();
-
-  function devowel(w) {
-    return w.toLowerCase().replace(/[aeiou]/g, '*');
-  }
-
-  for (const w of wordlist) {
-    const low = w.toLowerCase();
-    if (!lowerMap.has(low)) lowerMap.set(low, w);
-    const dev = devowel(w);
-    if (!devowelMap.has(dev)) devowelMap.set(dev, w);
-  }
-
-  const ans = [];
-  for (const q of queries) {
-    if (exact.has(q)) {
-      ans.push(q);
-      continue;
+    const devowel = (w) => w.toLowerCase().replace(/[aeiou]/g, '*');
+    const exact = new Set(wordlist);
+    const lowerMap = new Map();
+    const vowelMap = new Map();
+    for (let i = 0; i < wordlist.length; i++) {
+        const w = wordlist[i];
+        const lw = w.toLowerCase();
+        if (!lowerMap.has(lw)) lowerMap.set(lw, w);
+        const vw = devowel(w);
+        if (!vowelMap.has(vw)) vowelMap.set(vw, w);
     }
-    const low = q.toLowerCase();
-    if (lowerMap.has(low)) {
-      ans.push(lowerMap.get(low));
-      continue;
+    const ans = new Array(queries.length);
+    for (let i = 0; i < queries.length; i++) {
+        const q = queries[i];
+        if (exact.has(q)) {
+            ans[i] = q;
+        } else {
+            const lq = q.toLowerCase();
+            if (lowerMap.has(lq)) {
+                ans[i] = lowerMap.get(lq);
+            } else {
+                const vq = devowel(q);
+                ans[i] = vowelMap.has(vq) ? vowelMap.get(vq) : "";
+            }
+        }
     }
-    const dev = devowel(q);
-    if (devowelMap.has(dev)) {
-      ans.push(devowelMap.get(dev));
-      continue;
-    }
-    ans.push('');
-  }
-
-  return ans;
+    return ans;
 };
-
-if (require.main === module) {
-  const fs = require('fs');
-  const raw = fs.readFileSync(0, 'utf-8').trim();
-  if (raw) {
-    const lines = raw.split(/\r?\n/).filter(Boolean);
-    for (let i = 0; i < lines.length; i += 2) {
-      console.log(JSON.stringify(spellchecker(JSON.parse(lines[i]), JSON.parse(lines[i + 1]))));
-    }
-  }
-}
-
-module.exports = spellchecker;
