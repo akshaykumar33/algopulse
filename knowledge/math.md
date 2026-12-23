@@ -895,6 +895,7 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Do You Love Your Hero and His Two-Hit Multi-Target Attacks?](https://codeforces.com/problemset/problem/2072/E) | `Codeforces` | `1500` | `doYouLoveYourHeroAndHisTwoHitMultiTargetAttacks.js` | Key algorithmic application from Day 2026-12-22. |
 | [Devyatkino](https://codeforces.com/problemset/problem/2067/C) | `Codeforces` | `1500` | `devyatkino.js` | Key algorithmic application from Day 2026-12-22. |
 | [Trip to the Olympiad](https://codeforces.com/problemset/problem/2057/C) | `Codeforces` | `1500` | `tripToTheOlympiad.js` | Key algorithmic application from Day 2026-12-22. |
+| [Vowel Partition](https://www.codechef.com/problems/VOWUN) | `CodeChef` | `1694 (DSAMONDAY034)` | `vowelPartition.js` | Product of gap lengths `(nextFirstVowel - prevLastVowel)` between consecutive blocks of `K` vowels modulo `10^9 + 7` in $O(N)$ time and $O(1)$ extra space. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

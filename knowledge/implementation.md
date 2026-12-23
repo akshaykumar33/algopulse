@@ -5115,6 +5115,8 @@ function solve() {
 | [Median Splits](https://codeforces.com/problemset/problem/2103/C) | `Codeforces` | `1600` | `medianSplits.js` | Key algorithmic application from Day 2026-12-22. |
 | [Disappearing Permutation](https://codeforces.com/problemset/problem/2086/C) | `Codeforces` | `1300` | `disappearingPermutation.js` | Key algorithmic application from Day 2026-12-22. |
 | [Counting Points](https://codeforces.com/problemset/problem/2074/D) | `Codeforces` | `1400` | `countingPoints.js` | Key algorithmic application from Day 2026-12-22. |
+| [Streak Count](https://www.codechef.com/problems/STRKCNT) | `CodeChef` | `1009 (DSAMONDAY034)` | `streakCount.js` | Single-pass tracking of longest contiguous run of strictly positive days for each player; compare max streaks for `TARA` / `NEEL` / `DRAW`. |
+| [Mode of Frequencies](https://www.codechef.com/problems/MDFRQ) | `CodeChef` | `1234 (DSAMONDAY034)` | `modeOfFrequencies.js` | Two-level frequency count: count occurrences of each present value, then count how many distinct values share each non-zero frequency and break ties by smallest frequency. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

@@ -1,0 +1,27 @@
+[
+  {
+    "platform": "LeetCode",
+    "id": "LC-4140",
+    "name": "Count Pairs With Equal Digit Sum and Index Gap",
+    "file": "countPairsWithEqualDigitSumAndIndexGap",
+    "tier": "medium",
+    "initialVerdict": "ERROR: LeetCode submit rejected with HTTP 429: <!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scal",
+    "enqueuedAt": "2026-12-23T05:52:57.371Z",
+    "attempts": 1,
+    "status": "RESOLVED",
+    "problem": {
+      "platform": "LeetCode",
+      "id": "LC-4140",
+      "name": "Count Pairs With Equal Digit Sum and Index Gap",
+      "rating": "Medium",
+      "tags": [
+        "algorithms"
+      ],
+      "url": "https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/",
+      "file": "countPairsWithEqualDigitSumAndIndexGap",
+      "template": "templates/leetcode.js"
+    },
+    "resolvedAt": "2026-12-23T05:59:21.705Z",
+    "finalVerdict": "Accepted"
+  }
+]
