@@ -360,6 +360,7 @@ function dfsIterative(start, adj, n) {
 | [Devyatkino](https://codeforces.com/problemset/problem/2067/C) | `Codeforces` | `1500` | `devyatkino.js` | Key algorithmic application from Day 2026-12-22. |
 
 | [Distinct Edge Walk](https://www.codechef.com/problems/CSTWLK) | `CodeChef` | `1750 (DSAMONDAY034)` | `distinctEdgeWalk.js` | Minimum distinct-edge walk from `S` to `T` via `V` equals the 3-terminal Steiner tree: run Dijkstra from `S`, `T`, and `V` and take `min_x (distS[x] + distT[x] + distV[x])`. |
+| [Maximize the Root](https://codeforces.com/problemset/problem/1997/D) | `Codeforces` | `1500` | `maximizeTheRoot.js` | Key algorithmic application from Day 2026-12-23. |
 
 ---
 

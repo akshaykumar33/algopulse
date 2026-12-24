@@ -228,6 +228,7 @@ function missingNumber(nums) {
 | [Max Sum OR (Easy Version)](https://codeforces.com/problemset/problem/2146/D1) | `Codeforces` | `1500` | `maxSumOrEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
 | [Make It Beautiful](https://codeforces.com/problemset/problem/2118/C) | `Codeforces` | `1300` | `makeItBeautiful.js` | Key algorithmic application from Day 2026-12-22. |
 | [Trip to the Olympiad](https://codeforces.com/problemset/problem/2057/C) | `Codeforces` | `1500` | `tripToTheOlympiad.js` | Key algorithmic application from Day 2026-12-22. |
+| [Increasing Sequence with Fixed OR](https://codeforces.com/problemset/problem/1988/C) | `Codeforces` | `1300` | `increasingSequenceWithFixedOr.js` | Key algorithmic application from Day 2026-12-23. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

@@ -1019,6 +1019,28 @@ for (const x of arr) {
 | [Trip to the Olympiad](https://codeforces.com/problemset/problem/2057/C) | `Codeforces` | `1500` | `tripToTheOlympiad.js` | Key algorithmic application from Day 2026-12-22. |
 | [Catch the Bus](https://www.codechef.com/problems/DISRUN) | `CodeChef` | `1500 (DSAMONDAY034)` | `catchTheBus.js` | Bucket trainers by arrival day and sweep days `1..D` with a max-heap ordered by sadness `Si`; each day schedule one lecture from the highest-sadness available trainer, yielding `totalSad - saved` in $O((N+D)\log N)$. |
 | [Max Median](https://www.codechef.com/problems/MIDMATCH) | `CodeChef` | `1647 (DSAMONDAY034)` | `maxMedian.js` | To maximize the median of `N` (odd) pair sums `A_i + B_j`, sort both arrays and pair the largest `h+1` of `A` oppositely with the largest `h+1` of `B`: `min_{j=0..h} (A[h+j] + B[N-1-j])`. |
+| [Digital string maximization](https://codeforces.com/problemset/problem/2050/D) | `Codeforces` | `1300` | `digitalStringMaximization.js` | Key algorithmic application from Day 2026-12-23. |
+| [Kousuke's Assignment](https://codeforces.com/problemset/problem/2033/D) | `Codeforces` | `1300` | `kousukeSAssignment.js` | Key algorithmic application from Day 2026-12-23. |
+| [Maximize Mex](https://codeforces.com/problemset/problem/2021/B) | `Codeforces` | `1200` | `maximizeMex.js` | Key algorithmic application from Day 2026-12-23. |
+| [Turtle and a MEX Problem (Easy Version)](https://codeforces.com/problemset/problem/2003/D1) | `Codeforces` | `1500` | `turtleAndAMexProblemEasyVersion.js` | Key algorithmic application from Day 2026-12-23. |
+| [Photoshoot for Gorillas](https://codeforces.com/problemset/problem/2000/E) | `Codeforces` | `1400` | `photoshootForGorillas.js` | Key algorithmic application from Day 2026-12-23. |
+| [Maximize the Root](https://codeforces.com/problemset/problem/1997/D) | `Codeforces` | `1500` | `maximizeTheRoot.js` | Key algorithmic application from Day 2026-12-23. |
+| [Test of Love](https://codeforces.com/problemset/problem/1992/D) | `Codeforces` | `1200` | `testOfLove.js` | Key algorithmic application from Day 2026-12-23. |
+| [Absolute Zero](https://codeforces.com/problemset/problem/1991/C) | `Codeforces` | `1300` | `absoluteZero.js` | Key algorithmic application from Day 2026-12-23. |
+| [Array Craft](https://codeforces.com/problemset/problem/1990/B) | `Codeforces` | `1200` | `arrayCraft.js` | Key algorithmic application from Day 2026-12-23. |
+| [Two Movies](https://codeforces.com/problemset/problem/1989/C) | `Codeforces` | `1400` | `twoMovies.js` | Key algorithmic application from Day 2026-12-23. |
+| [Increasing Sequence with Fixed OR](https://codeforces.com/problemset/problem/1988/C) | `Codeforces` | `1300` | `increasingSequenceWithFixedOr.js` | Key algorithmic application from Day 2026-12-23. |
+| [Basil's Garden](https://codeforces.com/problemset/problem/1987/C) | `Codeforces` | `1200` | `basilSGarden.js` | Key algorithmic application from Day 2026-12-23. |
+| [Mathematical Problem](https://codeforces.com/problemset/problem/1986/D) | `Codeforces` | `1400` | `mathematicalProblem.js` | Key algorithmic application from Day 2026-12-23. |
+| [Corner Twist](https://codeforces.com/problemset/problem/1983/B) | `Codeforces` | `1200` | `cornerTwist.js` | Key algorithmic application from Day 2026-12-23. |
+| [Chamo and Mocha's Array](https://codeforces.com/problemset/problem/1975/C) | `Codeforces` | `1200` | `chamoAndMochaSArray.js` | Key algorithmic application from Day 2026-12-23. |
+| [Inhabitant of the Deep Sea](https://codeforces.com/problemset/problem/1955/C) | `Codeforces` | `1300` | `inhabitantOfTheDeepSea.js` | Key algorithmic application from Day 2026-12-23. |
+| [Battle Cows](https://codeforces.com/problemset/problem/1951/B) | `Codeforces` | `1200` | `battleCows.js` | Key algorithmic application from Day 2026-12-23. |
+| [Seraphim the Owl](https://codeforces.com/problemset/problem/1945/D) | `Codeforces` | `1300` | `seraphimTheOwl.js` | Key algorithmic application from Day 2026-12-23. |
+| [Bessie's Birthday Cake (Easy Version)](https://codeforces.com/problemset/problem/1942/C1) | `Codeforces` | `1300` | `bessieSBirthdayCakeEasyVersion.js` | Key algorithmic application from Day 2026-12-23. |
+| [Turtle Tenacity: Continual Mods](https://codeforces.com/problemset/problem/1933/D) | `Codeforces` | `1200` | `turtleTenacityContinualMods.js` | Key algorithmic application from Day 2026-12-23. |
+| [Sasha and the Casino](https://codeforces.com/problemset/problem/1929/C) | `Codeforces` | `1400` | `sashaAndTheCasino.js` | Key algorithmic application from Day 2026-12-23. |
+| [Did We Get Everything Covered?](https://codeforces.com/problemset/problem/1924/A) | `Codeforces` | `1500` | `didWeGetEverythingCovered.js` | Key algorithmic application from Day 2026-12-23. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

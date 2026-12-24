@@ -397,6 +397,10 @@ class MinHeap {
 | [Creating a Schedule](https://codeforces.com/problemset/problem/2111/D) | `Codeforces` | `1400` | `creatingASchedule.js` | Key algorithmic application from Day 2026-12-22. |
 | [Neo's Escape](https://codeforces.com/problemset/problem/2108/C) | `Codeforces` | `1500` | `neoSEscape.js` | Key algorithmic application from Day 2026-12-22. |
 | [Counting Points](https://codeforces.com/problemset/problem/2074/D) | `Codeforces` | `1400` | `countingPoints.js` | Key algorithmic application from Day 2026-12-22. |
+| [Kousuke's Assignment](https://codeforces.com/problemset/problem/2033/D) | `Codeforces` | `1300` | `kousukeSAssignment.js` | Key algorithmic application from Day 2026-12-23. |
+| [Photoshoot for Gorillas](https://codeforces.com/problemset/problem/2000/E) | `Codeforces` | `1400` | `photoshootForGorillas.js` | Key algorithmic application from Day 2026-12-23. |
+| [Inaccurate Subsequence Search](https://codeforces.com/problemset/problem/1955/D) | `Codeforces` | `1400` | `inaccurateSubsequenceSearch.js` | Key algorithmic application from Day 2026-12-23. |
+| [Battle Cows](https://codeforces.com/problemset/problem/1951/B) | `Codeforces` | `1200` | `battleCows.js` | Key algorithmic application from Day 2026-12-23. |
 
 ---
 

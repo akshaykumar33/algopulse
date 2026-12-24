@@ -262,6 +262,8 @@ for (let right = 0; right < arr.length; right++) {
 | [Hidden Knowledge of the Ancients](https://codeforces.com/problemset/problem/2149/E) | `Codeforces` | `1500` | `hiddenKnowledgeOfTheAncients.js` | Key algorithmic application from Day 2026-12-21. |
 | [Flower Boy](https://codeforces.com/problemset/problem/2106/D) | `Codeforces` | `1500` | `flowerBoy.js` | Key algorithmic application from Day 2026-12-22. |
 | [Counting Points](https://codeforces.com/problemset/problem/2074/D) | `Codeforces` | `1400` | `countingPoints.js` | Key algorithmic application from Day 2026-12-22. |
+| [Mathematical Problem](https://codeforces.com/problemset/problem/1986/D) | `Codeforces` | `1400` | `mathematicalProblem.js` | Key algorithmic application from Day 2026-12-23. |
+| [Inaccurate Subsequence Search](https://codeforces.com/problemset/problem/1955/D) | `Codeforces` | `1400` | `inaccurateSubsequenceSearch.js` | Key algorithmic application from Day 2026-12-23. |
 
 ---
 
