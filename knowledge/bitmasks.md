@@ -228,6 +228,11 @@ function missingNumber(nums) {
 | [Max Sum OR (Easy Version)](https://codeforces.com/problemset/problem/2146/D1) | `Codeforces` | `1500` | `maxSumOrEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
 | [Make It Beautiful](https://codeforces.com/problemset/problem/2118/C) | `Codeforces` | `1300` | `makeItBeautiful.js` | Key algorithmic application from Day 2026-12-22. |
 | [Trip to the Olympiad](https://codeforces.com/problemset/problem/2057/C) | `Codeforces` | `1500` | `tripToTheOlympiad.js` | Key algorithmic application from Day 2026-12-22. |
+| [Increasing Sequence with Fixed OR](https://codeforces.com/problemset/problem/1988/C) | `Codeforces` | `1300` | `increasingSequenceWithFixedOr.js` | Key algorithmic application from Day 2026-12-23. |
+| [Game with Multiset](https://codeforces.com/problemset/problem/1913/C) | `Codeforces` | `1300` | `gameWithMultiset.js` | Key algorithmic application from Day 2026-12-24. |
+| [Make Almost Equal With Mod](https://codeforces.com/problemset/problem/1909/B) | `Codeforces` | `1200` | `makeAlmostEqualWithMod.js` | Key algorithmic application from Day 2026-12-24. |
+| [StORage room](https://codeforces.com/problemset/problem/1903/B) | `Codeforces` | `1200` | `storageRoom.js` | Key algorithmic application from Day 2026-12-24. |
+| [Friendly Arrays](https://codeforces.com/problemset/problem/1870/B) | `Codeforces` | `1200` | `friendlyArrays.js` | Key algorithmic application from Day 2026-12-24. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

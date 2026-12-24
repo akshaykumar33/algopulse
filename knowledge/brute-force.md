@@ -556,6 +556,22 @@ function backtrack(index, currentSum, target, arr) {
 | [Counting Points](https://codeforces.com/problemset/problem/2074/D) | `Codeforces` | `1400` | `countingPoints.js` | Key algorithmic application from Day 2026-12-22. |
 | [Do You Love Your Hero and His Two-Hit Multi-Target Attacks?](https://codeforces.com/problemset/problem/2072/E) | `Codeforces` | `1500` | `doYouLoveYourHeroAndHisTwoHitMultiTargetAttacks.js` | Key algorithmic application from Day 2026-12-22. |
 | [Devyatkino](https://codeforces.com/problemset/problem/2067/C) | `Codeforces` | `1500` | `devyatkino.js` | Key algorithmic application from Day 2026-12-22. |
+| [Digital string maximization](https://codeforces.com/problemset/problem/2050/D) | `Codeforces` | `1300` | `digitalStringMaximization.js` | Key algorithmic application from Day 2026-12-23. |
+| [Maximize Mex](https://codeforces.com/problemset/problem/2021/B) | `Codeforces` | `1200` | `maximizeMex.js` | Key algorithmic application from Day 2026-12-23. |
+| [Mathematical Problem](https://codeforces.com/problemset/problem/1986/D) | `Codeforces` | `1400` | `mathematicalProblem.js` | Key algorithmic application from Day 2026-12-23. |
+| [Secret Box](https://codeforces.com/problemset/problem/1985/E) | `Codeforces` | `1200` | `secretBox.js` | Key algorithmic application from Day 2026-12-23. |
+| [Chamo and Mocha's Array](https://codeforces.com/problemset/problem/1975/C) | `Codeforces` | `1200` | `chamoAndMochaSArray.js` | Key algorithmic application from Day 2026-12-23. |
+| [Nearly Shortest Repeating Substring](https://codeforces.com/problemset/problem/1950/E) | `Codeforces` | `1500` | `nearlyShortestRepeatingSubstring.js` | Key algorithmic application from Day 2026-12-23. |
+| [Sasha and the Casino](https://codeforces.com/problemset/problem/1929/C) | `Codeforces` | `1400` | `sashaAndTheCasino.js` | Key algorithmic application from Day 2026-12-23. |
+| [Game with Multiset](https://codeforces.com/problemset/problem/1913/C) | `Codeforces` | `1300` | `gameWithMultiset.js` | Key algorithmic application from Day 2026-12-24. |
+| [StORage room](https://codeforces.com/problemset/problem/1903/B) | `Codeforces` | `1200` | `storageRoom.js` | Key algorithmic application from Day 2026-12-24. |
+| [Insert and Equalize](https://codeforces.com/problemset/problem/1902/C) | `Codeforces` | `1300` | `insertAndEqualize.js` | Key algorithmic application from Day 2026-12-24. |
+| [Torn Lucky Ticket](https://codeforces.com/problemset/problem/1895/C) | `Codeforces` | `1400` | `tornLuckyTicket.js` | Key algorithmic application from Day 2026-12-24. |
+| [Perfect Square](https://codeforces.com/problemset/problem/1881/C) | `Codeforces` | `1200` | `perfectSquare.js` | Key algorithmic application from Day 2026-12-24. |
+| [Fibonaccharsis](https://codeforces.com/problemset/problem/1853/B) | `Codeforces` | `1200` | `fibonaccharsis.js` | Key algorithmic application from Day 2026-12-24. |
+| [Rudolf and Snowflakes (simple version)](https://codeforces.com/problemset/problem/1846/E1) | `Codeforces` | `1300` | `rudolfAndSnowflakesSimpleVersion.js` | Key algorithmic application from Day 2026-12-24. |
+| [Trust Nobody](https://codeforces.com/problemset/problem/1826/A) | `Codeforces` | `1200` | `trustNobody.js` | Key algorithmic application from Day 2026-12-24. |
+| [Equalize by Divide](https://codeforces.com/problemset/problem/1799/B) | `Codeforces` | `1200` | `equalizeByDivide.js` | Key algorithmic application from Day 2026-12-24. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
