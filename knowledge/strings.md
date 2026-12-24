@@ -270,6 +270,12 @@ function isPalindrome(s) {
 | [Kevin and Binary Strings](https://codeforces.com/problemset/problem/2048/C) | `Codeforces` | `1200` | `kevinAndBinaryStrings.js` | Key algorithmic application from Day 2026-12-19. |
 | [Two Digit Strings](https://codeforces.com/problemset/problem/2242/D) | `Codeforces` | `1600` | `twoDigitStrings.js` | Key algorithmic application from Day 2026-12-20. |
 | [Sponsor of Your Problems](https://codeforces.com/problemset/problem/2121/E) | `Codeforces` | `1500` | `sponsorOfYourProblems.js` | Key algorithmic application from Day 2026-12-22. |
+| [Digital string maximization](https://codeforces.com/problemset/problem/2050/D) | `Codeforces` | `1300` | `digitalStringMaximization.js` | Key algorithmic application from Day 2026-12-23. |
+| [Sort](https://codeforces.com/problemset/problem/1996/C) | `Codeforces` | `1200` | `sort.js` | Key algorithmic application from Day 2026-12-23. |
+| [Nearly Shortest Repeating Substring](https://codeforces.com/problemset/problem/1950/E) | `Codeforces` | `1500` | `nearlyShortestRepeatingSubstring.js` | Key algorithmic application from Day 2026-12-23. |
+| [Did We Get Everything Covered?](https://codeforces.com/problemset/problem/1924/A) | `Codeforces` | `1500` | `didWeGetEverythingCovered.js` | Key algorithmic application from Day 2026-12-23. |
+| [Strong Password](https://codeforces.com/problemset/problem/1845/C) | `Codeforces` | `1400` | `strongPassword.js` | Key algorithmic application from Day 2026-12-24. |
+| [Game with Reversing](https://codeforces.com/problemset/problem/1834/C) | `Codeforces` | `1200` | `gameWithReversing.js` | Key algorithmic application from Day 2026-12-24. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

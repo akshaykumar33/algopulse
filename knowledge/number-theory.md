@@ -306,6 +306,14 @@ function sieve(maxN) {
 | [No Cost Too Great (Easy Version)](https://codeforces.com/problemset/problem/2154/C1) | `Codeforces` | `1400` | `noCostTooGreatEasyVersion.js` | Key algorithmic application from Day 2026-12-21. |
 | [G-C-D, Unlucky!](https://codeforces.com/problemset/problem/2126/E) | `Codeforces` | `1400` | `gCDUnlucky.js` | Key algorithmic application from Day 2026-12-22. |
 | [Gellyfish and Flaming Peony](https://codeforces.com/problemset/problem/2115/A) | `Codeforces` | `1500` | `gellyfishAndFlamingPeony.js` | Key algorithmic application from Day 2026-12-22. |
+| [Maximize Mex](https://codeforces.com/problemset/problem/2021/B) | `Codeforces` | `1200` | `maximizeMex.js` | Key algorithmic application from Day 2026-12-23. |
+| [Earning on Bets](https://codeforces.com/problemset/problem/1979/C) | `Codeforces` | `1200` | `earningOnBets.js` | Key algorithmic application from Day 2026-12-23. |
+| [Nearly Shortest Repeating Substring](https://codeforces.com/problemset/problem/1950/E) | `Codeforces` | `1500` | `nearlyShortestRepeatingSubstring.js` | Key algorithmic application from Day 2026-12-23. |
+| [Turtle Tenacity: Continual Mods](https://codeforces.com/problemset/problem/1933/D) | `Codeforces` | `1200` | `turtleTenacityContinualMods.js` | Key algorithmic application from Day 2026-12-23. |
+| [Make Almost Equal With Mod](https://codeforces.com/problemset/problem/1909/B) | `Codeforces` | `1200` | `makeAlmostEqualWithMod.js` | Key algorithmic application from Day 2026-12-24. |
+| [Insert and Equalize](https://codeforces.com/problemset/problem/1902/C) | `Codeforces` | `1300` | `insertAndEqualize.js` | Key algorithmic application from Day 2026-12-24. |
+| [Yarik and Musical Notes](https://codeforces.com/problemset/problem/1899/D) | `Codeforces` | `1300` | `yarikAndMusicalNotes.js` | Key algorithmic application from Day 2026-12-24. |
+| [Joyboard](https://codeforces.com/problemset/problem/1877/C) | `Codeforces` | `1200` | `joyboard.js` | Key algorithmic application from Day 2026-12-24. |
 
 ---
 

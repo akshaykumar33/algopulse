@@ -405,6 +405,20 @@ function lowerBound(arr, target) {
 | [Median Splits](https://codeforces.com/problemset/problem/2103/C) | `Codeforces` | `1600` | `medianSplits.js` | Key algorithmic application from Day 2026-12-22. |
 | [Min Max MEX](https://codeforces.com/problemset/problem/2093/E) | `Codeforces` | `1500` | `minMaxMex.js` | Key algorithmic application from Day 2026-12-22. |
 | [Do You Love Your Hero and His Two-Hit Multi-Target Attacks?](https://codeforces.com/problemset/problem/2072/E) | `Codeforces` | `1500` | `doYouLoveYourHeroAndHisTwoHitMultiTargetAttacks.js` | Key algorithmic application from Day 2026-12-22. |
+| [Brightness Begins](https://codeforces.com/problemset/problem/2020/B) | `Codeforces` | `1200` | `brightnessBegins.js` | Key algorithmic application from Day 2026-12-23. |
+| [Klee's SUPER DUPER LARGE Array!!!](https://codeforces.com/problemset/problem/2009/E) | `Codeforces` | `1400` | `kleeSSuperDuperLargeArray.js` | Key algorithmic application from Day 2026-12-23. |
+| [Maximize the Root](https://codeforces.com/problemset/problem/1997/D) | `Codeforces` | `1500` | `maximizeTheRoot.js` | Key algorithmic application from Day 2026-12-23. |
+| [Earning on Bets](https://codeforces.com/problemset/problem/1979/C) | `Codeforces` | `1200` | `earningOnBets.js` | Key algorithmic application from Day 2026-12-23. |
+| [Chamo and Mocha's Array](https://codeforces.com/problemset/problem/1975/C) | `Codeforces` | `1200` | `chamoAndMochaSArray.js` | Key algorithmic application from Day 2026-12-23. |
+| [Battle Cows](https://codeforces.com/problemset/problem/1951/B) | `Codeforces` | `1200` | `battleCows.js` | Key algorithmic application from Day 2026-12-23. |
+| [Sasha and the Casino](https://codeforces.com/problemset/problem/1929/C) | `Codeforces` | `1400` | `sashaAndTheCasino.js` | Key algorithmic application from Day 2026-12-23. |
+| [Game with Multiset](https://codeforces.com/problemset/problem/1913/C) | `Codeforces` | `1300` | `gameWithMultiset.js` | Key algorithmic application from Day 2026-12-24. |
+| [Smilo and Monsters](https://codeforces.com/problemset/problem/1891/C) | `Codeforces` | `1500` | `smiloAndMonsters.js` | Key algorithmic application from Day 2026-12-24. |
+| [Ice Cream Balls](https://codeforces.com/problemset/problem/1862/D) | `Codeforces` | `1300` | `iceCreamBalls.js` | Key algorithmic application from Day 2026-12-24. |
+| [Fibonaccharsis](https://codeforces.com/problemset/problem/1853/B) | `Codeforces` | `1200` | `fibonaccharsis.js` | Key algorithmic application from Day 2026-12-24. |
+| [Strong Password](https://codeforces.com/problemset/problem/1845/C) | `Codeforces` | `1400` | `strongPassword.js` | Key algorithmic application from Day 2026-12-24. |
+| [Almost Increasing Subsequence](https://codeforces.com/problemset/problem/1817/A) | `Codeforces` | `1500` | `almostIncreasingSubsequence.js` | Key algorithmic application from Day 2026-12-24. |
+| [Scoring Subsequences](https://codeforces.com/problemset/problem/1794/C) | `Codeforces` | `1300` | `scoringSubsequences.js` | Key algorithmic application from Day 2026-12-24. |
 
 ---
 
