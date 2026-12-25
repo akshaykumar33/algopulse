@@ -4,41 +4,41 @@
   "status": "IN_PROGRESS",
   "finished": false,
   "totalProblems": 99,
-  "solutionsCount": 66,
+  "solutionsCount": 99,
   "testsCount": 0,
   "explanationsCount": 33,
   "verifiedCount": 0,
-  "submittedCount": 0,
-  "acceptedCount": 0,
-  "dlqCount": 0,
+  "submittedCount": 99,
+  "acceptedCount": 99,
+  "dlqCount": 4,
   "percentVerified": 0,
-  "percentSubmitted": 0,
-  "percentAccepted": 0,
+  "percentSubmitted": 100,
+  "percentAccepted": 100,
   "byPlatform": {
     "codeforces": {
       "name": "Codeforces",
       "total": 33,
-      "solutions": 0,
+      "solutions": 33,
       "verified": 0,
-      "submitted": 0,
-      "accepted": 0
+      "submitted": 33,
+      "accepted": 33
     },
     "leetcode": {
       "name": "LeetCode",
       "total": 33,
       "solutions": 33,
       "verified": 0,
-      "submitted": 0,
-      "accepted": 0
+      "submitted": 33,
+      "accepted": 33
     },
     "codechef": {
       "name": "CodeChef",
       "total": 33,
       "solutions": 33,
       "verified": 0,
-      "submitted": 0,
-      "accepted": 0
+      "submitted": 33,
+      "accepted": 33
     }
   },
-  "updatedAt": "2026-12-24T04:15:05.793Z"
+  "updatedAt": "2026-12-24T13:15:21.396Z"
 }

@@ -2822,5 +2822,25 @@
       "codechef"
     ],
     "timestamp": "2026-12-19T15:19:37.829Z"
+  },
+  {
+    "id": "CC-G1",
+    "problem": "A Bowling Game",
+    "platform": "CodeChef",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The Grundy calculation used a fixed size of 256 for the MEX array (seen and m), which can cause incorrect Grundy values if the MEX value exceeds 255. Additionally, the game state checks all possible split sizes incorrectly because the number of elements split into can be larger than 256, and MEX values can exceed 256.",
+    "rule": "Always ensure that the maximum possible value for game theory Grundy (nim-values) is bounded appropriately or dynamically sized, and that MEX arrays are large enough to accommodate any possible Grundy value.",
+    "tags": [],
+    "timestamp": "2026-12-25T07:18:14.102Z"
+  },
+  {
+    "id": "CC-G1",
+    "problem": "A Bowling Game",
+    "platform": "CodeChef",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The Grundy calculation uses a fixed size array for MEX computation and caching, which can lead to insufficient allocation or out-of-bounds errors when maxL exceeds expected capacities or when subsets exceed the seen array size.",
+    "rule": "Always dynamically size MEX tracking arrays and hash tables based on the exact maximum subproblem length encountered in the current test case, ensuring the seen array size strictly covers maxL + 2.",
+    "tags": [],
+    "timestamp": "2026-12-25T07:19:45.381Z"
   }
 ]
