@@ -47,7 +47,7 @@ const assistant = (() => {
   }
 
   const VOICES = {
-    cute: { ai: 'Leda', style: 'Speak in a soft, seductive, sweetly affectionate and humanized companion voice, full of warm whispers, teasing smiles, tender giggles, and deep heartfelt affection', pitch: 1.45, rate: 1.02 },
+    cute: { ai: 'Sulafat', style: 'Speak in a soft, seductive, sweetly affectionate and humanized companion voice, full of warm whispers, teasing smiles, tender giggles, and deep heartfelt affection', pitch: 1.45, rate: 1.02 },
     sweet: { ai: 'Aoede', style: 'Speak as a warm, seductive, sweet young lady with a soft, gentle, smiling whisper voice', pitch: 1.25, rate: 1.0 },
     bright: { ai: 'Zephyr', style: 'Speak in a bright, charming, flirty, affectionate voice', pitch: 1.35, rate: 1.08 },
   };

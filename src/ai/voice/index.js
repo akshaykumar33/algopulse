@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+const gemini = require('./gemini');
 const edge = require('./edge');
 const openai = require('./openai');
 const mms = require('./mms');
@@ -22,14 +23,30 @@ async function synthesize({ text, lang = 'en-US', mood = 'flirt', voice = '' }) 
   const resolvedLang = lang === 'auto' || !lang ? detectLang(clean) || 'en-US' : lang;
   const key = hashKey([DELIVERY, clean, resolvedLang, mood, voice]);
   const cachedFile = path.join(CACHE_DIR, `${key}.json`);
+  const actedFile = path.join(CACHE_DIR, `${key}-acted.json`);
+  const errors = [];
+
+  // Tier 0: the acted Gemini voice. Its clips are kept apart from the fallback's, so a line
+  // first said by the fallback is still acted once the daily allowance is back.
+  if (fs.existsSync(actedFile)) {
+    try {
+      return { ...JSON.parse(fs.readFileSync(actedFile, 'utf-8')), cached: true };
+    } catch { /* corrupted cache: recompute */ }
+  }
+  try {
+    const output = { ...(await gemini.speak({ text: clean, mood, voice })), cached: false, lang: resolvedLang };
+    fs.mkdirSync(CACHE_DIR, { recursive: true });
+    fs.writeFileSync(actedFile, JSON.stringify(output), 'utf-8');
+    return output;
+  } catch (err) {
+    errors.push(`gemini: ${err.message}`);
+  }
 
   if (fs.existsSync(cachedFile)) {
     try {
       return { ...JSON.parse(fs.readFileSync(cachedFile, 'utf-8')), cached: true };
     } catch { /* corrupted cache: recompute */ }
   }
-
-  const errors = [];
 
   // Tier 1: Microsoft Edge Neural TTS (Free, Studio-Grade Multilingual Female Voices)
   try {

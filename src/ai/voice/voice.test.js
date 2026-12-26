@@ -4,6 +4,7 @@ const { resolveVoice, voices, detectLang } = require('./index');
 const { replyLang } = require('./detect');
 const { prosody, VOICES } = require('./edge');
 const { quickPlan } = require('../agent');
+const acted = require('./gemini');
 
 test('Multilingual Female Voice Registry', () => {
   assert.equal(resolveVoice('hi-IN'), 'hi-IN-SwaraNeural');
@@ -78,4 +79,13 @@ test('Commands answer in the spoken language, and feelings are not commands', as
   assert.equal((await plan({ text: 'niche jao' }, { userLang: 'en-US' })).lang, 'hi-IN');
   assert.equal(quickPlan("i'm feeling down"), null);
   assert.equal(quickPlan('aaj mood down hai'), null);
+});
+
+test('The acted voice rests for as long as the quota message says', () => {
+  assert.equal(acted.restFor('Please retry in 12h24m6s or upgrade'), (12 * 3600 + 24 * 60 + 6) * 1000);
+  assert.equal(acted.restFor('Please retry in 58s'), 58000);
+  assert.equal(acted.restFor('Please retry in 2m5.5s'), 125500);
+  assert.equal(acted.restFor('Quota exceeded for metric'), 3600000);
+  assert.equal(acted.restFor('socket hang up'), 60000);
+  assert.match(acted.styleFor('flirt'), /breathy/);
 });

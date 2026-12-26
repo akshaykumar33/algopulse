@@ -25,7 +25,7 @@ window.buddyVoice = (() => {
   };
   const pet = () => window.mascot;
   const STYLE = {
-    cute: { ai: 'Leda', kokoro: 'af_bella', speed: 0.92, pitch: { natural: 1.12, google: 1.15, desktop: 1.08 }, rate: 0.92, words: 'Speak as a confident adult woman in a low, slow, seductive voice, with warm whispers and a teasing smile' },
+    cute: { ai: 'Sulafat', kokoro: 'af_bella', speed: 0.92, pitch: { natural: 1.12, google: 1.15, desktop: 1.08 }, rate: 0.92, words: 'Speak as a confident adult woman in a low, slow, seductive voice, with warm whispers and a teasing smile' },
     sweet: { ai: 'Aoede', kokoro: 'af_heart', speed: 0.92, pitch: { natural: 1.08, google: 1.1, desktop: 1.05 }, rate: 0.92, words: 'Speak as a warm, sweet, gentle hamster companion with a soft, smiling voice' },
     bright: { ai: 'Zephyr', kokoro: 'af_nova', speed: 1, pitch: { natural: 1.2, google: 1.22, desktop: 1.15 }, rate: 1, words: 'Speak as a bright, lively, energetic hamster companion in a friendly, enthusiastic voice' },
   };
