@@ -25,7 +25,7 @@ window.buddyVoice = (() => {
   };
   const pet = () => window.mascot;
   const STYLE = {
-    cute: { ai: 'Leda', kokoro: 'af_bella', speed: 0.92, pitch: { natural: 1.12, google: 1.15, desktop: 1.08 }, rate: 0.92, words: 'Speak in a soft, seductive, sweetly affectionate and humanized companion voice, full of warm whispers, teasing smiles, tender giggles, and deep expression' },
+    cute: { ai: 'Leda', kokoro: 'af_bella', speed: 0.92, pitch: { natural: 1.12, google: 1.15, desktop: 1.08 }, rate: 0.92, words: 'Speak as a confident adult woman in a low, slow, seductive voice, with warm whispers and a teasing smile' },
     sweet: { ai: 'Aoede', kokoro: 'af_heart', speed: 0.92, pitch: { natural: 1.08, google: 1.1, desktop: 1.05 }, rate: 0.92, words: 'Speak as a warm, sweet, gentle hamster companion with a soft, smiling voice' },
     bright: { ai: 'Zephyr', kokoro: 'af_nova', speed: 1, pitch: { natural: 1.2, google: 1.22, desktop: 1.15 }, rate: 1, words: 'Speak as a bright, lively, energetic hamster companion in a friendly, enthusiastic voice' },
   };
@@ -37,7 +37,7 @@ window.buddyVoice = (() => {
     possessive: 'in a cute, clingy, playfully possessive tone with affectionate emphasis',
     pout: 'in a cute, mock-grumpy, adorable pouting tone',
     kiss: 'blowing an affectionate kiss with a sweet, warm voice',
-    baby: 'in a wide-eyed, innocent, super adorable baby-cutie voice',
+    baby: 'softly and close, pampering them',
     sad: 'softly and a little sadly, but still sweet',
     cry: 'sniffling, teary and wobbly, then brave',
     angry: 'in a pretend-grumpy, pouty way that is still cute',
@@ -499,7 +499,8 @@ window.buddyVoice = (() => {
     const words = clean(text);
     if (!words || store().talkBack === false) return started();
     const resolvedMood = mood || extractMood(text) || 'happy';
-    const detected = detectScriptLang(words);
+    // Latin letters fit many languages, so there the caller's language wins over a guess.
+    const detected = lang && !/[\u0370-\u1fff\u3040-\ud7af]/.test(words) ? null : detectScriptLang(words);
     const targetLang = resolveLangCode(pickLang(detected, lang) || (typeof assistant !== 'undefined' ? assistant.voice.lang() : null) || 'en-US');
     stop();
     const my = token;

@@ -701,6 +701,7 @@ const assistant = (() => {
     if (/\b(hallo|danke|unten|oben|links|rechts|offnen|schliessen|singen|tanzen)\b/.test(lower)) return 'de-DE';
     if (/\b(ciao|grazie|giu|su|sinistra|destra|apri|chiudi|cantare|ballare)\b/.test(lower)) return 'it-IT';
     if (/\b(kholo|jaao|jao|karo|bolo|samjhao|suno|gaana|naacho|dekho|baaye|daaye|niche|neeche|upar|beech|ghar|shukriya|dhanyawad)\b/.test(lower)) return 'en-IN';
+    if (!/^en\b/i.test(voice.lang()) && /\b(the|is|are|you|your|i|my|me|what|how|can|please|scroll|down|up|left|right|next|previous|open|show|run|go|move|tell|hello|hey|thanks)\b/.test(lower)) return 'en-US';
 
     return null;
   }
@@ -717,7 +718,9 @@ const assistant = (() => {
     if (!text) return null;
 
     const detLang = detectUtteranceLang(raw);
-    if (detLang && detLang !== voice.lang()) {
+    // Short English commands are common in every language, so they are answered in English
+    // without moving the recogniser off the speaker's own language.
+    if (detLang && detLang !== 'en-US' && detLang !== voice.lang()) {
       voice.setLanguage(detLang, false);
     }
 

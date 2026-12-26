@@ -5,6 +5,9 @@ const edge = require('./edge');
 const openai = require('./openai');
 const mms = require('./mms');
 const { detectLang } = require('./detect');
+
+// Bump when a voice or its delivery changes, so old cached clips are not replayed.
+const DELIVERY = 2;
 const voicesRegistry = require('./voices.json');
 
 const REPO_ROOT = path.join(__dirname, '..', '..', '..');
@@ -17,7 +20,7 @@ async function synthesize({ text, lang = 'en-US', mood = 'flirt', voice = '' }) 
   if (!clean) throw new Error('Empty text for speech synthesis');
 
   const resolvedLang = lang === 'auto' || !lang ? detectLang(clean) || 'en-US' : lang;
-  const key = hashKey([clean, resolvedLang, mood, voice]);
+  const key = hashKey([DELIVERY, clean, resolvedLang, mood, voice]);
   const cachedFile = path.join(CACHE_DIR, `${key}.json`);
 
   if (fs.existsSync(cachedFile)) {
