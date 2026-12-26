@@ -13,8 +13,9 @@ const { spawn } = require('child_process');
 const REPO_ROOT = path.join(__dirname, '..', '..');
 const TTS_DIR = path.join(REPO_ROOT, 'tools', 'tts');
 const venv = (name) => path.join(TTS_DIR, name, process.platform === 'win32' ? 'Scripts/python.exe' : 'bin/python');
-// The expressive Parler voice when its environment exists, else the plain MMS voice.
-const PARLER = fs.existsSync(venv('.venv-parler')) && process.env.LOCAL_VOICE !== 'mms';
+// The Edge neural voice answers live in every language; Parler is far slower than speech,
+// so it only runs when asked for with LOCAL_VOICE=parler.
+const PARLER = fs.existsSync(venv('.venv-parler')) && process.env.LOCAL_VOICE === 'parler';
 const PYTHON = PARLER ? venv('.venv-parler') : venv('.venv');
 const SCRIPT = PARLER ? 'parler_server.py' : 'server.py';
 const CACHE_DIR = path.join(REPO_ROOT, '.cache', 'tts-local');

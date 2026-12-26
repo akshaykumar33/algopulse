@@ -106,6 +106,12 @@ module.exports = {
     return { pcm: part.inlineData.data, mime: part.inlineData.mimeType || 'audio/L16;rate=24000' };
   },
 
+  // Models quick enough for live conversation, tried before the quality ladder.
+  fast() {
+    const own = env('GEMINI_FAST_MODELS');
+    return own ? own.split(',').map((m) => m.trim()).filter(Boolean) : ['gemini-3.1-flash-lite', 'gemini-3.5-flash-lite', 'gemini-2.5-flash', 'gemini-flash-lite-latest'];
+  },
+
   call(model, body, timeoutMs) {
     const apiKey = this.getKey();
     if (!apiKey) return Promise.reject(new Error('GEMINI_API_KEY is not set'));

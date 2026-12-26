@@ -86,6 +86,8 @@ function isRetryable(err) {
 // also start the next one; the first answer wins, so a slow or overloaded top model
 // costs at most a short head start instead of its whole timeout.
 const STAGGER_MS = 1500;
+// An empty balance or a bad key fails every model of a provider, so stop asking it.
+const ACCOUNT_ERROR = /credit_balance_exhausted|no credits remaining|credit balance|401|invalid.*key/i;
 function staggered(models, ask, fail) {
   return new Promise((resolve, reject) => {
     let next = 0;
@@ -115,6 +117,11 @@ function staggered(models, ask, fail) {
           running--;
           if (done) return;
           fail(candidate, err);
+          if (ACCOUNT_ERROR.test(err.message)) {
+            next = models.length;
+            if (running === 0) reject(err);
+            return;
+          }
           if (!movedOn) launch();
           else if (running === 0 && next >= models.length) reject(err);
         }
@@ -143,7 +150,8 @@ async function complete({ system = '', prompt, schema = null, maxTokens, cache =
 
   for (const curProvider of providerLadder) {
     const curModel = curProvider.getModel();
-    const full = [...new Set([curModel, ...curProvider.fallbacks()])];
+    const quick = timeoutMs && curProvider.fast ? curProvider.fast() : [];
+    const full = [...new Set([...quick, curModel, ...curProvider.fallbacks()])];
     const awake = full.filter((m) => (restingUntil.get(`${curProvider.id}:${m}`) || 0) < Date.now());
     const modelLadder = awake.length ? awake : full;
     const ask = (candidate) => curProvider.complete({ system, prompt, schema, maxTokens, model: candidate, thinking, ...(timeoutMs ? { timeoutMs } : {}) });
@@ -176,7 +184,7 @@ async function complete({ system = '', prompt, schema = null, maxTokens, cache =
       } catch (err) {
         fail(candidate, err);
         // If this provider has exhausted credits or has an invalid key, don't try its other models — move to the next provider
-        if (/credit_balance_exhausted|no credits remaining|credit balance|401|invalid.*key/i.test(err.message)) {
+        if (ACCOUNT_ERROR.test(err.message)) {
           break;
         }
         if (!isRetryable(err)) break;
@@ -225,7 +233,7 @@ async function ladder(models, run) {
 async function listen({ prompt, schema, audio }) {
   if (!PROVIDERS.gemini.isConfigured()) throw new Error('Listening in any language needs a Gemini key (Guide → Choose your AI).');
   const g = PROVIDERS.gemini;
-  const models = [env('GEMINI_LISTEN_MODEL'), g.getModel(), ...g.fallbacks()].filter(Boolean);
+  const models = [env('GEMINI_LISTEN_MODEL'), ...g.fast(), g.getModel(), ...g.fallbacks()].filter(Boolean);
   const unique = [...new Set(models)];
   const awake = unique.filter((m) => (restingUntil.get(m) || 0) < Date.now());
   const tried = [];

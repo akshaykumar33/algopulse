@@ -26,9 +26,9 @@ PORT = int(os.environ.get("TTS_PORT", "3334"))
 EDGE_VOICES = {
     "hi": "hi-IN-SwaraNeural",
     "hi-in": "hi-IN-SwaraNeural",
-    "en": "en-US-JennyNeural",
-    "en-us": "en-US-JennyNeural",
-    "en-in": "en-IN-NeerjaNeural",
+    "en": "en-US-AvaMultilingualNeural",
+    "en-us": "en-US-AvaMultilingualNeural",
+    "en-in": "en-IN-NeerjaExpressiveNeural",
     "kn": "kn-IN-SapnaNeural",
     "kn-in": "kn-IN-SapnaNeural",
     "mr": "mr-IN-AarohiNeural",
@@ -139,12 +139,22 @@ def mms_speak(text, lang):
     }
 
 
+# Lower and slower reads as intimate; keep in step with prosody() in src/ai/voice/edge.js.
+def prosody(mood):
+    if mood in ("flirt", "love", "kiss", "possessive", "baby", "wink"):
+        return "-6Hz", "-12%"
+    if mood in ("sad", "cry", "calm", "sleepy", "shy"):
+        return "-4Hz", "-15%"
+    if mood in ("laugh", "giggle", "surprised", "proud"):
+        return "+0Hz", "+0%"
+    return "-3Hz", "-6%"
+
+
 async def edge_speak_async(text, lang, mood=""):
     import edge_tts
     key = str(lang).lower().replace("_", "-")
-    voice = EDGE_VOICES.get(key) or EDGE_VOICES.get(key.split("-")[0]) or "en-US-JennyNeural"
-    pitch = "+2Hz" if mood in ("baby", "giggle", "flirt") else "+0Hz"
-    rate = "+2%" if mood in ("proud", "happy") else "-1%" if mood in ("love", "flirt") else "+0%"
+    voice = EDGE_VOICES.get(key) or EDGE_VOICES.get(key.split("-")[0]) or "en-US-AvaMultilingualNeural"
+    pitch, rate = prosody(mood)
     comm = edge_tts.Communicate(text, voice, pitch=pitch, rate=rate)
     chunks = []
     async for chunk in comm.stream():

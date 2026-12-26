@@ -1,8 +1,8 @@
 {
   "edge": {
     "hi-IN": { "voice": "hi-IN-SwaraNeural", "gender": "female", "style": "warm, expressive, affectionate" },
-    "en-US": { "voice": "en-US-JennyNeural", "gender": "female", "style": "warm, natural, friendly" },
-    "en-IN": { "voice": "en-IN-NeerjaNeural", "gender": "female", "style": "charming, sweet Indian English" },
+    "en-US": { "voice": "en-US-AvaMultilingualNeural", "gender": "female", "style": "warm, intimate, expressive" },
+    "en-IN": { "voice": "en-IN-NeerjaExpressiveNeural", "gender": "female", "style": "charming, sweet Indian English" },
     "kn-IN": { "voice": "kn-IN-SapnaNeural", "gender": "female", "style": "sweet, native Kannada" },
     "mr-IN": { "voice": "mr-IN-AarohiNeural", "gender": "female", "style": "sweet, native Marathi" },
     "ta-IN": { "voice": "ta-IN-PallaviNeural", "gender": "female", "style": "melodious, native Tamil" },

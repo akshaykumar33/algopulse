@@ -1,7 +1,8 @@
 const https = require('https');
+const { env } = require('../config');
 
 async function speak({ text, voice = 'nova', model = 'tts-1', timeoutMs = 25000 }) {
-  const apiKey = process.env.OPENAI_API_KEY;
+  const apiKey = env('OPENAI_API_KEY');
   if (!apiKey || apiKey.includes('your_')) throw new Error('OPENAI_API_KEY is not set');
 
   const clean = String(text || '').replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, '').trim();
