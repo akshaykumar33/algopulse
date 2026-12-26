@@ -406,6 +406,15 @@ uintArr.sort(); // [1, 2, 5, 10] - unlike regular Array.sort()!
 | [Trust Nobody](https://codeforces.com/problemset/problem/1826/A) | `Codeforces` | `1200` | `trustNobody.js` | Key algorithmic application from Day 2026-12-24. |
 | [Playing in a Casino](https://codeforces.com/problemset/problem/1808/B) | `Codeforces` | `1200` | `playingInACasino.js` | Key algorithmic application from Day 2026-12-24. |
 | [Matryoshkas](https://codeforces.com/problemset/problem/1790/D) | `Codeforces` | `1200` | `matryoshkas.js` | Key algorithmic application from Day 2026-12-24. |
+| [Introduction to the Niche Internet](https://codeforces.com/problemset/problem/2284/B) | `Codeforces` | `1100` | `introductionToTheNicheInternet.js` | Key algorithmic application from Day 2026-12-25. |
+| [Backrooms Hill](https://codeforces.com/problemset/problem/2267/D) | `Codeforces` | `1400` | `backroomsHill2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Falling Concrete](https://codeforces.com/problemset/problem/2266/D) | `Codeforces` | `1400` | `fallingConcrete2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Stepan and Permutation](https://codeforces.com/problemset/problem/2244/C) | `Codeforces` | `1100` | `stepanAndPermutation.js` | Key algorithmic application from Day 2026-12-25. |
+| [Artistic Balance Tree](https://codeforces.com/problemset/problem/2222/B) | `Codeforces` | `1100` | `artisticBalanceTree.js` | Key algorithmic application from Day 2026-12-25. |
+| [Cyclists](https://codeforces.com/problemset/problem/2208/B) | `Codeforces` | `1100` | `cyclists.js` | Key algorithmic application from Day 2026-12-25. |
+| [Array and Permutation](https://codeforces.com/problemset/problem/2197/B) | `Codeforces` | `1100` | `arrayAndPermutation.js` | Key algorithmic application from Day 2026-12-25. |
+| [Monster Game](https://codeforces.com/problemset/problem/2193/D) | `Codeforces` | `1100` | `monsterGame.js` | Key algorithmic application from Day 2026-12-25. |
+| [Blackslex and Number Theory](https://codeforces.com/problemset/problem/2179/C) | `Codeforces` | `1100` | `blackslexAndNumberTheory2.js` | Key algorithmic application from Day 2026-12-25. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

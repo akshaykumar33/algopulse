@@ -468,6 +468,15 @@ dp.fill(-1); // Memoization sentinel
 | [Torn Lucky Ticket](https://codeforces.com/problemset/problem/1895/C) | `Codeforces` | `1400` | `tornLuckyTicket.js` | Key algorithmic application from Day 2026-12-24. |
 | [Make it Alternating](https://codeforces.com/problemset/problem/1879/C) | `Codeforces` | `1300` | `makeItAlternating.js` | Key algorithmic application from Day 2026-12-24. |
 | [Strong Password](https://codeforces.com/problemset/problem/1845/C) | `Codeforces` | `1400` | `strongPassword.js` | Key algorithmic application from Day 2026-12-24. |
+| [Backrooms Hill](https://codeforces.com/problemset/problem/2267/D) | `Codeforces` | `1400` | `backroomsHill2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Prime Destruction](https://codeforces.com/problemset/problem/2266/E) | `Codeforces` | `1400` | `primeDestruction2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Always Changing](https://codeforces.com/problemset/problem/2252/B) | `Codeforces` | `1100` | `alwaysChanging.js` | Key algorithmic application from Day 2026-12-25. |
+| [An Alternative Way](https://codeforces.com/problemset/problem/2241/D) | `Codeforces` | `1100` | `anAlternativeWay.js` | Key algorithmic application from Day 2026-12-25. |
+| [Red-Black Pairs](https://codeforces.com/problemset/problem/2225/C) | `Codeforces` | `1100` | `redBlackPairs.js` | Key algorithmic application from Day 2026-12-25. |
+| [Mickey Mouse Constructive](https://codeforces.com/problemset/problem/2211/B) | `Codeforces` | `1100` | `mickeyMouseConstructive.js` | Key algorithmic application from Day 2026-12-25. |
+| [Dice Roll Sequence](https://codeforces.com/problemset/problem/2195/C) | `Codeforces` | `1100` | `diceRollSequence.js` | Key algorithmic application from Day 2026-12-25. |
+| [Huge Pile](https://codeforces.com/problemset/problem/2184/C) | `Codeforces` | `1100` | `hugePile2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Unfair Game](https://codeforces.com/problemset/problem/2184/D) | `Codeforces` | `1600` | `unfairGame2.js` | Key algorithmic application from Day 2026-12-25. |
 
 ---
 

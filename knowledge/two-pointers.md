@@ -267,6 +267,11 @@ for (let right = 0; right < arr.length; right++) {
 | [Smilo and Monsters](https://codeforces.com/problemset/problem/1891/C) | `Codeforces` | `1500` | `smiloAndMonsters.js` | Key algorithmic application from Day 2026-12-24. |
 | [Scoring Subsequences](https://codeforces.com/problemset/problem/1794/C) | `Codeforces` | `1300` | `scoringSubsequences.js` | Key algorithmic application from Day 2026-12-24. |
 | [Dora and Search](https://codeforces.com/problemset/problem/1793/C) | `Codeforces` | `1200` | `doraAndSearch.js` | Key algorithmic application from Day 2026-12-24. |
+| [Backrooms Hill](https://codeforces.com/problemset/problem/2267/D) | `Codeforces` | `1400` | `backroomsHill2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Hypercarp and the Control Panel](https://codeforces.com/problemset/problem/2253/B) | `Codeforces` | `1100` | `hypercarpAndTheControlPanel.js` | Key algorithmic application from Day 2026-12-25. |
+| [Array and Permutation](https://codeforces.com/problemset/problem/2197/B) | `Codeforces` | `1100` | `arrayAndPermutation.js` | Key algorithmic application from Day 2026-12-25. |
+| [Monster Game](https://codeforces.com/problemset/problem/2193/D) | `Codeforces` | `1100` | `monsterGame.js` | Key algorithmic application from Day 2026-12-25. |
+| [OutOfMemoryError](https://codeforces.com/problemset/problem/2185/D) | `Codeforces` | `1100` | `outofmemoryerror.js` | Key algorithmic application from Day 2026-12-25. |
 
 ---
 

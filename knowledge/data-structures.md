@@ -407,6 +407,9 @@ class MinHeap {
 | [Almost Increasing Subsequence](https://codeforces.com/problemset/problem/1817/A) | `Codeforces` | `1500` | `almostIncreasingSubsequence.js` | Key algorithmic application from Day 2026-12-24. |
 | [Dora and Search](https://codeforces.com/problemset/problem/1793/C) | `Codeforces` | `1200` | `doraAndSearch.js` | Key algorithmic application from Day 2026-12-24. |
 | [Matryoshkas](https://codeforces.com/problemset/problem/1790/D) | `Codeforces` | `1200` | `matryoshkas.js` | Key algorithmic application from Day 2026-12-24. |
+| [Falling Concrete](https://codeforces.com/problemset/problem/2266/D) | `Codeforces` | `1400` | `fallingConcrete2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Hypercarp and the Control Panel](https://codeforces.com/problemset/problem/2253/B) | `Codeforces` | `1100` | `hypercarpAndTheControlPanel.js` | Key algorithmic application from Day 2026-12-25. |
+| [OutOfMemoryError](https://codeforces.com/problemset/problem/2185/D) | `Codeforces` | `1100` | `outofmemoryerror.js` | Key algorithmic application from Day 2026-12-25. |
 
 ---
 

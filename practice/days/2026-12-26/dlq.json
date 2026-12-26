@@ -1,0 +1,70 @@
+[
+  {
+    "platform": "CodeChef",
+    "id": "CC-CNDYGAME",
+    "name": "Magical Candy Store",
+    "file": "magicalCandyStore",
+    "tier": "hard",
+    "initialVerdict": "Wrong Answer",
+    "enqueuedAt": "2026-12-26T08:58:53.724Z",
+    "attempts": 1,
+    "status": "RESOLVED",
+    "problem": {
+      "platform": "CodeChef",
+      "id": "CC-CNDYGAME",
+      "code": "CNDYGAME",
+      "name": "Magical Candy Store",
+      "rating": 2001,
+      "url": "https://www.codechef.com/problems/CNDYGAME",
+      "file": "magicalCandyStore",
+      "template": "codechef.js"
+    },
+    "resolvedAt": "2026-12-26T09:07:13.400Z",
+    "finalVerdict": "Correct Answer"
+  },
+  {
+    "platform": "LeetCode",
+    "id": "LC-480",
+    "name": "Sliding Window Median",
+    "file": "slidingWindowMedian",
+    "tier": "medium",
+    "initialVerdict": "Wrong Answer",
+    "enqueuedAt": "2026-12-26T09:05:14.409Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "LeetCode",
+      "id": "LC-480",
+      "frontendId": 480,
+      "name": "Sliding Window Median",
+      "slug": "sliding-window-median",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/sliding-window-median/",
+      "file": "slidingWindowMedian",
+      "template": "leetcode.js"
+    },
+    "finalVerdict": "Wrong Answer"
+  },
+  {
+    "platform": "CodeChef",
+    "id": "CC-GUESSRT",
+    "name": "Guess It Right",
+    "file": "guessItRight",
+    "tier": "hard",
+    "initialVerdict": "compilation error",
+    "enqueuedAt": "2026-12-26T09:05:14.972Z",
+    "attempts": 1,
+    "status": "HALTED_UNRESOLVED",
+    "problem": {
+      "platform": "CodeChef",
+      "id": "CC-GUESSRT",
+      "code": "GUESSRT",
+      "name": "Guess It Right",
+      "rating": 2012,
+      "url": "https://www.codechef.com/problems/GUESSRT",
+      "file": "guessItRight",
+      "template": "codechef.js"
+    },
+    "finalVerdict": "compilation error"
+  }
+]

@@ -127,6 +127,8 @@ function determineWinner(a, b, c) {
 | [Hamiiid, Haaamid... Hamid?](https://codeforces.com/problemset/problem/2127/B) | `Codeforces` | `1300` | `hamiiidHaaamidHamid.js` | Key algorithmic application from Day 2026-12-22. |
 | [Sasha and the Casino](https://codeforces.com/problemset/problem/1929/C) | `Codeforces` | `1400` | `sashaAndTheCasino.js` | Key algorithmic application from Day 2026-12-23. |
 | [Game with Reversing](https://codeforces.com/problemset/problem/1834/C) | `Codeforces` | `1200` | `gameWithReversing.js` | Key algorithmic application from Day 2026-12-24. |
+| [Remilia Plays Soku](https://codeforces.com/problemset/problem/2228/B) | `Codeforces` | `1100` | `remiliaPlaysSoku.js` | Key algorithmic application from Day 2026-12-25. |
+| [Cyclists](https://codeforces.com/problemset/problem/2208/B) | `Codeforces` | `1100` | `cyclists.js` | Key algorithmic application from Day 2026-12-25. |
 
 ---
 

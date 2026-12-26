@@ -314,6 +314,9 @@ function sieve(maxN) {
 | [Insert and Equalize](https://codeforces.com/problemset/problem/1902/C) | `Codeforces` | `1300` | `insertAndEqualize.js` | Key algorithmic application from Day 2026-12-24. |
 | [Yarik and Musical Notes](https://codeforces.com/problemset/problem/1899/D) | `Codeforces` | `1300` | `yarikAndMusicalNotes.js` | Key algorithmic application from Day 2026-12-24. |
 | [Joyboard](https://codeforces.com/problemset/problem/1877/C) | `Codeforces` | `1200` | `joyboard.js` | Key algorithmic application from Day 2026-12-24. |
+| [Prime Destruction](https://codeforces.com/problemset/problem/2266/E) | `Codeforces` | `1400` | `primeDestruction2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Stepan and Permutation](https://codeforces.com/problemset/problem/2244/C) | `Codeforces` | `1100` | `stepanAndPermutation.js` | Key algorithmic application from Day 2026-12-25. |
+| [Blackslex and Number Theory](https://codeforces.com/problemset/problem/2179/C) | `Codeforces` | `1100` | `blackslexAndNumberTheory2.js` | Key algorithmic application from Day 2026-12-25. |
 
 ---
 

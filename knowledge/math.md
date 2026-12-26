@@ -933,6 +933,25 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Playing in a Casino](https://codeforces.com/problemset/problem/1808/B) | `Codeforces` | `1200` | `playingInACasino.js` | Key algorithmic application from Day 2026-12-24. |
 | [Equalize by Divide](https://codeforces.com/problemset/problem/1799/B) | `Codeforces` | `1200` | `equalizeByDivide.js` | Key algorithmic application from Day 2026-12-24. |
 | [Scoring Subsequences](https://codeforces.com/problemset/problem/1794/C) | `Codeforces` | `1300` | `scoringSubsequences.js` | Key algorithmic application from Day 2026-12-24. |
+| [Diverse String](https://codeforces.com/problemset/problem/2285/B) | `Codeforces` | `1100` | `diverseString.js` | Key algorithmic application from Day 2026-12-25. |
+| [Falling Concrete](https://codeforces.com/problemset/problem/2266/D) | `Codeforces` | `1400` | `fallingConcrete2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Prime Destruction](https://codeforces.com/problemset/problem/2266/E) | `Codeforces` | `1400` | `primeDestruction2.js` | Key algorithmic application from Day 2026-12-25. |
+| [What's the Capital of France?](https://codeforces.com/problemset/problem/2261/B) | `Codeforces` | `1100` | `whatSTheCapitalOfFrance.js` | Key algorithmic application from Day 2026-12-25. |
+| [Always Changing](https://codeforces.com/problemset/problem/2252/B) | `Codeforces` | `1100` | `alwaysChanging.js` | Key algorithmic application from Day 2026-12-25. |
+| [Inversion of a Subsequence](https://codeforces.com/problemset/problem/2247/C) | `Codeforces` | `1100` | `inversionOfASubsequence.js` | Key algorithmic application from Day 2026-12-25. |
+| [MEXOR](https://codeforces.com/problemset/problem/2245/C) | `Codeforces` | `1400` | `mexor2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Stepan and Permutation](https://codeforces.com/problemset/problem/2244/C) | `Codeforces` | `1100` | `stepanAndPermutation.js` | Key algorithmic application from Day 2026-12-25. |
+| [Good times Good times](https://codeforces.com/problemset/problem/2241/B) | `Codeforces` | `1100` | `goodTimesGoodTimes.js` | Key algorithmic application from Day 2026-12-25. |
+| [An Alternative Way](https://codeforces.com/problemset/problem/2241/D) | `Codeforces` | `1100` | `anAlternativeWay.js` | Key algorithmic application from Day 2026-12-25. |
+| [AI Finds Nothing Here](https://codeforces.com/problemset/problem/2240/B) | `Codeforces` | `1100` | `aiFindsNothingHere.js` | Key algorithmic application from Day 2026-12-25. |
+| [Mickey Mouse Constructive](https://codeforces.com/problemset/problem/2211/B) | `Codeforces` | `1100` | `mickeyMouseConstructive.js` | Key algorithmic application from Day 2026-12-25. |
+| [Cyclists](https://codeforces.com/problemset/problem/2208/B) | `Codeforces` | `1100` | `cyclists.js` | Key algorithmic application from Day 2026-12-25. |
+| [OutOfMemoryError](https://codeforces.com/problemset/problem/2185/D) | `Codeforces` | `1100` | `outofmemoryerror.js` | Key algorithmic application from Day 2026-12-25. |
+| [Hourglass](https://codeforces.com/problemset/problem/2184/B) | `Codeforces` | `1100` | `hourglass2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Huge Pile](https://codeforces.com/problemset/problem/2184/C) | `Codeforces` | `1100` | `hugePile2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Unfair Game](https://codeforces.com/problemset/problem/2184/D) | `Codeforces` | `1600` | `unfairGame2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Blackslex and Number Theory](https://codeforces.com/problemset/problem/2179/C) | `Codeforces` | `1100` | `blackslexAndNumberTheory2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Distinct Elements](https://codeforces.com/problemset/problem/2160/B) | `Codeforces` | `1100` | `distinctElements2.js` | Key algorithmic application from Day 2026-12-25. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

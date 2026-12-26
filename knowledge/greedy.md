@@ -1057,6 +1057,21 @@ for (const x of arr) {
 | [Equalize by Divide](https://codeforces.com/problemset/problem/1799/B) | `Codeforces` | `1200` | `equalizeByDivide.js` | Key algorithmic application from Day 2026-12-24. |
 | [Scoring Subsequences](https://codeforces.com/problemset/problem/1794/C) | `Codeforces` | `1300` | `scoringSubsequences.js` | Key algorithmic application from Day 2026-12-24. |
 | [Matryoshkas](https://codeforces.com/problemset/problem/1790/D) | `Codeforces` | `1200` | `matryoshkas.js` | Key algorithmic application from Day 2026-12-24. |
+| [Introduction to the Niche Internet](https://codeforces.com/problemset/problem/2284/B) | `Codeforces` | `1100` | `introductionToTheNicheInternet.js` | Key algorithmic application from Day 2026-12-25. |
+| [Backrooms Hill](https://codeforces.com/problemset/problem/2267/D) | `Codeforces` | `1400` | `backroomsHill2.js` | Key algorithmic application from Day 2026-12-25. |
+| [What's the Capital of France?](https://codeforces.com/problemset/problem/2261/B) | `Codeforces` | `1100` | `whatSTheCapitalOfFrance.js` | Key algorithmic application from Day 2026-12-25. |
+| [Always Changing](https://codeforces.com/problemset/problem/2252/B) | `Codeforces` | `1100` | `alwaysChanging.js` | Key algorithmic application from Day 2026-12-25. |
+| [Inversion of a Subsequence](https://codeforces.com/problemset/problem/2247/C) | `Codeforces` | `1100` | `inversionOfASubsequence.js` | Key algorithmic application from Day 2026-12-25. |
+| [Delete and Concatenate](https://codeforces.com/problemset/problem/2245/B) | `Codeforces` | `1100` | `deleteAndConcatenate.js` | Key algorithmic application from Day 2026-12-25. |
+| [Stepan and Permutation](https://codeforces.com/problemset/problem/2244/C) | `Codeforces` | `1100` | `stepanAndPermutation.js` | Key algorithmic application from Day 2026-12-25. |
+| [An Alternative Way](https://codeforces.com/problemset/problem/2241/D) | `Codeforces` | `1100` | `anAlternativeWay.js` | Key algorithmic application from Day 2026-12-25. |
+| [Red-Black Pairs](https://codeforces.com/problemset/problem/2225/C) | `Codeforces` | `1100` | `redBlackPairs.js` | Key algorithmic application from Day 2026-12-25. |
+| [Artistic Balance Tree](https://codeforces.com/problemset/problem/2222/B) | `Codeforces` | `1100` | `artisticBalanceTree.js` | Key algorithmic application from Day 2026-12-25. |
+| [Mickey Mouse Constructive](https://codeforces.com/problemset/problem/2211/B) | `Codeforces` | `1100` | `mickeyMouseConstructive.js` | Key algorithmic application from Day 2026-12-25. |
+| [Cyclists](https://codeforces.com/problemset/problem/2208/B) | `Codeforces` | `1100` | `cyclists.js` | Key algorithmic application from Day 2026-12-25. |
+| [Dice Roll Sequence](https://codeforces.com/problemset/problem/2195/C) | `Codeforces` | `1100` | `diceRollSequence.js` | Key algorithmic application from Day 2026-12-25. |
+| [Drifting Away](https://codeforces.com/problemset/problem/2169/B) | `Codeforces` | `1100` | `driftingAway.js` | Key algorithmic application from Day 2026-12-25. |
+| [Distinct Elements](https://codeforces.com/problemset/problem/2160/B) | `Codeforces` | `1100` | `distinctElements2.js` | Key algorithmic application from Day 2026-12-25. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
