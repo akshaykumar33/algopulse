@@ -276,6 +276,8 @@ function isPalindrome(s) {
 | [Did We Get Everything Covered?](https://codeforces.com/problemset/problem/1924/A) | `Codeforces` | `1500` | `didWeGetEverythingCovered.js` | Key algorithmic application from Day 2026-12-23. |
 | [Strong Password](https://codeforces.com/problemset/problem/1845/C) | `Codeforces` | `1400` | `strongPassword.js` | Key algorithmic application from Day 2026-12-24. |
 | [Game with Reversing](https://codeforces.com/problemset/problem/1834/C) | `Codeforces` | `1200` | `gameWithReversing.js` | Key algorithmic application from Day 2026-12-24. |
+| [Diverse String](https://codeforces.com/problemset/problem/2285/B) | `Codeforces` | `1100` | `diverseString.js` | Key algorithmic application from Day 2026-12-25. |
+| [Always Changing](https://codeforces.com/problemset/problem/2252/B) | `Codeforces` | `1100` | `alwaysChanging.js` | Key algorithmic application from Day 2026-12-25. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

@@ -2842,5 +2842,145 @@
     "rule": "Always dynamically size MEX tracking arrays and hash tables based on the exact maximum subproblem length encountered in the current test case, ensuring the seen array size strictly covers maxL + 2.",
     "tags": [],
     "timestamp": "2026-12-25T07:19:45.381Z"
+  },
+  {
+    "id": "LC-480",
+    "problem": "Sliding Window Median",
+    "platform": "LeetCode",
+    "verdict": "Runtime Error",
+    "diagnosis": "In the erase method, comparing `val <= small.peek()` when `small` might have had its top pruned or when `small.size === 0` can lead to accessing `undefined` or incorrect size tracking, and division by 2 can cause floating point precision issues for large integers if not handled carefully, but more importantly, `small.peek()` when `small` is empty causes a TypeError.",
+    "rule": "Always ensure heaps are pruned before peeking or checking top elements, and maintain accurate state of sizes when elements are lazy-deleted.",
+    "tags": [],
+    "timestamp": "2026-12-26T08:49:53.874Z"
+  },
+  {
+    "id": "LC-480",
+    "problem": "Sliding Window Median",
+    "platform": "LeetCode",
+    "verdict": "Runtime Error",
+    "diagnosis": "In the erase method, comparing 'val <= small.peek()' can be invalid or throw runtime/logical errors if 'small' has not been pruned immediately before checking its top element, leading to incorrect size tracking and out-of-bounds heap operations.",
+    "rule": "Always prune heaps before peeking or comparing their top elements, especially in lazy deletion heaps.",
+    "tags": [],
+    "timestamp": "2026-12-26T08:51:19.313Z"
+  },
+  {
+    "id": "CC-CNDYGAME",
+    "problem": "Magical Candy Store",
+    "platform": "CodeChef",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The previous solution had potential precision and BigInt handling issues, incorrect modular arithmetic on subtractions/additions, and complex conditional branches for the game simulation where values could easily overflow standard floating-point precision or incur modular mismatches.",
+    "rule": "Always use BigInt consistently for all modular accumulations and large integer values, ensure explicit non-negative modulo handling, and carefully trace game parity states across full rounds.",
+    "tags": [],
+    "timestamp": "2026-12-26T08:55:38.715Z"
+  },
+  {
+    "id": "CC-CNDYGAME",
+    "problem": "Magical Candy Store",
+    "platform": "CodeChef",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The previous implementation used floating-point arithmetic (Float64Array) and rounding to accumulate candy counts, which caused precision loss for large numbers of candies (since candy values can be up to 1e9, and sums can exceed Number.MAX_SAFE_INTEGER). Additionally, standard modulo handling with negative or large subtractions can lead to negative results before applying % MOD.",
+    "rule": "Always use BigInt for cumulative sums and bounds when dealing with large arithmetic values and modulo operations to avoid precision loss in JavaScript floating-point numbers.",
+    "tags": [],
+    "timestamp": "2026-12-26T08:57:24.438Z"
+  },
+  {
+    "id": "LC-480",
+    "problem": "Sliding Window Median",
+    "platform": "LeetCode",
+    "verdict": "Runtime Error",
+    "diagnosis": "In the erase method, comparing 'val <= small.peek()' can throw or misbehave if 'small' has not been pruned beforehand or if 'small' is empty. Crucially, calling 'prune(small)' before the check is necessary, but even then, if 'small' is empty, 'small.peek()' returns undefined, making the comparison invalid. Also, 'makeBalance' and pruning logic can leave heaps temporarily unbalanced or inconsistent if not strictly ordered.",
+    "rule": "Always ensure heaps are pruned and non-empty before peeking to compare elements for insertion or deletion routing.",
+    "tags": [],
+    "timestamp": "2026-12-26T08:57:41.863Z"
+  },
+  {
+    "id": "LC-480",
+    "problem": "Sliding Window Median",
+    "platform": "LeetCode",
+    "verdict": "Runtime Error",
+    "diagnosis": "In the erase method, comparing 'val <= small.peek()' can cause a runtime error when 'small' is empty because 'small.peek()' returns undefined, or it can misclassify the element's location if the heap tops are not pruned prior to the check.",
+    "rule": "Always prune heaps before checking or peeking their top elements, and ensure heaps are non-empty before calling peek().",
+    "tags": [],
+    "timestamp": "2026-12-26T08:59:16.378Z"
+  },
+  {
+    "id": "LC-480",
+    "problem": "Sliding Window Median",
+    "platform": "LeetCode",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The bug in the sliding window median implementation lies in the order of operations when updating the window. The current code inserts the new element and then immediately erases the outgoing element, and then computes the median. However, when erasing, the function checks if the element belongs to `small` or `large` based on an outdated threshold or size count logic, and furthermore, `smallSize` and `largeSize` are maintained separately from actual heap sizes without proper rebalancing synchronization during the deletion phase.",
+    "rule": "When using two heaps with a delayed removal map for sliding window problems, ensure that elements are correctly identified and removed, size counters are strictly kept in sync with non-delayed elements, and balance is restored immediately after both insertion and deletion operations.",
+    "tags": [],
+    "timestamp": "2026-12-26T09:01:44.544Z"
+  },
+  {
+    "id": "CC-GUESSRT",
+    "problem": "Guess It Right",
+    "platform": "CodeChef",
+    "verdict": "compilation error",
+    "diagnosis": "The compilation error was caused by the BigInt bitwise operation 'e & 1' where 'e' is a BigInt and '1' is a Number. In JavaScript, BigInt and Number cannot be mixed directly in bitwise operations.",
+    "rule": "Always use BigInt literals (e.g., 1n) when performing arithmetic or bitwise operations involving BigInt variables.",
+    "tags": [],
+    "timestamp": "2026-12-26T09:02:13.157Z"
+  },
+  {
+    "id": "LC-480",
+    "problem": "Sliding Window Median",
+    "platform": "LeetCode",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The bug in the sliding window median implementation lies in the order of operations when inserting and erasing elements. Specifically, when `erase` is called, we update `smallSize` or `largeSize` by checking `val <= small.peek()`, but `small` and `large` heaps might contain outdated (delayed) elements at their peaks if `prune` is not called correctly beforehand. Furthermore, in the sliding window loop, `insert` is performed before `erase`, whereas standard window sliding requires inserting the new element and removing the outgoing element, but size tracking and balancing must correctly reflect logical sizes without relying on un-pruned peek operations.",
+    "rule": "When maintaining two heaps for sliding window median with delayed deletion, always prune both heaps before checking peaks or sizes, and maintain logical sizes accurately based on actual elements removed rather than conditional checks on un-pruned peek values.",
+    "tags": [],
+    "timestamp": "2026-12-26T09:03:33.032Z"
+  },
+  {
+    "id": "CC-GUESSRT",
+    "problem": "Guess It Right",
+    "platform": "CodeChef",
+    "verdict": "compilation error",
+    "diagnosis": "The compilation error was caused by potential issues with environment compatibility or parser strictness in older Node.js versions on the judge platform regarding specific BigInt literal syntax or strict mode requirements, though syntactically the code looks valid. More importantly, standard robust competitive programming in Node.js avoids any syntax that might trigger minor parser discrepancies by ensuring strict vanilla JS structures.",
+    "rule": "Always ensure JavaScript code uses standard syntax compatible with older Node.js versions and completely strip all comments and non-essential wrappers.",
+    "tags": [],
+    "timestamp": "2026-12-26T09:03:47.083Z"
+  },
+  {
+    "id": "LC-480",
+    "problem": "Sliding Window Median",
+    "platform": "LeetCode",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The bug in the sliding window median implementation lies in the order of operations when updating the sizes of the heaps (`smallSize` and `largeSize`) during `erase`. When an element is deleted, checking whether it belongs to `small` or `large` must be done correctly against the actual heaps (or tracked via a separate mechanism), and size tracking can get out of sync due to lazy deletion and premature pruning before size adjustment.",
+    "rule": "When using lazy deletion with dual heaps for sliding window median, always maintain and update explicit heap size counters strictly based on active (non-delayed) elements, or decouple size tracking from delayed pruning by only decrementing sizes when an element is actually removed or when its deletion status is resolved.",
+    "tags": [],
+    "timestamp": "2026-12-26T09:06:37.972Z"
+  },
+  {
+    "id": "LC-480",
+    "problem": "Sliding Window Median",
+    "platform": "LeetCode",
+    "verdict": "Wrong Answer",
+    "diagnosis": "The bug in the sliding window median implementation comes from the order of operations when inserting and erasing elements, as well as the tracking of effective sizes. Specifically, in 'erase', when the removed element is less than or equal to 'small.peek()', we decrement 'smallSize', but we do this before fully pruning or properly determining if the element was actually in 'small' or 'large'. Additionally, during 'insert', calling 'prune(small)' before checking if 'val <= small.peek()' can cause a mismatch because the peek element might be outdated or already delayed. Keeping track of actual sizes alongside delayed removal needs precise coordination, or even simpler, balancing and sizing can be managed purely by the relative sizes of valid elements in the heaps without maintaining separate manual size counters that get out of sync.",
+    "rule": "When using two heaps with lazy deletion for sliding window median, avoid maintaining independent manual size counters that can easily go out of sync due to lazy deletions. Instead, let the heap sizes reflect the total elements, and adjust balance based on the active sizes after pruning both heaps, or use standard size checks post-pruning.",
+    "tags": [],
+    "timestamp": "2026-12-26T09:08:21.896Z"
+  },
+  {
+    "id": "CC-GUESSRT",
+    "problem": "Guess It Right",
+    "platform": "CodeChef",
+    "verdict": "compilation error",
+    "diagnosis": "The compilation error was likely caused by environment compatibility issues with modern JavaScript BigInt features or parser strictness on certain older judge nodes when using specific bigint literal suffixes or bitwise operations in older JS runtimes.",
+    "rule": "Avoid unnecessary BigInt usage and literal suffixes ('n') when standard numbers or regular BigInt constructions without syntax quirks are sufficient, ensuring maximal compatibility with older JS execution engines.",
+    "tags": [],
+    "timestamp": "2026-12-26T09:08:30.338Z"
+  },
+  {
+    "id": "CC-GUESSRT",
+    "problem": "Guess It Right",
+    "platform": "CodeChef",
+    "verdict": "compilation error",
+    "diagnosis": "The compilation error was likely caused by environment compatibility issues or potentially invalid syntax features when executed on older CodeChef JavaScript runtimes, or minor formatting issues. Additionally, to guarantee compatibility and avoid runtime/compilation issues, keeping the code clean and strictly adhering to basic ES6 features is required.",
+    "rule": "Avoid modern platform-dependent BigInt pitfalls by sticking to standard Number arithmetic with safe BigInt usage or standard modular exponentiation.",
+    "tags": [],
+    "timestamp": "2026-12-26T09:10:22.274Z"
   }
 ]

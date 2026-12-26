@@ -233,6 +233,8 @@ function missingNumber(nums) {
 | [Make Almost Equal With Mod](https://codeforces.com/problemset/problem/1909/B) | `Codeforces` | `1200` | `makeAlmostEqualWithMod.js` | Key algorithmic application from Day 2026-12-24. |
 | [StORage room](https://codeforces.com/problemset/problem/1903/B) | `Codeforces` | `1200` | `storageRoom.js` | Key algorithmic application from Day 2026-12-24. |
 | [Friendly Arrays](https://codeforces.com/problemset/problem/1870/B) | `Codeforces` | `1200` | `friendlyArrays.js` | Key algorithmic application from Day 2026-12-24. |
+| [What's the Capital of France?](https://codeforces.com/problemset/problem/2261/B) | `Codeforces` | `1100` | `whatSTheCapitalOfFrance.js` | Key algorithmic application from Day 2026-12-25. |
+| [MEXOR](https://codeforces.com/problemset/problem/2245/C) | `Codeforces` | `1400` | `mexor2.js` | Key algorithmic application from Day 2026-12-25. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

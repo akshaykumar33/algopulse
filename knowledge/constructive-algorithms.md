@@ -579,6 +579,14 @@ function constructMatrix(n, m) {
 | [Ice Cream Balls](https://codeforces.com/problemset/problem/1862/D) | `Codeforces` | `1300` | `iceCreamBalls.js` | Key algorithmic application from Day 2026-12-24. |
 | [Equalize by Divide](https://codeforces.com/problemset/problem/1799/B) | `Codeforces` | `1200` | `equalizeByDivide.js` | Key algorithmic application from Day 2026-12-24. |
 | [Dora and Search](https://codeforces.com/problemset/problem/1793/C) | `Codeforces` | `1200` | `doraAndSearch.js` | Key algorithmic application from Day 2026-12-24. |
+| [Introduction to the Niche Internet](https://codeforces.com/problemset/problem/2284/B) | `Codeforces` | `1100` | `introductionToTheNicheInternet.js` | Key algorithmic application from Day 2026-12-25. |
+| [Backrooms Hill](https://codeforces.com/problemset/problem/2267/D) | `Codeforces` | `1400` | `backroomsHill2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Falling Concrete](https://codeforces.com/problemset/problem/2266/D) | `Codeforces` | `1400` | `fallingConcrete2.js` | Key algorithmic application from Day 2026-12-25. |
+| [MEXOR](https://codeforces.com/problemset/problem/2245/C) | `Codeforces` | `1400` | `mexor2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Stepan and Permutation](https://codeforces.com/problemset/problem/2244/C) | `Codeforces` | `1100` | `stepanAndPermutation.js` | Key algorithmic application from Day 2026-12-25. |
+| [Good times Good times](https://codeforces.com/problemset/problem/2241/B) | `Codeforces` | `1100` | `goodTimesGoodTimes.js` | Key algorithmic application from Day 2026-12-25. |
+| [Another Sorting Problem](https://codeforces.com/problemset/problem/2231/B) | `Codeforces` | `1100` | `anotherSortingProblem.js` | Key algorithmic application from Day 2026-12-25. |
+| [Mickey Mouse Constructive](https://codeforces.com/problemset/problem/2211/B) | `Codeforces` | `1100` | `mickeyMouseConstructive.js` | Key algorithmic application from Day 2026-12-25. |
 
 ---
 
