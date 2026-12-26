@@ -16,11 +16,36 @@ module.exports = {
     return Boolean(this.getKey());
   },
 
-  // Fallback ladder, one level down at a time; override with a comma list in the env.
+  // Fallback ladder, from latest GPT-6/5.x models down to 4.1/4o; override with a comma list in the env.
   fallbacks() {
     const own = env(this.fallbackEnv);
     if (own) return own.split(',').map((m) => m.trim()).filter(Boolean);
-    return ['gpt-4o', 'o3-mini', 'gpt-4.1-mini', 'gpt-5.1-chat-latest', 'gpt-3.5-turbo'];
+    return [
+      'gpt-6.3-astra',
+      'gpt-6.2-astra',
+      'gpt-6.2-sol',
+      'gpt-6.1-sol',
+      'gpt-6.1-terra',
+      'gpt-6-astra',
+      'gpt-6-sol',
+      'gpt-6-luna',
+      'gpt-5.6-sol',
+      'gpt-5.6-terra',
+      'gpt-5.6-luna',
+      'gpt-5.5-pro',
+      'gpt-5.5',
+      'gpt-5.4-pro',
+      'gpt-5.4',
+      'gpt-5.4-mini',
+      'gpt-5.4-nano',
+      'gpt-5.2-pro',
+      'gpt-5.2',
+      'gpt-5.1',
+      'gpt-4.1',
+      'gpt-4.1-mini',
+      'gpt-4o',
+      'gpt-4o-mini',
+    ];
   },
   fallbackEnv: 'OPENAI_FALLBACK_MODELS',
 
