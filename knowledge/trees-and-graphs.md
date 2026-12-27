@@ -365,6 +365,10 @@ function dfsIterative(start, adj, n) {
 | [Stepan and Permutation](https://codeforces.com/problemset/problem/2244/C) | `Codeforces` | `1100` | `stepanAndPermutation.js` | Key algorithmic application from Day 2026-12-25. |
 | [Good times Good times](https://codeforces.com/problemset/problem/2241/B) | `Codeforces` | `1100` | `goodTimesGoodTimes.js` | Key algorithmic application from Day 2026-12-25. |
 | [Huge Pile](https://codeforces.com/problemset/problem/2184/C) | `Codeforces` | `1100` | `hugePile2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Construct an Array (Easy Version)](https://codeforces.com/problemset/problem/2245/D1) | `Codeforces` | `1700` | `constructAnArrayEasyVersion.js` | Key algorithmic application from Day 2026-12-26. |
+| [Anya Loves Trees!](https://codeforces.com/problemset/problem/2244/F) | `Codeforces` | `1700` | `anyaLovesTrees.js` | Key algorithmic application from Day 2026-12-26. |
+| [Simons and Beating Peaks](https://codeforces.com/problemset/problem/2205/D) | `Codeforces` | `1700` | `simonsAndBeatingPeaks.js` | Key algorithmic application from Day 2026-12-26. |
+| [Abraham's Great Escape](https://codeforces.com/problemset/problem/2155/B) | `Codeforces` | `1100` | `abrahamSGreatEscape.js` | Key algorithmic application from Day 2026-12-26. |
 
 ---
 

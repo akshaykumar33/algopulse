@@ -575,6 +575,9 @@ function backtrack(index, currentSum, target, arr) {
 | [Prime Destruction](https://codeforces.com/problemset/problem/2266/E) | `Codeforces` | `1400` | `primeDestruction2.js` | Key algorithmic application from Day 2026-12-25. |
 | [Hypercarp and the Control Panel](https://codeforces.com/problemset/problem/2253/B) | `Codeforces` | `1100` | `hypercarpAndTheControlPanel.js` | Key algorithmic application from Day 2026-12-25. |
 | [Cyclists](https://codeforces.com/problemset/problem/2208/B) | `Codeforces` | `1100` | `cyclists.js` | Key algorithmic application from Day 2026-12-25. |
+| [Friendly Gifts](https://codeforces.com/problemset/problem/2236/E) | `Codeforces` | `1700` | `friendlyGifts.js` | Key algorithmic application from Day 2026-12-26. |
+| [Divisibility Game](https://codeforces.com/problemset/problem/2203/D) | `Codeforces` | `1700` | `divisibilityGame.js` | Key algorithmic application from Day 2026-12-26. |
+| [Make Connected](https://codeforces.com/problemset/problem/2161/B) | `Codeforces` | `1700` | `makeConnected.js` | Key algorithmic application from Day 2026-12-26. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
