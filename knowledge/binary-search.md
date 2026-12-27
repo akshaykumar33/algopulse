@@ -419,6 +419,11 @@ function lowerBound(arr, target) {
 | [Strong Password](https://codeforces.com/problemset/problem/1845/C) | `Codeforces` | `1400` | `strongPassword.js` | Key algorithmic application from Day 2026-12-24. |
 | [Almost Increasing Subsequence](https://codeforces.com/problemset/problem/1817/A) | `Codeforces` | `1500` | `almostIncreasingSubsequence.js` | Key algorithmic application from Day 2026-12-24. |
 | [Scoring Subsequences](https://codeforces.com/problemset/problem/1794/C) | `Codeforces` | `1300` | `scoringSubsequences.js` | Key algorithmic application from Day 2026-12-24. |
+| [Monster Game](https://codeforces.com/problemset/problem/2193/D) | `Codeforces` | `1100` | `monsterGame.js` | Key algorithmic application from Day 2026-12-25. |
+| [Huge Pile](https://codeforces.com/problemset/problem/2184/C) | `Codeforces` | `1100` | `hugePile2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Me When Median Problem](https://codeforces.com/problemset/problem/2229/D) | `Codeforces` | `1700` | `meWhenMedianProblem.js` | Key algorithmic application from Day 2026-12-26. |
+| [It Just Keeps Going Sideways](https://codeforces.com/problemset/problem/2227/F) | `Codeforces` | `1700` | `itJustKeepsGoingSideways.js` | Key algorithmic application from Day 2026-12-26. |
+| [Arithmetics Competition](https://codeforces.com/problemset/problem/2132/E) | `Codeforces` | `1700` | `arithmeticsCompetition.js` | Key algorithmic application from Day 2026-12-26. |
 
 ---
 
