@@ -587,6 +587,13 @@ function constructMatrix(n, m) {
 | [Good times Good times](https://codeforces.com/problemset/problem/2241/B) | `Codeforces` | `1100` | `goodTimesGoodTimes.js` | Key algorithmic application from Day 2026-12-25. |
 | [Another Sorting Problem](https://codeforces.com/problemset/problem/2231/B) | `Codeforces` | `1100` | `anotherSortingProblem.js` | Key algorithmic application from Day 2026-12-25. |
 | [Mickey Mouse Constructive](https://codeforces.com/problemset/problem/2211/B) | `Codeforces` | `1100` | `mickeyMouseConstructive.js` | Key algorithmic application from Day 2026-12-25. |
+| [Interval Mod](https://codeforces.com/problemset/problem/2215/A) | `Codeforces` | `1700` | `intervalMod.js` | Key algorithmic application from Day 2026-12-26. |
+| [Recollect Numbers](https://codeforces.com/problemset/problem/2201/B) | `Codeforces` | `1700` | `recollectNumbers.js` | Key algorithmic application from Day 2026-12-26. |
+| [Xmas or Hysteria](https://codeforces.com/problemset/problem/2178/D) | `Codeforces` | `1700` | `xmasOrHysteria.js` | Key algorithmic application from Day 2026-12-26. |
+| [Siga ta Kymata](https://codeforces.com/problemset/problem/2163/B) | `Codeforces` | `1700` | `sigaTaKymata.js` | Key algorithmic application from Day 2026-12-26. |
+| [Abraham's Great Escape](https://codeforces.com/problemset/problem/2155/B) | `Codeforces` | `1100` | `abrahamSGreatEscape.js` | Key algorithmic application from Day 2026-12-26. |
+| [Pathless](https://codeforces.com/problemset/problem/2130/B) | `Codeforces` | `1100` | `pathless.js` | Key algorithmic application from Day 2026-12-26. |
+| [Deque Process](https://codeforces.com/problemset/problem/2128/B) | `Codeforces` | `1100` | `dequeProcess.js` | Key algorithmic application from Day 2026-12-26. |
 
 ---
 

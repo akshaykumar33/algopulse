@@ -317,6 +317,9 @@ function sieve(maxN) {
 | [Prime Destruction](https://codeforces.com/problemset/problem/2266/E) | `Codeforces` | `1400` | `primeDestruction2.js` | Key algorithmic application from Day 2026-12-25. |
 | [Stepan and Permutation](https://codeforces.com/problemset/problem/2244/C) | `Codeforces` | `1100` | `stepanAndPermutation.js` | Key algorithmic application from Day 2026-12-25. |
 | [Blackslex and Number Theory](https://codeforces.com/problemset/problem/2179/C) | `Codeforces` | `1100` | `blackslexAndNumberTheory2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Elections in Saransk (easy version)](https://codeforces.com/problemset/problem/2236/F1) | `Codeforces` | `1700` | `electionsInSaranskEasyVersion.js` | Key algorithmic application from Day 2026-12-26. |
+| [Divisibility Game](https://codeforces.com/problemset/problem/2203/D) | `Codeforces` | `1700` | `divisibilityGame.js` | Key algorithmic application from Day 2026-12-26. |
+| [Make it Equal](https://codeforces.com/problemset/problem/2131/C) | `Codeforces` | `1100` | `makeItEqual2.js` | Key algorithmic application from Day 2026-12-26. |
 
 ---
 

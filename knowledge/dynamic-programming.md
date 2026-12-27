@@ -477,6 +477,14 @@ dp.fill(-1); // Memoization sentinel
 | [Dice Roll Sequence](https://codeforces.com/problemset/problem/2195/C) | `Codeforces` | `1100` | `diceRollSequence.js` | Key algorithmic application from Day 2026-12-25. |
 | [Huge Pile](https://codeforces.com/problemset/problem/2184/C) | `Codeforces` | `1100` | `hugePile2.js` | Key algorithmic application from Day 2026-12-25. |
 | [Unfair Game](https://codeforces.com/problemset/problem/2184/D) | `Codeforces` | `1600` | `unfairGame2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Anya Loves Trees!](https://codeforces.com/problemset/problem/2244/F) | `Codeforces` | `1700` | `anyaLovesTrees.js` | Key algorithmic application from Day 2026-12-26. |
+| [Friendly Gifts](https://codeforces.com/problemset/problem/2236/E) | `Codeforces` | `1700` | `friendlyGifts.js` | Key algorithmic application from Day 2026-12-26. |
+| [Good Schedule](https://codeforces.com/problemset/problem/2230/D) | `Codeforces` | `1700` | `goodSchedule.js` | Key algorithmic application from Day 2026-12-26. |
+| [It Just Keeps Going Sideways](https://codeforces.com/problemset/problem/2227/F) | `Codeforces` | `1700` | `itJustKeepsGoingSideways.js` | Key algorithmic application from Day 2026-12-26. |
+| [Interval Mod](https://codeforces.com/problemset/problem/2215/A) | `Codeforces` | `1700` | `intervalMod.js` | Key algorithmic application from Day 2026-12-26. |
+| [Simons and Beating Peaks](https://codeforces.com/problemset/problem/2205/D) | `Codeforces` | `1700` | `simonsAndBeatingPeaks.js` | Key algorithmic application from Day 2026-12-26. |
+| [Lost Civilization (Hard Version)](https://codeforces.com/problemset/problem/2201/A2) | `Codeforces` | `1700` | `lostCivilizationHardVersion.js` | Key algorithmic application from Day 2026-12-26. |
+| [Medical Parity](https://codeforces.com/problemset/problem/2181/M) | `Codeforces` | `1700` | `medicalParity.js` | Key algorithmic application from Day 2026-12-26. |
 
 ---
 

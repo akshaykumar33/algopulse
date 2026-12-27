@@ -1072,6 +1072,23 @@ for (const x of arr) {
 | [Dice Roll Sequence](https://codeforces.com/problemset/problem/2195/C) | `Codeforces` | `1100` | `diceRollSequence.js` | Key algorithmic application from Day 2026-12-25. |
 | [Drifting Away](https://codeforces.com/problemset/problem/2169/B) | `Codeforces` | `1100` | `driftingAway.js` | Key algorithmic application from Day 2026-12-25. |
 | [Distinct Elements](https://codeforces.com/problemset/problem/2160/B) | `Codeforces` | `1100` | `distinctElements2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Array Replacement](https://codeforces.com/problemset/problem/2252/D) | `Codeforces` | `1700` | `arrayReplacement.js` | Key algorithmic application from Day 2026-12-26. |
+| [Anya Loves Trees!](https://codeforces.com/problemset/problem/2244/F) | `Codeforces` | `1700` | `anyaLovesTrees.js` | Key algorithmic application from Day 2026-12-26. |
+| [A Bit Odd](https://codeforces.com/problemset/problem/2241/F) | `Codeforces` | `1700` | `aBitOdd.js` | Key algorithmic application from Day 2026-12-26. |
+| [Good Schedule](https://codeforces.com/problemset/problem/2230/D) | `Codeforces` | `1700` | `goodSchedule.js` | Key algorithmic application from Day 2026-12-26. |
+| [Me When Median Problem](https://codeforces.com/problemset/problem/2229/D) | `Codeforces` | `1700` | `meWhenMedianProblem.js` | Key algorithmic application from Day 2026-12-26. |
+| [It Just Keeps Going Sideways](https://codeforces.com/problemset/problem/2227/F) | `Codeforces` | `1700` | `itJustKeepsGoingSideways.js` | Key algorithmic application from Day 2026-12-26. |
+| [Interval Mod](https://codeforces.com/problemset/problem/2215/A) | `Codeforces` | `1700` | `intervalMod.js` | Key algorithmic application from Day 2026-12-26. |
+| [Simons and Beating Peaks](https://codeforces.com/problemset/problem/2205/D) | `Codeforces` | `1700` | `simonsAndBeatingPeaks.js` | Key algorithmic application from Day 2026-12-26. |
+| [Divisibility Game](https://codeforces.com/problemset/problem/2203/D) | `Codeforces` | `1700` | `divisibilityGame.js` | Key algorithmic application from Day 2026-12-26. |
+| [Xmas or Hysteria](https://codeforces.com/problemset/problem/2178/D) | `Codeforces` | `1700` | `xmasOrHysteria.js` | Key algorithmic application from Day 2026-12-26. |
+| [Siga ta Kymata](https://codeforces.com/problemset/problem/2163/B) | `Codeforces` | `1700` | `sigaTaKymata.js` | Key algorithmic application from Day 2026-12-26. |
+| [Division Versus Addition](https://codeforces.com/problemset/problem/2152/D) | `Codeforces` | `1700` | `divisionVersusAddition.js` | Key algorithmic application from Day 2026-12-26. |
+| [Game on Array](https://codeforces.com/problemset/problem/2147/D) | `Codeforces` | `1700` | `gameOnArray.js` | Key algorithmic application from Day 2026-12-26. |
+| [Merging the Sets](https://codeforces.com/problemset/problem/2146/B) | `Codeforces` | `1100` | `mergingTheSets.js` | Key algorithmic application from Day 2026-12-26. |
+| [Arithmetics Competition](https://codeforces.com/problemset/problem/2132/E) | `Codeforces` | `1700` | `arithmeticsCompetition.js` | Key algorithmic application from Day 2026-12-26. |
+| [Deque Process](https://codeforces.com/problemset/problem/2128/B) | `Codeforces` | `1100` | `dequeProcess.js` | Key algorithmic application from Day 2026-12-26. |
+| [I Will Definitely Make It](https://codeforces.com/problemset/problem/2126/C) | `Codeforces` | `1100` | `iWillDefinitelyMakeIt.js` | Key algorithmic application from Day 2026-12-26. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

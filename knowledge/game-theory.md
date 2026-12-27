@@ -129,6 +129,10 @@ function determineWinner(a, b, c) {
 | [Game with Reversing](https://codeforces.com/problemset/problem/1834/C) | `Codeforces` | `1200` | `gameWithReversing.js` | Key algorithmic application from Day 2026-12-24. |
 | [Remilia Plays Soku](https://codeforces.com/problemset/problem/2228/B) | `Codeforces` | `1100` | `remiliaPlaysSoku.js` | Key algorithmic application from Day 2026-12-25. |
 | [Cyclists](https://codeforces.com/problemset/problem/2208/B) | `Codeforces` | `1100` | `cyclists.js` | Key algorithmic application from Day 2026-12-25. |
+| [A Bit Odd](https://codeforces.com/problemset/problem/2241/F) | `Codeforces` | `1700` | `aBitOdd.js` | Key algorithmic application from Day 2026-12-26. |
+| [Divisibility Game](https://codeforces.com/problemset/problem/2203/D) | `Codeforces` | `1700` | `divisibilityGame.js` | Key algorithmic application from Day 2026-12-26. |
+| [Division Versus Addition](https://codeforces.com/problemset/problem/2152/D) | `Codeforces` | `1700` | `divisionVersusAddition.js` | Key algorithmic application from Day 2026-12-26. |
+| [Game on Array](https://codeforces.com/problemset/problem/2147/D) | `Codeforces` | `1700` | `gameOnArray.js` | Key algorithmic application from Day 2026-12-26. |
 
 ---
 

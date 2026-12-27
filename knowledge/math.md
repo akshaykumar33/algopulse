@@ -952,6 +952,16 @@ const safeProduct = BigInt(a) * BigInt(b);
 | [Unfair Game](https://codeforces.com/problemset/problem/2184/D) | `Codeforces` | `1600` | `unfairGame2.js` | Key algorithmic application from Day 2026-12-25. |
 | [Blackslex and Number Theory](https://codeforces.com/problemset/problem/2179/C) | `Codeforces` | `1100` | `blackslexAndNumberTheory2.js` | Key algorithmic application from Day 2026-12-25. |
 | [Distinct Elements](https://codeforces.com/problemset/problem/2160/B) | `Codeforces` | `1100` | `distinctElements2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Permutation Cuts](https://codeforces.com/problemset/problem/2249/B) | `Codeforces` | `1700` | `permutationCuts.js` | Key algorithmic application from Day 2026-12-26. |
+| [A Bit Odd](https://codeforces.com/problemset/problem/2241/F) | `Codeforces` | `1700` | `aBitOdd.js` | Key algorithmic application from Day 2026-12-26. |
+| [It Just Keeps Going Sideways](https://codeforces.com/problemset/problem/2227/F) | `Codeforces` | `1700` | `itJustKeepsGoingSideways.js` | Key algorithmic application from Day 2026-12-26. |
+| [Interval Mod](https://codeforces.com/problemset/problem/2215/A) | `Codeforces` | `1700` | `intervalMod.js` | Key algorithmic application from Day 2026-12-26. |
+| [Worldwide Playlist](https://codeforces.com/problemset/problem/2206/J) | `Codeforces` | `1700` | `worldwidePlaylist.js` | Key algorithmic application from Day 2026-12-26. |
+| [Xmas or Hysteria](https://codeforces.com/problemset/problem/2178/D) | `Codeforces` | `1700` | `xmasOrHysteria.js` | Key algorithmic application from Day 2026-12-26. |
+| [Siga ta Kymata](https://codeforces.com/problemset/problem/2163/B) | `Codeforces` | `1700` | `sigaTaKymata.js` | Key algorithmic application from Day 2026-12-26. |
+| [Division Versus Addition](https://codeforces.com/problemset/problem/2152/D) | `Codeforces` | `1700` | `divisionVersusAddition.js` | Key algorithmic application from Day 2026-12-26. |
+| [Grid Counting](https://codeforces.com/problemset/problem/2150/B) | `Codeforces` | `1700` | `gridCounting.js` | Key algorithmic application from Day 2026-12-26. |
+| [Make it Equal](https://codeforces.com/problemset/problem/2131/C) | `Codeforces` | `1100` | `makeItEqual2.js` | Key algorithmic application from Day 2026-12-26. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
