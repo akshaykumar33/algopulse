@@ -1,0 +1,1238 @@
+{
+  "date": "2026-12-30",
+  "day": 97,
+  "platforms": [
+    "Codeforces",
+    "LeetCode",
+    "CodeChef"
+  ],
+  "problems": [
+    {
+      "platform": "Codeforces",
+      "id": "2305D",
+      "contestId": 2305,
+      "index": "D",
+      "name": "Separate Lily Pads",
+      "rating": 1300,
+      "tags": [
+        "bitmasks",
+        "data structures",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2305/D",
+      "file": "separateLilyPads",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2305E",
+      "contestId": 2305,
+      "index": "E",
+      "name": "No Trace",
+      "rating": 1400,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "greedy",
+        "hashing",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2305/E",
+      "file": "noTrace",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2305F",
+      "contestId": 2305,
+      "index": "F",
+      "name": "Tour Guides",
+      "rating": 1600,
+      "tags": [
+        "data structures",
+        "dp",
+        "greedy",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2305/F",
+      "file": "tourGuides",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2305G1",
+      "contestId": 2305,
+      "index": "G1",
+      "name": "Leaf Fall and a Bird (Easy Version)",
+      "rating": 1700,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "greedy",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2305/G1",
+      "file": "leafFallAndABirdEasyVersion",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2303C",
+      "contestId": 2303,
+      "index": "C",
+      "name": "One-Step Shuffle",
+      "rating": 1300,
+      "tags": [
+        "dp"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2303/C",
+      "file": "oneStepShuffle",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2303D1",
+      "contestId": 2303,
+      "index": "D1",
+      "name": "Monkey on Trees (Easy Version)",
+      "rating": 1400,
+      "tags": [
+        "data structures",
+        "dp",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2303/D1",
+      "file": "monkeyOnTreesEasyVersion",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2302A",
+      "contestId": 2302,
+      "index": "A",
+      "name": "Ooowl",
+      "rating": 1100,
+      "tags": [
+        "binary search",
+        "greedy",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2302/A",
+      "file": "ooowl",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2302B",
+      "contestId": 2302,
+      "index": "B",
+      "name": "Monkey on Trees (Hard Version)",
+      "rating": 1700,
+      "tags": [
+        "dp",
+        "flows",
+        "graphs",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2302/B",
+      "file": "monkeyOnTreesHardVersion",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2301E",
+      "contestId": 2301,
+      "index": "E",
+      "name": "Mooclear War",
+      "rating": 1600,
+      "tags": [
+        "graphs",
+        "shortest paths"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2301/E",
+      "file": "mooclearWar",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2300C",
+      "contestId": 2300,
+      "index": "C",
+      "name": "Between Neighbors",
+      "rating": 1400,
+      "tags": [
+        "binary search",
+        "data structures",
+        "divide and conquer",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2300/C",
+      "file": "betweenNeighbors",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2300D",
+      "contestId": 2300,
+      "index": "D",
+      "name": "As for Me, I Like Myself Very Much",
+      "rating": 1500,
+      "tags": [
+        "combinatorics",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2300/D",
+      "file": "asForMeILikeMyselfVeryMuch",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2299A",
+      "contestId": 2299,
+      "index": "A",
+      "name": "Messy Candles",
+      "rating": 1400,
+      "tags": [
+        "data structures"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/A",
+      "file": "messyCandles",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2299I",
+      "contestId": 2299,
+      "index": "I",
+      "name": "The Hole Story",
+      "rating": 1700,
+      "tags": [
+        "geometry",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/I",
+      "file": "theHoleStory",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2299J",
+      "contestId": 2299,
+      "index": "J",
+      "name": "Ranking LLMs",
+      "rating": 1500,
+      "tags": [
+        "binary search",
+        "brute force",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/J",
+      "file": "rankingLlms",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2299L",
+      "contestId": 2299,
+      "index": "L",
+      "name": "Packing Hats",
+      "rating": 1600,
+      "tags": [
+        "data structures",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2299/L",
+      "file": "packingHats",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2297B",
+      "contestId": 2297,
+      "index": "B",
+      "name": "Cut by GCD",
+      "rating": 1100,
+      "tags": [
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/B",
+      "file": "cutByGcd",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2297C",
+      "contestId": 2297,
+      "index": "C",
+      "name": "MEX and XOR",
+      "rating": 1200,
+      "tags": [
+        "bitmasks",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/C",
+      "file": "mexAndXor",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2297D1",
+      "contestId": 2297,
+      "index": "D1",
+      "name": "Add and Protect (easy version)",
+      "rating": 1600,
+      "tags": [
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2297/D1",
+      "file": "addAndProtectEasyVersion",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1862C",
+      "contestId": 1862,
+      "index": "C",
+      "name": "Flower City Fence",
+      "rating": 1100,
+      "tags": [
+        "binary search",
+        "data structures",
+        "implementation",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1862/C",
+      "file": "flowerCityFence",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2296F",
+      "contestId": 2296,
+      "index": "F",
+      "name": "Final Answer",
+      "rating": 1500,
+      "tags": [
+        "games",
+        "math",
+        "probabilities"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2296/F",
+      "file": "finalAnswer",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2295D",
+      "contestId": 2295,
+      "index": "D",
+      "name": "Big Jumps",
+      "rating": 1100,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/D",
+      "file": "bigJumps",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "2295E",
+      "contestId": 2295,
+      "index": "E",
+      "name": "Division Path",
+      "rating": 1300,
+      "tags": [
+        "dp",
+        "graphs"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2295/E",
+      "file": "divisionPath",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1891B",
+      "contestId": 1891,
+      "index": "B",
+      "name": "Deja Vu",
+      "rating": 1100,
+      "tags": [
+        "brute force",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1891/B",
+      "file": "dejaVu",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1889B",
+      "contestId": 1889,
+      "index": "B",
+      "name": "Doremy's Connecting Plan",
+      "rating": 1700,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1889/B",
+      "file": "doremySConnectingPlan",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1884B",
+      "contestId": 1884,
+      "index": "B",
+      "name": "Haunted House",
+      "rating": 1100,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1884/B",
+      "file": "hauntedHouse",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1884C",
+      "contestId": 1884,
+      "index": "C",
+      "name": "Medium Design",
+      "rating": 1700,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dp",
+        "greedy",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1884/C",
+      "file": "mediumDesign",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1882C",
+      "contestId": 1882,
+      "index": "C",
+      "name": "Card Game",
+      "rating": 1500,
+      "tags": [
+        "brute force",
+        "greedy"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1882/C",
+      "file": "cardGame3",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1873H",
+      "contestId": 1873,
+      "index": "H",
+      "name": "Mad City",
+      "rating": 1700,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "games",
+        "graphs",
+        "shortest paths",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1873/H",
+      "file": "madCity",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1869B",
+      "contestId": 1869,
+      "index": "B",
+      "name": "2D Traveling",
+      "rating": 1100,
+      "tags": [
+        "geometry",
+        "math",
+        "shortest paths",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1869/B",
+      "file": "p2dTraveling",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1868B1",
+      "contestId": 1868,
+      "index": "B1",
+      "name": "Candy Party (Easy Version)",
+      "rating": 1700,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms",
+        "graphs",
+        "greedy",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1868/B1",
+      "file": "candyPartyEasyVersion",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1864B",
+      "contestId": 1864,
+      "index": "B",
+      "name": "Swap and Reverse",
+      "rating": 1100,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1864/B",
+      "file": "swapAndReverse",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1863B",
+      "contestId": 1863,
+      "index": "B",
+      "name": "Split Sort",
+      "rating": 1100,
+      "tags": [
+        "greedy",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1863/B",
+      "file": "splitSort",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "Codeforces",
+      "id": "1863C",
+      "contestId": 1863,
+      "index": "C",
+      "name": "MEX Repetition",
+      "rating": 1100,
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1863/C",
+      "file": "mexRepetition",
+      "template": "codeforces.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1184",
+      "frontendId": 1184,
+      "name": "Distance Between Bus Stops",
+      "slug": "distance-between-bus-stops",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/distance-between-bus-stops/",
+      "file": "distanceBetweenBusStops",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1185",
+      "frontendId": 1185,
+      "name": "Day of the Week",
+      "slug": "day-of-the-week",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/day-of-the-week/",
+      "file": "dayOfTheWeek",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1189",
+      "frontendId": 1189,
+      "name": "Maximum Number of Balloons",
+      "slug": "maximum-number-of-balloons",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/maximum-number-of-balloons/",
+      "file": "maximumNumberOfBalloons",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1192",
+      "frontendId": 1192,
+      "name": "Critical Connections in a Network",
+      "slug": "critical-connections-in-a-network",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/critical-connections-in-a-network/",
+      "file": "criticalConnectionsInANetwork",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1207",
+      "frontendId": 1207,
+      "name": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "file": "uniqueNumberOfOccurrences",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1210",
+      "frontendId": 1210,
+      "name": "Minimum Moves to Reach Target with Rotations",
+      "slug": "minimum-moves-to-reach-target-with-rotations",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/minimum-moves-to-reach-target-with-rotations/",
+      "file": "minimumMovesToReachTargetWithRotations",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1217",
+      "frontendId": 1217,
+      "name": "Minimum Cost to Move Chips to The Same Position",
+      "slug": "minimum-cost-to-move-chips-to-the-same-position",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position/",
+      "file": "minimumCostToMoveChipsToTheSamePosition",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1221",
+      "frontendId": 1221,
+      "name": "Split a String in Balanced Strings",
+      "slug": "split-a-string-in-balanced-strings",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/split-a-string-in-balanced-strings/",
+      "file": "splitAStringInBalancedStrings",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1224",
+      "frontendId": 1224,
+      "name": "Maximum Equal Frequency",
+      "slug": "maximum-equal-frequency",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/maximum-equal-frequency/",
+      "file": "maximumEqualFrequency",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1235",
+      "frontendId": 1235,
+      "name": "Maximum Profit in Job Scheduling",
+      "slug": "maximum-profit-in-job-scheduling",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/maximum-profit-in-job-scheduling/",
+      "file": "maximumProfitInJobScheduling",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1252",
+      "frontendId": 1252,
+      "name": "Cells with Odd Values in a Matrix",
+      "slug": "cells-with-odd-values-in-a-matrix",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/cells-with-odd-values-in-a-matrix/",
+      "file": "cellsWithOddValuesInAMatrix",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1275",
+      "frontendId": 1275,
+      "name": "Find Winner on a Tic Tac Toe Game",
+      "slug": "find-winner-on-a-tic-tac-toe-game",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/",
+      "file": "findWinnerOnATicTacToeGame",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1278",
+      "frontendId": 1278,
+      "name": "Palindrome Partitioning III",
+      "slug": "palindrome-partitioning-iii",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/palindrome-partitioning-iii/",
+      "file": "palindromePartitioningIii",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1281",
+      "frontendId": 1281,
+      "name": "Subtract the Product and Sum of Digits of an Integer",
+      "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
+      "file": "subtractTheProductAndSumOfDigitsOfAnInteger",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1290",
+      "frontendId": 1290,
+      "name": "Convert Binary Number in a Linked List to Integer",
+      "slug": "convert-binary-number-in-a-linked-list-to-integer",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/",
+      "file": "convertBinaryNumberInALinkedListToInteger",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1295",
+      "frontendId": 1295,
+      "name": "Find Numbers with Even Number of Digits",
+      "slug": "find-numbers-with-even-number-of-digits",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/find-numbers-with-even-number-of-digits/",
+      "file": "findNumbersWithEvenNumberOfDigits",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1299",
+      "frontendId": 1299,
+      "name": "Replace Elements with Greatest Element on Right Side",
+      "slug": "replace-elements-with-greatest-element-on-right-side",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/",
+      "file": "replaceElementsWithGreatestElementOnRightSide",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1304",
+      "frontendId": 1304,
+      "name": "Find N Unique Integers Sum up to Zero",
+      "slug": "find-n-unique-integers-sum-up-to-zero",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero/",
+      "file": "findNUniqueIntegersSumUpToZero",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1307",
+      "frontendId": 1307,
+      "name": "Verbal Arithmetic Puzzle",
+      "slug": "verbal-arithmetic-puzzle",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/verbal-arithmetic-puzzle/",
+      "file": "verbalArithmeticPuzzle",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1309",
+      "frontendId": 1309,
+      "name": "Decrypt String from Alphabet to Integer Mapping",
+      "slug": "decrypt-string-from-alphabet-to-integer-mapping",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/decrypt-string-from-alphabet-to-integer-mapping/",
+      "file": "decryptStringFromAlphabetToIntegerMapping",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1317",
+      "frontendId": 1317,
+      "name": "Convert Integer to the Sum of Two No-Zero Integers",
+      "slug": "convert-integer-to-the-sum-of-two-no-zero-integers",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/",
+      "file": "convertIntegerToTheSumOfTwoNoZeroIntegers",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1323",
+      "frontendId": 1323,
+      "name": "Maximum 69 Number",
+      "slug": "maximum-69-number",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/maximum-69-number/",
+      "file": "maximum69Number",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1330",
+      "frontendId": 1330,
+      "name": "Reverse Subarray To Maximize Array Value",
+      "slug": "reverse-subarray-to-maximize-array-value",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/reverse-subarray-to-maximize-array-value/",
+      "file": "reverseSubarrayToMaximizeArrayValue",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1331",
+      "frontendId": 1331,
+      "name": "Rank Transform of an Array",
+      "slug": "rank-transform-of-an-array",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/rank-transform-of-an-array/",
+      "file": "rankTransformOfAnArray",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1332",
+      "frontendId": 1332,
+      "name": "Remove Palindromic Subsequences",
+      "slug": "remove-palindromic-subsequences",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/remove-palindromic-subsequences/",
+      "file": "removePalindromicSubsequences",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1356",
+      "frontendId": 1356,
+      "name": "Sort Integers by The Number of 1 Bits",
+      "slug": "sort-integers-by-the-number-of-1-bits",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/sort-integers-by-the-number-of-1-bits/",
+      "file": "sortIntegersByTheNumberOf1Bits",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1360",
+      "frontendId": 1360,
+      "name": "Number of Days Between Two Dates",
+      "slug": "number-of-days-between-two-dates",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/number-of-days-between-two-dates/",
+      "file": "numberOfDaysBetweenTwoDates",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1368",
+      "frontendId": 1368,
+      "name": "Minimum Cost to Make at Least One Valid Path in a Grid",
+      "slug": "minimum-cost-to-make-at-least-one-valid-path-in-a-grid",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/",
+      "file": "minimumCostToMakeAtLeastOneValidPathInAGrid",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1370",
+      "frontendId": 1370,
+      "name": "Increasing Decreasing String",
+      "slug": "increasing-decreasing-string",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/increasing-decreasing-string/",
+      "file": "increasingDecreasingString",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1374",
+      "frontendId": 1374,
+      "name": "Generate a String With Characters That Have Odd Counts",
+      "slug": "generate-a-string-with-characters-that-have-odd-counts",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/generate-a-string-with-characters-that-have-odd-counts/",
+      "file": "generateAStringWithCharactersThatHaveOddCounts",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1380",
+      "frontendId": 1380,
+      "name": "Lucky Numbers in a Matrix",
+      "slug": "lucky-numbers-in-a-matrix",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/lucky-numbers-in-a-matrix/",
+      "file": "luckyNumbersInAMatrix",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1385",
+      "frontendId": 1385,
+      "name": "Find the Distance Value Between Two Arrays",
+      "slug": "find-the-distance-value-between-two-arrays",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/find-the-distance-value-between-two-arrays/",
+      "file": "findTheDistanceValueBetweenTwoArrays",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "LeetCode",
+      "id": "LC-1399",
+      "frontendId": 1399,
+      "name": "Count Largest Group",
+      "slug": "count-largest-group",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/count-largest-group/",
+      "file": "countLargestGroup",
+      "template": "leetcode.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHSIGN",
+      "code": "CHSIGN",
+      "name": "Change the Signs",
+      "rating": 2107,
+      "url": "https://www.codechef.com/problems/CHSIGN",
+      "file": "changeTheSigns",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-A6",
+      "code": "A6",
+      "name": "Some More Homework",
+      "rating": 2109,
+      "url": "https://www.codechef.com/problems/A6",
+      "file": "someMoreHomework",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-FLYMODE",
+      "code": "FLYMODE",
+      "name": "Fly height mode",
+      "rating": 2109,
+      "url": "https://www.codechef.com/problems/FLYMODE",
+      "file": "flyHeightMode",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-EVIPRO",
+      "code": "EVIPRO",
+      "name": "The Evil Professor",
+      "rating": 2112,
+      "url": "https://www.codechef.com/problems/EVIPRO",
+      "file": "theEvilProfessor",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-REBXOR",
+      "code": "REBXOR",
+      "name": "Nikitosh and xor",
+      "rating": 2160,
+      "url": "https://www.codechef.com/problems/REBXOR",
+      "file": "nikitoshAndXor",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-LEPAINT",
+      "code": "LEPAINT",
+      "name": "Little Elephant and Painting",
+      "rating": 2114,
+      "url": "https://www.codechef.com/problems/LEPAINT",
+      "file": "littleElephantAndPainting",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-PCJ18D",
+      "code": "PCJ18D",
+      "name": "Chef and Cookies",
+      "rating": 2114,
+      "url": "https://www.codechef.com/problems/PCJ18D",
+      "file": "chefAndCookies",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CARDSHUF",
+      "code": "CARDSHUF",
+      "name": "Card Shuffle",
+      "rating": 2115,
+      "url": "https://www.codechef.com/problems/CARDSHUF",
+      "file": "cardShuffle",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CANDYGAM",
+      "code": "CANDYGAM",
+      "name": "Candy Collecting Game",
+      "rating": 2115,
+      "url": "https://www.codechef.com/problems/CANDYGAM",
+      "file": "candyCollectingGame",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-MOU1H",
+      "code": "MOU1H",
+      "name": "Mountain Holidays",
+      "rating": 2116,
+      "url": "https://www.codechef.com/problems/MOU1H",
+      "file": "mountainHolidays",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-FLOORI4",
+      "code": "FLOORI4",
+      "name": "Flooring",
+      "rating": 2116,
+      "url": "https://www.codechef.com/problems/FLOORI4",
+      "file": "flooring",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-SURCHESS",
+      "code": "SURCHESS",
+      "name": "Chef and Surprise Chessboard",
+      "rating": 2116,
+      "url": "https://www.codechef.com/problems/SURCHESS",
+      "file": "chefAndSurpriseChessboard",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-GMEDIAN",
+      "code": "GMEDIAN",
+      "name": "Good Median",
+      "rating": 2116,
+      "url": "https://www.codechef.com/problems/GMEDIAN",
+      "file": "goodMedian",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-BULBS",
+      "code": "BULBS",
+      "name": "Bulbs and Wires",
+      "rating": 2116,
+      "url": "https://www.codechef.com/problems/BULBS",
+      "file": "bulbsAndWires",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-COUPON",
+      "code": "COUPON",
+      "name": "Online Shopping",
+      "rating": 2117,
+      "url": "https://www.codechef.com/problems/COUPON",
+      "file": "onlineShopping",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-A3",
+      "code": "A3",
+      "name": "The Guessing Game",
+      "rating": 2120,
+      "url": "https://www.codechef.com/problems/A3",
+      "file": "theGuessingGame",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHEFWORD",
+      "code": "CHEFWORD",
+      "name": "Chef and Words",
+      "rating": 2121,
+      "url": "https://www.codechef.com/problems/CHEFWORD",
+      "file": "chefAndWords",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-UGLYF",
+      "code": "UGLYF",
+      "name": "Sherlock and the Ugly Flower",
+      "rating": 2121,
+      "url": "https://www.codechef.com/problems/UGLYF",
+      "file": "sherlockAndTheUglyFlower",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-COALSCAM",
+      "code": "COALSCAM",
+      "name": "Coal Scam",
+      "rating": 2124,
+      "url": "https://www.codechef.com/problems/COALSCAM",
+      "file": "coalScam",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-QSET",
+      "code": "QSET",
+      "name": "Queries on the String",
+      "rating": 2125,
+      "url": "https://www.codechef.com/problems/QSET",
+      "file": "queriesOnTheString",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-USF",
+      "code": "USF",
+      "name": "Useful Number",
+      "rating": 2126,
+      "url": "https://www.codechef.com/problems/USF",
+      "file": "usefulNumber",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHEFCCYL",
+      "code": "CHEFCCYL",
+      "name": "Chef and Cycled Cycles",
+      "rating": 2127,
+      "url": "https://www.codechef.com/problems/CHEFCCYL",
+      "file": "chefAndCycledCycles",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHEFSSET",
+      "code": "CHEFSSET",
+      "name": "Chef and Square Set",
+      "rating": 2162,
+      "url": "https://www.codechef.com/problems/CHEFSSET",
+      "file": "chefAndSquareSet",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-KPATHQRY",
+      "code": "KPATHQRY",
+      "name": "K Path Query",
+      "rating": 2147,
+      "url": "https://www.codechef.com/problems/KPATHQRY",
+      "file": "kPathQuery",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-VRTXCOVR",
+      "code": "VRTXCOVR",
+      "name": "Vertex Cover",
+      "rating": 2150,
+      "url": "https://www.codechef.com/problems/VRTXCOVR",
+      "file": "vertexCover",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-BLREDSET",
+      "code": "BLREDSET",
+      "name": "Black and Red vertices of Tree",
+      "rating": 2150,
+      "url": "https://www.codechef.com/problems/BLREDSET",
+      "file": "blackAndRedVerticesOfTree",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-JABO",
+      "code": "JABO",
+      "name": "Jam Board",
+      "rating": 2151,
+      "url": "https://www.codechef.com/problems/JABO",
+      "file": "jamBoard",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CORRCHK",
+      "code": "CORRCHK",
+      "name": "Statements Checking",
+      "rating": 2151,
+      "url": "https://www.codechef.com/problems/CORRCHK",
+      "file": "statementsChecking",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-SMARKET",
+      "code": "SMARKET",
+      "name": "Stable market",
+      "rating": 2151,
+      "url": "https://www.codechef.com/problems/SMARKET",
+      "file": "stableMarket",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-MEXUM",
+      "code": "MEXUM",
+      "name": "Positive Mex",
+      "rating": 2153,
+      "url": "https://www.codechef.com/problems/MEXUM",
+      "file": "positiveMex",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-SUBMEXS",
+      "code": "SUBMEXS",
+      "name": "Chef and Subtree MEXs",
+      "rating": 2158,
+      "url": "https://www.codechef.com/problems/SUBMEXS",
+      "file": "chefAndSubtreeMexs",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-A7",
+      "code": "A7",
+      "name": "A Christmas Pizza Puzzle",
+      "rating": 2159,
+      "url": "https://www.codechef.com/problems/A7",
+      "file": "aChristmasPizzaPuzzle",
+      "template": "codechef.js"
+    },
+    {
+      "platform": "CodeChef",
+      "id": "CC-CHFRAN",
+      "code": "CHFRAN",
+      "name": "Chefina and Ranges",
+      "rating": 2159,
+      "url": "https://www.codechef.com/problems/CHFRAN",
+      "file": "chefinaAndRanges",
+      "template": "codechef.js"
+    }
+  ]
+}
