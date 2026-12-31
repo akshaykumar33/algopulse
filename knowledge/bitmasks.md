@@ -235,6 +235,24 @@ function missingNumber(nums) {
 | [Friendly Arrays](https://codeforces.com/problemset/problem/1870/B) | `Codeforces` | `1200` | `friendlyArrays.js` | Key algorithmic application from Day 2026-12-24. |
 | [What's the Capital of France?](https://codeforces.com/problemset/problem/2261/B) | `Codeforces` | `1100` | `whatSTheCapitalOfFrance.js` | Key algorithmic application from Day 2026-12-25. |
 | [MEXOR](https://codeforces.com/problemset/problem/2245/C) | `Codeforces` | `1400` | `mexor2.js` | Key algorithmic application from Day 2026-12-25. |
+| [Count Good Numbers](https://codeforces.com/problemset/problem/2125/C) | `Codeforces` | `1100` | `countGoodNumbers2.js` | Key algorithmic application from Day 2026-12-27. |
+| [XOR and Triangle](https://codeforces.com/problemset/problem/2074/C) | `Codeforces` | `1100` | `xorAndTriangle.js` | Key algorithmic application from Day 2026-12-27. |
+| [Goodbye, Banker Life](https://codeforces.com/problemset/problem/2072/F) | `Codeforces` | `1700` | `goodbyeBankerLife.js` | Key algorithmic application from Day 2026-12-27. |
+| [Blush](https://codeforces.com/problemset/problem/2292/E) | `Codeforces` | `1600` | `blush.js` | Key algorithmic application from Day 2026-12-28. |
+| [Firefly's Queries](https://codeforces.com/problemset/problem/2009/F) | `Codeforces` | `1700` | `fireflySQueries.js` | Key algorithmic application from Day 2026-12-28. |
+| [Fun Game](https://codeforces.com/problemset/problem/1994/B) | `Codeforces` | `1100` | `funGame.js` | Key algorithmic application from Day 2026-12-28. |
+| [Drama](https://codeforces.com/problemset/problem/2294/D) | `Codeforces` | `1700` | `drama.js` | Key algorithmic application from Day 2026-12-29. |
+| [A BIT of a Construction](https://codeforces.com/problemset/problem/1957/B) | `Codeforces` | `1100` | `aBitOfAConstruction.js` | Key algorithmic application from Day 2026-12-29. |
+| [Equal XOR](https://codeforces.com/problemset/problem/1944/B) | `Codeforces` | `1100` | `equalXor.js` | Key algorithmic application from Day 2026-12-29. |
+| [Maximum And Queries (easy version)](https://codeforces.com/problemset/problem/1903/D1) | `Codeforces` | `1700` | `maximumAndQueriesEasyVersion.js` | Key algorithmic application from Day 2026-12-29. |
+| [Separate Lily Pads](https://codeforces.com/problemset/problem/2305/D) | `Codeforces` | `1300` | `separateLilyPads.js` | Key algorithmic application from Day 2026-12-30. |
+| [MEX and XOR](https://codeforces.com/problemset/problem/2297/C) | `Codeforces` | `1200` | `mexAndXor.js` | Key algorithmic application from Day 2026-12-30. |
+| [Big Jumps](https://codeforces.com/problemset/problem/2295/D) | `Codeforces` | `1100` | `bigJumps.js` | Key algorithmic application from Day 2026-12-30. |
+| [Candy Party (Easy Version)](https://codeforces.com/problemset/problem/1868/B1) | `Codeforces` | `1700` | `candyPartyEasyVersion.js` | Key algorithmic application from Day 2026-12-30. |
+| [Tenzing and Books](https://codeforces.com/problemset/problem/1842/B) | `Codeforces` | `1100` | `tenzingAndBooks.js` | Key algorithmic application from Day 2026-12-31. |
+| [Binary Cafe](https://codeforces.com/problemset/problem/1840/B) | `Codeforces` | `1100` | `binaryCafe.js` | Key algorithmic application from Day 2026-12-31. |
+| [Subsequence Addition (Hard Version)](https://codeforces.com/problemset/problem/1807/G2) | `Codeforces` | `1100` | `subsequenceAdditionHardVersion.js` | Key algorithmic application from Day 2026-12-31. |
+| [Fixed Prefix Permutations](https://codeforces.com/problemset/problem/1792/D) | `Codeforces` | `1700` | `fixedPrefixPermutations.js` | Key algorithmic application from Day 2026-12-31. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns

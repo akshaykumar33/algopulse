@@ -133,6 +133,16 @@ function determineWinner(a, b, c) {
 | [Divisibility Game](https://codeforces.com/problemset/problem/2203/D) | `Codeforces` | `1700` | `divisibilityGame.js` | Key algorithmic application from Day 2026-12-26. |
 | [Division Versus Addition](https://codeforces.com/problemset/problem/2152/D) | `Codeforces` | `1700` | `divisionVersusAddition.js` | Key algorithmic application from Day 2026-12-26. |
 | [Game on Array](https://codeforces.com/problemset/problem/2147/D) | `Codeforces` | `1700` | `gameOnArray.js` | Key algorithmic application from Day 2026-12-26. |
+| [Apples in Boxes](https://codeforces.com/problemset/problem/2107/B) | `Codeforces` | `1100` | `applesInBoxes.js` | Key algorithmic application from Day 2026-12-27. |
+| [Unexpected Precipitation](https://codeforces.com/problemset/problem/2292/D) | `Codeforces` | `1200` | `unexpectedPrecipitation.js` | Key algorithmic application from Day 2026-12-28. |
+| [Avalanche](https://codeforces.com/problemset/problem/2290/E) | `Codeforces` | `1300` | `avalanche.js` | Key algorithmic application from Day 2026-12-28. |
+| [A TRUE Battle](https://codeforces.com/problemset/problem/2030/C) | `Codeforces` | `1100` | `aTrueBattle.js` | Key algorithmic application from Day 2026-12-28. |
+| [Replacement](https://codeforces.com/problemset/problem/2029/B) | `Codeforces` | `1100` | `replacement2.js` | Key algorithmic application from Day 2026-12-28. |
+| [Splitting Items](https://codeforces.com/problemset/problem/2004/C) | `Codeforces` | `1100` | `splittingItems.js` | Key algorithmic application from Day 2026-12-28. |
+| [Game on Tree (Medium)](https://codeforces.com/problemset/problem/1970/C2) | `Codeforces` | `1700` | `gameOnTreeMedium.js` | Key algorithmic application from Day 2026-12-29. |
+| [Permutation Game](https://codeforces.com/problemset/problem/1968/D) | `Codeforces` | `1300` | `permutationGame2.js` | Key algorithmic application from Day 2026-12-29. |
+| [Final Answer](https://codeforces.com/problemset/problem/2296/F) | `Codeforces` | `1500` | `finalAnswer.js` | Key algorithmic application from Day 2026-12-30. |
+| [Mad City](https://codeforces.com/problemset/problem/1873/H) | `Codeforces` | `1700` | `madCity.js` | Key algorithmic application from Day 2026-12-30. |
 
 ---
 

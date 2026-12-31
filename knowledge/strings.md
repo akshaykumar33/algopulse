@@ -279,6 +279,19 @@ function isPalindrome(s) {
 | [Diverse String](https://codeforces.com/problemset/problem/2285/B) | `Codeforces` | `1100` | `diverseString.js` | Key algorithmic application from Day 2026-12-25. |
 | [Always Changing](https://codeforces.com/problemset/problem/2252/B) | `Codeforces` | `1100` | `alwaysChanging.js` | Key algorithmic application from Day 2026-12-25. |
 | [Medical Parity](https://codeforces.com/problemset/problem/2181/M) | `Codeforces` | `1700` | `medicalParity.js` | Key algorithmic application from Day 2026-12-26. |
+| [Unpleasant Strings](https://codeforces.com/problemset/problem/2104/E) | `Codeforces` | `1700` | `unpleasantStrings.js` | Key algorithmic application from Day 2026-12-27. |
+| [Tung Tung Sahur](https://codeforces.com/problemset/problem/2094/D) | `Codeforces` | `1100` | `tungTungSahur.js` | Key algorithmic application from Day 2026-12-27. |
+| [Even String](https://codeforces.com/problemset/problem/2086/D) | `Codeforces` | `1700` | `evenString.js` | Key algorithmic application from Day 2026-12-27. |
+| [Letters Down](https://codeforces.com/problemset/problem/2290/D) | `Codeforces` | `1100` | `lettersDown.js` | Key algorithmic application from Day 2026-12-28. |
+| [Replacement](https://codeforces.com/problemset/problem/2029/B) | `Codeforces` | `1100` | `replacement2.js` | Key algorithmic application from Day 2026-12-28. |
+| [Slavic's Exam](https://codeforces.com/problemset/problem/1999/D) | `Codeforces` | `1100` | `slavicSExam.js` | Key algorithmic application from Day 2026-12-28. |
+| [Binary Cut](https://codeforces.com/problemset/problem/1971/D) | `Codeforces` | `1100` | `binaryCut.js` | Key algorithmic application from Day 2026-12-29. |
+| [Erase First or Second Letter](https://codeforces.com/problemset/problem/1917/B) | `Codeforces` | `1100` | `eraseFirstOrSecondLetter.js` | Key algorithmic application from Day 2026-12-29. |
+| [Largest Subsequence](https://codeforces.com/problemset/problem/1905/C) | `Codeforces` | `1400` | `largestSubsequence2.js` | Key algorithmic application from Day 2026-12-29. |
+| [Ooowl](https://codeforces.com/problemset/problem/2302/A) | `Codeforces` | `1100` | `ooowl.js` | Key algorithmic application from Day 2026-12-30. |
+| [Swap and Reverse](https://codeforces.com/problemset/problem/1864/B) | `Codeforces` | `1100` | `swapAndReverse.js` | Key algorithmic application from Day 2026-12-30. |
+| [JoJo's Incredible Adventures](https://codeforces.com/problemset/problem/1820/B) | `Codeforces` | `1100` | `jojoSIncredibleAdventures.js` | Key algorithmic application from Day 2026-12-31. |
+| [Double Lexicographically Minimum](https://codeforces.com/problemset/problem/1799/C) | `Codeforces` | `1700` | `doubleLexicographicallyMinimum.js` | Key algorithmic application from Day 2026-12-31. |
 
 
 ## 7. Common Pitfalls & Anti-Patterns
