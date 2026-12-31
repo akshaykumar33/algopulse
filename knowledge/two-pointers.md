@@ -273,6 +273,25 @@ for (let right = 0; right < arr.length; right++) {
 | [Monster Game](https://codeforces.com/problemset/problem/2193/D) | `Codeforces` | `1100` | `monsterGame.js` | Key algorithmic application from Day 2026-12-25. |
 | [OutOfMemoryError](https://codeforces.com/problemset/problem/2185/D) | `Codeforces` | `1100` | `outofmemoryerror.js` | Key algorithmic application from Day 2026-12-25. |
 | [Deque Process](https://codeforces.com/problemset/problem/2128/B) | `Codeforces` | `1100` | `dequeProcess.js` | Key algorithmic application from Day 2026-12-26. |
+| [Make a Palindrome](https://codeforces.com/problemset/problem/2124/D) | `Codeforces` | `1700` | `makeAPalindrome.js` | Key algorithmic application from Day 2026-12-27. |
+| [Tung Tung Sahur](https://codeforces.com/problemset/problem/2094/D) | `Codeforces` | `1100` | `tungTungSahur.js` | Key algorithmic application from Day 2026-12-27. |
+| [Problem from Yuzhnouralsk](https://codeforces.com/problemset/problem/2289/D) | `Codeforces` | `1700` | `problemFromYuzhnouralsk.js` | Key algorithmic application from Day 2026-12-28. |
+| [Satori Komeiji and the Metro](https://codeforces.com/problemset/problem/2287/B) | `Codeforces` | `1700` | `satoriKomeijiAndTheMetro.js` | Key algorithmic application from Day 2026-12-28. |
+| [The Endspeaker (Easy Version)](https://codeforces.com/problemset/problem/2027/D1) | `Codeforces` | `1700` | `theEndspeakerEasyVersion.js` | Key algorithmic application from Day 2026-12-28. |
+| [Make Three Regions](https://codeforces.com/problemset/problem/1997/B) | `Codeforces` | `1100` | `makeThreeRegions.js` | Key algorithmic application from Day 2026-12-28. |
+| [Bouquet (Easy Version)](https://codeforces.com/problemset/problem/1995/B1) | `Codeforces` | `1100` | `bouquetEasyVersion.js` | Key algorithmic application from Day 2026-12-28. |
+| [Bouquet (Hard Version)](https://codeforces.com/problemset/problem/1995/B2) | `Codeforces` | `1700` | `bouquetHardVersion.js` | Key algorithmic application from Day 2026-12-28. |
+| [Suitable Pairs](https://codeforces.com/problemset/problem/2293/C) | `Codeforces` | `1200` | `suitablePairs.js` | Key algorithmic application from Day 2026-12-29. |
+| [Equalize](https://codeforces.com/problemset/problem/1928/B) | `Codeforces` | `1200` | `equalize2.js` | Key algorithmic application from Day 2026-12-29. |
+| [Very Different Array](https://codeforces.com/problemset/problem/1921/D) | `Codeforces` | `1100` | `veryDifferentArray.js` | Key algorithmic application from Day 2026-12-29. |
+| [Collecting Game](https://codeforces.com/problemset/problem/1904/B) | `Codeforces` | `1100` | `collectingGame.js` | Key algorithmic application from Day 2026-12-29. |
+| [Yarik and Array](https://codeforces.com/problemset/problem/1899/C) | `Codeforces` | `1100` | `yarikAndArray.js` | Key algorithmic application from Day 2026-12-29. |
+| [Tour Guides](https://codeforces.com/problemset/problem/2305/F) | `Codeforces` | `1600` | `tourGuides.js` | Key algorithmic application from Day 2026-12-30. |
+| [Haunted House](https://codeforces.com/problemset/problem/1884/B) | `Codeforces` | `1100` | `hauntedHouse.js` | Key algorithmic application from Day 2026-12-30. |
+| [Counting Orders](https://codeforces.com/problemset/problem/1827/A) | `Codeforces` | `1100` | `countingOrders.js` | Key algorithmic application from Day 2026-12-31. |
+| [JoJo's Incredible Adventures](https://codeforces.com/problemset/problem/1820/B) | `Codeforces` | `1100` | `jojoSIncredibleAdventures.js` | Key algorithmic application from Day 2026-12-31. |
+| [Beppa and SwerChat](https://codeforces.com/problemset/problem/1776/H) | `Codeforces` | `1300` | `beppaAndSwerchat.js` | Key algorithmic application from Day 2026-12-31. |
+| [Watch the Videos](https://codeforces.com/problemset/problem/1765/D) | `Codeforces` | `1700` | `watchTheVideos.js` | Key algorithmic application from Day 2026-12-31. |
 
 ---
 

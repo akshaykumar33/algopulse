@@ -424,6 +424,36 @@ function lowerBound(arr, target) {
 | [Me When Median Problem](https://codeforces.com/problemset/problem/2229/D) | `Codeforces` | `1700` | `meWhenMedianProblem.js` | Key algorithmic application from Day 2026-12-26. |
 | [It Just Keeps Going Sideways](https://codeforces.com/problemset/problem/2227/F) | `Codeforces` | `1700` | `itJustKeepsGoingSideways.js` | Key algorithmic application from Day 2026-12-26. |
 | [Arithmetics Competition](https://codeforces.com/problemset/problem/2132/E) | `Codeforces` | `1700` | `arithmeticsCompetition.js` | Key algorithmic application from Day 2026-12-26. |
+| [Fewer Batteries](https://codeforces.com/problemset/problem/2110/D) | `Codeforces` | `1700` | `fewerBatteries.js` | Key algorithmic application from Day 2026-12-27. |
+| [Unpleasant Strings](https://codeforces.com/problemset/problem/2104/E) | `Codeforces` | `1700` | `unpleasantStrings.js` | Key algorithmic application from Day 2026-12-27. |
+| [Large Array and Segments](https://codeforces.com/problemset/problem/2086/B) | `Codeforces` | `1100` | `largeArrayAndSegments.js` | Key algorithmic application from Day 2026-12-27. |
+| [Skibidus and Fanum Tax (easy version)](https://codeforces.com/problemset/problem/2065/C1) | `Codeforces` | `1100` | `skibidusAndFanumTaxEasyVersion.js` | Key algorithmic application from Day 2026-12-27. |
+| [Kevin and Geometry](https://codeforces.com/problemset/problem/2061/B) | `Codeforces` | `1100` | `kevinAndGeometry.js` | Key algorithmic application from Day 2026-12-27. |
+| [Blush](https://codeforces.com/problemset/problem/2292/E) | `Codeforces` | `1600` | `blush.js` | Key algorithmic application from Day 2026-12-28. |
+| [Value Counters](https://codeforces.com/problemset/problem/2290/F) | `Codeforces` | `1600` | `valueCounters.js` | Key algorithmic application from Day 2026-12-28. |
+| [Lakeside Trail (Easy Version)](https://codeforces.com/problemset/problem/2290/G1) | `Codeforces` | `1700` | `lakesideTrailEasyVersion.js` | Key algorithmic application from Day 2026-12-28. |
+| [Extra Road](https://codeforces.com/problemset/problem/2290/H) | `Codeforces` | `1700` | `extraRoad.js` | Key algorithmic application from Day 2026-12-28. |
+| [Problem from Ust-Katav](https://codeforces.com/problemset/problem/2289/C) | `Codeforces` | `1200` | `problemFromUstKatav.js` | Key algorithmic application from Day 2026-12-28. |
+| [Satori Komeiji and the Metro](https://codeforces.com/problemset/problem/2287/B) | `Codeforces` | `1700` | `satoriKomeijiAndTheMetro.js` | Key algorithmic application from Day 2026-12-28. |
+| [New Rating](https://codeforces.com/problemset/problem/2029/C) | `Codeforces` | `1700` | `newRating.js` | Key algorithmic application from Day 2026-12-28. |
+| [The Endspeaker (Easy Version)](https://codeforces.com/problemset/problem/2027/D1) | `Codeforces` | `1700` | `theEndspeakerEasyVersion.js` | Key algorithmic application from Day 2026-12-28. |
+| [Buying Lemonade](https://codeforces.com/problemset/problem/2024/B) | `Codeforces` | `1100` | `buyingLemonade.js` | Key algorithmic application from Day 2026-12-28. |
+| [Skipping](https://codeforces.com/problemset/problem/2023/B) | `Codeforces` | `1700` | `skipping.js` | Key algorithmic application from Day 2026-12-28. |
+| [Robin Hood in Town](https://codeforces.com/problemset/problem/2014/C) | `Codeforces` | `1100` | `robinHoodInTown.js` | Key algorithmic application from Day 2026-12-28. |
+| [Bouquet (Easy Version)](https://codeforces.com/problemset/problem/1995/B1) | `Codeforces` | `1100` | `bouquetEasyVersion.js` | Key algorithmic application from Day 2026-12-28. |
+| [Bouquet (Hard Version)](https://codeforces.com/problemset/problem/1995/B2) | `Codeforces` | `1700` | `bouquetHardVersion.js` | Key algorithmic application from Day 2026-12-28. |
+| [Suitable Pairs](https://codeforces.com/problemset/problem/2293/C) | `Codeforces` | `1200` | `suitablePairs.js` | Key algorithmic application from Day 2026-12-29. |
+| [Collecting Game](https://codeforces.com/problemset/problem/1904/B) | `Codeforces` | `1100` | `collectingGame.js` | Key algorithmic application from Day 2026-12-29. |
+| [Maximum And Queries (easy version)](https://codeforces.com/problemset/problem/1903/D1) | `Codeforces` | `1700` | `maximumAndQueriesEasyVersion.js` | Key algorithmic application from Day 2026-12-29. |
+| [Ooowl](https://codeforces.com/problemset/problem/2302/A) | `Codeforces` | `1100` | `ooowl.js` | Key algorithmic application from Day 2026-12-30. |
+| [Between Neighbors](https://codeforces.com/problemset/problem/2300/C) | `Codeforces` | `1400` | `betweenNeighbors.js` | Key algorithmic application from Day 2026-12-30. |
+| [Ranking LLMs](https://codeforces.com/problemset/problem/2299/J) | `Codeforces` | `1500` | `rankingLlms.js` | Key algorithmic application from Day 2026-12-30. |
+| [Flower City Fence](https://codeforces.com/problemset/problem/1862/C) | `Codeforces` | `1100` | `flowerCityFence.js` | Key algorithmic application from Day 2026-12-30. |
+| [Haunted House](https://codeforces.com/problemset/problem/1884/B) | `Codeforces` | `1100` | `hauntedHouse.js` | Key algorithmic application from Day 2026-12-30. |
+| [Cardboard for Pictures](https://codeforces.com/problemset/problem/1850/E) | `Codeforces` | `1100` | `cardboardForPictures.js` | Key algorithmic application from Day 2026-12-31. |
+| [Fixed Prefix Permutations](https://codeforces.com/problemset/problem/1792/D) | `Codeforces` | `1700` | `fixedPrefixPermutations.js` | Key algorithmic application from Day 2026-12-31. |
+| [Watch the Videos](https://codeforces.com/problemset/problem/1765/D) | `Codeforces` | `1700` | `watchTheVideos.js` | Key algorithmic application from Day 2026-12-31. |
+| [Incinerate](https://codeforces.com/problemset/problem/1763/B) | `Codeforces` | `1200` | `incinerate.js` | Key algorithmic application from Day 2026-12-31. |
 
 ---
 

@@ -320,6 +320,25 @@ function sieve(maxN) {
 | [Elections in Saransk (easy version)](https://codeforces.com/problemset/problem/2236/F1) | `Codeforces` | `1700` | `electionsInSaranskEasyVersion.js` | Key algorithmic application from Day 2026-12-26. |
 | [Divisibility Game](https://codeforces.com/problemset/problem/2203/D) | `Codeforces` | `1700` | `divisibilityGame.js` | Key algorithmic application from Day 2026-12-26. |
 | [Make it Equal](https://codeforces.com/problemset/problem/2131/C) | `Codeforces` | `1100` | `makeItEqual2.js` | Key algorithmic application from Day 2026-12-26. |
+| [Count Good Numbers](https://codeforces.com/problemset/problem/2125/C) | `Codeforces` | `1100` | `countGoodNumbers2.js` | Key algorithmic application from Day 2026-12-27. |
+| [Minimize Fixed Points](https://codeforces.com/problemset/problem/2123/F) | `Codeforces` | `1700` | `minimizeFixedPoints.js` | Key algorithmic application from Day 2026-12-27. |
+| [Red Light, Green Light (Easy version)](https://codeforces.com/problemset/problem/2118/D1) | `Codeforces` | `1700` | `redLightGreenLightEasyVersion.js` | Key algorithmic application from Day 2026-12-27. |
+| [MIN = GCD](https://codeforces.com/problemset/problem/2084/B) | `Codeforces` | `1100` | `minGcd.js` | Key algorithmic application from Day 2026-12-27. |
+| [Goodbye, Banker Life](https://codeforces.com/problemset/problem/2072/F) | `Codeforces` | `1700` | `goodbyeBankerLife.js` | Key algorithmic application from Day 2026-12-27. |
+| [Skibidus and Capping](https://codeforces.com/problemset/problem/2065/G) | `Codeforces` | `1700` | `skibidusAndCapping.js` | Key algorithmic application from Day 2026-12-27. |
+| [Product of Binary Decimals](https://codeforces.com/problemset/problem/1950/D) | `Codeforces` | `1100` | `productOfBinaryDecimals.js` | Key algorithmic application from Day 2026-12-29. |
+| [Turtle Fingers: Count the Values of k](https://codeforces.com/problemset/problem/1933/C) | `Codeforces` | `1100` | `turtleFingersCountTheValuesOfK.js` | Key algorithmic application from Day 2026-12-29. |
+| [Chaya Calendar](https://codeforces.com/problemset/problem/1932/B) | `Codeforces` | `1100` | `chayaCalendar.js` | Key algorithmic application from Day 2026-12-29. |
+| [Divisible Pairs](https://codeforces.com/problemset/problem/1931/D) | `Codeforces` | `1300` | `divisiblePairs2.js` | Key algorithmic application from Day 2026-12-29. |
+| [250 Thousand Tons of TNT](https://codeforces.com/problemset/problem/1899/B) | `Codeforces` | `1100` | `p250ThousandTonsOfTnt.js` | Key algorithmic application from Day 2026-12-29. |
+| [Cut by GCD](https://codeforces.com/problemset/problem/2297/B) | `Codeforces` | `1100` | `cutByGcd.js` | Key algorithmic application from Day 2026-12-30. |
+| [Add and Protect (easy version)](https://codeforces.com/problemset/problem/2297/D1) | `Codeforces` | `1600` | `addAndProtectEasyVersion.js` | Key algorithmic application from Day 2026-12-30. |
+| [Lunatic Never Content](https://codeforces.com/problemset/problem/1826/B) | `Codeforces` | `1100` | `lunaticNeverContent.js` | Key algorithmic application from Day 2026-12-31. |
+| [Magic Triples (Easy Version)](https://codeforces.com/problemset/problem/1822/G1) | `Codeforces` | `1700` | `magicTriplesEasyVersion.js` | Key algorithmic application from Day 2026-12-31. |
+| [Number Factorization](https://codeforces.com/problemset/problem/1787/B) | `Codeforces` | `1100` | `numberFactorization.js` | Key algorithmic application from Day 2026-12-31. |
+| [GCD Partition](https://codeforces.com/problemset/problem/1780/B) | `Codeforces` | `1100` | `gcdPartition.js` | Key algorithmic application from Day 2026-12-31. |
+| [Koxia and Number Theory](https://codeforces.com/problemset/problem/1770/C) | `Codeforces` | `1700` | `koxiaAndNumberTheory.js` | Key algorithmic application from Day 2026-12-31. |
+| [Make Array Good](https://codeforces.com/problemset/problem/1762/B) | `Codeforces` | `1100` | `makeArrayGood.js` | Key algorithmic application from Day 2026-12-31. |
 
 ---
 
